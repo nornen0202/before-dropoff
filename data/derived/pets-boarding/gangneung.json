@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "gangneung",
   "name": "강릉시",
@@ -21,19 +21,19 @@
   "not_in_ledger": 31,
   "ambiguous": 1,
   "not_in_ledger_detail": {
-   "human_lodging": 12,
+   "human_lodging": 11,
    "other_region": 0,
    "not_business": 1,
-   "unverified": 18
+   "unverified": 19
   },
   "partial": {
-   "registered_open": 4,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 2,
-   "ambiguous": 1,
+   "not_in_ledger": 1,
+   "ambiguous": 0,
    "not_in_ledger_detail": {
-    "human_lodging": 2,
+    "human_lodging": 1,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -44,20 +44,20 @@
   "registered_open": 13,
   "registered_not_open": 2,
   "other_pet_license": 0,
-  "human_lodging": 12,
+  "human_lodging": 11,
   "other_region": 0,
   "partial": {
-   "registered_open": 4,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "human_lodging": 2,
+   "human_lodging": 1,
    "other_region": 0
   },
   "names": {
    "registered_open": 15,
    "registered_not_open": 2,
    "other_pet_license": 0,
-   "human_lodging": 12,
+   "human_lodging": 11,
    "other_region": 0
   }
  },
@@ -147,8 +147,8 @@
     "lat": 37.763925,
     "lon": 128.87496,
     "nearest_vet": {
-     "name": "강원양돈축산업협동조합동물병원",
-     "distance_m": 215
+     "name": "나은동물병원",
+     "distance_m": 243
     },
     "closed_boarding_within_30m": 0
    },
@@ -249,7 +249,7 @@
    "name": "로젯펫살롱 교동본점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "8174b888-20d4-4e98-bb0b-dafc8aa4083f"
    ],
@@ -263,7 +263,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
     "licensed_on": "2023-04-10",
     "years": 3,
@@ -291,7 +291,7 @@
    "name": "반려견호텔 로젯펫살롱 세인트존스호텔점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "f1e8f642-eada-456c-adc5-f0539d6715ec"
    ],
@@ -306,7 +306,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
     "licensed_on": "2024-05-20",
     "years": 2,
@@ -318,8 +318,8 @@
     "lat": 37.791307,
     "lon": 128.921048,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 3094
+     "name": "주주동물병원",
+     "distance_m": 3193
     },
     "closed_boarding_within_30m": 1
    },
@@ -374,7 +374,7 @@
    "name": "위드랜드 멤버스하우스 강릉",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "f505e641-c2e8-4bb7-a095-8ac4e1a20cbb"
    ],
@@ -389,7 +389,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "(주)위드랜드 멤버스하우스 강릉",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 공항길***번길 **(남항진동)",
     "licensed_on": "2022-08-17",
     "years": 4,
@@ -814,36 +814,6 @@
     ],
     "matches": 1,
     "address": "강원특별자치도 강릉시 해안로 536 (안현동)"
-   },
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "c562aeb1-7249-4556-97b5-2b0dca637c15",
-   "name": "브라운도트 강릉역점",
-   "class": "not_in_ledger",
-   "detail": "human_lodging",
-   "match_level": "partial",
-   "name_ids": [
-    "c562aeb1-7249-4556-97b5-2b0dca637c15"
-   ],
-   "names": [
-    "브라운도트 강릉역점"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/google-ai-overview"
-   ],
-   "record": null,
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "브라운도트 강릉교동점"
-    ],
-    "matches": 1,
-    "address": "강원특별자치도 강릉시 솔올로5번길 12-3 (교동)"
    },
    "other_region": null,
    "also_registered": []
@@ -1337,11 +1307,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
     "licensed_on": "2024-05-20",
     "years": 2,
@@ -1353,8 +1323,8 @@
     "lat": 37.791307,
     "lon": 128.921048,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 3094
+     "name": "주주동물병원",
+     "distance_m": 3193
     },
     "closed_boarding_within_30m": 1
    },
@@ -1375,11 +1345,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "(주)위드랜드 멤버스하우스 강릉",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 공항길***번길 **(남항진동)",
     "licensed_on": "2022-08-17",
     "years": 4,
@@ -1412,17 +1382,10 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "partial",
+   "ambiguous_reason": "several",
+   "match_level": "exact",
    "record": null,
    "candidates": [
-    {
-     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
-     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
-     "open": true,
-     "status": "정상",
-     "closed_on": null
-    },
     {
      "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
      "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
@@ -1431,8 +1394,8 @@
      "closed_on": null
     },
     {
-     "name": "로젯펫 트레이닝 센터",
-     "address": "강원특별자치도 강릉시 성덕포남로***번길 ** (포남동)",
+     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
      "open": true,
      "status": "정상",
      "closed_on": null
@@ -1882,8 +1845,8 @@
     "lat": 37.763925,
     "lon": 128.87496,
     "nearest_vet": {
-     "name": "강원양돈축산업협동조합동물병원",
-     "distance_m": 215
+     "name": "나은동물병원",
+     "distance_m": 243
     },
     "closed_boarding_within_30m": 0
    },
@@ -2077,11 +2040,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
     "licensed_on": "2023-04-10",
     "years": 3,
@@ -2112,21 +2075,12 @@
     "serpapi/google-ai-overview"
    ],
    "class": "not_in_ledger",
-   "detail": "human_lodging",
+   "detail": "unverified",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "브라운도트 강릉교동점"
-    ],
-    "matches": 1,
-    "address": "강원특별자치도 강릉시 솔올로5번길 12-3 (교동)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []

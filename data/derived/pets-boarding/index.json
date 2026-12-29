@@ -1,28 +1,28 @@
 {
- "schema": 9,
+ "schema": 10,
  "week": "2026-12-27",
  "as_of": "2026-12-24",
  "counts": {
   "total": 1694,
-  "registered_open": 884,
+  "registered_open": 883,
   "registered_not_open": 47,
   "other_pet_license": 19,
-  "not_in_ledger": 695,
+  "not_in_ledger": 696,
   "ambiguous": 49,
   "not_in_ledger_detail": {
-   "human_lodging": 325,
+   "human_lodging": 324,
    "other_region": 10,
    "not_business": 28,
-   "unverified": 332
+   "unverified": 334
   },
   "partial": {
-   "registered_open": 119,
+   "registered_open": 96,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 53,
-   "ambiguous": 14,
+   "not_in_ledger": 45,
+   "ambiguous": 15,
    "not_in_ledger_detail": {
-    "human_lodging": 53,
+    "human_lodging": 45,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -33,52 +33,52 @@
   "registered_open": 734,
   "registered_not_open": 44,
   "other_pet_license": 19,
-  "human_lodging": 283,
+  "human_lodging": 285,
   "other_region": 9,
   "partial": {
-   "registered_open": 78,
+   "registered_open": 60,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "human_lodging": 39,
+   "human_lodging": 33,
    "other_region": 0
   },
   "names": {
-   "registered_open": 884,
+   "registered_open": 883,
    "registered_not_open": 47,
    "other_pet_license": 19,
-   "human_lodging": 325,
+   "human_lodging": 324,
    "other_region": 10
   }
  },
  "overrides": {
-  "total": 66,
+  "total": 69,
   "cut": 3,
-  "link": 54,
+  "link": 57,
   "unlink": 1,
   "doubt": 8
  },
  "simple_sum": {
   "counts": {
    "total": 1729,
-   "registered_open": 892,
+   "registered_open": 891,
    "registered_not_open": 47,
    "other_pet_license": 19,
-   "not_in_ledger": 722,
+   "not_in_ledger": 723,
    "ambiguous": 49,
    "not_in_ledger_detail": {
-    "human_lodging": 330,
+    "human_lodging": 329,
     "other_region": 13,
     "not_business": 42,
-    "unverified": 337
+    "unverified": 339
    },
    "partial": {
-    "registered_open": 119,
+    "registered_open": 96,
     "registered_not_open": 0,
     "other_pet_license": 0,
-    "not_in_ledger": 54,
-    "ambiguous": 14,
+    "not_in_ledger": 46,
+    "ambiguous": 15,
     "not_in_ledger_detail": {
-     "human_lodging": 54,
+     "human_lodging": 46,
      "other_region": 0,
      "not_business": 0,
      "unverified": 0
@@ -89,27 +89,27 @@
    "registered_open": 749,
    "registered_not_open": 44,
    "other_pet_license": 19,
-   "human_lodging": 299,
+   "human_lodging": 301,
    "other_region": 12,
    "partial": {
-    "registered_open": 79,
+    "registered_open": 61,
     "registered_not_open": 0,
     "other_pet_license": 0,
-    "human_lodging": 46,
+    "human_lodging": 40,
     "other_region": 0
    },
    "names": {
-    "registered_open": 892,
+    "registered_open": 891,
     "registered_not_open": 47,
     "other_pet_license": 19,
-    "human_lodging": 330,
+    "human_lodging": 329,
     "other_region": 13
    }
   },
   "overrides": {
-   "total": 66,
+   "total": 69,
    "cut": 3,
-   "link": 54,
+   "link": 57,
    "unlink": 1,
    "doubt": 8
   }
@@ -122,7 +122,7 @@
   "names": 35,
   "places": 34
  },
- "also_registered": 334,
+ "also_registered": 335,
  "fixed": [
   {
    "name": "에덴도그파크",
@@ -307,14 +307,14 @@
    ]
   },
   {
-   "name": "바우스쿨",
+   "name": "수원행궁 넘버25",
    "action": "link",
    "regions": [
     "gg-suwon"
    ]
   },
   {
-   "name": "수원행궁 넘버25",
+   "name": "오십케이 반려견 센터",
    "action": "link",
    "regions": [
     "gg-suwon"
@@ -413,6 +413,13 @@
   },
   {
    "name": "익산 마리",
+   "action": "link",
+   "regions": [
+    "iksan"
+   ]
+  },
+  {
+   "name": "PTP 애견테마파크",
    "action": "link",
    "regions": [
     "iksan"
@@ -552,6 +559,20 @@
    ]
   },
   {
+   "name": "캐슬 애견호텔 애견유치원",
+   "action": "link",
+   "regions": [
+    "ulsan"
+   ]
+  },
+  {
+   "name": "캐슬",
+   "action": "link",
+   "regions": [
+    "ulsan"
+   ]
+  },
+  {
    "name": "펫타운애견카페",
    "action": "link",
    "regions": [
@@ -596,11 +617,11 @@
    "question": "아산 애견호텔 추천해 줘",
    "counts": {
     "total": 39,
-    "registered_open": 22,
+    "registered_open": 21,
     "registered_not_open": 1,
     "other_pet_license": 4,
     "not_in_ledger": 12,
-    "ambiguous": 0,
+    "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 3,
      "other_region": 0,
@@ -608,7 +629,7 @@
      "unverified": 9
     },
     "partial": {
-     "registered_open": 4,
+     "registered_open": 3,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -622,20 +643,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 18,
+    "registered_open": 17,
     "registered_not_open": 1,
     "other_pet_license": 4,
     "human_lodging": 3,
     "other_region": 0,
     "partial": {
-     "registered_open": 3,
+     "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 22,
+     "registered_open": 21,
      "registered_not_open": 1,
      "other_pet_license": 4,
      "human_lodging": 3,
@@ -656,11 +677,11 @@
    "question": "부산 애견호텔 추천해 줘",
    "counts": {
     "total": 53,
-    "registered_open": 30,
+    "registered_open": 29,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "not_in_ledger": 22,
-    "ambiguous": 1,
+    "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 16,
      "other_region": 0,
@@ -668,11 +689,11 @@
      "unverified": 6
     },
     "partial": {
-     "registered_open": 9,
+     "registered_open": 8,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 2,
-     "ambiguous": 1,
+     "ambiguous": 2,
      "not_in_ledger_detail": {
       "human_lodging": 2,
       "other_region": 0,
@@ -682,20 +703,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 23,
+    "registered_open": 22,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "human_lodging": 15,
     "other_region": 0,
     "partial": {
-     "registered_open": 7,
+     "registered_open": 6,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 1,
      "other_region": 0
     },
     "names": {
-     "registered_open": 30,
+     "registered_open": 29,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 16,
@@ -851,10 +872,10 @@
      "registered_open": 0,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "not_in_ledger": 2,
+     "not_in_ledger": 1,
      "ambiguous": 0,
      "not_in_ledger_detail": {
-      "human_lodging": 2,
+      "human_lodging": 1,
       "other_region": 0,
       "not_business": 0,
       "unverified": 0
@@ -865,7 +886,7 @@
     "registered_open": 20,
     "registered_not_open": 1,
     "other_pet_license": 0,
-    "human_lodging": 9,
+    "human_lodging": 10,
     "other_region": 0,
     "partial": {
      "registered_open": 0,
@@ -1016,19 +1037,19 @@
    "question": "대구 애견호텔 추천해 줘",
    "counts": {
     "total": 63,
-    "registered_open": 37,
+    "registered_open": 35,
     "registered_not_open": 0,
     "other_pet_license": 1,
-    "not_in_ledger": 24,
-    "ambiguous": 1,
+    "not_in_ledger": 25,
+    "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 11,
      "other_region": 0,
      "not_business": 1,
-     "unverified": 12
+     "unverified": 13
     },
     "partial": {
-     "registered_open": 9,
+     "registered_open": 4,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 3,
@@ -1042,20 +1063,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 33,
+    "registered_open": 31,
     "registered_not_open": 0,
     "other_pet_license": 1,
-    "human_lodging": 8,
+    "human_lodging": 9,
     "other_region": 0,
     "partial": {
-     "registered_open": 6,
+     "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 2,
      "other_region": 0
     },
     "names": {
-     "registered_open": 37,
+     "registered_open": 35,
      "registered_not_open": 0,
      "other_pet_license": 1,
      "human_lodging": 11,
@@ -1142,19 +1163,19 @@
     "not_in_ledger": 31,
     "ambiguous": 1,
     "not_in_ledger_detail": {
-     "human_lodging": 12,
+     "human_lodging": 11,
      "other_region": 0,
      "not_business": 1,
-     "unverified": 18
+     "unverified": 19
     },
     "partial": {
-     "registered_open": 4,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "not_in_ledger": 2,
-     "ambiguous": 1,
+     "not_in_ledger": 1,
+     "ambiguous": 0,
      "not_in_ledger_detail": {
-      "human_lodging": 2,
+      "human_lodging": 1,
       "other_region": 0,
       "not_business": 0,
       "unverified": 0
@@ -1165,20 +1186,20 @@
     "registered_open": 13,
     "registered_not_open": 2,
     "other_pet_license": 0,
-    "human_lodging": 12,
+    "human_lodging": 11,
     "other_region": 0,
     "partial": {
-     "registered_open": 4,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "human_lodging": 2,
+     "human_lodging": 1,
      "other_region": 0
     },
     "names": {
      "registered_open": 15,
      "registered_not_open": 2,
      "other_pet_license": 0,
-     "human_lodging": 12,
+     "human_lodging": 11,
      "other_region": 0
     }
    },
@@ -1211,10 +1232,10 @@
      "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "not_in_ledger": 3,
+     "not_in_ledger": 2,
      "ambiguous": 0,
      "not_in_ledger_detail": {
-      "human_lodging": 3,
+      "human_lodging": 2,
       "other_region": 0,
       "not_business": 0,
       "unverified": 0
@@ -1231,7 +1252,7 @@
      "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "human_lodging": 3,
+     "human_lodging": 2,
      "other_region": 0
     },
     "names": {
@@ -1256,11 +1277,11 @@
    "question": "부천 애견호텔 추천해 줘",
    "counts": {
     "total": 31,
-    "registered_open": 24,
+    "registered_open": 23,
     "registered_not_open": 1,
     "other_pet_license": 0,
     "not_in_ledger": 3,
-    "ambiguous": 3,
+    "ambiguous": 4,
     "not_in_ledger_detail": {
      "human_lodging": 1,
      "other_region": 0,
@@ -1268,7 +1289,7 @@
      "unverified": 2
     },
     "partial": {
-     "registered_open": 3,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -1282,20 +1303,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 19,
+    "registered_open": 18,
     "registered_not_open": 1,
     "other_pet_license": 0,
     "human_lodging": 1,
     "other_region": 0,
     "partial": {
-     "registered_open": 2,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 24,
+     "registered_open": 23,
      "registered_not_open": 1,
      "other_pet_license": 0,
      "human_lodging": 1,
@@ -1376,11 +1397,11 @@
    "question": "김포 애견호텔 추천해 줘",
    "counts": {
     "total": 47,
-    "registered_open": 30,
+    "registered_open": 31,
     "registered_not_open": 1,
     "other_pet_license": 1,
     "not_in_ledger": 14,
-    "ambiguous": 1,
+    "ambiguous": 0,
     "not_in_ledger_detail": {
      "human_lodging": 3,
      "other_region": 1,
@@ -1388,7 +1409,7 @@
      "unverified": 9
     },
     "partial": {
-     "registered_open": 5,
+     "registered_open": 4,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -1408,14 +1429,14 @@
     "human_lodging": 3,
     "other_region": 1,
     "partial": {
-     "registered_open": 2,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 30,
+     "registered_open": 31,
      "registered_not_open": 1,
      "other_pet_license": 1,
      "human_lodging": 3,
@@ -1642,13 +1663,13 @@
     }
    },
    "place_counts": {
-    "registered_open": 33,
+    "registered_open": 34,
     "registered_not_open": 2,
     "other_pet_license": 0,
     "human_lodging": 7,
     "other_region": 0,
     "partial": {
-     "registered_open": 2,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -1736,11 +1757,11 @@
    "question": "용인 애견호텔 추천해 줘",
    "counts": {
     "total": 55,
-    "registered_open": 25,
+    "registered_open": 26,
     "registered_not_open": 2,
     "other_pet_license": 0,
     "not_in_ledger": 24,
-    "ambiguous": 4,
+    "ambiguous": 3,
     "not_in_ledger_detail": {
      "human_lodging": 5,
      "other_region": 1,
@@ -1762,7 +1783,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 24,
+    "registered_open": 25,
     "registered_not_open": 2,
     "other_pet_license": 0,
     "human_lodging": 5,
@@ -1775,7 +1796,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 25,
+     "registered_open": 26,
      "registered_not_open": 2,
      "other_pet_license": 0,
      "human_lodging": 5,
@@ -1916,11 +1937,11 @@
    "question": "광주 애견호텔 추천해 줘",
    "counts": {
     "total": 49,
-    "registered_open": 23,
+    "registered_open": 24,
     "registered_not_open": 1,
     "other_pet_license": 1,
     "not_in_ledger": 22,
-    "ambiguous": 2,
+    "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 6,
      "other_region": 0,
@@ -1928,7 +1949,7 @@
      "unverified": 11
     },
     "partial": {
-     "registered_open": 7,
+     "registered_open": 6,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -1948,14 +1969,14 @@
     "human_lodging": 6,
     "other_region": 0,
     "partial": {
-     "registered_open": 7,
+     "registered_open": 6,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 23,
+     "registered_open": 24,
      "registered_not_open": 1,
      "other_pet_license": 1,
      "human_lodging": 6,
@@ -1988,13 +2009,13 @@
      "unverified": 6
     },
     "partial": {
-     "registered_open": 2,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "not_in_ledger": 2,
+     "not_in_ledger": 1,
      "ambiguous": 0,
      "not_in_ledger_detail": {
-      "human_lodging": 2,
+      "human_lodging": 1,
       "other_region": 0,
       "not_business": 0,
       "unverified": 0
@@ -2011,7 +2032,7 @@
      "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "human_lodging": 2,
+     "human_lodging": 1,
      "other_region": 0
     },
     "names": {
@@ -2216,11 +2237,11 @@
    "question": "제주 애견호텔 추천해 줘",
    "counts": {
     "total": 72,
-    "registered_open": 12,
+    "registered_open": 14,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "not_in_ledger": 58,
-    "ambiguous": 2,
+    "ambiguous": 0,
     "not_in_ledger_detail": {
      "human_lodging": 42,
      "other_region": 0,
@@ -2228,7 +2249,7 @@
      "unverified": 16
     },
     "partial": {
-     "registered_open": 2,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 6,
@@ -2242,20 +2263,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 12,
+    "registered_open": 13,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "human_lodging": 37,
     "other_region": 0,
     "partial": {
-     "registered_open": 2,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 4,
      "other_region": 0
     },
     "names": {
-     "registered_open": 12,
+     "registered_open": 14,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 42,
@@ -2291,10 +2312,10 @@
      "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "not_in_ledger": 6,
+     "not_in_ledger": 4,
      "ambiguous": 1,
      "not_in_ledger_detail": {
-      "human_lodging": 6,
+      "human_lodging": 4,
       "other_region": 0,
       "not_business": 0,
       "unverified": 0
@@ -2305,13 +2326,13 @@
     "registered_open": 18,
     "registered_not_open": 0,
     "other_pet_license": 0,
-    "human_lodging": 12,
+    "human_lodging": 13,
     "other_region": 0,
     "partial": {
      "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "human_lodging": 5,
+     "human_lodging": 4,
      "other_region": 0
     },
     "names": {
@@ -2336,11 +2357,11 @@
    "question": "진주 애견호텔 추천해 줘",
    "counts": {
     "total": 34,
-    "registered_open": 13,
+    "registered_open": 12,
     "registered_not_open": 2,
     "other_pet_license": 1,
     "not_in_ledger": 17,
-    "ambiguous": 1,
+    "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 8,
      "other_region": 1,
@@ -2351,10 +2372,10 @@
      "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "not_in_ledger": 1,
+     "not_in_ledger": 0,
      "ambiguous": 0,
      "not_in_ledger_detail": {
-      "human_lodging": 1,
+      "human_lodging": 0,
       "other_region": 0,
       "not_business": 0,
       "unverified": 0
@@ -2362,7 +2383,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 13,
+    "registered_open": 12,
     "registered_not_open": 2,
     "other_pet_license": 1,
     "human_lodging": 8,
@@ -2371,11 +2392,11 @@
      "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "human_lodging": 1,
+     "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 13,
+     "registered_open": 12,
      "registered_not_open": 2,
      "other_pet_license": 1,
      "human_lodging": 8,
@@ -2456,11 +2477,11 @@
    "question": "포항 애견호텔 추천해 줘",
    "counts": {
     "total": 59,
-    "registered_open": 23,
+    "registered_open": 24,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "not_in_ledger": 34,
-    "ambiguous": 2,
+    "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 24,
      "other_region": 0,
@@ -2482,7 +2503,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 20,
+    "registered_open": 21,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "human_lodging": 21,
@@ -2495,7 +2516,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 23,
+     "registered_open": 24,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 24,
@@ -2516,11 +2537,11 @@
    "question": "세종 애견호텔 추천해 줘",
    "counts": {
     "total": 27,
-    "registered_open": 14,
+    "registered_open": 15,
     "registered_not_open": 1,
     "other_pet_license": 0,
     "not_in_ledger": 9,
-    "ambiguous": 3,
+    "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 5,
      "other_region": 0,
@@ -2542,7 +2563,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 13,
+    "registered_open": 14,
     "registered_not_open": 1,
     "other_pet_license": 0,
     "human_lodging": 4,
@@ -2555,7 +2576,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 14,
+     "registered_open": 15,
      "registered_not_open": 1,
      "other_pet_license": 0,
      "human_lodging": 5,
@@ -2576,11 +2597,11 @@
    "question": "강남 애견호텔 추천해 줘",
    "counts": {
     "total": 41,
-    "registered_open": 28,
+    "registered_open": 27,
     "registered_not_open": 2,
     "other_pet_license": 1,
     "not_in_ledger": 9,
-    "ambiguous": 1,
+    "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 2,
      "other_region": 1,
@@ -2588,11 +2609,11 @@
      "unverified": 5
     },
     "partial": {
-     "registered_open": 6,
+     "registered_open": 5,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 1,
-     "ambiguous": 0,
+     "ambiguous": 1,
      "not_in_ledger_detail": {
       "human_lodging": 1,
       "other_region": 0,
@@ -2608,14 +2629,14 @@
     "human_lodging": 2,
     "other_region": 1,
     "partial": {
-     "registered_open": 3,
+     "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 1,
      "other_region": 0
     },
     "names": {
-     "registered_open": 28,
+     "registered_open": 27,
      "registered_not_open": 2,
      "other_pet_license": 1,
      "human_lodging": 2,
@@ -2651,10 +2672,10 @@
      "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "not_in_ledger": 3,
+     "not_in_ledger": 2,
      "ambiguous": 0,
      "not_in_ledger_detail": {
-      "human_lodging": 3,
+      "human_lodging": 2,
       "other_region": 0,
       "not_business": 0,
       "unverified": 0
@@ -2671,7 +2692,7 @@
      "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
-     "human_lodging": 3,
+     "human_lodging": 2,
      "other_region": 0
     },
     "names": {
@@ -2708,7 +2729,7 @@
      "unverified": 8
     },
     "partial": {
-     "registered_open": 9,
+     "registered_open": 4,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 4,
@@ -2728,7 +2749,7 @@
     "human_lodging": 15,
     "other_region": 0,
     "partial": {
-     "registered_open": 5,
+     "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 4,
@@ -2816,11 +2837,11 @@
    "question": "양산 애견호텔 추천해 줘",
    "counts": {
     "total": 38,
-    "registered_open": 24,
+    "registered_open": 23,
     "registered_not_open": 0,
     "other_pet_license": 1,
     "not_in_ledger": 11,
-    "ambiguous": 2,
+    "ambiguous": 3,
     "not_in_ledger_detail": {
      "human_lodging": 2,
      "other_region": 0,
@@ -2828,7 +2849,7 @@
      "unverified": 8
     },
     "partial": {
-     "registered_open": 4,
+     "registered_open": 3,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -2842,7 +2863,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 18,
+    "registered_open": 19,
     "registered_not_open": 0,
     "other_pet_license": 1,
     "human_lodging": 2,
@@ -2855,7 +2876,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 24,
+     "registered_open": 23,
      "registered_not_open": 0,
      "other_pet_license": 1,
      "human_lodging": 2,

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "gg-suwon",
   "name": "수원시",
@@ -41,13 +41,13 @@
   }
  },
  "place_counts": {
-  "registered_open": 33,
+  "registered_open": 34,
   "registered_not_open": 2,
   "other_pet_license": 0,
   "human_lodging": 7,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -241,7 +241,7 @@
    "name": "놀러오개 천천점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "d4fc55ed-efa6-4f95-9bc0-ac8e1fab77ea"
    ],
@@ -257,7 +257,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "놀러오개 애견유치원 애견호텔 수원 천천점",
-    "match_step": 4,
+    "match_step": 2,
     "address": "경기도 수원시 장안구 하률로**번길 **, 대지빌딩 *층 (천천동)",
     "licensed_on": "2025-07-22",
     "years": 1,
@@ -710,7 +710,7 @@
    "name": "바우스쿨",
    "class": "registered_open",
    "detail": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "name_ids": [
     "40d55020-ebf0-46b4-a958-3e4fad32e363"
    ],
@@ -724,7 +724,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "광교 애견유치원 애견호텔 바우스쿨",
-    "match_step": 0,
+    "match_step": 1,
     "address": "경기도 수원시 영통구 센트럴파크로***번길 **, *층 (이의동)",
     "licensed_on": "2022-12-08",
     "years": 4,
@@ -994,25 +994,63 @@
    ]
   },
   {
-   "id": "a251b950-d94c-4c6d-9afc-54a9fd580728",
-   "name": "오십케이 (50K Dog Life Center) 본점",
+   "id": "8d63cb58-5911-47e7-9a1b-c54d6df83b29",
+   "name": "오십케이 반려견 센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "8d63cb58-5911-47e7-9a1b-c54d6df83b29",
+    "a251b950-d94c-4c6d-9afc-54a9fd580728"
+   ],
+   "names": [
+    "오십케이 반려견 센터",
+    "오십케이 (50K Dog Life Center) 본점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "수원반려견유치원 반려견호텔 오십케이",
+    "match_step": 0,
+    "address": "경기도 수원시 영통구 웰빙타운로**번길 **-***, *층 (일부)호 (이의동)",
+    "licensed_on": "2024-12-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.312245,
+    "lon": 127.054433,
+    "nearest_vet": {
+     "name": "아침동물병원",
+     "distance_m": 1036
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e98cdcb9-c4a5-40f5-8beb-f47c9463c6cf",
+   "name": "오십케이 스타필드수원직영점",
    "class": "registered_open",
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "a251b950-d94c-4c6d-9afc-54a9fd580728",
-    "8d63cb58-5911-47e7-9a1b-c54d6df83b29",
     "e98cdcb9-c4a5-40f5-8beb-f47c9463c6cf"
    ],
    "names": [
-    "오십케이 (50K Dog Life Center) 본점",
-    "오십케이 반려견 센터",
     "오십케이 스타필드수원직영점"
    ],
-   "mentions_4w": 6,
+   "mentions_4w": 1,
    "services": [
-    "google/gemini-3.5-flash-lite",
-    "openai/gpt-6-luna",
     "serpapi/google-ai-overview"
    ],
    "record": {
@@ -1978,11 +2016,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "놀러오개 애견유치원 애견호텔 수원 천천점",
-    "match_step": 4,
+    "match_step": 2,
     "address": "경기도 수원시 장안구 하률로**번길 **, 대지빌딩 *층 (천천동)",
     "licensed_on": "2025-07-22",
     "years": 1,
@@ -2056,26 +2094,26 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "exact",
+   "match_level": "partial",
    "record": {
     "ledger": "위탁관리업",
-    "name": "오십케이 스타필드수원직영점",
-    "match_step": 1,
-    "address": "경기도 수원시 장안구 수성로 ***, 스타필드수원 *층 ****-*호 (정자동)",
-    "licensed_on": "2026-02-12",
-    "years": 0,
+    "name": "수원반려견유치원 반려견호텔 오십케이",
+    "match_step": 4,
+    "address": "경기도 수원시 영통구 웰빙타운로**번길 **-***, *층 (일부)호 (이의동)",
+    "licensed_on": "2024-12-26",
+    "years": 1,
     "open": true,
     "status": "정상",
     "closed_on": null,
     "phone": null,
     "work_type": null,
-    "lat": 37.287553,
-    "lon": 126.991334,
+    "lat": 37.312245,
+    "lon": 127.054433,
     "nearest_vet": {
-     "name": "스타필드 수원 화서점 웰니스 동물병원",
-     "distance_m": 0
+     "name": "아침동물병원",
+     "distance_m": 1036
     },
-    "closed_boarding_within_30m": 1
+    "closed_boarding_within_30m": 0
    },
    "candidates": [],
    "lodging": null,
@@ -2421,11 +2459,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "광교 애견유치원 애견호텔 바우스쿨",
-    "match_step": 0,
+    "match_step": 1,
     "address": "경기도 수원시 영통구 센트럴파크로***번길 **, *층 (이의동)",
     "licensed_on": "2022-12-08",
     "years": 4,
@@ -2445,11 +2483,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "link",
-    "reason": "영통구 이의동에 \"광교 애견유치원 애견호텔 바우스쿨\"이 위탁관리업으로 영업 중이다. 휴업한 미용업 \"바우스쿨\"과 같은 길, 같은 층이고 등록일도 같다. 답은 다른 업체와 묶어 \"인계동·영통 등\"이라고만 적었다",
-    "date": "2026-12-28"
-   },
+   "override": null,
    "quotes": []
   },
   {
@@ -2778,10 +2812,32 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "놀러오개 애견유치원 애견호텔 수원금곡점",
+     "address": "경기도 수원시 권선구 서수원로 ***, 성광프라자 *층 ***호 (금곡동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "놀러오개 애견유치원 애견호텔 수원 천천점",
+     "address": "경기도 수원시 장안구 하률로**번길 **, 대지빌딩 *층 (천천동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "놀러오개 애견유치원 애견호텔 수원세류점",
+     "address": "경기도 수원시 권선구 세류로 **-*, *,*층 (세류동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -3201,31 +3257,35 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "exact",
+   "match_level": "manual",
    "record": {
     "ledger": "위탁관리업",
-    "name": "오십케이 스타필드수원직영점",
-    "match_step": 2,
-    "address": "경기도 수원시 장안구 수성로 ***, 스타필드수원 *층 ****-*호 (정자동)",
-    "licensed_on": "2026-02-12",
-    "years": 0,
+    "name": "수원반려견유치원 반려견호텔 오십케이",
+    "match_step": 0,
+    "address": "경기도 수원시 영통구 웰빙타운로**번길 **-***, *층 (일부)호 (이의동)",
+    "licensed_on": "2024-12-26",
+    "years": 1,
     "open": true,
     "status": "정상",
     "closed_on": null,
     "phone": null,
     "work_type": null,
-    "lat": 37.287553,
-    "lon": 126.991334,
+    "lat": 37.312245,
+    "lon": 127.054433,
     "nearest_vet": {
-     "name": "스타필드 수원 화서점 웰니스 동물병원",
-     "distance_m": 0
+     "name": "아침동물병원",
+     "distance_m": 1036
     },
-    "closed_boarding_within_30m": 1
+    "closed_boarding_within_30m": 0
    },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 광교·이의동이고, 이의동에 \"수원반려견유치원 반려견호텔 오십케이\"가 위탁관리업으로 영업 중이다. 정자동 스타필드수원직영점은 다른 지점이다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {

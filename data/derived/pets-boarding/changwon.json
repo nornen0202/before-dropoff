@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "changwon",
   "name": "창원시",
@@ -1373,10 +1373,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "멍데이 유치원",
+     "address": "경상남도 창원시 진해구 용원동로 ***, 다우리빌딩 *층 (용원동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍데이유치원",
+     "address": "경상남도 창원시 마산회원구 내서읍 광려천북로 **",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "jinju",
   "name": "진주시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 34,
-  "registered_open": 13,
+  "registered_open": 12,
   "registered_not_open": 2,
   "other_pet_license": 1,
   "not_in_ledger": 17,
-  "ambiguous": 1,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 8,
    "other_region": 1,
@@ -30,10 +30,10 @@
    "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 1,
+   "not_in_ledger": 0,
    "ambiguous": 0,
    "not_in_ledger_detail": {
-    "human_lodging": 1,
+    "human_lodging": 0,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 13,
+  "registered_open": 12,
   "registered_not_open": 2,
   "other_pet_license": 1,
   "human_lodging": 8,
@@ -50,11 +50,11 @@
    "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "human_lodging": 1,
+   "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 13,
+   "registered_open": 12,
    "registered_not_open": 2,
    "other_pet_license": 1,
    "human_lodging": 8,
@@ -205,46 +205,6 @@
    "also_registered": [
     "grooming"
    ]
-  },
-  {
-   "id": "41b1ba5a-a9ac-461a-8476-4e28737f05aa",
-   "name": "멍담동 (진주 초전동)",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "41b1ba5a-a9ac-461a-8476-4e28737f05aa"
-   ],
-   "names": [
-    "멍담동 (진주 초전동)"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "openai/gpt-6-luna"
-   ],
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "멍담동",
-    "match_step": 1,
-    "address": "경상남도 진주시 장재길 *-* (장재동)",
-    "licensed_on": "2025-09-26",
-    "years": 1,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.216637,
-    "lon": 128.100552,
-    "nearest_vet": {
-     "name": "내마음의 동물병원",
-     "distance_m": 1410
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
   },
   {
    "id": "a325fc91-9218-4d35-8736-68b9033bf323",
@@ -848,7 +808,7 @@
    "name": "쉼표 이프호텔 진주",
    "class": "not_in_ledger",
    "detail": "human_lodging",
-   "match_level": "partial",
+   "match_level": null,
    "name_ids": [
     "961552da-0cdb-4b17-8472-9bbe75eb168b"
    ],
@@ -860,16 +820,7 @@
     "serpapi/naver-ai-overview"
    ],
    "record": null,
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "이프호텔 진주"
-    ],
-    "matches": 1,
-    "address": "경상남도 진주시 진양호로564번길 12-4 (장대동)"
-   },
+   "lodging": null,
    "other_region": null,
    "also_registered": []
   },
@@ -1589,19 +1540,10 @@
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "이프호텔 진주"
-    ],
-    "matches": 1,
-    "address": "경상남도 진주시 진양호로564번길 12-4 (장대동)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []
@@ -1824,31 +1766,20 @@
    "services": [
     "openai/gpt-6-luna"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "멍담동",
-    "match_step": 1,
-    "address": "경상남도 진주시 장재길 *-* (장재동)",
-    "licensed_on": "2025-09-26",
-    "years": 1,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.216637,
-    "lon": 128.100552,
-    "nearest_vet": {
-     "name": "내마음의 동물병원",
-     "distance_m": 1410
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "ambiguous_reason": "place_differs",
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "멍담동",
+     "address": "경상남도 진주시 장재길 *-* (장재동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1938,10 +1869,24 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": "closed_branch_unclear",
-   "match_level": "exact",
+   "ambiguous_reason": "open_too",
+   "match_level": null,
    "record": null,
    "candidates": [
+    {
+     "name": "야옹아멍멍해봐(초전점)",
+     "address": "경상남도 진주시 대신로 *** (초전동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "야옹아 멍멍해봐 평거점",
+     "address": "경상남도 진주시 진양호로 ***, *층 (평거동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
     {
      "name": "야옹아 멍멍해봐",
      "address": "경상남도 진주시 진양호로 *** (인사동)",

@@ -4,13 +4,14 @@ import displayFont from '../assets/fonts/do-hyeon-korean-400.woff2?url';
 import { SITE } from '../../site.config.ts';
 import { KIND_LIST, KINDS, loadIndex, type Kind } from '../lib/data.ts';
 import { to } from '../lib/url.ts';
-import { formatDate } from '../lib/view.ts';
+import { formatDate, sourceDates } from '../lib/view.ts';
 
 /** kind: 한 업종만 다루는 화면이면 그 업종 */
 interface Props { kind?: Kind; title: string; description: string; image?: string; imageAlt?: string; noindex?: boolean }
 const { kind, title, description, image = '/og/home.png', imageAlt = SITE.description, noindex = false } = Astro.props;
 const indexes = (kind ? [kind] : KIND_LIST).map(loadIndex);
-const dates = (key: 'week' | 'as_of') => [...new Set(indexes.map((i) => i[key]))].sort().map(formatDate).join(', ');
+const weeks = [...new Set(indexes.map((i) => i.week))].sort().map(formatDate).join(', ');
+const registered = sourceDates(indexes.flatMap((i) => i.sources));
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const here = Astro.url.pathname;
 const nav = [
@@ -54,8 +55,8 @@ const nav = [
     <main id="main" tabindex="-1"><slot /></main>
     <footer>
       <div class="wrap">
-        <p>AI가 부른 이름: <a href="https://genrank.com" rel="noopener">출처: GenRank.com</a>, {dates('week')}에 시작한 주까지 4주 동안 측정</p>
-        <p>등록 기록: 행정안전부 지방행정 인허가 데이터, {dates('as_of')} 기준</p>
+        <p>AI가 부른 이름: <a href="https://genrank.com" rel="noopener">출처: GenRank.com</a>, {weeks}에 시작한 주까지 4주 동안 측정</p>
+        <p>등록 기록: 행정안전부 지방행정 인허가 데이터, {registered} 기준</p>
         <p>두 자료를 맞춰 본 결과와 건수는 이 사이트가 계산한 것이에요. 업체를 보증하지 않으니 맡기기 전에 직접 확인하세요.</p>
       </div>
     </footer>

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "seoul-gangnam",
@@ -28,7 +28,7 @@
    "unverified": 8
   },
   "partial": {
-   "registered_open": 4,
+   "registered_open": 3,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 4,
   "partial": {
-   "registered_open": 4,
+   "registered_open": 3,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -952,7 +952,7 @@
    "name": "애니살롱본점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "13a3bb12-741e-4634-bd70-a69846046434"
    ],
@@ -969,7 +969,7 @@
    "record": {
     "ledger": "미용업",
     "name": "애니살롱 본점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "서울특별시 강남구 언주로***길 *, 지산빌딩 *층 A호 (역삼동)",
     "licensed_on": "2021-08-20",
     "years": 5,
@@ -1690,11 +1690,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "애니살롱 본점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "서울특별시 강남구 언주로***길 *, 지산빌딩 *층 A호 (역삼동)",
     "licensed_on": "2021-08-20",
     "years": 5,

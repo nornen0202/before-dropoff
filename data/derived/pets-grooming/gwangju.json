@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gwangju",
@@ -20,11 +20,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 75,
-  "registered_open": 61,
+  "registered_open": 60,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "not_in_ledger": 12,
-  "ambiguous": 0,
+  "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
@@ -46,7 +46,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 54,
+  "registered_open": 53,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "human_lodging": 0,
@@ -59,7 +59,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 61,
+   "registered_open": 60,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -67,11 +67,11 @@
   }
  },
  "overrides": {
-  "total": 2,
+  "total": 3,
   "cut": 0,
   "link": 2,
   "unlink": 0,
-  "doubt": 0
+  "doubt": 1
  },
  "withheld": 0,
  "answer_terms": {
@@ -2205,46 +2205,6 @@
      "distance_m": 682
     },
     "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "d75eab87-fbeb-4905-8218-aa5a5979aaab",
-   "name": "허그몽",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "d75eab87-fbeb-4905-8218-aa5a5979aaab"
-   ],
-   "names": [
-    "허그몽"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/naver-ai-mode"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "허그몽",
-    "match_step": 1,
-    "address": "전남광주통합특별시 광산구 송도로 ***, *층 (도산동)",
-    "licensed_on": "2023-11-20",
-    "years": 3,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.130362,
-    "lon": 126.793423,
-    "nearest_vet": {
-     "name": "예동물병원",
-     "distance_m": 1254
-    },
-    "closed_boarding_within_30m": 1
    },
    "lodging": null,
    "other_region": null,
@@ -4985,34 +4945,34 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "허그몽",
-    "match_step": 1,
-    "address": "전남광주통합특별시 광산구 송도로 ***, *층 (도산동)",
-    "licensed_on": "2023-11-20",
-    "years": 3,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.130362,
-    "lon": 126.793423,
-    "nearest_vet": {
-     "name": "예동물병원",
-     "distance_m": 1254
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "허그몽",
+     "address": "전남광주통합특별시 광산구 송도로 ***, *층 (도산동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
     },
-    "closed_boarding_within_30m": 1
-   },
-   "candidates": [],
+    {
+     "name": "허그몽몽",
+     "address": "전남광주통합특별시 서구 상무공원로 ***, 호반아파트 *층 (치평동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "doubt",
+    "reason": "도산동의 \"허그몽\"과 치평동의 \"허그몽몽\"이 모두 미용업으로 영업 중이다. 받아 둔 답에는 \"허그몽몽\"(치평동)만 있어 이 이름이 어느 곳을 부른 것인지 정할 수 없다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   }
  ]

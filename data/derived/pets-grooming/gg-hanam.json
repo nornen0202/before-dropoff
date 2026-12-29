@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-hanam",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 41,
-  "registered_open": 31,
+  "registered_open": 30,
   "registered_not_open": 2,
   "other_pet_license": 1,
   "not_in_ledger": 7,
-  "ambiguous": 0,
+  "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 31,
+  "registered_open": 30,
   "registered_not_open": 2,
   "other_pet_license": 1,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 31,
+   "registered_open": 30,
    "registered_not_open": 2,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -63,11 +63,11 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 2,
   "cut": 0,
   "link": 1,
   "unlink": 0,
-  "doubt": 0
+  "doubt": 1
  },
  "withheld": 0,
  "answer_terms": {
@@ -1219,46 +1219,6 @@
      "distance_m": 412
     },
     "closed_boarding_within_30m": 1
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "fd3024ce-8bbe-4da5-8ef5-43d8b428f6f9",
-   "name": "트레벨애견미용",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "fd3024ce-8bbe-4da5-8ef5-43d8b428f6f9"
-   ],
-   "names": [
-    "트레벨애견미용"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "anthropic/claude-haiku-5.5"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "트레벨애견미용",
-    "match_step": 1,
-    "address": "경기도 하남시 하남대로 ***, ***호 (신장동)",
-    "licensed_on": "2018-09-27",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.538971,
-    "lon": 127.211881,
-    "nearest_vet": {
-     "name": "트레벨동물병원",
-     "distance_m": 12
-    },
-    "closed_boarding_within_30m": 0
    },
    "lodging": null,
    "other_region": null,
@@ -2862,34 +2822,27 @@
    "services": [
     "anthropic/claude-haiku-5.5"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "트레벨애견미용",
-    "match_step": 1,
-    "address": "경기도 하남시 하남대로 ***, ***호 (신장동)",
-    "licensed_on": "2018-09-27",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.538971,
-    "lon": 127.211881,
-    "nearest_vet": {
-     "name": "트레벨동물병원",
-     "distance_m": 12
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "트레벨애견미용",
+     "address": "경기도 하남시 하남대로 ***, ***호 (신장동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "doubt",
+    "reason": "답은 서울 성동구 행당동이라 하남에서 뺐다고 적었는데, 같은 이름의 등록 기록은 하남 신장동에 있다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {

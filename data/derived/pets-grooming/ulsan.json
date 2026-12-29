@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "ulsan",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 65,
-  "registered_open": 47,
+  "registered_open": 45,
   "registered_not_open": 2,
   "other_pet_license": 0,
   "not_in_ledger": 11,
-  "ambiguous": 5,
+  "ambiguous": 7,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
@@ -28,11 +28,11 @@
    "unverified": 9
   },
   "partial": {
-   "registered_open": 4,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
-   "ambiguous": 2,
+   "ambiguous": 0,
    "not_in_ledger_detail": {
     "human_lodging": 0,
     "other_region": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 44,
+  "registered_open": 43,
   "registered_not_open": 2,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 47,
+   "registered_open": 45,
    "registered_not_open": 2,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -65,9 +65,9 @@
  "overrides": {
   "total": 2,
   "cut": 0,
-  "link": 2,
+  "link": 1,
   "unlink": 0,
-  "doubt": 0
+  "doubt": 1
  },
  "withheld": 0,
  "answer_terms": {
@@ -166,7 +166,7 @@
    "name": "강아지테마파크",
    "class": "registered_open",
    "detail": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "name_ids": [
     "f682e0c1-dbe1-4a96-ae9b-c239e3f00874"
    ],
@@ -180,7 +180,7 @@
    "record": {
     "ledger": "미용업",
     "name": "강아지 테마파크",
-    "match_step": 0,
+    "match_step": 1,
     "address": "울산광역시 북구 강동산하*로 **, 신한마린스퀘어 ***호 (산하동)",
     "licensed_on": "2024-03-06",
     "years": 2,
@@ -1533,7 +1533,7 @@
    "name": "어멍 애견미용",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "f08dfa77-614f-4133-b594-73425dac838e"
    ],
@@ -1547,7 +1547,7 @@
    "record": {
     "ledger": "미용업",
     "name": "어멍 애견유치원 애견미용 애견호텔 울산",
-    "match_step": 4,
+    "match_step": 2,
     "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
     "licensed_on": "2025-04-28",
     "years": 1,
@@ -1617,17 +1617,13 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "c5643413-4afa-4a0c-8d4f-2d606e6c55fb",
-    "dc989fc2-56d7-40ac-830b-6b37f79b973a"
+    "c5643413-4afa-4a0c-8d4f-2d606e6c55fb"
    ],
    "names": [
-    "울산제이앤독애견샵",
-    "제이펫살롱"
+    "울산제이앤독애견샵"
    ],
-   "mentions_4w": 10,
+   "mentions_4w": 4,
    "services": [
-    "google/gemini-3.5-flash-lite",
-    "serpapi/google-ai-overview",
     "serpapi/naver-ai-mode"
    ],
    "record": {
@@ -1811,46 +1807,6 @@
     "nearest_vet": {
      "name": "더조은동물병원",
      "distance_m": 622
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "1bf03225-7125-44d7-b64b-29f2afac6cf1",
-   "name": "포르르 (울산 북구 매곡 애견미용실)",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "1bf03225-7125-44d7-b64b-29f2afac6cf1"
-   ],
-   "names": [
-    "포르르 (울산 북구 매곡 애견미용실)"
-   ],
-   "mentions_4w": 4,
-   "services": [
-    "serpapi/naver-ai-overview"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "포르르",
-    "match_step": 1,
-    "address": "울산광역시 북구 당수골*길 ** (호계동)",
-    "licensed_on": "2021-06-02",
-    "years": 5,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.634485,
-    "lon": 129.359725,
-    "nearest_vet": {
-     "name": "이솝동물병원",
-     "distance_m": 244
     },
     "closed_boarding_within_30m": 0
    },
@@ -2130,10 +2086,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "펫더헤븐",
+     "address": "울산광역시 남구 팔등로***번길 **, (주)에스에스건축부동산 ***호 (신정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "펫더헤븐",
+     "address": "울산광역시 북구 상방로 *** (연암동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2187,34 +2158,34 @@
     "serpapi/google-ai-overview",
     "serpapi/naver-ai-mode"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
-   "record": {
-    "ledger": "미용업",
-    "name": "울산 제이앤독 애견샵",
-    "match_step": 4,
-    "address": "울산광역시 남구 번영로 *** (달동)",
-    "licensed_on": "2018-09-26",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "0522682848",
-    "work_type": null,
-    "lat": 35.537889,
-    "lon": 129.327237,
-    "nearest_vet": {
-     "name": "메디펫우리동물병원",
-     "distance_m": 57
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "캐슬앤제이펫살롱",
+     "address": "울산광역시 남구 왕생로**번길 **-*, *층 (달동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
     },
-    "closed_boarding_within_30m": 1
-   },
-   "candidates": [],
+    {
+     "name": "울산 제이앤독 애견샵",
+     "address": "울산광역시 남구 번영로 *** (달동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "doubt",
+    "reason": "답은 달동이고, 달동에 \"캐슬앤제이펫살롱\"과 \"울산 제이앤독 애견샵\"이 모두 미용업으로 영업 중이다. 어느 곳인지 정할 수 없다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {
@@ -2614,31 +2585,20 @@
    "services": [
     "serpapi/naver-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "포르르",
-    "match_step": 1,
-    "address": "울산광역시 북구 당수골*길 ** (호계동)",
-    "licensed_on": "2021-06-02",
-    "years": 5,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.634485,
-    "lon": 129.359725,
-    "nearest_vet": {
-     "name": "이솝동물병원",
-     "distance_m": 244
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "ambiguous_reason": "place_differs",
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "포르르",
+     "address": "울산광역시 북구 당수골*길 ** (호계동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2691,11 +2651,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "어멍 애견유치원 애견미용 애견호텔 울산",
-    "match_step": 4,
+    "match_step": 2,
     "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
     "licensed_on": "2025-04-28",
     "years": 1,
@@ -2829,11 +2789,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "강아지 테마파크",
-    "match_step": 0,
+    "match_step": 1,
     "address": "울산광역시 북구 강동산하*로 **, 신한마린스퀘어 ***호 (산하동)",
     "licensed_on": "2024-03-06",
     "years": 2,
@@ -2853,11 +2813,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "link",
-    "reason": "산하동의 같은 건물에 \"강아지 테마파크\"가 미용업으로 영업 중이다. 띄어쓰기만 다르다. 답에는 위치가 없다",
-    "date": "2026-12-28"
-   },
+   "override": null,
    "quotes": []
   },
   {
@@ -3563,10 +3519,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "멍스타일",
+     "address": "울산광역시 남구 삼산로 **(신정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍스타일",
+     "address": "울산광역시 울주군 온양읍 솔밭*길 **, 성림그린빌아파트 상가동동 *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -4092,10 +4063,17 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": "closed_branch_unclear",
-   "match_level": "partial",
+   "ambiguous_reason": "open_too",
+   "match_level": null,
    "record": null,
    "candidates": [
+    {
+     "name": "더조은동물병원",
+     "address": "울산광역시 울주군 범서읍 천상중앙길 **, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
     {
      "name": "더조은 미용,용품(천상리이발소)",
      "address": "울산광역시 울주군 범서읍 천상중앙길 **",
@@ -4118,10 +4096,17 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": "closed_branch_unclear",
-   "match_level": "partial",
+   "ambiguous_reason": "open_too",
+   "match_level": null,
    "record": null,
    "candidates": [
+    {
+     "name": "더조은동물병원",
+     "address": "울산광역시 울주군 범서읍 천상중앙길 **, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
     {
      "name": "더조은 미용,용품(천상리이발소)",
      "address": "울산광역시 울주군 범서읍 천상중앙길 **",
@@ -4180,10 +4165,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "펫더헤븐",
+     "address": "울산광역시 남구 팔등로***번길 **, (주)에스에스건축부동산 ***호 (신정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "펫더헤븐",
+     "address": "울산광역시 북구 상방로 *** (연암동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

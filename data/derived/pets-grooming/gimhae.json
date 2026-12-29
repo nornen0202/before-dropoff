@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gimhae",
@@ -18,9 +18,9 @@
   "total": 63,
   "registered_open": 42,
   "registered_not_open": 4,
-  "other_pet_license": 2,
+  "other_pet_license": 1,
   "not_in_ledger": 11,
-  "ambiguous": 4,
+  "ambiguous": 5,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
@@ -44,7 +44,7 @@
  "place_counts": {
   "registered_open": 41,
   "registered_not_open": 4,
-  "other_pet_license": 2,
+  "other_pet_license": 1,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
@@ -57,7 +57,7 @@
   "names": {
    "registered_open": 42,
    "registered_not_open": 4,
-   "other_pet_license": 2,
+   "other_pet_license": 1,
    "human_lodging": 0,
    "other_region": 0
   }
@@ -929,8 +929,8 @@
     "lat": 35.228351,
     "lon": 128.885693,
     "nearest_vet": {
-     "name": "農和동물병원(산업동물출장진료전문)",
-     "distance_m": 476
+     "name": "고려동물병원",
+     "distance_m": 626
     },
     "closed_boarding_within_30m": 0
    },
@@ -1890,6 +1890,9 @@
    "lodging": null,
    "other_region": null,
    "also_registered": [],
+   "other_open_ledgers": [
+    "동물병원"
+   ],
    "location_check": "answer"
   },
   {
@@ -1972,46 +1975,6 @@
    "lodging": null,
    "other_region": null,
    "also_registered": []
-  },
-  {
-   "id": "a486159f-e7c5-4cc3-975c-b213fa510e8f",
-   "name": "퍼스트동물병원",
-   "class": "other_pet_license",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "a486159f-e7c5-4cc3-975c-b213fa510e8f"
-   ],
-   "names": [
-    "퍼스트동물병원"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/google-ai-overview"
-   ],
-   "record": {
-    "ledger": "동물병원",
-    "name": "퍼스트 동물병원",
-    "match_step": 1,
-    "address": "경상남도 김해시 분성로 290, 2층 (서상동)",
-    "licensed_on": "2015-04-06",
-    "years": 11,
-    "open": false,
-    "status": "폐업",
-    "closed_on": "2015-09-30",
-    "phone": "0553264512",
-    "work_type": null,
-    "lat": 35.232783,
-    "lon": 128.877749,
-    "nearest_vet": {
-     "name": "로드동물의료센터",
-     "distance_m": 0
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
   }
  ],
  "names": [
@@ -2065,10 +2028,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "꿈꾸는강아지",
+     "address": "경상남도 김해시 덕정로***번길 ** (관동동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "꿈꾸는강아지",
+     "address": "경상남도 김해시 진영읍 진영로 ***",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2235,8 +2213,8 @@
     "lat": 35.228351,
     "lon": 128.885693,
     "nearest_vet": {
-     "name": "農和동물병원(산업동물출장진료전문)",
-     "distance_m": 476
+     "name": "고려동물병원",
+     "distance_m": 626
     },
     "closed_boarding_within_30m": 0
    },
@@ -3731,10 +3709,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "메리몰 펫샵 율하점",
+     "address": "경상남도 김해시 율하*로 ***, *층 ***호 (율하동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "메리몰 펫샵",
+     "address": "경상남도 김해시 삼안로***번길 ** (삼방동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -4050,31 +4043,27 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "other_pet_license",
+   "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "동물병원",
-    "name": "퍼스트 동물병원",
-    "match_step": 1,
-    "address": "경상남도 김해시 분성로 290, 2층 (서상동)",
-    "licensed_on": "2015-04-06",
-    "years": 11,
-    "open": false,
-    "status": "폐업",
-    "closed_on": "2015-09-30",
-    "phone": "0553264512",
-    "work_type": null,
-    "lat": 35.232783,
-    "lon": 128.877749,
-    "nearest_vet": {
-     "name": "로드동물의료센터",
-     "distance_m": 0
+   "ambiguous_reason": "open_too",
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "퍼스트독",
+     "address": "경상남도 김해시 분성로 *** (서상동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
     },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+    {
+     "name": "퍼스트 동물병원",
+     "address": "경상남도 김해시 분성로 290, 2층 (서상동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2015-09-30"
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

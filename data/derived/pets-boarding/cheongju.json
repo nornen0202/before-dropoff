@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "cheongju",
   "name": "청주시",
@@ -1318,10 +1318,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "호텔멍",
+     "address": "충청북도 청주시 서원구 남이면 가마길 **-*, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "호텔멍",
+     "address": "충청북도 청주시 흥덕구 *순환로****번길 * (가경동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1997,16 +2012,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "24시간"
-     ],
-     "text": "몽이네 맡겨보시개 | 청원구 오창읍(중심상업로 23 비전프라자 304호) | 09:00~20:00 연중무휴(점심 12:00~13:00), 후기 기준 24시간 3만 원대 사례 | 최신 요금표·체중별 할증 및 24시간 기준 적용 여부"
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "a32407b7-58e8-4022-a60b-3a7bcad0c5dd",

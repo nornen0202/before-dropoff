@@ -1,5 +1,5 @@
 // 데이터를 화면 문장으로 바꾼다. 문구 규칙은 이 파일과 checklist.ts에 모은다.
-import { KINDS, type Candidate, type Counts, type Kind, type LedgerRecord, type Linked, type Name, type Place, type PlaceCounts, type Region } from './data.ts';
+import { KINDS, type Candidate, type Counts, type Index, type Kind, type LedgerRecord, type Linked, type Name, type Place, type PlaceCounts, type Region } from './data.ts';
 import { to } from './url.ts';
 
 const SERVICE_NAMES: [prefix: string, name: string][] = [
@@ -26,6 +26,25 @@ export function formatDate(iso: string): string {
   return `${y}년 ${m}월 ${d}일`;
 }
 
+/** 측정 주를 부르는 말. "12월 27일 주". 화면은 언제 읽힐지 몰라서 "이번 주"라고 하지 않는다. */
+export const weekLabel = (iso: string) => `${formatDate(iso).replace(/^\d+년 /, '')} 주`;
+
+/** 등록 자료의 기준일. 자료마다 다르면 대부분의 날짜를 적고 다른 자료를 따로 적는다. 뒤에 " 기준"을 붙여 쓴다. */
+export function sourceDates(sources: Pick<Index['sources'][number], 'ledger' | 'as_of'>[]): string {
+  const dates = new Map<string, Set<string>>();
+  for (const s of sources) {
+    const day = s.as_of.slice(0, 10);
+    dates.set(day, (dates.get(day) ?? new Set()).add(s.ledger));
+  }
+  const pairs = [...dates.values()].reduce((n, ledgers) => n + ledgers.size, 0);
+  const [main, ...others] = [...dates.keys()].sort((a, b) => dates.get(b)!.size - dates.get(a)!.size || a.localeCompare(b));
+  if (!others.length) return formatDate(main);
+  if (dates.get(main)!.size * 2 <= pairs) return [main, ...others].sort().map(formatDate).join(', ');
+  const short = (day: string) => (day.slice(0, 4) === main.slice(0, 4) ? formatDate(day).replace(/^\d+년 /, '') : formatDate(day));
+  // 자료 이름은 모두 받침으로 끝난다(…업, 동물병원)
+  return [`대부분 ${formatDate(main)}`, ...others.sort().map((d) => `${[...dates.get(d)!].join('·')}은 ${short(d)}`)].join(', ');
+}
+
 export function formatPhone(raw: string): string {
   const n = raw.replace(/\D/g, '');
   if (/^1\d{7}$/.test(n)) return `${n.slice(0, 4)}-${n.slice(4)}`;
@@ -39,11 +58,11 @@ export function formatDistance(m: number): string {
   return m < 1000 ? `${m}m` : `${(m / 1000).toFixed(1)}km`;
 }
 
-/** 등록 연도와 햇수. */
-export function licensed(r: LedgerRecord): string | null {
+/** 등록 연도와 햇수. 햇수는 자료 기준일(asOf)까지 센 것이라 그 날짜를 함께 적는다. */
+export function licensed(r: LedgerRecord, asOf: string): string | null {
   if (!r.licensed_on) return null;
   const [y, m] = r.licensed_on.split('-').map(Number);
-  const since = r.years === null ? '' : r.years < 1 ? ', 1년 미만' : `, 만 ${r.years}년`;
+  const since = r.years === null ? '' : ` (${formatDate(asOf)} 기준 ${r.years < 1 ? '1년 미만' : `만 ${r.years}년`})`;
   return `${y}년 ${m}월${since}`;
 }
 
@@ -116,7 +135,8 @@ export const checklistUrl = (kind: Kind, name: string, region: string) =>
 /** 동네별 묶음. 구가 여럿이면 구로, 아니면 동으로 나눈다. 부른 AI 수로 줄 세우지 않고 가나다순으로 둔다. */
 export function byNeighborhood(places: Place[]): { name: string; places: Place[] }[] {
   const spots = places.map((p) => ({ p, ...locality(p.record?.address ?? '') }));
-  const wide = new Set(spots.map((s) => s.gu)).size > 1;
+  // 주소에 구가 빠진 곳은 구의 가짓수로 치지 않는다
+  const wide = new Set(spots.map((s) => s.gu).filter(Boolean)).size > 1;
   const groups = new Map<string, Place[]>();
   for (const s of spots) {
     const key = (wide ? s.gu : s.dong) ?? '동네를 알 수 없는 곳';
@@ -192,6 +212,9 @@ function closedEntry(p: Place): Said {
 const stateText = ({ open, status, closed_on }: Pick<Candidate, 'open' | 'status' | 'closed_on'>) =>
   open ? '' : `(${status}${closed_on ? ` ${formatDate(closed_on)}` : ''})`;
 
+/** 다른 업종이나 다른 지역의 폐업·말소 기록에 이어진 곳. 하나씩 대조한 것이 아니면 위치를 견주지 않았다고 적는다. */
+const unchecked = (p: Place, open: boolean) => (open || p.match_level === 'manual' ? '' : `. ${SPOT.none}`);
+
 /** 후보마다 붙일 동네. 같은 동에 후보가 둘이면 동만으로는 가를 수 없어 도로 이름까지 적는다. */
 const spots = (list: Candidate[], where: (address: string) => string) => {
   const at = list.map((c) => where(c.address));
@@ -200,11 +223,22 @@ const spots = (list: Candidate[], where: (address: string) => string) => {
 
 /** 하나씩 대조하고도 정하지 못한 이름의 후보들. 영업 상태를 함께 적는다. */
 const doubtNote = (name: string, list: Candidate[], where: (address: string) => string) =>
-  `${list.length > 1 ? '후보가 되는 등록 기록' : sameName(name, list[0].name) ? '같은 이름의 등록 기록이 있지만 AI 답과 동네가 달라요' : '이름이 일부만 맞는 등록 기록'}: ${list.map((c, i) => `${c.name}${c.open ? '(영업 중)' : stateText(c)}${spots(list, where)[i]}`).join(' / ')}`;
+  `${list.length > 1 ? '후보가 되는 등록 기록' : sameName(name, list[0].name) ? '같은 이름의 등록 기록이 있지만 AI 답과 동네가 달라요' : '이름이 일부만 맞는 등록 기록'}: ${candidatesText(list, where)}`;
+
+const candidatesText = (list: Candidate[], where: (address: string) => string) =>
+  list.map((c, i) => `${c.name}${c.open ? '(영업 중)' : stateText(c)}${spots(list, where)[i]}`).join(' / ');
+
+/** 규칙이 정하지 못한 까닭마다 후보 앞에 적는 말 */
+const REASON = {
+  place_differs: '비슷한 이름의 등록 기록이 있지만 이름에 든 동네와 달라요',
+  open_too: '폐업·말소 기록과 영업 중인 기록이 함께 있어 어느 곳인지 정하지 못했어요',
+  several: '이름이 맞는 등록 기록이 여러 곳에 있어요',
+};
 
 const undecidedNote = (n: Name, where: (address: string) => string) =>
   n.override?.action === 'doubt' ? doubtNote(n.name, n.candidates, where) :
   n.ambiguous_reason === 'closed_branch_unclear' ? closedNote(n.candidates[0])
+    : n.ambiguous_reason && n.candidates.length ? `${REASON[n.ambiguous_reason]}: ${candidatesText(n.candidates, where)}`
     : n.candidates.length ? `이름이 일부만 맞는 등록 기록: ${n.candidates.map((c, i) => `${c.name}${spots(n.candidates, where)[i]}`).join(' / ')}` : null;
 
 export interface Entry {
@@ -264,7 +298,7 @@ export function otherGroups(r: Region, kind: Kind): Group[] {
       meaning: `${license}에서는 같은 이름을 찾지 못했고 ${others} 같은 다른 업종 기록만 있어요. ${does}인지 등록번호로 확인하세요.`,
       ...linked('other_pet_license', (p) => {
         const { name, address, ledger } = p.record!;
-        return `${matchPhrase(p, name)}: ${name}, ${ledger}${stateText(p.record!)}${where(address)}`;
+        return `${matchPhrase(p, name)}: ${name}, ${ledger}${stateText(p.record!)}${where(address)}${unchecked(p, p.record!.open)}`;
       }),
       ask: true,
     },
@@ -286,7 +320,7 @@ export function otherGroups(r: Region, kind: Kind): Group[] {
       meaning: '이 지역에서는 찾지 못했고 같은 시·도의 다른 곳에 등록 기록이 있어요. 위치를 먼저 확인하세요.',
       ...linked('other_region', (p) => {
         const o = p.other_region!;
-        return `${matchPhrase(p, o.name)}: ${o.name}, ${o.area}${o.open ? '' : `(${o.status})`}`;
+        return `${matchPhrase(p, o.name)}: ${o.name}, ${o.area}${o.open ? '' : `(${o.status})`}${unchecked(p, o.open)}`;
       }),
       ask: true,
     },

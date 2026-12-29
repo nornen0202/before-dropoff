@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "incheon",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 94,
-  "registered_open": 72,
+  "registered_open": 71,
   "registered_not_open": 8,
   "other_pet_license": 0,
   "not_in_ledger": 9,
-  "ambiguous": 5,
+  "ambiguous": 6,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
@@ -28,11 +28,11 @@
    "unverified": 9
   },
   "partial": {
-   "registered_open": 9,
+   "registered_open": 6,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
-   "ambiguous": 0,
+   "ambiguous": 1,
    "not_in_ledger_detail": {
     "human_lodging": 0,
     "other_region": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 72,
+  "registered_open": 71,
   "registered_not_open": 8,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 9,
+   "registered_open": 6,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 72,
+   "registered_open": 71,
    "registered_not_open": 8,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -160,7 +160,7 @@
    "name": "강아지똥",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "58914806-08f4-4683-976f-e671b4f4ea73"
    ],
@@ -174,7 +174,7 @@
    "record": {
     "ledger": "미용업",
     "name": "강아지 똥",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 제물포구 석수로 * (만석동)",
     "licensed_on": "2018-10-15",
     "years": 8,
@@ -588,7 +588,7 @@
    "name": "그루밍사랑",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "741558d7-a32f-4b72-a977-6261956be665"
    ],
@@ -602,7 +602,7 @@
    "record": {
     "ledger": "미용업",
     "name": "그루밍 사랑",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 부평구 동수로 ***, 제비동 ***호 (부평동)",
     "licensed_on": "2023-12-14",
     "years": 3,
@@ -2784,48 +2784,6 @@
    "also_registered": []
   },
   {
-   "id": "74d5e8c2-90b5-4f84-a21e-84a52e799712",
-   "name": "폼나",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "74d5e8c2-90b5-4f84-a21e-84a52e799712"
-   ],
-   "names": [
-    "폼나"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "google/gemini-3.5-flash-lite"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "폼나개",
-    "match_step": 4,
-    "address": "인천광역시 계양구 동양로 ***, *층 (동양동)",
-    "licensed_on": "2020-10-20",
-    "years": 6,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.559193,
-    "lon": 126.758271,
-    "nearest_vet": {
-     "name": "신영재동물병원",
-     "distance_m": 1883
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": [
-    "boarding"
-   ]
-  },
-  {
    "id": "f1ee3ada-0887-4e4b-ae2f-0ca91f26c4b2",
    "name": "해피테일",
    "class": "registered_open",
@@ -3222,6 +3180,9 @@
    "lodging": null,
    "other_region": null,
    "also_registered": [],
+   "other_open_ledgers": [
+    "동물병원"
+   ],
    "location_check": "answer"
   },
   {
@@ -4530,10 +4491,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "몽개몽개",
+     "address": "인천광역시 연수구 랜드마크로 **, 상가동 ***호 (송도동, 랜드마크시티센트럴더샵)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "몽개몽개",
+     "address": "인천광역시 남동구 경인로 ***, *층 *호 (간석동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -4884,10 +4860,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "강사모펫 청라점",
+     "address": "인천광역시 서해구 푸른로*번안길 *, ***호 (청라동)",
+     "open": false,
+     "status": "말소",
+     "closed_on": "2025-02-11"
+    },
+    {
+     "name": "강사모펫",
+     "address": "인천광역시 부평구 경인로 **** (일신동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2023-06-08"
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -4949,11 +4940,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "강아지 똥",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 제물포구 석수로 * (만석동)",
     "licensed_on": "2018-10-15",
     "years": 8,
@@ -5237,11 +5228,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "그루밍 사랑",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 부평구 동수로 ***, 제비동 ***호 (부평동)",
     "licensed_on": "2023-12-14",
     "years": 3,
@@ -5693,10 +5684,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "멍살롱",
+     "address": "인천광역시 남동구 서창남로 **, ***호 (서창동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍살롱",
+     "address": "인천광역시 제물포구 송화로 **-*, *층 (화평동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -5850,10 +5856,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "별이알이 댕댕샵",
+     "address": "인천광역시 중구 제물량로**번길 *-**, *층 (신흥동*가)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "별이알이 댕댕샵",
+     "address": "인천광역시 제물포구 제물량로**번길 *-**, *층 (신흥동*가)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -6296,10 +6317,32 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "이쁜강아지",
+     "address": "인천광역시 계양구 새벌로 **-* (효성동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "이쁜 강아지",
+     "address": "인천광역시 부평구 경인로****번길 ** (일신동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "이쁜강아지",
+     "address": "인천광역시 미추홀구 소성로 *** (문학동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -6481,31 +6524,20 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "partial",
-   "record": {
-    "ledger": "미용업",
-    "name": "폼나개",
-    "match_step": 4,
-    "address": "인천광역시 계양구 동양로 ***, *층 (동양동)",
-    "licensed_on": "2020-10-20",
-    "years": 6,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.559193,
-    "lon": 126.758271,
-    "nearest_vet": {
-     "name": "신영재동물병원",
-     "distance_m": 1883
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "record": null,
+   "candidates": [
+    {
+     "name": "폼나개",
+     "address": "인천광역시 계양구 동양로 ***, *층 (동양동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

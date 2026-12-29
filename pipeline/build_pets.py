@@ -13,6 +13,7 @@ import math
 import random
 import re
 import sys
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import date
@@ -22,8 +23,8 @@ from genrank_collect import DEFAULT_ROOT
 
 from . import closed, cross, geo, overrides, places, sources, totals, withheld
 from .answers import mention_counts, region_words, sentences, week_items
-from .names import (active, address, branch, branch_compatible, branch_in_doubt, build_index, classify, compact, full_name, in_area, match, only, place,
-                    regions_of, same_name)
+from .names import (active, address, apart, branch, branch_compatible, branch_in_doubt, build_index, classify, compact, full_name, in_area, match, only, place,
+                    regions_of, same_name, settle, tiers)
 from .quotes import TERMS, quotes
 from .triage import NOT_BUSINESS_KEYS, Triage, find_lodging, not_business
 
@@ -46,7 +47,7 @@ KINDS = {
                      {"CCTV": r"cctv|씨씨티비", "예약제": r"예약제", "1:1": r"1\s*[:：대]\s*1|일대일", "대형견": r"대형견",
                       "고양이": r"고양이", "픽업": r"픽업"}, {"kind": "grooming"}),
 }
-SCHEMA = 9
+SCHEMA = 10
 SEED = 20261226
 NEARBY_M = 30
 
@@ -59,6 +60,9 @@ CLASSES = {  # 코드 → (기호, 설명). {base}는 기준 업종
 }
 # ambiguous의 까닭
 CLOSED_UNCLEAR = "closed_branch_unclear"     # 폐업 기록에 이어졌지만 같은 지점인지 분명하지 않다
+PLACE_DIFFERS = "place_differs"              # 이름에 든 동네가 등록 주소의 동네와 다르다
+OPEN_TOO = "open_too"                        # 폐업 기록에 이어졌지만, 이름이 맞는 영업 중 기록이 다른 자리에 있다
+SEVERAL = "several"                          # 이름이 맞는 기록이 여러 자리에 있다
 CODE = {mark: code for code, (mark, _) in CLASSES.items()}
 DETAILS = {  # not_in_ledger를 나눈 것
     "human_lodging": "사람 숙소(숙박업 등록)",
@@ -100,8 +104,8 @@ def area_of(region, regions, rows):
 
 def district(row):
     """주소에서 시·도 다음의 시·군·구만."""
-    tokens = address(row).split()[1:3]
-    return " ".join(t for t in tokens if re.search(r"[시군구]$", t))
+    tokens = address(row).split()
+    return " ".join(t for t in tokens[1:3] if re.search(r"[시군구]$", t)) or " ".join(tokens[:1])   # 세종시에는 시·군·구가 없다
 
 
 def full_years(start, end):
@@ -119,12 +123,23 @@ def closed_on(row):
     return row["폐업일자"][:10] or row.get("인허가취소일자", "")[:10] or None
 
 
+# 데려가도 진료받기 어려운 동물병원: 출장진료만 하거나 소·돼지·물고기를 보는 곳, 지자체의 공공진료센터
+NOT_VISITABLE = re.compile(r"출장|산업동물|가축|양돈|양계|축산|축협|낙농|수생|수산|어류|공공진료|농장동물|말병원")
+
+
+LARGE = re.compile(r"(?<![가-힣])대동물")   # "현대동물병원", "해운대동물메디컬센터"는 아니다
+
+
+def visitable(row):
+    return not NOT_VISITABLE.search(compact(row["사업장명"] + row.get("상세업무구분명", ""))) and not LARGE.search(row["사업장명"])
+
+
 class Facts:
     """등록 기록 한 줄에 붙일 정보."""
 
     def __init__(self, ledgers, as_of, base="위탁관리업"):
         self.as_of, self.base = as_of, base
-        self.vets = [(r["사업장명"], p) for r in ledgers["동물병원"] if active(r) and (p := geo.point(r))]
+        self.vets = [(r["사업장명"], p) for r in ledgers["동물병원"] if active(r) and visitable(r) and (p := geo.point(r))]
         self.closed = [(r["관리번호"], p) for r in ledgers["위탁관리업"] if r["영업상태명"] == "폐업" and (p := geo.point(r))]
 
     def record(self, row, ledger, tier):
@@ -158,10 +173,14 @@ def shelve(prefixes, sido, base, ledgers, region_words):
     books = {}
     for kind in sources.PET:
         rows = {r["관리번호"]: r for r in ledgers[kind] if in_area(r, prefixes)}
-        books[kind] = rows, build_index(rows)
+        books[kind] = rows, build_index(rows, region_words)
     elsewhere = {r["관리번호"]: r for r in ledgers[base] if in_area(r, (sido,)) and not in_area(r, prefixes)}
     lodging = [(k, r) for k in sources.LODGING for r in ledgers[k] if in_area(r, prefixes)]
     return books, Triage(region_words, books, base, lodging, elsewhere)
+
+
+def spelling(name):
+    return compact(unicodedata.normalize("NFKC", name).lower())
 
 
 def decide(name, region_words, books, base, triage):
@@ -170,6 +189,22 @@ def decide(name, region_words, books, base, triage):
     이름에 지점이 있으면 어느 단계에서든 지점 이름이 똑같은 기록, 앞부분만 같은 기록(수원점과 수원광교점), 지점 이름이 없는
     기록 순으로 본다. 업종어를 떼면 지역어만 남는 이름은 전체가 같은 기록에만 잇는다. 앞부분 후보가 둘 이상이면 정하지 못함, 하나면 부분 일치로 잇는다.
     """
+    rows = books[base][0]
+    spelled = [i for i, r in rows.items() if active(r) and spelling(r["사업장명"]) == spelling(name)]
+    if spelled:   # 띄어쓰기만 다른 영업 중 기록이 먼저다: 독크루 북구점과 "독크루북구점"
+        mine, many = settle(spelled, rows)
+        # "올리스24 양산"의 양산은 지점이 아니라 지역 전체다. 이런 말이 붙은 이름은 그 말을 뗀 상호의 다른 곳도 있는지 본다
+        wide = len(name.split()) > 1 and any(compact(t.lower()) in triage.wide for t in name.split())
+        if wide:
+            fits = triage.guard(name, only("same", "free"))
+            alike = {i for _, some in tiers(name, region_words, rows, books[base][1], fits) for i in some if active(rows[i])}
+            alike |= {i for i, clear in triage.partial.search(name, fits).items() if clear and i in rows and active(rows[i])}
+            alike, many = settle({*spelled, *alike}, rows)
+            if many:
+                return "마", None, "exact", 1, base, [rows[i] for i in alike]
+        if not many:
+            return "가", None, "exact", 1, base, rows[mine[0]]
+
     def run(*relations):
         return route(name, region_words, books, base, triage, triage.guard(name, only(*relations)))
 
@@ -200,13 +235,92 @@ def route(name, region_words, books, base, triage, fits):
     return mark, detail, level, 4 if level == "partial" else 0, ledger, proof
 
 
+def asked_places(name, triage):
+    """이름에 든 지점·동네를 이 시·도의 행정구역 이름으로 읽은 것들. 질문한 지역을 부르는 말은 뺀다.
+
+    "기흥동탄점"처럼 두 곳을 붙여 부르면 {기흥, 동탄}이 한 묶음이다. 아는 이름만으로 나뉘지 않는 지점(화이트역삼점)은 읽지 않는다.
+    """
+    text = unicodedata.normalize("NFKC", name).lower()
+    outside = [compact(t) for t in re.sub(r"\([^)]*\)?", " ", text).split()]
+    inside = [compact(t) for part in re.findall(r"\(([^)]*)\)", text) if not part.startswith("구 ") for t in re.split(r"[\s/,]+", part)]   # "(구 연희동 미미네)"는 옛 이름
+    out = []
+    for token in [*outside[1:], *inside]:
+        parts = split_places(re.sub(r"(본점|직영점|지점|점|역점)$", "", token), triage.areas) if token.endswith("점") else [token] if token in triage.areas else []
+        if rest := set(parts) - triage.wide:
+            out.append({re.sub(r"(?<=..)[시군구읍면동]$", "", p) for p in rest})
+    return out
+
+
+def split_places(text, known):
+    """붙여 쓴 지점 이름을 아는 지역 이름들로 나눈다: 수원영통 → 수원, 영통. 남는 말이 있으면 빈 목록."""
+    if not text:
+        return []
+    for size in range(len(text), 1, -1):
+        if text[:size] in known and (size == len(text) or (rest := split_places(text[size:], known))):
+            return [text] if size == len(text) else [text[:size], *rest]
+    return []
+
+
+def elsewhere_than(name, row, triage):
+    """이름에 든 동네가 등록 이름에도 주소에도 없는지. 한 묶음에서는 하나라도 있으면 맞는 것으로 본다."""
+    where = compact((row["사업장명"] + address(row) + row["지번주소"]).lower())
+    return any(all(p not in where for p in parts) for parts in asked_places(name, triage))
+
+
+def careful(name, decision, words, books, base, triage, located=lambda row: False):
+    """규칙이 이은 결과에서 근거가 엇갈리는 것을 "정하지 못함"으로 옮긴다. "마"의 세분 자리에는 까닭을 적는다.
+
+    1. 이름에 든 동네가 등록 주소와 다르면 후보가 하나뿐이어도 잇지 않는다. 사람 숙소는 분류만 두고 그 기록을 뗀다.
+    2. 폐업·말소 기록에 이어졌는데 같은 자리에 업종 말만 다른 이름의 영업 중 기록이 있으면 그 기록에 잇는다(다시 등록한 곳).
+       이름이 앞부분만 같으면 정하지 않는다. 이름이 맞는 영업 중 기록이 같은 지역의 다른 자리에 있으면, 위치를 견줘 맞은 폐업 기록(located)이 아닌 한 정하지 않는다.
+    """
+    mark, detail, level, tier, ledger, proof = decision
+    rows, index = books[base]
+
+    def still_open():
+        """이름이 맞는 영업 중 기록들. 이름에 든 지점이 지역 전체를 부르는 말뿐이면(진주시의 진주점) 떼고 찾는다."""
+        words_in = branch(name)[0]
+        asked = re.sub(r"\s*\S*점(?=\s|$)", "", name) if words_in and words_in <= triage.wide else name
+        found = {i for _, some in tiers(asked, words, rows, index, triage.guard(asked, only("same", "free", "prefix"))) for i in some if active(rows[i])}
+        if mark != "나":   # 기준 업종의 폐업 기록도 없으면 이름이 일부만 맞는 것까지 본다
+            found |= {i for i, clear in triage.partial.search(name).items() if clear and i in rows and active(rows[i])}
+        return sorted((rows[i] for i in found), key=lambda r: r["인허가일자"], reverse=True)
+
+    if mark == "마":
+        if proof and not any(map(active, proof)) and not any(map(located, proof)) and (live := still_open()):
+            return "마", OPEN_TOO, None, tier, ledger, [*live, *proof]
+        if level != "exact":
+            return decision
+        asked = asked_places(name, triage) if len(re.findall(r"점(?![가-힣])", name)) < 2 else []   # "세종본점 / 연서점"은 두 곳을 함께 부른 이름이다
+        here = [r for r in proof if active(r) and not elsewhere_than(name, r, triage)] if asked else []
+        if here and ledger == base and not any(apart(r, here[0]) for r in here):   # 여러 곳 가운데 이름에 든 동네에 있는 것은 하나뿐이다
+            return "가", None, level, tier, ledger, here[0]
+        return mark, SEVERAL, level, tier, ledger, proof
+    if detail == "human_lodging" and proof and all(elsewhere_than(name, r, triage) for _, r in proof):
+        return mark, detail, None, 0, "", None
+    if mark not in "가나다" and detail != "other_region":
+        return decision
+    if elsewhere_than(name, proof, triage):
+        return "마", PLACE_DIFFERS, None, tier, ledger, [proof]
+    if mark == "라" or active(proof):
+        return decision
+    again = sorted(cross.twins(proof, books[base][0].values()), key=lambda r: (r["인허가일자"], r["관리번호"]), reverse=True)
+    if again:
+        same = [r for r in again if cross.name_keys(r["사업장명"])[0] & cross.name_keys(proof["사업장명"])[0]]
+        return ("가", None, "partial", 4, base, same[0]) if same else ("마", OPEN_TOO, None, tier, ledger, [*again, proof])
+    if mark in "나다" and not located(proof):
+        if live := still_open():
+            return "마", OPEN_TOO, None, tier, ledger, [*live, proof]
+    return decision
+
+
 def closed_unclear(name, decision):
     """폐업·말소 기록에 이어졌지만 그렇게 표시할 만큼 확실하지 않은지.
 
     부분 일치(④단계, 지점 이름의 앞부분만 같음)이거나 지점 이름이 한쪽에만 있으면 그렇다. 하나씩 대조해 이은 것은 믿는다.
     """
     mark, _, level, _, _, row = decision
-    return mark == "나" and level != "manual" and (level == "partial" or branch_in_doubt(name, row))
+    return (mark == "나" or mark == "다" and not active(row)) and level != "manual" and (level == "partial" or branch_in_doubt(name, row))
 
 
 def sure_of_closed(name, decision, words, books, base, triage, located=lambda row: False):
@@ -220,7 +334,7 @@ def sure_of_closed(name, decision, words, books, base, triage, located=lambda ro
     kept = [r for r in rows or [] if active(r) or same_name(name, r) or located(r)]
     if len(kept) == len(rows or []):
         return decision
-    if kept:
+    if any(active(r) for r in kept) or kept and mark == "마":
         return mark, detail, level, tier, ledger, kept
 
     def alike(asked, row):
@@ -238,13 +352,15 @@ def sure_of_closed(name, decision, words, books, base, triage, located=lambda ro
 def describe(name, decision, facts):
     """분류 결과를 JSON 필드로."""
     mark, detail, level, tier, ledger, proof = decision
-    out = {"class": CODE[mark], "detail": detail, "ambiguous_reason": None, "match_level": level, "record": None,
+    out = {"class": CODE[mark], "detail": None if mark == "마" else detail, "ambiguous_reason": None, "match_level": level, "record": None,
            "candidates": [], "lodging": None, "other_region": None}
     if closed_unclear(name, decision):
         out.update({"class": "ambiguous", "ambiguous_reason": CLOSED_UNCLEAR, "candidates": [candidate(proof)]})
     elif mark in "가나다":
         out["record"] = facts.record(proof, ledger, tier)
     elif mark == "마" and proof:
+        alone = len(proof) == 1 and detail != PLACE_DIFFERS
+        out["ambiguous_reason"] = detail if not alone else None if active(proof[0]) else CLOSED_UNCLEAR
         out["candidates"] = [candidate(r) for r in proof[:5]]
     elif detail == "human_lodging" and proof:
         out["lodging"] = {"ledgers": sorted({k for k, _ in proof}),
@@ -267,11 +383,11 @@ def also_registered(row, kind, ledgers):
 
 
 def annotate_closed(p, row, kind, ledgers):
-    """짝짓기와 집계가 끝난 폐업·말소 장소에, 같은 이름의 다른 업종 등록이 영업 중이면 그 업종을 적는다. 자기 업종은 보지 않는다."""
+    """짝짓기와 집계가 끝난 폐업·말소 장소에, 같은 이름이거나 같은 자리에서 이름이 비슷한 다른 업종 등록이 영업 중이면 그 업종을 적는다. 자기 업종은 보지 않는다."""
     if p["class"] != "registered_not_open" or p["record"]["status"] not in ("폐업", "말소"):
         return
     found = [k for k in sources.PET if k != KINDS[kind].base
-             and any(cross.same_registration_name(row, other) for other in ledgers.get(k, ()))]
+             and (any(cross.same_registration_name(row, other) for other in ledgers.get(k, ())) or cross.twins(row, ledgers.get(k, ())))]
     if found:
         p["other_open_ledgers"] = found
 
@@ -307,12 +423,13 @@ def build_region(kind, slug, item, regions, words, ledgers, facts, fixes, checks
         total, services = counts.get(entity["id"], (0, set()))
         if total:
             name = entity["name"]
-            decision = decide(name, mine, books, setup.base, triage)
-            fix = overrides.find(fixes, kind, name, decision, slug)
+            located = lambda row: (kind, slug, name, row["관리번호"]) in (checks or {})   # noqa: E731, B023
+            ruled = decide(name, mine, books, setup.base, triage)
+            decision = careful(name, ruled, mine, books, setup.base, triage, located)
+            fix = overrides.find(fixes, kind, name, ruled, slug) or overrides.find(fixes, kind, name, decision, slug)
             if fix:   # 폐업 표시 조건(closed_unclear)보다 먼저다. 하나씩 대조해 이은 폐업 기록은 그대로 폐업·말소가 된다
                 decision = overrides.apply(fix, decision, books, setup.base, triage)
-            decision = sure_of_closed(name, decision, mine, books, setup.base, triage,
-                                      lambda row: (kind, slug, name, row["관리번호"]) in (checks or {}))
+            decision = sure_of_closed(name, decision, mine, books, setup.base, triage, located)
             if notes is not None and (same := namesakes(name, mine, decision, books, setup.base, triage)):
                 notes.append(f"정보: 같은 읍면동에 이름이 맞는 영업 기록이 {len(same) + 1}개: {slug} {name}")
             rows[entity["id"]] = decision[-1]

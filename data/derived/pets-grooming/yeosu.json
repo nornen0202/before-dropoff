@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "yeosu",
@@ -1417,16 +1417,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "openai/gpt-6-luna",
-     "scope": "block",
-     "terms": [
-      "1:1"
-     ],
-     "text": "- **하이파이브 독스 — 소라면 죽림**: 1:1 맞춤·논스트레스 미용을 내세우고, 겁이 많거나 미용 스트레스를 줄이고 싶은 아이에게 고려해볼 만해요."
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "5bd63988-e107-4a1b-9b0a-187404183ca0",
@@ -2042,10 +2033,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "exact",
+   "ambiguous_reason": "open_too",
+   "match_level": null,
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "둘리애견 동물미용업",
+     "address": "전남광주통합특별시 여수시 대통*길 ** (화장동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "둘리애견",
+     "address": "전남광주통합특별시 여수시 흥국로 ** (학동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2016-02-17"
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

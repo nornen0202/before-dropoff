@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "busan",
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 0,
   "cut": 0,
-  "link": 1,
+  "link": 0,
   "unlink": 0,
   "doubt": 0
  },
@@ -1489,7 +1489,7 @@
    "name": "버블독스 대연푸르지오점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "name_ids": [
     "8d67cc7d-5fe5-49b2-a038-6b692617bb8a"
    ],
@@ -1503,7 +1503,7 @@
    "record": {
     "ledger": "미용업",
     "name": "버블독스 대연 푸르지오점",
-    "match_step": 0,
+    "match_step": 1,
     "address": "부산광역시 남구 수영로***번길 **, ***동 B***호 (대연동, 부산대연동푸르지오)",
     "licensed_on": "2024-12-13",
     "years": 2,
@@ -2985,11 +2985,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "버블독스 대연 푸르지오점",
-    "match_step": 0,
+    "match_step": 1,
     "address": "부산광역시 남구 수영로***번길 **, ***동 B***호 (대연동, 부산대연동푸르지오)",
     "licensed_on": "2024-12-13",
     "years": 2,
@@ -3009,11 +3009,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "link",
-    "reason": "답은 대연동이고, 대연동 푸르지오에 \"버블독스 대연 푸르지오점\"이 미용업으로 영업 중이다. 띄어쓰기만 다르다",
-    "date": "2026-12-28"
-   },
+   "override": null,
    "quotes": []
   },
   {
@@ -3340,10 +3336,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "애견동화",
+     "address": "부산광역시 부산진구 진남로 ***-* (양정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "애견동화",
+     "address": "부산광역시 중구 흑교로**번길 * (보수동*가)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -3624,10 +3635,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "까리하개",
+     "address": "부산광역시 동래구 중앙대로 ****, SKHUBSKY A*동 **호 (온천동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "까리하개",
+     "address": "부산광역시 해운대구 재반로***번길 **, 까리하개 (반여동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -4039,10 +4065,46 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "메리몰펫샵(명지점)",
+     "address": "부산광역시 강서구 낙동남로***번길 **, *층 (녹산동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "메리몰펫샵(영도점)",
+     "address": "부산광역시 영도구 태종로 ***-* (영선동*가)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "메리몰펫샵 일광점",
+     "address": "부산광역시 기장군 일광읍 해빛*로 *, ***호 (이지더원*차 오션포레)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "메리몰펫샵 안락점",
+     "address": "부산광역시 동래구 안락로***번가길 **, *층 (안락동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "메리몰펫샵",
+     "address": "부산광역시 사하구 다송로 ** (다대동, 다대 롯데캐슬 블루)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -4746,10 +4808,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "해피퍼피",
+     "address": "부산광역시 강서구 과학산단로***번나길 **(지사동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "해피퍼피",
+     "address": "부산광역시 해운대구 마린시티*로 **, *층 ***호 (우동, 해운대두산위브더제니스)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

@@ -9,7 +9,7 @@ import Base from '../../layouts/Base.astro';
 import { KIND_LIST, KINDS, loadIndex, loadRegions, type Kind, type Region } from '../../lib/data.ts';
 import { FILTERS, VET_LIMIT_M, type Filter } from '../../lib/filter.ts';
 import { to } from '../../lib/url.ts';
-import { byNeighborhood, checklistUrl, closedTitle, formatDate, otherGroups, placesAndNames, regionArea, regionLabel } from '../../lib/view.ts';
+import { byNeighborhood, checklistUrl, closedTitle, formatDate, otherGroups, placesAndNames, regionArea, regionLabel, sourceDates, weekLabel } from '../../lib/view.ts';
 
 export function getStaticPaths() {
   return KIND_LIST.flatMap((kind) =>
@@ -29,17 +29,18 @@ const n = data.place_counts;
 const open = data.places.filter((p) => p.class === 'registered_open');
 const hoods = byNeighborhood(open);
 const others = otherGroups(data, kind);
-const otherLabel = '같은 이름의 다른 업종 등록은 영업 중';
+const otherLabel = '이름이 비슷한 다른 업종 등록은 영업 중';
 const terms = data.answer_terms;
 const said = Object.entries(terms).filter(([term]) => term !== 'answers').map(([term, n]) => ({ term, n }));
 const tabs = KIND_LIST.filter((k) => loadIndex(k).regions.some((r) => r.slug === slug)).map((k) => ({ kind: k, href: to(`/${KINDS[k].slug}/${slug}/`) }));
 const checklist = to(`/checklist/${KINDS[kind].slug}/?region=${slug}`);
 const filters: Record<Filter, string> = {
-  years: '운영 1년 넘은 곳만',
+  years: '등록한 지 1년 넘은 곳만',
   vet: `동물병원 ${VET_LIMIT_M}m 안에 있는 곳만`,
   also: '위탁관리업 등록도 있는 곳만',
 };
 const [first, ...more] = FILTERS[kind];
+const week = weekLabel(data.week);
 const second = n.names.human_lodging ? `사람이 묵는 숙소 ${placesAndNames(n, 'human_lodging')}` : `${closedTitle(data.places)} ${placesAndNames(n, 'registered_not_open')}`;
 const title = `${label} ${noun}, 등록·영업 확인 ${n.registered_open}곳 | ${SITE.name}`;
 const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 등록 자료와 맞춰 봤어요. 등록·영업이 확인된 곳 ${placesAndNames(n, 'registered_open')}, ${second}. ${formatDate(index.as_of)} 기준.`;
@@ -58,13 +59,13 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
     </Tag>
     <div class="key">
       <Legend counts={c} places={n} />
-      <p class="small soft">AI 답은 {formatDate(data.week)}에 시작한 주까지 4주 동안 잰 것이고, 등록 자료는 {formatDate(index.as_of)} 기준이에요. <a href={`https://www.genrank.com/ko-kr/q/${encodeURIComponent(data.question.slug)}`} rel="noopener">GenRank에서 이 질문 보기</a></p>
+      <p class="small soft">AI 답은 {formatDate(data.week)}에 시작한 주까지 4주 동안 잰 것이고, 등록 자료는 {sourceDates(index.sources)} 기준이에요. <a href={`https://www.genrank.com/ko-kr/q/${encodeURIComponent(data.question.slug)}`} rel="noopener">GenRank에서 이 질문 보기</a></p>
     </div>
   </div>
   <p class="wrap unsaid">
     {terms.등록 > 0
-      ? <><b>이번 주 AI 답 {terms.answers}편 중 ‘등록’이라는 낱말이 든 답은 {terms.등록}편이에요.</b> 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요.</>
-      : <b>이번 주 AI 답 {terms.answers}편에는 ‘등록’이라는 낱말이 없었어요.</b>} <a href={checklist}>직접 물어볼 다섯 가지</a>
+      ? <><b>{week} AI 답 {terms.answers}편 중 ‘등록’이라는 낱말이 든 답은 {terms.등록}편이에요.</b> 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요.</>
+      : <b>{week} AI 답 {terms.answers}편에는 ‘등록’이라는 낱말이 없었어요.</b>} <a href={checklist}>직접 물어볼 다섯 가지</a>
   </p>
 
   <section class="wrap" aria-labelledby="open">
@@ -78,7 +79,7 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
             <button class="chip" type="button" id="near" aria-pressed="false">내 위치에서 가까운 순</button>
             {more.map((f) => <label class="chip"><input type="checkbox" data-filter={f} />{filters[f]}</label>)}
           </div>
-          <p class="small soft">운영 기간은 등록한 날부터 셌어요. 위치는 거리만 재고 어디로도 보내지 않아요.</p>
+          <p class="small soft">등록 햇수는 {formatDate(index.as_of)} 기준으로 셌어요. 위치는 거리만 재고 어디로도 보내지 않아요.</p>
           <p id="shown" role="status"></p>
         </div>
         <div class="none" id="none" hidden>
@@ -100,7 +101,7 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
             <ul class="cards">
               {h.places.map((p) => (
                 <li data-place data-years={p.record!.years} data-vet={p.record!.nearest_vet?.distance_m} data-also={p.also_registered.length ? '' : undefined} data-at={p.record!.lat === null ? undefined : `${p.record!.lat},${p.record!.lon}`}>
-                  <PlaceCard kind={kind} place={p} names={data.names} region={slug} area={label} services={index.services} />
+                  <PlaceCard kind={kind} place={p} names={data.names} region={slug} area={label} services={index.services} asOf={index.as_of} />
                 </li>
               ))}
             </ul>
@@ -116,9 +117,9 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
     <section class="wrap" aria-labelledby="others">
       <h2 id="others">맡기는 곳이 아니거나 확인이 필요한 이름 {c.total - c.registered_open}개</h2>
       <div class="groups">
-        {others.map((g) => (
+        {others.map((g) => (<>
           <details>
-            <summary><span class="g-title">{g.title}</span> <span class="g-n">{g.size}</span>{g.entries.some((e) => e.brief) && <span class="briefs">{g.entries.map((e) => <span>{e.brief} {e.spot && <span class:list={['spot', { no: !e.checked }]}>{e.spot}</span>} {e.otherOpen && <strong class="other-open">{otherLabel} · {e.otherOpen.join(', ')}</strong>}</span>)}</span>}</summary>
+            <summary><span class="g-title">{g.title}</span> <span class="g-n">{g.size}</span></summary>
             <p class="meaning">{g.meaning}</p>
             <ul data-group={g.key}>
               {g.entries.map(({ names, note, otherOpen }) => (
@@ -132,14 +133,16 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
             </ul>
             {!!g.withheld && <p class="meaning">사람 이름으로 보여 적지 않은 이름 {g.withheld}개</p>}
           </details>
-        ))}
+          {/* 접힌 동안에도 보이되 여는 단추의 이름에는 들어가지 않게 밖에 둔다 */}
+          {g.entries.some((e) => e.brief) && <div class="briefs">{g.entries.map((e) => <span>{e.brief} {e.spot && <span class:list={['spot', { no: !e.checked }]}>{e.spot}</span>} {e.otherOpen && <strong class="other-open">{otherLabel} · {e.otherOpen.join(', ')}</strong>}</span>)}</div>}
+        </>))}
       </div>
     </section>
   )}
 
   <section class="wrap said" aria-labelledby="said">
     <h2 id="said">AI 답에는 이 말이 있었나요?</h2>
-    <p class="lead">“{data.question.text}”에 대한 이번 주 AI 답 {terms.answers}편에서 낱말만 세었어요.{terms.등록 > 0 && ' 지도에 등록됐다는 말처럼 다른 뜻으로 쓴 것도 들어 있어요.'}</p>
+    <p class="lead">“{data.question.text}”에 대한 {week} AI 답 {terms.answers}편에서 낱말만 세었어요.{terms.등록 > 0 && ' 지도에 등록됐다는 말처럼 다른 뜻으로 쓴 것도 들어 있어요.'}</p>
     <dl>
       {said.map((s) => (
         <div><dt>{s.term}</dt><dd>{s.n === 0 ? `${terms.answers}편 모두 말하지 않음` : `${terms.answers}편 중 ${s.n}편이 말함`}</dd></div>
@@ -154,7 +157,7 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
 
 <script>
   import type { Kind } from '../../lib/data.ts';
-  import { byDistance, passes, type Conditions, type Filter, type Spot } from '../../lib/filter.ts';
+  import { byDistance, nearNote, passes, type Conditions, type Filter, type Spot } from '../../lib/filter.ts';
   import { candidatesTo, openStore } from '../../lib/picks.ts';
   import { to } from '../../lib/url.ts';
 
@@ -207,6 +210,8 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
     let here: Spot | null = null;
     let note = '';
 
+    const spots = () => items.map((i) => ({ at: i.at, hidden: !!i.el.hidden }));
+
     const draw = () => {
       const on: Conditions = Object.fromEntries(filters.map((f) => [f.dataset.filter as Filter, f.checked]));
       let shown = 0;
@@ -238,6 +243,8 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
       flat.hidden = here === null || shown === 0;
       near.setAttribute('aria-pressed', String(here !== null));
       $('none').hidden = shown > 0;
+      // 거르는 조건이 바뀌면 보이는 곳이 달라지므로 거리순 안내를 다시 정한다
+      if (here) note = shown ? (nearNote(spots(), here) ?? '보이는 곳에는 좌표가 없어 거리를 잴 수 없어요.') : '';
       const filtered = filters.some((f) => f.checked) ? `${items.length}곳 중 ${shown}곳을 보고 있어요.` : '';
       $('shown').textContent = [note, filtered].filter(Boolean).join(' ');
 
@@ -277,10 +284,10 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
       $('shown').textContent = '위치를 확인하고 있어요.';
       navigator.geolocation.getCurrentPosition(
         ({ coords }) => {
+          const at: Spot = [coords.latitude, coords.longitude];
+          if (nearNote(spots(), at) === null) return stay('보이는 곳에 좌표가 없어 가까운 순서로 바꾸지 못했어요.');
           near.disabled = false;
-          here = [coords.latitude, coords.longitude];
-          const first = byDistance(items, here)[0]?.km;
-          note = first != null && first > 40 ? `가장 가까운 곳도 ${Math.round(first)}km쯤 떨어져 있어요.` : '가까운 순서로 바꿨어요.';
+          here = at;
           draw();
         },
         (error) => stay(error.code === error.PERMISSION_DENIED
@@ -342,14 +349,12 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
   details[open] summary::after { margin-top: .3em; transform: rotate(-135deg); }
   .g-n { flex: none; margin-left: auto; color: var(--ink-soft); font-size: .95rem; text-align: right; }
   .g-title { flex: 1 1 0; min-width: 0; }
-  .groups summary { flex-wrap: wrap; row-gap: .2rem; }
-  .groups summary::after { order: 1; }
-  .briefs { order: 2; flex: 0 0 100%; color: var(--ink-soft); font-size: .95rem; font-weight: 400; line-height: 1.5; }
+  .briefs { padding-bottom: .5rem; color: var(--ink-soft); font-size: .95rem; line-height: 1.5; }
   .briefs span { display: block; }
   .spot { padding-left: .8rem; color: var(--strap); font-size: .92rem; }
   .spot.no { color: var(--ink); font-weight: 700; }
   .other-open { display: block; color: var(--ink); font-size: .94rem; margin-bottom: .35rem; }
-  details[open] .briefs { display: none; }
+  details[open] + .briefs { display: none; }
   .meaning { max-width: 42em; }
   details ul { margin-top: .7rem; padding-bottom: 1.2rem; }
   details li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .05rem .9rem; padding-block: .5rem; border-top: 1px solid var(--line); }

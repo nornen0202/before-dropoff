@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-pyeongtaek",
@@ -16,19 +16,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 59,
-  "registered_open": 44,
+  "registered_open": 42,
   "registered_not_open": 4,
   "other_pet_license": 0,
-  "not_in_ledger": 11,
-  "ambiguous": 0,
+  "not_in_ledger": 12,
+  "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 11
+   "unverified": 12
   },
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 43,
+  "registered_open": 42,
   "registered_not_open": 4,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 44,
+   "registered_open": 42,
    "registered_not_open": 4,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -367,48 +367,6 @@
    "lodging": null,
    "other_region": null,
    "also_registered": []
-  },
-  {
-   "id": "d6a5e86e-6b4b-48dd-a43e-7a3f400acb9f",
-   "name": "네발클로버애견미용학원",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "d6a5e86e-6b4b-48dd-a43e-7a3f400acb9f"
-   ],
-   "names": [
-    "네발클로버애견미용학원"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/naver-ai-mode"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "네발클로버 애견미용실",
-    "match_step": 2,
-    "address": "경기도 평택시 비전*로 **-**, 와이제이타워 *층 ***호 (비전동)",
-    "licensed_on": "2026-09-15",
-    "years": 0,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 36.999347,
-    "lon": 127.114624,
-    "nearest_vet": {
-     "name": "24시 라움동물의료센터",
-     "distance_m": 79
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": [
-    "boarding"
-   ]
   },
   {
    "id": "7b842cc2-03a6-44b7-bade-3507e4c619fc",
@@ -729,8 +687,8 @@
     "lat": 36.996764,
     "lon": 127.114178,
     "nearest_vet": {
-     "name": "믿음동물병원(출장진료 전문)",
-     "distance_m": 147
+     "name": "24시 라움동물의료센터",
+     "distance_m": 236
     },
     "closed_boarding_within_30m": 0
    },
@@ -1100,8 +1058,8 @@
     "lat": 37.016572,
     "lon": 127.033732,
     "nearest_vet": {
-     "name": "에쿠스종합동물병원(출장진료 전문)",
-     "distance_m": 1989
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 3617
     },
     "closed_boarding_within_30m": 0
    },
@@ -1194,7 +1152,7 @@
    "name": "살롱 드 몽뚜",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "1328053e-c469-491a-b12d-bd00144762f9"
    ],
@@ -1208,7 +1166,7 @@
    "record": {
     "ledger": "미용업",
     "name": "살롱드몽뚜",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 평택시 함박산*길 **-*, 준하우스 ***호 (고덕동)",
     "licensed_on": "2025-11-04",
     "years": 1,
@@ -1773,14 +1731,12 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "dd9405bf-6063-448d-902c-879cc9ce7365",
-    "99d4fe2b-b5fe-4c64-83e5-6360ce4bdff9"
+    "dd9405bf-6063-448d-902c-879cc9ce7365"
    ],
    "names": [
-    "퍼스트독앤캣",
-    "퍼스트독앤캣 안중점"
+    "퍼스트독앤캣"
    ],
-   "mentions_4w": 2,
+   "mentions_4w": 1,
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
@@ -2790,8 +2746,8 @@
     "lat": 37.016572,
     "lon": 127.033732,
     "nearest_vet": {
-     "name": "에쿠스종합동물병원(출장진료 전문)",
-     "distance_m": 1989
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 3617
     },
     "closed_boarding_within_30m": 0
    },
@@ -3022,8 +2978,8 @@
     "lat": 36.996764,
     "lon": 127.114178,
     "nearest_vet": {
-     "name": "믿음동물병원(출장진료 전문)",
-     "distance_m": 147
+     "name": "24시 라움동물의료센터",
+     "distance_m": 236
     },
     "closed_boarding_within_30m": 0
    },
@@ -3427,30 +3383,11 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "registered_open",
-   "detail": null,
+   "class": "not_in_ledger",
+   "detail": "unverified",
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "네발클로버 애견미용실",
-    "match_step": 2,
-    "address": "경기도 평택시 비전*로 **-**, 와이제이타워 *층 ***호 (비전동)",
-    "licensed_on": "2026-09-15",
-    "years": 0,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 36.999347,
-    "lon": 127.114624,
-    "nearest_vet": {
-     "name": "24시 라움동물의료센터",
-     "distance_m": 79
-    },
-    "closed_boarding_within_30m": 0
-   },
+   "match_level": null,
+   "record": null,
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -3763,11 +3700,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "살롱드몽뚜",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 평택시 함박산*길 **-*, 준하우스 ***호 (고덕동)",
     "licensed_on": "2025-11-04",
     "years": 1,
@@ -4038,31 +3975,20 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "퍼스트 독 앤 캣",
-    "match_step": 1,
-    "address": "경기도 평택시 현덕면 송담*로 **, *층",
-    "licensed_on": "2018-07-05",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 36.975584,
-    "lon": 126.925599,
-    "nearest_vet": {
-     "name": "안중동물병원",
-     "distance_m": 226
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "ambiguous_reason": "place_differs",
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "퍼스트 독 앤 캣",
+     "address": "경기도 평택시 현덕면 송담*로 **, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

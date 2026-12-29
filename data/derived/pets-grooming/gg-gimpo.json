@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-gimpo",
@@ -28,7 +28,7 @@
    "unverified": 6
   },
   "partial": {
-   "registered_open": 8,
+   "registered_open": 7,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 7,
+   "registered_open": 6,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -514,8 +514,8 @@
     "lat": 37.654259,
     "lon": 126.684862,
     "nearest_vet": {
-     "name": "김포시 반려동물 공공진료센터",
-     "distance_m": 116
+     "name": "김포씨엘동물의료센터",
+     "distance_m": 148
     },
     "closed_boarding_within_30m": 0
    },
@@ -1372,8 +1372,8 @@
     "lat": 37.65332,
     "lon": 126.684944,
     "nearest_vet": {
-     "name": "김포시 반려동물 공공진료센터",
-     "distance_m": 58
+     "name": "라비동물병원",
+     "distance_m": 80
     },
     "closed_boarding_within_30m": 0
    },
@@ -1638,7 +1638,7 @@
    "name": "펫아지트",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "209509dc-37e4-4985-9159-92b572877bc7"
    ],
@@ -1652,7 +1652,7 @@
    "record": {
     "ledger": "미용업",
     "name": "펫 아지트",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 김포시 풍무로 **, *층 (풍무동)",
     "licensed_on": "2024-08-05",
     "years": 2,
@@ -2021,16 +2021,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "1:1"
-     ],
-     "text": "1:1 맞춤 케어와 비숑·포메·푸들 가위컷을 표방합니다."
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "89fef510-5e3d-492d-958e-dafa13ac8bac",
@@ -2185,34 +2176,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "대형견",
-      "고양이"
-     ],
-     "text": "애견미용과 함께 대형견 미용, 가위컷, 고양이 무마취 미용을 안내합니다."
-    },
-    {
-     "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "1:1"
-     ],
-     "text": "미용샵 | 뮤즈 펫 살롱 | 운양동 | 1:1 맞춤·가위컷, 수요일 휴무"
-    },
-    {
-     "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "대형견",
-      "고양이"
-     ],
-     "text": "미용샵 | 프리티멍 | 한강신도시 | 대형견·가위컷·고양이 무마취 안내"
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "3959ae18-d01a-48cf-95a6-a1a0f2f94fce",
@@ -2317,8 +2281,8 @@
     "lat": 37.654259,
     "lon": 126.684862,
     "nearest_vet": {
-     "name": "김포시 반려동물 공공진료센터",
-     "distance_m": 116
+     "name": "김포씨엘동물의료센터",
+     "distance_m": 148
     },
     "closed_boarding_within_30m": 0
    },
@@ -2708,8 +2672,8 @@
     "lat": 37.65332,
     "lon": 126.684944,
     "nearest_vet": {
-     "name": "김포시 반려동물 공공진료센터",
-     "distance_m": 58
+     "name": "라비동물병원",
+     "distance_m": 80
     },
     "closed_boarding_within_30m": 0
    },
@@ -2933,11 +2897,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "펫 아지트",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 김포시 풍무로 **, *층 (풍무동)",
     "licensed_on": "2024-08-05",
     "years": 2,
@@ -3153,16 +3117,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "1:1"
-     ],
-     "text": "1:1 맞춤 케어와 비숑·포메·푸들 가위컷을 표방합니다."
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "3746104f-4c73-48f7-995b-9d6128acc49b",

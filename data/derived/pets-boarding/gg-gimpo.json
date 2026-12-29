@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "gg-gimpo",
   "name": "김포시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 47,
-  "registered_open": 30,
+  "registered_open": 31,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "not_in_ledger": 14,
-  "ambiguous": 1,
+  "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 3,
    "other_region": 1,
@@ -27,7 +27,7 @@
    "unverified": 9
   },
   "partial": {
-   "registered_open": 5,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -47,14 +47,14 @@
   "human_lodging": 3,
   "other_region": 1,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 30,
+   "registered_open": 31,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 3,
@@ -255,7 +255,7 @@
    "name": "꼬똥이네",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "0a2479b6-f3e2-4303-b53a-1b5ae59925bf"
    ],
@@ -269,7 +269,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "김포 애견호텔 애견유치원 꼬똥이네",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 김포시 통진읍 조강로**번길 ***-**",
     "licensed_on": "2024-10-10",
     "years": 2,
@@ -416,12 +416,14 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "895ad9f5-8604-469a-b4e7-22b07cf9048c"
+    "895ad9f5-8604-469a-b4e7-22b07cf9048c",
+    "53ff70a2-7b3f-453c-bca8-44adac0bb6c0"
    ],
    "names": [
-    "도그캠프 김포점"
+    "도그캠프 김포점",
+    "도그캠프"
    ],
-   "mentions_4w": 10,
+   "mentions_4w": 14,
    "services": [
     "anthropic/claude-haiku-5.5",
     "google/gemini-3.5-flash-lite",
@@ -1556,11 +1558,30 @@
     "google/gemini-3.5-flash-lite",
     "serpapi/google-ai-overview"
    ],
-   "class": "ambiguous",
+   "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "exact",
-   "record": null,
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그캠프",
+    "match_step": 1,
+    "address": "경기도 김포시 하성면 금포로****번길 **",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.699779,
+    "lon": 126.661053,
+    "nearest_vet": {
+     "name": "한마음동물병원",
+     "distance_m": 4204
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -1935,11 +1956,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "김포 애견호텔 애견유치원 꼬똥이네",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 김포시 통진읍 조강로**번길 ***-**",
     "licensed_on": "2024-10-10",
     "years": 2,

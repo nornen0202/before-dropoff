@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "cheonan",
   "name": "천안시",
@@ -30,10 +30,10 @@
    "registered_open": 0,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 2,
+   "not_in_ledger": 1,
    "ambiguous": 0,
    "not_in_ledger_detail": {
-    "human_lodging": 2,
+    "human_lodging": 1,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -44,7 +44,7 @@
   "registered_open": 20,
   "registered_not_open": 1,
   "other_pet_license": 0,
-  "human_lodging": 9,
+  "human_lodging": 10,
   "other_region": 0,
   "partial": {
    "registered_open": 0,
@@ -280,8 +280,8 @@
     "lat": 36.831883,
     "lon": 127.133065,
     "nearest_vet": {
-     "name": "정하동물병원(출장진료만을 하는동물병원)",
-     "distance_m": 110
+     "name": "해맑은동물병원",
+     "distance_m": 196
     },
     "closed_boarding_within_30m": 0
    },
@@ -402,8 +402,8 @@
     "lat": 36.818749,
     "lon": 127.138161,
     "nearest_vet": {
-     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
-     "distance_m": 495
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 727
     },
     "closed_boarding_within_30m": 0
    },
@@ -444,8 +444,8 @@
     "lat": 36.893907,
     "lon": 127.137549,
     "nearest_vet": {
-     "name": "천안공주낙농축산업협동조합부설동물병원",
-     "distance_m": 1408
+     "name": "늘봄 동물병원",
+     "distance_m": 2105
     },
     "closed_boarding_within_30m": 0
    },
@@ -656,8 +656,8 @@
     "lat": 36.82759,
     "lon": 127.185965,
     "nearest_vet": {
-     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
-     "distance_m": 2508
+     "name": "에니펫동물병원",
+     "distance_m": 2605
     },
     "closed_boarding_within_30m": 0
    },
@@ -866,8 +866,8 @@
     "lat": 36.831457,
     "lon": 127.187042,
     "nearest_vet": {
-     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
-     "distance_m": 2793
+     "name": "에니펫동물병원",
+     "distance_m": 2865
     },
     "closed_boarding_within_30m": 0
    },
@@ -957,6 +957,10 @@
    "lodging": null,
    "other_region": null,
    "also_registered": [],
+   "other_open_ledgers": [
+    "미용업",
+    "동물병원"
+   ],
    "location_check": "answer"
   },
   {
@@ -1081,20 +1085,39 @@
    "also_registered": []
   },
   {
+   "id": "8f79def4-89ec-43a4-94ab-751b64535b11",
+   "name": "소륜 호텔 by 아늑 천안",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": null,
+   "name_ids": [
+    "8f79def4-89ec-43a4-94ab-751b64535b11"
+   ],
+   "names": [
+    "소륜 호텔 by 아늑 천안"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
    "id": "8a146531-5cd4-46f9-8641-d9cc7b397820",
    "name": "아늑호텔",
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "match_level": "exact",
    "name_ids": [
-    "8a146531-5cd4-46f9-8641-d9cc7b397820",
-    "8f79def4-89ec-43a4-94ab-751b64535b11"
+    "8a146531-5cd4-46f9-8641-d9cc7b397820"
    ],
    "names": [
-    "아늑호텔",
-    "소륜 호텔 by 아늑 천안"
+    "아늑호텔"
    ],
-   "mentions_4w": 3,
+   "mentions_4w": 1,
    "services": [
     "serpapi/naver-ai-overview"
    ],
@@ -1657,8 +1680,8 @@
     "lat": 36.82759,
     "lon": 127.185965,
     "nearest_vet": {
-     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
-     "distance_m": 2508
+     "name": "에니펫동물병원",
+     "distance_m": 2605
     },
     "closed_boarding_within_30m": 0
    },
@@ -1769,8 +1792,8 @@
     "lat": 36.818749,
     "lon": 127.138161,
     "nearest_vet": {
-     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
-     "distance_m": 495
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 727
     },
     "closed_boarding_within_30m": 0
    },
@@ -1879,8 +1902,8 @@
     "lat": 36.831457,
     "lon": 127.187042,
     "nearest_vet": {
-     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
-     "distance_m": 2793
+     "name": "에니펫동물병원",
+     "distance_m": 2865
     },
     "closed_boarding_within_30m": 0
    },
@@ -1981,19 +2004,10 @@
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "천안아늑호텔"
-    ],
-    "matches": 1,
-    "address": "충청남도 천안시 서북구 성정공원4길 11 (성정동)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []
@@ -2246,8 +2260,8 @@
     "lat": 36.831883,
     "lon": 127.133065,
     "nearest_vet": {
-     "name": "정하동물병원(출장진료만을 하는동물병원)",
-     "distance_m": 110
+     "name": "해맑은동물병원",
+     "distance_m": 196
     },
     "closed_boarding_within_30m": 0
    },
@@ -2283,8 +2297,8 @@
     "lat": 36.831883,
     "lon": 127.133065,
     "nearest_vet": {
-     "name": "정하동물병원(출장진료만을 하는동물병원)",
-     "distance_m": 110
+     "name": "해맑은동물병원",
+     "distance_m": 196
     },
     "closed_boarding_within_30m": 0
    },
@@ -2421,8 +2435,8 @@
     "lat": 36.893907,
     "lon": 127.137549,
     "nearest_vet": {
-     "name": "천안공주낙농축산업협동조합부설동물병원",
-     "distance_m": 1408
+     "name": "늘봄 동물병원",
+     "distance_m": 2105
     },
     "closed_boarding_within_30m": 0
    },
@@ -2478,10 +2492,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "멍스테이",
+     "address": "충청남도 천안시 서북구 성정공원*로 **, 메트로죤 *층 ***호·***호 (성정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍스테이",
+     "address": "충청남도 천안시 동남구 성남면 세성로 ***-*",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

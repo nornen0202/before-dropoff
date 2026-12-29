@@ -105,6 +105,14 @@ class Triage:
         self.words, self.books, self.base = region_words, books, base
         near = [r for _, r in lodging]
         self.places = place_words(near, region_words)
+        # 이름에 든 동네가 등록 주소와 맞는지 볼 때 쓰는 말들. 북구, 중동처럼 한 글자에 단위가 붙은 이름도 넣는다
+        rows = [r for some, _ in books.values() for r in some.values()] + near + list(elsewhere.values())
+        lots = [r["지번주소"] for r in rows]
+        short = {t for lot in lots for t in lot.split()[1:5] if re.fullmatch(r"[가-힣][구동읍면리]", t)}
+        self.areas = {*place_words(rows, ()), *short}
+        # 질문한 지역 전체를 부르는 말(수원)이나 주소에 쓰지 않는 말(충남)은 자리를 가르지 못한다
+        inside = [r["도로명주소"] + r["지번주소"] for r in books[base][0].values()]
+        self.wide = {w for w in map(compact, region_words) if all(w in a for a in inside) or not any(w in a for a in inside)}
         self.lodging = lodge_index(lodging, self.places)
         self.elsewhere, self.elsewhere_index = elsewhere, build_index(elsewhere)
         pets = [r for rows, _ in books.values() for r in rows.values()]
@@ -121,12 +129,13 @@ class Triage:
 
     def partial_pet(self, name, fits=branch_compatible):
         """기준 업종만 본다. (분류 기호, 업종, 행 또는 None, 후보 행들) 또는 None. 영업 중인 기록이 있으면 그것만 견준다(①~③과 같음)."""
-        rows = {i: self.partial.rows[i] for i in self.partial.find(name, fits)}
+        clear = self.partial.search(name, fits)
+        rows = {i: self.partial.rows[i] for i in sorted(clear)}
         if not rows:
             return None
         if any(active(r) for r in rows.values()):
             rows = {i: r for i, r in rows.items() if active(r)}
-        if self.partial.spots(rows) > 1:
+        if self.partial.spots(rows) > 1 or not any(clear[i] for i in rows):
             return "마", self.base, None, list(rows.values())
         row = max(rows.values(), key=lambda r: (r["인허가일자"], r["관리번호"]))
         return ("가" if active(row) else "나"), self.base, row, []
@@ -159,7 +168,10 @@ class Triage:
         if row:
             return "라", "other_region", "exact", "", row
         if not PET_WORD.search(unicodedata.normalize("NFKC", name).lower()):
-            found = self.partial_lodging.find(name, fits)
-            if self.partial_lodging.spots(found) == 1:
-                return "라", "human_lodging", "partial", "", [self.lodges[i] for i in found]
+            found = self.partial_lodging.search(name, fits)
+            if self.partial_lodging.spots(sorted(found)) == 1:
+                if not any(found.values()):   # 두 글자만 겹친 숙소는 그 기록에 잇지 않는다. 이름이 숙소를 말할 때만 사람 숙소로 둔다
+                    lodge = LODGE_WORD.search(unicodedata.normalize("NFKC", name).lower())
+                    return ("라", "human_lodging", None, "", None) if lodge else ("라", "unverified", None, "", None)
+                return "라", "human_lodging", "partial", "", [self.lodges[i] for i in sorted(found)]
         return "라", "unverified", None, "", None

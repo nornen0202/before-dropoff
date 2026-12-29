@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "sejong",
@@ -28,7 +28,7 @@
    "unverified": 5
   },
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -111,8 +111,8 @@
     "lat": 36.492998,
     "lon": 127.255815,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 342
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 357
     },
     "closed_boarding_within_30m": 0
    },
@@ -205,7 +205,7 @@
    "name": "그루밍버블리",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "cea2bfeb-b0fa-4ce9-b8c9-2c8ed1c08a0a"
    ],
@@ -221,7 +221,7 @@
    "record": {
     "ledger": "미용업",
     "name": "그루밍 버블리",
-    "match_step": 4,
+    "match_step": 1,
     "address": "세종특별자치시 다정중앙로 **, ***호 (다정동, 가온마을*단지)",
     "licensed_on": "2024-03-18",
     "years": 2,
@@ -978,8 +978,8 @@
     "lat": 36.490908,
     "lon": 127.261178,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 272
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 469
     },
     "closed_boarding_within_30m": 0
    },
@@ -1837,8 +1837,8 @@
     "lat": 36.492998,
     "lon": 127.255815,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 342
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 357
     },
     "closed_boarding_within_30m": 0
    },
@@ -1977,11 +1977,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "그루밍 버블리",
-    "match_step": 4,
+    "match_step": 1,
     "address": "세종특별자치시 다정중앙로 **, ***호 (다정동, 가온마을*단지)",
     "licensed_on": "2024-03-18",
     "years": 2,
@@ -2031,8 +2031,8 @@
     "lat": 36.490908,
     "lon": 127.261178,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 272
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 469
     },
     "closed_boarding_within_30m": 0
    },
@@ -2778,10 +2778,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "레인바우",
+     "address": "세종특별자치시 나성북로 *, 메가타워* *층 ***호 (나성동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "레인바우",
+     "address": "세종특별자치시 연서면 용연로 ***",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

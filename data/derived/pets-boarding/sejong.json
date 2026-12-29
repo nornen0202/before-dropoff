@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "sejong",
   "name": "세종특별자치시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 27,
-  "registered_open": 14,
+  "registered_open": 15,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "not_in_ledger": 9,
-  "ambiguous": 3,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 5,
    "other_region": 0,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 13,
+  "registered_open": 14,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "human_lodging": 4,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 14,
+   "registered_open": 15,
    "registered_not_open": 1,
    "other_pet_license": 0,
    "human_lodging": 5,
@@ -108,8 +108,8 @@
     "lat": 36.495135,
     "lon": 127.262163,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 620
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 803
     },
     "closed_boarding_within_30m": 0
    },
@@ -149,8 +149,8 @@
     "lat": 36.490571,
     "lon": 127.258173,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 0
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 203
     },
     "closed_boarding_within_30m": 0
    },
@@ -202,6 +202,48 @@
    ]
   },
   {
+   "id": "a1af6daf-6c38-47bb-b301-59296f5120dc",
+   "name": "레인바우 세종 나성점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a1af6daf-6c38-47bb-b301-59296f5120dc"
+   ],
+   "names": [
+    "레인바우 세종 나성점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "레인바우",
+    "match_step": 1,
+    "address": "세종특별자치시 나성북로 *, 메가타워* *층 ***호 (나성동)",
+    "licensed_on": "2019-01-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "18771707",
+    "work_type": null,
+    "lat": 36.48965,
+    "lon": 127.257863,
+    "nearest_vet": {
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
    "id": "40c8d9f3-3ffc-4b2c-b9a5-63f25eab63f0",
    "name": "멍앤미",
    "class": "registered_open",
@@ -234,8 +276,8 @@
     "lat": 36.492475,
     "lon": 127.256797,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 245
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 304
     },
     "closed_boarding_within_30m": 0
    },
@@ -813,10 +855,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "레인바우",
+     "address": "세종특별자치시 나성북로 *, 메가타워* *층 ***호 (나성동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "레인바우",
+     "address": "세종특별자치시 연서면 용연로 ***",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1071,8 +1128,8 @@
     "lat": 36.492475,
     "lon": 127.256797,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 245
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 304
     },
     "closed_boarding_within_30m": 0
    },
@@ -1186,8 +1243,8 @@
     "lat": 36.495135,
     "lon": 127.262163,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 620
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 803
     },
     "closed_boarding_within_30m": 0
    },
@@ -1282,8 +1339,8 @@
     "lat": 36.490571,
     "lon": 127.258173,
     "nearest_vet": {
-     "name": "바론산업동물병원",
-     "distance_m": 0
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 203
     },
     "closed_boarding_within_30m": 0
    },
@@ -1488,10 +1545,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "레인바우",
+     "address": "세종특별자치시 나성북로 *, 메가타워* *층 ***호 (나성동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "레인바우",
+     "address": "세종특별자치시 연서면 용연로 ***",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1625,11 +1697,30 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "ambiguous",
+   "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "exact",
-   "record": null,
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "레인바우",
+    "match_step": 1,
+    "address": "세종특별자치시 나성북로 *, 메가타워* *층 ***호 (나성동)",
+    "licensed_on": "2019-01-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "18771707",
+    "work_type": null,
+    "lat": 36.48965,
+    "lon": 127.257863,
+    "nearest_vet": {
+     "name": "우리아이동물메디컬센터",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

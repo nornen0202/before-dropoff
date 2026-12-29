@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "suncheon",
   "name": "순천시",
@@ -30,10 +30,10 @@
    "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 3,
+   "not_in_ledger": 2,
    "ambiguous": 0,
    "not_in_ledger_detail": {
-    "human_lodging": 3,
+    "human_lodging": 2,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -50,7 +50,7 @@
    "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "human_lodging": 3,
+   "human_lodging": 2,
    "other_region": 0
   },
   "names": {
@@ -802,7 +802,7 @@
    "name": "순천만 무진펜션",
    "class": "not_in_ledger",
    "detail": "human_lodging",
-   "match_level": "partial",
+   "match_level": null,
    "name_ids": [
     "61efb664-44c1-4995-a1d8-39aa7f74922a"
    ],
@@ -814,18 +814,7 @@
     "serpapi/naver-ai-mode"
    ],
    "record": null,
-   "lodging": {
-    "ledgers": [
-     "관광숙박업",
-     "숙박업"
-    ],
-    "names": [
-     "무진 펜션",
-     "무진펜션"
-    ],
-    "matches": 2,
-    "address": "전남광주통합특별시 순천시 순천만길 560, 1층 (대대동)"
-   },
+   "lodging": null,
    "other_region": null,
    "also_registered": []
   },
@@ -1559,16 +1548,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "openai/gpt-6-luna",
-     "scope": "block",
-     "terms": [
-      "CCTV"
-     ],
-     "text": "맡기기 전에는 하루 체험이나 시설 방문이 가능한지, 밤에도 사람이 있는지, CCTV 확인이 되는지, 다른 강아지와 분리·합사가 어떻게 되는지, 응급 시 어느 동물병원으로 가는지 물어보세요."
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "641567f0-d605-4126-9486-68efc7e21b46",
@@ -1944,21 +1924,10 @@
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "관광숙박업",
-     "숙박업"
-    ],
-    "names": [
-     "무진 펜션",
-     "무진펜션"
-    ],
-    "matches": 2,
-    "address": "전남광주통합특별시 순천시 순천만길 560, 1층 (대대동)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []

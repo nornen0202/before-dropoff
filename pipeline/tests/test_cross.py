@@ -67,7 +67,8 @@ class ClosedOther(unittest.TestCase):
                 ("boarding", "폐업", board, []),   # 자기 업종의 다른 영업 기록은 다른 업종이 아니다
                 ("grooming", "폐업", groom, []),
                 ("boarding", "폐업", shut, []), ("boarding", "폐업", {}, []),
-                ("boarding", "폐업", {"미용업": [entry(name="달빛별관 본점", spot=HERE)]}, [])]:
+                ("boarding", "폐업", {"미용업": [entry(name="달빛별관 본점", spot=HERE)]}, ["미용업"]),   # 이름이 조금 달라도 같은 자리면 알린다
+                ("boarding", "폐업", {"미용업": [entry(name="달빛별관 본점", phone="")]}, [])]:
             with self.subTest(kind=kind, status=status, ledgers=list(ledgers)):
                 p = {"class": "registered_not_open", "record": {"status": status}}
                 B.annotate_closed(p, row, kind, ledgers)

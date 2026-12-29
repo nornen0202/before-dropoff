@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "seoul-gangnam",
   "name": "강남구",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 41,
-  "registered_open": 28,
+  "registered_open": 27,
   "registered_not_open": 2,
   "other_pet_license": 1,
   "not_in_ledger": 9,
-  "ambiguous": 1,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 2,
    "other_region": 1,
@@ -27,11 +27,11 @@
    "unverified": 5
   },
   "partial": {
-   "registered_open": 6,
+   "registered_open": 5,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 1,
-   "ambiguous": 0,
+   "ambiguous": 1,
    "not_in_ledger_detail": {
     "human_lodging": 1,
     "other_region": 0,
@@ -47,14 +47,14 @@
   "human_lodging": 2,
   "other_region": 1,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 1,
    "other_region": 0
   },
   "names": {
-   "registered_open": 28,
+   "registered_open": 27,
    "registered_not_open": 2,
    "other_pet_license": 1,
    "human_lodging": 2,
@@ -285,20 +285,60 @@
    "also_registered": []
   },
   {
+   "id": "bc0b714a-34fb-4faa-b380-633fa0fd027c",
+   "name": "도그어스플래닛 논현점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bc0b714a-34fb-4faa-b380-633fa0fd027c"
+   ],
+   "names": [
+    "도그어스플래닛 논현점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그어스플래닛 논현",
+    "match_step": 1,
+    "address": "서울특별시 강남구 강남대로***길 **, B*,*층 (논현동)",
+    "licensed_on": "2026-07-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07077001951",
+    "work_type": null,
+    "lat": 37.50751,
+    "lon": 127.029569,
+    "nearest_vet": {
+     "name": "논현동물병원",
+     "distance_m": 244
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
    "id": "36b1af09-b5e4-4e4a-92fb-dc9ded1a3b75",
    "name": "도그어스플래닛 삼성점",
    "class": "registered_open",
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "36b1af09-b5e4-4e4a-92fb-dc9ded1a3b75",
-    "bc0b714a-34fb-4faa-b380-633fa0fd027c"
+    "36b1af09-b5e4-4e4a-92fb-dc9ded1a3b75"
    ],
    "names": [
-    "도그어스플래닛 삼성점",
-    "도그어스플래닛 논현점"
+    "도그어스플래닛 삼성점"
    ],
-   "mentions_4w": 6,
+   "mentions_4w": 5,
    "services": [
     "openai/gpt-6-luna",
     "serpapi/naver-ai-mode"
@@ -361,46 +401,6 @@
     "nearest_vet": {
      "name": "24시 온숲 동물의료센터",
      "distance_m": 126
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "e8db9a08-9f11-444c-a307-69da8e38861f",
-   "name": "독핏 호텔",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "e8db9a08-9f11-444c-a307-69da8e38861f"
-   ],
-   "names": [
-    "독핏 호텔"
-   ],
-   "mentions_4w": 3,
-   "services": [
-    "serpapi/naver-ai-overview"
-   ],
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "독핏코리아",
-    "match_step": 4,
-    "address": "서울특별시 강남구 삼성로***길 *, 베디베로스퀘어 B*층 (청담동)",
-    "licensed_on": "2019-07-04",
-    "years": 7,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "025128723",
-    "work_type": null,
-    "lat": 37.51944,
-    "lon": 127.04903,
-    "nearest_vet": {
-     "name": "VIP동물한방재활의학센터by.Dr.신사경",
-     "distance_m": 0
     },
     "closed_boarding_within_30m": 0
    },
@@ -1440,19 +1440,20 @@
     },
     {
      "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "대형견"
-     ],
-     "text": "8코기네 강남애견호텔 | 도곡동 (매봉역 인근) | 소·중·대형견 안내 | 데이케어 1일 60,000원~80,000원 | 도곡근린공원 산책, 단시간·데이케어 중심 안내"
-    },
-    {
-     "service": "serpapi/google-ai-overview",
      "scope": "same_sentence",
      "terms": [
       "상주"
      ],
      "text": "강남권에서 많이 거론되는 애견호텔은 스타몽, 멍투게더, 8코기네 강남애견호텔, 빈스애견호텔 등이 있으며, 체급 제한과 산책·상주 방식이 다르니 아이 성향에 맞춰 고르는 게 좋습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "멍투게더 | 강남·선릉 | 7kg 이하 소형견 전용 | 사전 상담·예약제 안내 | 24시간 직원 상주, 유치원·픽드랍 연계, 일과 알림"
     }
    ]
   },
@@ -1895,31 +1896,20 @@
    "services": [
     "serpapi/naver-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "partial",
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "독핏코리아",
-    "match_step": 4,
-    "address": "서울특별시 강남구 삼성로***길 *, 베디베로스퀘어 B*층 (청담동)",
-    "licensed_on": "2019-07-04",
-    "years": 7,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "025128723",
-    "work_type": null,
-    "lat": 37.51944,
-    "lon": 127.04903,
-    "nearest_vet": {
-     "name": "VIP동물한방재활의학센터by.Dr.신사경",
-     "distance_m": 0
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "record": null,
+   "candidates": [
+    {
+     "name": "독핏코리아",
+     "address": "서울특별시 강남구 삼성로***길 *, 베디베로스퀘어 B*층 (청담동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2243,23 +2233,23 @@
    "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
-    "name": "도그어스 플래닛",
+    "name": "도그어스플래닛 논현",
     "match_step": 1,
-    "address": "서울특별시 강남구 삼성로 ***, 코배가든 *층 (삼성동)",
-    "licensed_on": "2022-08-15",
-    "years": 4,
+    "address": "서울특별시 강남구 강남대로***길 **, B*,*층 (논현동)",
+    "licensed_on": "2026-07-10",
+    "years": 0,
     "open": true,
     "status": "정상",
     "closed_on": null,
-    "phone": "0262033050",
+    "phone": "07077001951",
     "work_type": null,
-    "lat": 37.510852,
-    "lon": 127.054809,
+    "lat": 37.50751,
+    "lon": 127.029569,
     "nearest_vet": {
-     "name": "24시 청담우리 동물병원",
-     "distance_m": 439
+     "name": "논현동물병원",
+     "distance_m": 244
     },
-    "closed_boarding_within_30m": 1
+    "closed_boarding_within_30m": 0
    },
    "candidates": [],
    "lodging": null,

@@ -44,8 +44,15 @@ def load(path=FILE):
 
 def find(fixes, kind, name, decision, slug):
     """규칙이 이은 기록이 고친 짝이거나, 이 지역에서 아무 기록에도 이어지지 않은 이름을 이은 고침이면 그 고침. 아니면 None."""
-    idents = [HERE + slug] if decision[1] == "unverified" or decision[0] == "마" else [ident for _, ident in sorted(record_keys(decision))]
-    return next((fixes[key] for ident in idents if (key := (kind, plain(name), ident)) in fixes), None)
+    if decision[1] == "unverified" or decision[0] == "마":
+        here = fixes.get((kind, plain(name), HERE + slug))
+        if here or decision[0] != "마":
+            return here
+        # 규칙이 정하지 못했어도 후보에 고친 짝이 있으면 그 고침을 쓴다. 끊는 고침은 그 후보뿐일 때만 쓴다
+        rows = decision[-1] or []
+        found = [fix for r in rows if (fix := fixes.get((kind, plain(name), r["관리번호"])))]
+        return next((fix for fix in found if fix["action"] in ("link", "doubt") or fix["action"] == "cut" and len(rows) == 1), None)
+    return next((fixes[key] for _, ident in sorted(record_keys(decision)) if (key := (kind, plain(name), ident)) in fixes), None)
 
 
 def apply(fix, decision, books, base, triage):

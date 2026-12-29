@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "busan-haeundae",
@@ -28,7 +28,7 @@
    "unverified": 6
   },
   "partial": {
-   "registered_open": 5,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 0,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 0,
   "cut": 0,
-  "link": 1,
+  "link": 0,
   "unlink": 0,
   "doubt": 0
  },
@@ -459,18 +459,18 @@
    "also_registered": []
   },
   {
-   "id": "0f0a388f-5d1c-4dc6-af07-2e800406ac6a",
-   "name": "멍탕멍컷 해운대 강아지 애견미용실",
+   "id": "3108286d-24a1-46c5-b33b-5131d2ad1a22",
+   "name": "멍탕멍컷",
    "class": "registered_open",
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "0f0a388f-5d1c-4dc6-af07-2e800406ac6a",
-    "3108286d-24a1-46c5-b33b-5131d2ad1a22"
+    "3108286d-24a1-46c5-b33b-5131d2ad1a22",
+    "0f0a388f-5d1c-4dc6-af07-2e800406ac6a"
    ],
    "names": [
-    "멍탕멍컷 해운대 강아지 애견미용실",
-    "멍탕멍컷"
+    "멍탕멍컷",
+    "멍탕멍컷 해운대 강아지 애견미용실"
    ],
    "mentions_4w": 8,
    "services": [
@@ -482,7 +482,7 @@
    "record": {
     "ledger": "미용업",
     "name": "멍탕멍컷 해운대 강아지 애견미용실",
-    "match_step": 1,
+    "match_step": 2,
     "address": "부산광역시 해운대구 좌동순환로**번길 **, 상가동 ***호 (좌동, 경남아너스빌아파트)",
     "licensed_on": "2023-08-28",
     "years": 3,
@@ -508,7 +508,7 @@
    "name": "무아몽",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "88fc51f4-3f55-4245-bd6d-6a2098f06169"
    ],
@@ -526,7 +526,7 @@
    "record": {
     "ledger": "미용업",
     "name": "무아몽 해운대 강아지 애견미용",
-    "match_step": 4,
+    "match_step": 2,
     "address": "부산광역시 해운대구 해운대로 ***, 상가동 ***~***호 (우동, 동부올림픽타운)",
     "licensed_on": "2023-11-29",
     "years": 3,
@@ -592,7 +592,7 @@
    "name": "소중하개 (애견미용실)",
    "class": "registered_open",
    "detail": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "name_ids": [
     "2ebbce45-68a9-4513-a2a1-f9c003b622e3"
    ],
@@ -606,7 +606,7 @@
    "record": {
     "ledger": "미용업",
     "name": "소중하개 해운대 강아지 애견미용",
-    "match_step": 0,
+    "match_step": 2,
     "address": "부산광역시 해운대구 좌동순환로 ***, 해운대로데오아울렛 A동 *층 ***호 (중동)",
     "licensed_on": "2025-05-29",
     "years": 1,
@@ -678,7 +678,7 @@
    "name": "스파앤컷",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "7aed744b-009d-42cb-9e03-42ee98c6a766"
    ],
@@ -692,7 +692,7 @@
    "record": {
     "ledger": "미용업",
     "name": "스파 앤 컷",
-    "match_step": 4,
+    "match_step": 1,
     "address": "부산광역시 해운대구 마린시티*로 *, ***호 (우동, 마린시티자이)",
     "licensed_on": "2021-04-28",
     "years": 5,
@@ -1026,11 +1026,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "무아몽 해운대 강아지 애견미용",
-    "match_step": 4,
+    "match_step": 2,
     "address": "부산광역시 해운대구 해운대로 ***, 상가동 ***~***호 (우동, 동부올림픽타운)",
     "licensed_on": "2023-11-29",
     "years": 3,
@@ -1266,11 +1266,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "멍탕멍컷 해운대 강아지 애견미용실",
-    "match_step": 4,
+    "match_step": 2,
     "address": "부산광역시 해운대구 좌동순환로**번길 **, 상가동 ***호 (좌동, 경남아너스빌아파트)",
     "licensed_on": "2023-08-28",
     "years": 3,
@@ -1621,10 +1621,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "우리집강아지",
+     "address": "부산광역시 해운대구 윗반송로 **, *층 (반송동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "우리집 강아지",
+     "address": "부산광역시 해운대구 재반로 ***, *층 (재송동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1880,11 +1895,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "소중하개 해운대 강아지 애견미용",
-    "match_step": 0,
+    "match_step": 2,
     "address": "부산광역시 해운대구 좌동순환로 ***, 해운대로데오아울렛 A동 *층 ***호 (중동)",
     "licensed_on": "2025-05-29",
     "years": 1,
@@ -1904,11 +1919,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "link",
-    "reason": "답은 중동 로데오아울렛이고, 그 건물에 \"소중하개 해운대 강아지 애견미용\"이 미용업으로 영업 중이다",
-    "date": "2026-12-28"
-   },
+   "override": null,
    "quotes": []
   },
   {
@@ -1921,11 +1932,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "스파 앤 컷",
-    "match_step": 4,
+    "match_step": 1,
     "address": "부산광역시 해운대구 마린시티*로 *, ***호 (우동, 마린시티자이)",
     "licensed_on": "2021-04-28",
     "years": 5,

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "asan",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 54,
-  "registered_open": 41,
+  "registered_open": 39,
   "registered_not_open": 4,
   "other_pet_license": 1,
   "not_in_ledger": 8,
-  "ambiguous": 0,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 2,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 41,
+   "registered_open": 39,
    "registered_not_open": 4,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -63,11 +63,11 @@
   }
  },
  "overrides": {
-  "total": 0,
+  "total": 2,
   "cut": 0,
   "link": 0,
   "unlink": 0,
-  "doubt": 0
+  "doubt": 2
  },
  "withheld": 0,
  "answer_terms": {
@@ -109,8 +109,8 @@
     "lat": 36.785825,
     "lon": 127.102201,
     "nearest_vet": {
-     "name": "에니메드동물병원(출장진료전문병원)",
-     "distance_m": 581
+     "name": "중부벳동물병원",
+     "distance_m": 869
     },
     "closed_boarding_within_30m": 0
    },
@@ -808,8 +808,8 @@
     "lat": 36.777642,
     "lon": 127.010299,
     "nearest_vet": {
-     "name": "큰동물병원(출장진료전문병원)",
-     "distance_m": 304
+     "name": "아산동물의료센터",
+     "distance_m": 380
     },
     "closed_boarding_within_30m": 0
    },
@@ -909,21 +909,14 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "419002ac-c33c-4c1a-ad89-0de469e86fdf",
-    "0befae5c-f7e9-411b-8e88-f2094606191c",
-    "c8c2ae30-6d8a-455f-9019-995ff381f514"
+    "419002ac-c33c-4c1a-ad89-0de469e86fdf"
    ],
    "names": [
-    "모모펫살롱 탕정점",
-    "모모펫살롱",
-    "모모펫살롱 (아산 풍기동)"
+    "모모펫살롱 탕정점"
    ],
-   "mentions_4w": 7,
+   "mentions_4w": 4,
    "services": [
-    "google/gemini-3.5-flash-lite",
-    "serpapi/google-ai-overview",
-    "serpapi/naver-ai-mode",
-    "serpapi/naver-ai-overview"
+    "serpapi/naver-ai-mode"
    ],
    "record": {
     "ledger": "미용업",
@@ -1738,6 +1731,10 @@
    "lodging": null,
    "other_region": null,
    "also_registered": [],
+   "other_open_ledgers": [
+    "위탁관리업",
+    "동물병원"
+   ],
    "location_check": "none"
   },
   {
@@ -2029,15 +2026,6 @@
    "quotes": [
     {
      "service": "serpapi/google-ai-overview",
-     "scope": "block",
-     "terms": [
-      "대형견",
-      "픽업"
-     ],
-     "text": "원하시는 동네(온양·배방·탕정 등)와 견종·털 길이(가위컷, 위생, 대형견 여부)를 알려주시면 예약·픽업 조건에 맞춰 더 좁혀드릴게요."
-    },
-    {
-     "service": "serpapi/google-ai-overview",
      "scope": "same_sentence",
      "terms": [
       "예약제"
@@ -2051,6 +2039,14 @@
       "1:1"
      ],
      "text": "| 까까독 | 1:1 맞춤 케어, 가위컷 전문, 스파/팩/놀이방/호텔/픽드랍 제공 | 아산시 온천대로 1630-12 1동 |"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "100% 예약제, 가위컷·스파, 아산 시내·배방·탕정 픽드랍을 안내하고 있습니다."
     }
    ]
   },
@@ -2473,34 +2469,34 @@
     "google/gemini-3.5-flash-lite",
     "serpapi/naver-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "모모",
-    "match_step": 3,
-    "address": "충청남도 아산시 탕정면 탕정로**번길 *-*",
-    "licensed_on": "2025-06-18",
-    "years": 1,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 36.798889,
-    "lon": 127.047448,
-    "nearest_vet": {
-     "name": "해듬동물병원",
-     "distance_m": 1151
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "모모",
+     "address": "충청남도 아산시 온천대로 **** (풍기동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-06-01"
     },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+    {
+     "name": "모모",
+     "address": "충청남도 아산시 탕정면 탕정로**번길 *-*",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "doubt",
+    "reason": "답은 풍기동인데 풍기동의 미용업 \"모모\"는 2026-06-01에 폐업했고, 탕정면에 같은 이름의 미용업이 영업 중이다. 옮긴 곳인지 확인하지 못했다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {
@@ -2567,8 +2563,8 @@
     "lat": 36.785825,
     "lon": 127.102201,
     "nearest_vet": {
-     "name": "에니메드동물병원(출장진료전문병원)",
-     "distance_m": 581
+     "name": "중부벳동물병원",
+     "distance_m": 869
     },
     "closed_boarding_within_30m": 0
    },
@@ -2936,8 +2932,8 @@
     "lat": 36.777642,
     "lon": 127.010299,
     "nearest_vet": {
-     "name": "큰동물병원(출장진료전문병원)",
-     "distance_m": 304
+     "name": "아산동물의료센터",
+     "distance_m": 380
     },
     "closed_boarding_within_30m": 0
    },
@@ -3511,34 +3507,34 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "모모",
-    "match_step": 3,
-    "address": "충청남도 아산시 탕정면 탕정로**번길 *-*",
-    "licensed_on": "2025-06-18",
-    "years": 1,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 36.798889,
-    "lon": 127.047448,
-    "nearest_vet": {
-     "name": "해듬동물병원",
-     "distance_m": 1151
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "모모",
+     "address": "충청남도 아산시 온천대로 **** (풍기동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-06-01"
     },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+    {
+     "name": "모모",
+     "address": "충청남도 아산시 탕정면 탕정로**번길 *-*",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "doubt",
+    "reason": "답은 풍기동인데 풍기동의 미용업 \"모모\"는 2026-06-01에 폐업했고, 탕정면에 같은 이름의 미용업이 영업 중이다. 옮긴 곳인지 확인하지 못했다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "cheonan",
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 0,
   "cut": 0,
-  "link": 1,
+  "link": 0,
   "unlink": 0,
   "doubt": 0
  },
@@ -152,8 +152,8 @@
     "lat": 36.801038,
     "lon": 127.157612,
     "nearest_vet": {
-     "name": "장원동물병원(출장진료전문 동물병원)",
-     "distance_m": 241
+     "name": "중앙동물병원",
+     "distance_m": 413
     },
     "closed_boarding_within_30m": 0
    },
@@ -194,8 +194,8 @@
     "lat": 36.807141,
     "lon": 127.138215,
     "nearest_vet": {
-     "name": "유일비전동물병원[출장진료전문]",
-     "distance_m": 232
+     "name": "치유동물병원",
+     "distance_m": 497
     },
     "closed_boarding_within_30m": 1
    },
@@ -208,7 +208,7 @@
    "name": "그루밍스튜디오",
    "class": "registered_open",
    "detail": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "name_ids": [
     "d73c0c4c-0ba4-4bf3-80c3-4f3307c14c20"
    ],
@@ -223,7 +223,7 @@
    "record": {
     "ledger": "미용업",
     "name": "그루밍 스튜디오",
-    "match_step": 0,
+    "match_step": 1,
     "address": "충청남도 천안시 서북구 오성로 ***, ***호 (두정동, 프라지움*차)",
     "licensed_on": "2020-04-22",
     "years": 6,
@@ -400,8 +400,8 @@
     "lat": 36.82182,
     "lon": 127.140141,
     "nearest_vet": {
-     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
-     "distance_m": 162
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 470
     },
     "closed_boarding_within_30m": 0
    },
@@ -814,8 +814,8 @@
     "lat": 36.810241,
     "lon": 127.156044,
     "nearest_vet": {
-     "name": "참좋은동물병원(출장진료전문 동물병원)",
-     "distance_m": 523
+     "name": "서울88동물의료원",
+     "distance_m": 662
     },
     "closed_boarding_within_30m": 0
    },
@@ -1099,8 +1099,8 @@
     "lat": 36.799739,
     "lon": 127.158919,
     "nearest_vet": {
-     "name": "장원동물병원(출장진료전문 동물병원)",
-     "distance_m": 126
+     "name": "중앙동물병원",
+     "distance_m": 467
     },
     "closed_boarding_within_30m": 0
    },
@@ -1141,8 +1141,8 @@
     "lat": 36.773179,
     "lon": 127.208842,
     "nearest_vet": {
-     "name": "이지웰 동물병원(산업동물 출장진료전문동물병원)",
-     "distance_m": 2137
+     "name": "천안시 동물보호센터 동물병원",
+     "distance_m": 2554
     },
     "closed_boarding_within_30m": 0
    },
@@ -1221,8 +1221,8 @@
     "lat": 36.775658,
     "lon": 127.136278,
     "nearest_vet": {
-     "name": "한가람 동물병원(출장진료전문병원)",
-     "distance_m": 291
+     "name": "나음동물병원",
+     "distance_m": 423
     },
     "closed_boarding_within_30m": 0
    },
@@ -1678,8 +1678,8 @@
     "lat": 36.808586,
     "lon": 127.131987,
     "nearest_vet": {
-     "name": "유일비전동물병원[출장진료전문]",
-     "distance_m": 375
+     "name": "온누리동물병원(천안점)",
+     "distance_m": 423
     },
     "closed_boarding_within_30m": 1
    },
@@ -1940,11 +1940,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "그루밍 스튜디오",
-    "match_step": 0,
+    "match_step": 1,
     "address": "충청남도 천안시 서북구 오성로 ***, ***호 (두정동, 프라지움*차)",
     "licensed_on": "2020-04-22",
     "years": 6,
@@ -1964,11 +1964,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "link",
-    "reason": "답의 두정동 프라지움9차와 건물이 같은 \"그루밍 스튜디오\"가 영업 중이다. 띄어쓰기만 다르다",
-    "date": "2026-12-27"
-   },
+   "override": null,
    "quotes": [
     {
      "service": "serpapi/google-ai-overview",
@@ -2183,8 +2179,8 @@
     "lat": 36.801038,
     "lon": 127.157612,
     "nearest_vet": {
-     "name": "장원동물병원(출장진료전문 동물병원)",
-     "distance_m": 241
+     "name": "중앙동물병원",
+     "distance_m": 413
     },
     "closed_boarding_within_30m": 0
    },
@@ -2577,8 +2573,8 @@
     "lat": 36.82182,
     "lon": 127.140141,
     "nearest_vet": {
-     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
-     "distance_m": 162
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 470
     },
     "closed_boarding_within_30m": 0
    },
@@ -2614,8 +2610,8 @@
     "lat": 36.810241,
     "lon": 127.156044,
     "nearest_vet": {
-     "name": "참좋은동물병원(출장진료전문 동물병원)",
-     "distance_m": 523
+     "name": "서울88동물의료원",
+     "distance_m": 662
     },
     "closed_boarding_within_30m": 0
    },
@@ -2817,8 +2813,8 @@
     "lat": 36.801038,
     "lon": 127.157612,
     "nearest_vet": {
-     "name": "장원동물병원(출장진료전문 동물병원)",
-     "distance_m": 241
+     "name": "중앙동물병원",
+     "distance_m": 413
     },
     "closed_boarding_within_30m": 0
    },
@@ -2854,8 +2850,8 @@
     "lat": 36.807141,
     "lon": 127.138215,
     "nearest_vet": {
-     "name": "유일비전동물병원[출장진료전문]",
-     "distance_m": 232
+     "name": "치유동물병원",
+     "distance_m": 497
     },
     "closed_boarding_within_30m": 1
    },
@@ -2966,10 +2962,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "럭셔리 펫",
+     "address": "충청남도 천안시 서북구 서부**길 **, 복화빌딩 *층 ***호 (성정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "럭셔리펫",
+     "address": "충청남도 천안시 서북구 오성*길 ** (두정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -3038,8 +3049,8 @@
     "lat": 36.810241,
     "lon": 127.156044,
     "nearest_vet": {
-     "name": "참좋은동물병원(출장진료전문 동물병원)",
-     "distance_m": 523
+     "name": "서울88동물의료원",
+     "distance_m": 662
     },
     "closed_boarding_within_30m": 0
    },
@@ -3167,8 +3178,8 @@
     "lat": 36.799739,
     "lon": 127.158919,
     "nearest_vet": {
-     "name": "장원동물병원(출장진료전문 동물병원)",
-     "distance_m": 126
+     "name": "중앙동물병원",
+     "distance_m": 467
     },
     "closed_boarding_within_30m": 0
    },
@@ -3204,8 +3215,8 @@
     "lat": 36.773179,
     "lon": 127.208842,
     "nearest_vet": {
-     "name": "이지웰 동물병원(산업동물 출장진료전문동물병원)",
-     "distance_m": 2137
+     "name": "천안시 동물보호센터 동물병원",
+     "distance_m": 2554
     },
     "closed_boarding_within_30m": 0
    },
@@ -3278,8 +3289,8 @@
     "lat": 36.775658,
     "lon": 127.136278,
     "nearest_vet": {
-     "name": "한가람 동물병원(출장진료전문병원)",
-     "distance_m": 291
+     "name": "나음동물병원",
+     "distance_m": 423
     },
     "closed_boarding_within_30m": 0
    },
@@ -3517,8 +3528,8 @@
     "lat": 36.808586,
     "lon": 127.131987,
     "nearest_vet": {
-     "name": "유일비전동물병원[출장진료전문]",
-     "distance_m": 375
+     "name": "온누리동물병원(천안점)",
+     "distance_m": 423
     },
     "closed_boarding_within_30m": 1
    },

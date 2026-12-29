@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "busan",
   "name": "부산광역시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 53,
-  "registered_open": 30,
+  "registered_open": 29,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "not_in_ledger": 22,
-  "ambiguous": 1,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 16,
    "other_region": 0,
@@ -27,11 +27,11 @@
    "unverified": 6
   },
   "partial": {
-   "registered_open": 9,
+   "registered_open": 8,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 2,
-   "ambiguous": 1,
+   "ambiguous": 2,
    "not_in_ledger_detail": {
     "human_lodging": 2,
     "other_region": 0,
@@ -41,20 +41,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 23,
+  "registered_open": 22,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "human_lodging": 15,
   "other_region": 0,
   "partial": {
-   "registered_open": 7,
+   "registered_open": 6,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 1,
    "other_region": 0
   },
   "names": {
-   "registered_open": 30,
+   "registered_open": 29,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 16,
@@ -109,46 +109,6 @@
     "nearest_vet": {
      "name": "웰동물병원",
      "distance_m": 48
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "6e096020-ab12-4bc4-8953-01684a6f35bb",
-   "name": "돌봄 개린이집",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "6e096020-ab12-4bc4-8953-01684a6f35bb"
-   ],
-   "names": [
-    "돌봄 개린이집"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/naver-ai-mode"
-   ],
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "돌봄",
-    "match_step": 4,
-    "address": "부산광역시 남구 수영로***번길 **, *층 (대연동)",
-    "licensed_on": "2018-11-20",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.131928,
-    "lon": 129.087474,
-    "nearest_vet": {
-     "name": "부산 24시 올바른동물의료센터",
-     "distance_m": 465
     },
     "closed_boarding_within_30m": 0
    },
@@ -2478,31 +2438,20 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "partial",
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "돌봄",
-    "match_step": 4,
-    "address": "부산광역시 남구 수영로***번길 **, *층 (대연동)",
-    "licensed_on": "2018-11-20",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.131928,
-    "lon": 129.087474,
-    "nearest_vet": {
-     "name": "부산 24시 올바른동물의료센터",
-     "distance_m": 465
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "record": null,
+   "candidates": [
+    {
+     "name": "돌봄",
+     "address": "부산광역시 남구 수영로***번길 **, *층 (대연동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

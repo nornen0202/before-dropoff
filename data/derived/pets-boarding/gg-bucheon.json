@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "gg-bucheon",
   "name": "부천시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 31,
-  "registered_open": 24,
+  "registered_open": 23,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "not_in_ledger": 3,
-  "ambiguous": 3,
+  "ambiguous": 4,
   "not_in_ledger_detail": {
    "human_lodging": 1,
    "other_region": 0,
@@ -27,7 +27,7 @@
    "unverified": 2
   },
   "partial": {
-   "registered_open": 3,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -41,20 +41,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 19,
+  "registered_open": 18,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "human_lodging": 1,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 24,
+   "registered_open": 23,
    "registered_not_open": 1,
    "other_pet_license": 0,
    "human_lodging": 1,
@@ -599,57 +599,11 @@
    "also_registered": []
   },
   {
-   "id": "4bef7ee8-160a-458a-a8fd-ec9b2903e9fa",
-   "name": "옐레드",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "4bef7ee8-160a-458a-a8fd-ec9b2903e9fa"
-   ],
-   "names": [
-    "옐레드"
-   ],
-   "mentions_4w": 16,
-   "services": [
-    "google/gemini-3.5-flash-lite",
-    "openai/gpt-6-luna",
-    "serpapi/google-ai-overview",
-    "serpapi/naver-ai-mode",
-    "serpapi/naver-ai-overview"
-   ],
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "옐레드 부천상동점",
-    "match_step": 1,
-    "address": "경기도 부천시 원미구 도약로 **, 그린프라자 *층 (상동)",
-    "licensed_on": "2024-01-19",
-    "years": 2,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.512862,
-    "lon": 126.751222,
-    "nearest_vet": {
-     "name": "다나동물병원",
-     "distance_m": 155
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": [
-    "grooming"
-   ]
-  },
-  {
    "id": "13c0467d-661d-4ac2-bbe6-ac2ce5196a46",
    "name": "옐레드 부천신중동점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "13c0467d-661d-4ac2-bbe6-ac2ce5196a46",
     "0527b49a-815b-4108-bb9a-8e56bba09adc"
@@ -667,7 +621,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "옐레드 부천 신중동점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 부천시 원미구 신흥로 ***, 위브더스테이트 *동 ***호 (중동)",
     "licensed_on": "2024-01-11",
     "years": 2,
@@ -1038,31 +992,27 @@
     "serpapi/naver-ai-mode",
     "serpapi/naver-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "옐레드 부천상동점",
-    "match_step": 1,
-    "address": "경기도 부천시 원미구 도약로 **, 그린프라자 *층 (상동)",
-    "licensed_on": "2024-01-19",
-    "years": 2,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.512862,
-    "lon": 126.751222,
-    "nearest_vet": {
-     "name": "다나동물병원",
-     "distance_m": 155
+   "record": null,
+   "candidates": [
+    {
+     "name": "옐레드 부천상동점",
+     "address": "경기도 부천시 원미구 도약로 **, 그린프라자 *층 (상동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
     },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+    {
+     "name": "옐레드 부천 신중동점",
+     "address": "경기도 부천시 원미구 신흥로 ***, 위브더스테이트 *동 ***호 (중동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1340,11 +1290,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "옐레드 부천 신중동점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 부천시 원미구 신흥로 ***, 위브더스테이트 *동 ***호 (중동)",
     "licensed_on": "2024-01-11",
     "years": 2,
@@ -1863,11 +1813,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "옐레드 부천 신중동점",
-    "match_step": 4,
+    "match_step": 2,
     "address": "경기도 부천시 원미구 신흥로 ***, 위브더스테이트 *동 ***호 (중동)",
     "licensed_on": "2024-01-11",
     "years": 2,
@@ -1926,10 +1876,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "개편한 세상",
+     "address": "경기도 부천시 오정구 오정로***번길 **, *층 (오정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "개편한세상",
+     "address": "경기도 부천시 소사구 안곡로 **, *층 (괴안동, 투윈파크)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

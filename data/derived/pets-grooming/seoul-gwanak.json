@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "seoul-gwanak",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 38,
-  "registered_open": 26,
+  "registered_open": 25,
   "registered_not_open": 5,
   "other_pet_license": 0,
   "not_in_ledger": 6,
-  "ambiguous": 1,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
@@ -28,7 +28,7 @@
    "unverified": 6
   },
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 23,
+  "registered_open": 22,
   "registered_not_open": 4,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 26,
+   "registered_open": 25,
    "registered_not_open": 5,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -63,11 +63,11 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 2,
   "cut": 0,
   "link": 1,
   "unlink": 0,
-  "doubt": 0
+  "doubt": 1
  },
  "withheld": 0,
  "answer_terms": {
@@ -616,46 +616,6 @@
      "distance_m": 0
     },
     "closed_boarding_within_30m": 1
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "6f7f20bf-8e6e-421e-acde-1b5393bacf4c",
-   "name": "이쁘개",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "6f7f20bf-8e6e-421e-acde-1b5393bacf4c"
-   ],
-   "names": [
-    "이쁘개"
-   ],
-   "mentions_4w": 3,
-   "services": [
-    "openai/gpt-6-luna"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "이쁘개왈왈",
-    "match_step": 4,
-    "address": "서울특별시 관악구 행운길 *, 드림빌라 *층 ***호 (봉천동)",
-    "licensed_on": "2020-04-23",
-    "years": 6,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.479583,
-    "lon": 126.958901,
-    "nearest_vet": {
-     "name": "서울행운동물병원",
-     "distance_m": 149
-    },
-    "closed_boarding_within_30m": 0
    },
    "lodging": null,
    "other_region": null,
@@ -1751,34 +1711,27 @@
    "services": [
     "openai/gpt-6-luna"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
-   "record": {
-    "ledger": "미용업",
-    "name": "이쁘개왈왈",
-    "match_step": 4,
-    "address": "서울특별시 관악구 행운길 *, 드림빌라 *층 ***호 (봉천동)",
-    "licensed_on": "2020-04-23",
-    "years": 6,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.479583,
-    "lon": 126.958901,
-    "nearest_vet": {
-     "name": "서울행운동물병원",
-     "distance_m": 149
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "이쁘개왈왈",
+     "address": "서울특별시 관악구 행운길 *, 드림빌라 *층 ***호 (봉천동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "doubt",
+    "reason": "답의 주소는 신림로 387인데 등록 기록은 봉천동 행운길의 \"이쁘개왈왈\"이다. 같은 곳인지 확인하지 못했다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {

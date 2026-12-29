@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import { SITE } from '../site.config.ts';
 import { CHECKLISTS } from '../src/lib/checklist.ts';
 import { KIND_LIST, KINDS, loadIndex, loadRegions } from '../src/lib/data.ts';
-import { byProvince, formatDate, locality, lodgingText, placesAndNames, sameName, spotText } from '../src/lib/view.ts';
+import { byProvince, closedTitle, formatDate, locality, lodgingText, placesAndNames, sameName, spotText } from '../src/lib/view.ts';
 import { badLinks, dist, page, site, visible } from './helpers.ts';
 
 const ADDRESS = SITE.url + SITE.base;
@@ -15,6 +15,10 @@ const kinds = KIND_LIST.map((kind) => ({ kind, ...KINDS[kind], index: loadIndex(
 const everywhere = kinds.flatMap((k) => k.regions.map((r) => ({ ...k, r, url: `${k.slug}/${r.region.slug}` })));
 const htmlFiles = readdirSync(dist, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.html'));
 const count = (text: string, part: string) => text.split(part).length - 1;
+/** "12월 27일 주" */
+const weekOf = (iso: string) => `${formatDate(iso).replace(/^\d+년 /, '')} 주`;
+/** 폐업·말소 묶음에서 접혀 있어도 보이는 줄. details 바로 뒤에 둔다 */
+const briefsOf = (block: string) => block.match(/<\/details>\s*(<div class="briefs"[^>]*>[\s\S]*?<\/div>)/)?.[1] ?? '';
 const meta = (html: string, key: string) => html.match(new RegExp(`<meta (?:name|property)="${key}" content="([^"]*)"`))?.[1] ?? '';
 
 test('업종마다 지역 화면과 확인 목록이 있고 예전 주소도 남아 있다', () => {
@@ -134,8 +138,9 @@ for (const { kind, r, url } of everywhere) {
 
     // AI 답에 나온 말
     const { answers, 등록: said } = r.answer_terms;
-    assert.ok(text.includes(said ? `이번 주 AI 답 ${answers}편 중 ‘등록’이라는 낱말이 든 답은 ${said}편이에요. 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요. 직접 물어볼 다섯 가지`
-      : `이번 주 AI 답 ${answers}편에는 ‘등록’이라는 낱말이 없었어요. 직접 물어볼 다섯 가지`));
+    const week = weekOf(r.week);
+    assert.ok(text.includes(said ? `${week} AI 답 ${answers}편 중 ‘등록’이라는 낱말이 든 답은 ${said}편이에요. 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요. 직접 물어볼 다섯 가지`
+      : `${week} AI 답 ${answers}편에는 ‘등록’이라는 낱말이 없었어요. 직접 물어볼 다섯 가지`));
     assert.deepEqual(Object.keys(r.answer_terms), kind === 'boarding' ? ['answers', '등록', '계약서', 'CCTV'] : ['answers', '등록', 'CCTV', '요금표', '자격']);
     for (const [t, n] of Object.entries(r.answer_terms).slice(1)) {
       assert.ok(text.includes(`${t} ${n ? `${r.answer_terms.answers}편 중 ${n}편이 말함` : `${r.answer_terms.answers}편 모두 말하지 않음`}`), t);
@@ -171,7 +176,7 @@ test('폐업·말소 묶음은 접혀 있어도 동과 날짜가 보이고, 가�
     const block = page(url).split('<details').find((d) => d.includes('data-group="registered_not_open"'));
     for (const p of r.places.filter((x) => x.class === 'registered_not_open')) {
       seen += 1;
-      const folded = visible(block!.split('</summary>')[0].slice(block!.indexOf('>') + 1));
+      const folded = visible(briefsOf(block!));
       const { dong } = locality(p.record!.address);
       // 휴업에는 날짜가 없다. 폐업·말소에는 반드시 있다
       const on = p.record!.closed_on;
@@ -180,7 +185,7 @@ test('폐업·말소 묶음은 접혀 있어도 동과 날짜가 보이고, 가�
       const tail = p.location_check === 'none' ? '이름이 같은 다른 곳일 수 있으니 맡기기 전에 전화로 확인하세요.' : '지금 문을 열었는지는 맡기기 전에 전화로 확인하세요.';
       assert.ok(visible(block!).includes(`${[dong, on && formatDate(on)].filter(Boolean).join(', ')}). ${spotText(p)}. ${tail}`), p.name);
       // 견주지 못한 이름은 접혀 있어도 그 이름 바로 뒤에서 말한다
-      const line = block!.split('</summary>')[0].split('<span').map((x) => visible(`<span${x}`));
+      const line = briefsOf(block!).split('<span').map((x) => visible(`<span${x}`));
       const at = line.findIndex((x) => x.trim().startsWith(`${p.name.replace(/\s+/g, ' ')}:`));
       assert.ok(line[at + 1]?.trim().startsWith(spotText(p)), p.name);
     }
@@ -214,9 +219,11 @@ test('방법 화면의 폐업·말소 123개와 19개 결과가 판정 표와 �
   const [right, unknown] = ['맞음', '확인 못 함'].map((v) => rows.filter((r) => r.verdict === v).length);
   const wrong = rows.length - right - unknown;
   const reopened = rows.filter((r) => r.reason.startsWith('다시 등록해 영업 중')).length;
-  assert.deepEqual([rows.length, right, wrong, unknown, reopened], [123, 50, 10, 63, 6]);
+  // 같은 곳의 다른 등록이 아니라 AI가 말한 다른 지점이 영업 중인 것은 따로 센다
+  const branch = rows.filter((r) => r.verdict === '틀림' && r.reason.startsWith('다른 곳') && r.reason.includes('영업 중')).length;
+  assert.deepEqual([rows.length, right, wrong, unknown, reopened, branch], [123, 50, 10, 63, 6, 1]);
   const text = visible(page('method'));
-  assert.ok(text.includes(`첫 시험의 지역에서 폐업·말소로 나온 이름 ${rows.length}개는 표본을 뽑지 않고 모두 같은 방법으로 대조했어요. ${right}개는 위치가 맞았고, ${wrong}개는 틀렸고, ${unknown}개는 위치를 견줄 수 없어 확인하지 못했어요. 틀린 ${wrong}개는 고쳤어요. 그중 ${reopened}개는 다른 등록으로 영업 중인 곳이었어요.`));
+  assert.ok(text.includes(`첫 시험의 지역에서 폐업·말소로 나온 이름 ${rows.length}개는 표본을 뽑지 않고 모두 같은 방법으로 대조했어요. ${right}개는 위치가 맞았고, ${wrong}개는 틀렸고, ${unknown}개는 위치를 견줄 수 없어 확인하지 못했어요. 틀린 ${wrong}개는 고쳤어요. 그중 ${reopened}개는 같은 곳이 다른 등록으로 영업 중이었고, ${branch}개는 AI가 말한 다른 지점이 영업 중이었어요.`));
   const later = table('closed-review-20261228.tsv');
   const [ok, no, unsure] = VERDICTS.map((v) => later.filter((r) => r.verdict === v).length);
   assert.deepEqual([ok + no + unsure, no], [later.length, 0]);
@@ -312,13 +319,14 @@ test('방법 화면의 두 시험 설명에 적은 수가 표본, 자료와 같�
   const text = visible(page('method'));
   const wrong = (which: 'first' | 'second') => sample(which).filter((r) => r.verdict === '틀림');
   const now = (r: Record<string, string>) => everywhere.find((x) => x.kind === r.kind && x.r.region.slug === r.region)!.r.names.find((n) => n.name === r.name)!;
-  // 나중에 규칙이 스스로 잇지 않게 된 것은 고침 없이 찾지 못한 이름으로 나온다
-  assert.ok(wrong('first').every((r) => now(r).override || (r.stage !== 'missing' && now(r).detail === 'unverified')));
+  // 나중에 규칙이 스스로 잇지 않게 된 것은 고침 없이 찾지 못한 이름으로, 스스로 찾게 된 것은 고침 없이 확인된 곳으로 나온다
+  const settled = (r: Record<string, string>) => now(r).override || (r.stage === 'missing' ? now(r).class === 'registered_open' : now(r).detail === 'unverified');
+  assert.deepEqual(wrong('first').filter((r) => !settled(r)).map((r) => r.name), []);
   const moved = wrong('first').filter((r) => now(r).override?.action === 'doubt' && now(r).candidates.length === 1 && sameName(r.name, now(r).candidates[0].name));
   assert.ok(moved.every((r) => r.kind === 'grooming'));
   assert.ok(text.includes(`틀린 ${wrong('first').length}개는 모두 고쳤어요. 그중 미용 ${moved.length}개는 같은 이름의 등록 기록이 하나 있지만 AI 답과 동네가 달라서`));
-  assert.ok(wrong('second').every((r) => now(r).override));
-  const doubt = wrong('second').filter((r) => now(r).override!.action === 'doubt');
+  assert.deepEqual(wrong('second').filter((r) => !settled(r)).map((r) => r.name), []);
+  const doubt = wrong('second').filter((r) => now(r).override?.action === 'doubt');
   assert.ok(text.includes(`둘째 시험의 틀린 ${wrong('second').length}개는 모두 고쳤어요. 그중 ${doubt.length}개는 후보가 두 곳이라`));
   assert.ok(text.includes(`새로 받은 미용 ${new Set(sample('second').map((r) => r.region)).size}개 지역에서 ${sample('second').length}개를`));
   assert.ok(text.includes('세 가지를 바꿨어요.') && text.includes('겹친 말이 지점 이름이나 ‘2호점’ 같은 호점뿐이면 잇지 않아요.'));
@@ -446,16 +454,102 @@ test('제목 순서가 건너뛰지 않고 확인 목록에 다섯 질문이 있
 });
 
 test('다른 업종 영업 표시는 폐업 묶음을 열기 전과 후에 해당 이름에만 붙는다', () => {
-  const label = '같은 이름의 다른 업종 등록은 영업 중';
+  const label = '이름이 비슷한 다른 업종 등록은 영업 중';
   for (const { r, url } of everywhere) {
     const block = page(url).split('<details').find((d) => d.includes('data-group="registered_not_open"'));
     const marked = r.places.filter((p) => p.other_open_ledgers?.length);
     assert.equal(count(page(url), label), marked.length * 2, url);
     for (const p of marked) {
-      const folded = visible(block!.split('</summary>')[0]);
+      const folded = visible(briefsOf(block!));
       const start = folded.indexOf(p.name);
       assert.ok(start >= 0 && folded.slice(start).includes(label + ' · ' + p.other_open_ledgers!.join(', ')));
-      assert.ok(block!.split('<li>').some((li) => li.split('</li>')[0].includes(p.name) && li.split('</li>')[0].includes(label)));
+      assert.ok(block!.split(/<li[ >]/).slice(1).some((li) => li.split('</li>')[0].includes(p.name) && li.split('</li>')[0].includes(label)));
     }
   }
+});
+
+test('폐업·말소 묶음의 여는 단추 이름은 제목과 개수뿐이고, 목록은 접힌 동안만 밖에 보인다', () => {
+  let seen = 0;
+  for (const { r, url } of everywhere) {
+    const block = page(url).split('<details').find((d) => d.includes('data-group="registered_not_open"'));
+    if (!block) continue;
+    seen += 1;
+    const summary = visible(block.split('</summary>')[0].slice(block.indexOf('>') + 1)).trim();
+    assert.equal(summary, `${closedTitle(r.places)} ${placesAndNames(r.place_counts, 'registered_not_open')}`, url);
+    assert.equal(count(briefsOf(block), 'class="spot'), r.places.filter((p) => p.class === 'registered_not_open').length, url);
+  }
+  assert.ok(seen > 0);
+  assert.match(styles(), /details(\[[\w-]+\])*\[open\](\[[\w-]+\])*\+\.briefs(\[[\w-]+\])*\{display:none\}/);
+});
+
+const styles = () => readdirSync(dist, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.css')).map((f) => readFileSync(path.join(dist, f), 'utf8')).join('')
+  + ['checklist/boarding', 'boarding/gg-suwon'].map((u) => (page(u).match(/<style>[\s\S]*?<\/style>/g) ?? []).join('')).join('');
+
+test('구가 하나뿐인 지역은 구를 모르는 곳이 있어도 동으로 묶는다', () => {
+  let seen = 0;
+  for (const { r, url } of everywhere) {
+    const spots = r.places.filter((p) => p.class === 'registered_open').map((p) => locality(p.record!.address));
+    if (new Set(spots.map((s) => s.gu).filter(Boolean)).size !== 1) continue;
+    seen += 1;
+    const names = [...page(url).matchAll(/<h3 id="hood-\d+"[^>]*>([^<]*)/g)].map((m) => m[1].trim()).sort();
+    assert.deepEqual(names, [...new Set(spots.map((s) => s.dong ?? '동네를 알 수 없는 곳'))].sort(), url);
+  }
+  assert.ok(seen > 0);
+  for (const kind of ['boarding', 'grooming']) assert.ok(!/<h3 id="hood-\d+"[^>]*>동탄구/.test(page(`${kind}/gg-dongtan`)), kind);
+});
+
+test('AI 답의 주는 날짜로 적고 "이번 주"라고 하지 않는다', () => {
+  for (const { r, url } of everywhere) {
+    // 업체 인용은 AI의 말이라 뺀다
+    const text = visible(page(url).replace(/<figure[\s\S]*?<\/figure>/g, ''));
+    assert.ok(!text.includes('이번 주'), url);
+    assert.ok(text.includes(`대한 ${weekOf(r.week)} AI 답 ${r.answer_terms.answers}편에서 낱말만 세었어요`), url);
+  }
+});
+
+test('등록 햇수는 기준일과 함께 적고, 거르는 조건은 등록한 지로 부른다', () => {
+  for (const { r, url, index } of everywhere) {
+    const open = r.places.filter((p) => p.class === 'registered_open');
+    if (!open.length) continue;
+    const html = page(url);
+    const text = visible(html);
+    const asOf = formatDate(index.as_of);
+    assert.ok(text.includes('등록한 지 1년 넘은 곳만') && !text.includes('운영 1년') && !text.includes('운영 기간'), url);
+    assert.ok(text.includes(`등록 햇수는 ${asOf} 기준으로 셌어요.`), url);
+    const dated = open.filter((p) => p.record!.licensed_on && p.record!.years !== null).length;
+    assert.equal(count(text, `(${asOf} 기준 만 `) + count(text, `(${asOf} 기준 1년 미만)`), dated, url);
+  }
+});
+
+/** 자료(sources)의 날짜로 화면에 적혀야 할 말을 다시 만든다. view.ts를 쓰지 않는다 */
+const datesSaid = (sources: { ledger: string; as_of: string }[]) => {
+  const dates = new Map<string, string[]>();
+  for (const s of sources) dates.set(s.as_of.slice(0, 10), [...(dates.get(s.as_of.slice(0, 10)) ?? []), s.ledger]);
+  const [[main, most], ...others] = [...dates].sort(([, a], [, b]) => b.length - a.length);
+  if (!others.length) return formatDate(main);
+  if (most.length * 2 <= sources.length) return [...dates.keys()].sort().map(formatDate).join(', ');
+  const short = (d: string) => (d.startsWith(main.slice(0, 4)) ? formatDate(d).replace(/^\d+년 /, '') : formatDate(d));
+  return [`대부분 ${formatDate(main)}`, ...others.sort(([a], [b]) => a.localeCompare(b)).map(([d, l]) => `${l.join('·')}은 ${short(d)}`)].join(', ');
+};
+
+test('등록 자료의 기준일이 다른 것은 아래쪽, 지역 화면, 방법 화면에 따로 적는다', () => {
+  for (const { kind, index } of kinds) {
+    assert.ok(visible(page(`checklist/${kind}`)).includes(`지방행정 인허가 데이터, ${datesSaid(index.sources)} 기준`), kind);
+  }
+  // 두 업종을 함께 다루는 화면은 같은 자료를 한 번만 센다
+  const all = [...new Map(kinds.flatMap((k) => k.index.sources).map((s) => [`${s.ledger} ${s.as_of.slice(0, 10)}`, s])).values()];
+  for (const f of ['', 'method', 'checklist']) assert.ok(visible(page(f)).includes(`지방행정 인허가 데이터, ${datesSaid(all)} 기준`), f);
+  assert.ok(visible(page('method')).includes(`이 화면은 ${datesSaid(all)} 기준 파일로 만들었고`));
+  for (const { url, index } of everywhere) assert.ok(visible(page(url)).includes(`등록 자료는 ${datesSaid(index.sources)} 기준이에요`), url);
+});
+
+test('방법 화면의 현재형 숫자에는 기준일이 붙어 있다', () => {
+  const text = visible(page('method'));
+  const asOf = [...new Set(kinds.map((k) => k.index.as_of))].sort().map(formatDate).join(', ');
+  for (const gone of ['지금 화면', '지금 등록', '지금은 호텔', '이번 주']) assert.ok(!text.includes(gone), gone);
+  for (const said of [`${asOf} 기준 등록 자료에서 영업 중이 아닌 기록에 이어진 이름은`, `${asOf} 기준 등록 자료에서 등록·영업이 확인된 곳 가운데`, `${asOf} 기준으로는 호텔`]) assert.ok(text.includes(said), said);
+});
+
+test('확인 목록에서 옮겨 간 초점 표시를 지우지 않는다', () => {
+  assert.doesNotMatch(styles(), /\.who[^{}]*h2[^{}]*:focus(?!-visible|:not)[^{}]*\{[^}]*outline:(none|0)/);
 });

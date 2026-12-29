@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-yongin",
@@ -28,7 +28,7 @@
    "unverified": 8
   },
   "partial": {
-   "registered_open": 6,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -83,7 +83,7 @@
    "name": "강아지미용실정독",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "5cba87c3-0f24-48e2-8e67-b955ab64c3d4"
    ],
@@ -97,7 +97,7 @@
    "record": {
     "ledger": "미용업",
     "name": "강아지미용실 정독",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 용인시 기흥구 기흥역로**번길 **, O동 ***호 (구갈동, 기흥역 더샵)",
     "licensed_on": "2021-04-05",
     "years": 5,
@@ -1310,8 +1310,8 @@
     "lat": 37.26172,
     "lon": 127.13974,
     "nearest_vet": {
-     "name": "우사랑동물병원(출장전문진료병원)",
-     "distance_m": 964
+     "name": "제일종합동물병원",
+     "distance_m": 1414
     },
     "closed_boarding_within_30m": 0
    },
@@ -2070,7 +2070,7 @@
    "name": "펫가디언",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "bb8259cf-90d5-490d-bb58-70febbc4452e"
    ],
@@ -2084,7 +2084,7 @@
    "record": {
     "ledger": "미용업",
     "name": "펫 가디언",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 용인시 기흥구 신구로 **, 정훈빌딩 *층 ***호 (신갈동)",
     "licensed_on": "2022-09-14",
     "years": 4,
@@ -3367,8 +3367,8 @@
     "lat": 37.26172,
     "lon": 127.13974,
     "nearest_vet": {
-     "name": "우사랑동물병원(출장전문진료병원)",
-     "distance_m": 964
+     "name": "제일종합동물병원",
+     "distance_m": 1414
     },
     "closed_boarding_within_30m": 0
    },
@@ -3471,11 +3471,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "강아지미용실 정독",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 용인시 기흥구 기흥역로**번길 **, O동 ***호 (구갈동, 기흥역 더샵)",
     "licensed_on": "2021-04-05",
     "years": 5,
@@ -4418,8 +4418,8 @@
     "lat": 37.26172,
     "lon": 127.13974,
     "nearest_vet": {
-     "name": "우사랑동물병원(출장전문진료병원)",
-     "distance_m": 964
+     "name": "제일종합동물병원",
+     "distance_m": 1414
     },
     "closed_boarding_within_30m": 0
    },
@@ -4827,11 +4827,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "펫 가디언",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 용인시 기흥구 신구로 **, 정훈빌딩 *층 ***호 (신갈동)",
     "licensed_on": "2022-09-14",
     "years": 4,

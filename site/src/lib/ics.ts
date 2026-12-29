@@ -1,6 +1,13 @@
 // 맡기는 날 일정 파일(RFC 5545).
 const escape = (s: string) => s.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
 
+/** YYYY-MM-DD이고 달력에 있는 날짜인지. 날짜 칸에는 연도를 다섯 자리 넘게 적을 수도 있다. */
+export function isDate(s: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+  const d = new Date(`${s}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(s); // 2월 30일처럼 다음 달로 넘어가는 날은 뺀다
+}
+
 /** 한 줄은 75바이트까지. 한글은 3바이트라 글자 경계에서 끊는다. */
 function fold(line: string): string {
   const size = (s: string) => new TextEncoder().encode(s).length;

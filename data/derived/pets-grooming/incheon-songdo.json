@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "incheon-songdo",
@@ -28,7 +28,7 @@
    "unverified": 3
   },
   "partial": {
-   "registered_open": 4,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 1,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -794,7 +794,7 @@
    "name": "묘브",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "13aba211-7f72-4f60-9d17-f2d12f80975e"
    ],
@@ -808,7 +808,7 @@
    "record": {
     "ledger": "미용업",
     "name": "송도 고양이 미용 호텔 묘브",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 연수구 센트럴로 ***, 송도씨워크인테라스한라 B동 ***호 (송도동)",
     "licensed_on": "2025-12-26",
     "years": 0,
@@ -1210,7 +1210,7 @@
    "name": "애플몽",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "d3e1ee28-4bb9-454b-9306-788148ad9a01"
    ],
@@ -1224,7 +1224,7 @@
    "record": {
     "ledger": "미용업",
     "name": "애플몽 송도",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 연수구 신송로 ***-**, ***호 (송도동)",
     "licensed_on": "2026-05-22",
     "years": 0,
@@ -2578,11 +2578,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "송도 고양이 미용 호텔 묘브",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 연수구 센트럴로 ***, 송도씨워크인테라스한라 B동 ***호 (송도동)",
     "licensed_on": "2025-12-26",
     "years": 0,
@@ -2708,11 +2708,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "애플몽 송도",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 연수구 신송로 ***-**, ***호 (송도동)",
     "licensed_on": "2026-05-22",
     "years": 0,

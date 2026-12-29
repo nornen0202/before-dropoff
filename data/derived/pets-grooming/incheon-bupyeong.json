@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "incheon-bupyeong",
@@ -16,19 +16,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 57,
-  "registered_open": 46,
+  "registered_open": 45,
   "registered_not_open": 4,
   "other_pet_license": 0,
-  "not_in_ledger": 7,
+  "not_in_ledger": 8,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 1,
-   "unverified": 6
+   "unverified": 7
   },
   "partial": {
-   "registered_open": 4,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 42,
+  "registered_open": 41,
   "registered_not_open": 4,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 46,
+   "registered_open": 45,
    "registered_not_open": 4,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -168,7 +168,7 @@
    "name": "그루밍사랑",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "2c00c46f-044a-494c-a461-c21edfc5214e"
    ],
@@ -184,7 +184,7 @@
    "record": {
     "ledger": "미용업",
     "name": "그루밍 사랑",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 부평구 동수로 ***, 제비동 ***호 (부평동)",
     "licensed_on": "2023-12-14",
     "years": 3,
@@ -977,46 +977,6 @@
    "also_registered": [
     "boarding"
    ]
-  },
-  {
-   "id": "e19a56ff-2f01-4509-a7a6-9566f5157b82",
-   "name": "부평애견사",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "e19a56ff-2f01-4509-a7a6-9566f5157b82"
-   ],
-   "names": [
-    "부평애견사"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/naver-ai-overview"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "산곡 애견사랑",
-    "match_step": 4,
-    "address": "인천광역시 부평구 부흥로***번길 ** (산곡동)",
-    "licensed_on": "2018-05-18",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "0322280202",
-    "work_type": null,
-    "lat": 37.499707,
-    "lon": 126.705568,
-    "nearest_vet": {
-     "name": "펫사랑동물병원",
-     "distance_m": 231
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
   },
   {
    "id": "eb3e20a9-8d75-4319-812d-5bb7d9a6e265",
@@ -1975,11 +1935,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "그루밍 사랑",
-    "match_step": 4,
+    "match_step": 1,
     "address": "인천광역시 부평구 동수로 ***, 제비동 ***호 (부평동)",
     "licensed_on": "2023-12-14",
     "years": 3,
@@ -3509,30 +3469,11 @@
    "services": [
     "serpapi/naver-ai-overview"
    ],
-   "class": "registered_open",
-   "detail": null,
+   "class": "not_in_ledger",
+   "detail": "unverified",
    "ambiguous_reason": null,
-   "match_level": "partial",
-   "record": {
-    "ledger": "미용업",
-    "name": "산곡 애견사랑",
-    "match_step": 4,
-    "address": "인천광역시 부평구 부흥로***번길 ** (산곡동)",
-    "licensed_on": "2018-05-18",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "0322280202",
-    "work_type": null,
-    "lat": 37.499707,
-    "lon": 126.705568,
-    "nearest_vet": {
-     "name": "펫사랑동물병원",
-     "distance_m": 231
-    },
-    "closed_boarding_within_30m": 0
-   },
+   "match_level": null,
+   "record": null,
    "candidates": [],
    "lodging": null,
    "other_region": null,

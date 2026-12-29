@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "gg-ansan",
   "name": "안산시",
@@ -30,10 +30,10 @@
    "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 3,
+   "not_in_ledger": 2,
    "ambiguous": 0,
    "not_in_ledger_detail": {
-    "human_lodging": 3,
+    "human_lodging": 2,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -50,7 +50,7 @@
    "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "human_lodging": 3,
+   "human_lodging": 2,
    "other_region": 0
   },
   "names": {
@@ -1106,7 +1106,7 @@
    "name": "솔치펜션",
    "class": "not_in_ledger",
    "detail": "human_lodging",
-   "match_level": "partial",
+   "match_level": null,
    "name_ids": [
     "121345d6-5757-4cdf-9524-fb0d0eec7fe6"
    ],
@@ -1118,16 +1118,7 @@
     "anthropic/claude-haiku-5.5"
    ],
    "record": null,
-   "lodging": {
-    "ledgers": [
-     "농어촌민박업"
-    ],
-    "names": [
-     "솔치팬션"
-    ],
-    "matches": 1,
-    "address": "경기도 안산시 단원구 대남로 182-13 (대부남동)"
-   },
+   "lodging": null,
    "other_region": null,
    "also_registered": []
   },
@@ -2160,19 +2151,10 @@
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "농어촌민박업"
-    ],
-    "names": [
-     "솔치팬션"
-    ],
-    "matches": 1,
-    "address": "경기도 안산시 단원구 대남로 182-13 (대부남동)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []

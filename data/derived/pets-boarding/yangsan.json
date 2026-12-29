@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "yangsan",
   "name": "양산시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 38,
-  "registered_open": 24,
+  "registered_open": 23,
   "registered_not_open": 0,
   "other_pet_license": 1,
   "not_in_ledger": 11,
-  "ambiguous": 2,
+  "ambiguous": 3,
   "not_in_ledger_detail": {
    "human_lodging": 2,
    "other_region": 0,
@@ -27,7 +27,7 @@
    "unverified": 8
   },
   "partial": {
-   "registered_open": 4,
+   "registered_open": 3,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 18,
+  "registered_open": 19,
   "registered_not_open": 0,
   "other_pet_license": 1,
   "human_lodging": 2,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 24,
+   "registered_open": 23,
    "registered_not_open": 0,
    "other_pet_license": 1,
    "human_lodging": 2,
@@ -245,6 +245,46 @@
    "also_registered": []
   },
   {
+   "id": "642cd552-94e8-4ad0-8906-f6b04006422b",
+   "name": "독점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "642cd552-94e8-4ad0-8906-f6b04006422b"
+   ],
+   "names": [
+    "독점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Dog.(독점)",
+    "match_step": 4,
+    "address": "경상남도 양산시 명동*길 *(명동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.395502,
+    "lon": 129.164874,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 1986
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
    "id": "3fda027a-384b-45ee-a4a6-6d2e87818bd7",
    "name": "라이크어독",
    "class": "registered_open",
@@ -338,49 +378,6 @@
    "also_registered": []
   },
   {
-   "id": "aa66b250-05c6-413f-8044-06fe9dab2b8c",
-   "name": "슬기로운애견생활 Dog (명동)",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "aa66b250-05c6-413f-8044-06fe9dab2b8c",
-    "642cd552-94e8-4ad0-8906-f6b04006422b"
-   ],
-   "names": [
-    "슬기로운애견생활 Dog (명동)",
-    "독점"
-   ],
-   "mentions_4w": 4,
-   "services": [
-    "serpapi/google-ai-overview",
-    "serpapi/naver-ai-mode"
-   ],
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "Dog.(독점)",
-    "match_step": 4,
-    "address": "경상남도 양산시 명동*길 *(명동)",
-    "licensed_on": "2022-12-19",
-    "years": 4,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.395502,
-    "lon": 129.164874,
-    "nearest_vet": {
-     "name": "서창사랑동물의료센터",
-     "distance_m": 1986
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
    "id": "2d441a1e-cb85-44b0-bbf0-7ad6760ba6fe",
    "name": "양산 댕댕휴개소",
    "class": "registered_open",
@@ -427,25 +424,22 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "e58c3fa6-07eb-4714-843d-ddeb7d07ccde",
-    "ff6bde29-86fe-4c60-b4a8-e235645254fc"
+    "e58c3fa6-07eb-4714-843d-ddeb7d07ccde"
    ],
    "names": [
-    "양산 애견호텔유치원 우리집첫째",
-    "우리집첫째"
+    "양산 애견호텔유치원 우리집첫째"
    ],
-   "mentions_4w": 5,
+   "mentions_4w": 4,
    "services": [
-    "google/gemini-3.5-flash-lite",
     "serpapi/naver-ai-overview"
    ],
    "record": {
     "ledger": "위탁관리업",
-    "name": "우리집첫째 양산점",
+    "name": "양산 애견호텔유치원 우리집첫째",
     "match_step": 1,
     "address": "경상남도 양산시 물금읍 부산대학로 ***, 에이원메트로 ***호",
-    "licensed_on": "2024-07-18",
-    "years": 2,
+    "licensed_on": "2021-03-26",
+    "years": 5,
     "open": true,
     "status": "정상",
     "closed_on": null,
@@ -461,9 +455,7 @@
    },
    "lodging": null,
    "other_region": null,
-   "also_registered": [
-    "grooming"
-   ]
+   "also_registered": []
   },
   {
    "id": "55ff0d87-6fbc-4f83-9871-45b0e064d7f9",
@@ -631,6 +623,48 @@
     "nearest_vet": {
      "name": "신세계동물의료센터",
      "distance_m": 541
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ff6bde29-86fe-4c60-b4a8-e235645254fc",
+   "name": "우리집첫째",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ff6bde29-86fe-4c60-b4a8-e235645254fc"
+   ],
+   "names": [
+    "우리집첫째"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리집첫째 양산점",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 부산대학로 ***, 에이원메트로 ***호",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.315199,
+    "lon": 129.012104,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 701
     },
     "closed_boarding_within_30m": 0
    },
@@ -883,8 +917,8 @@
     "lat": 35.320096,
     "lon": 128.996349,
     "nearest_vet": {
-     "name": "낙동가축병원",
-     "distance_m": 734
+     "name": "물금 본 동물병원",
+     "distance_m": 797
     },
     "closed_boarding_within_30m": 0
    },
@@ -1389,11 +1423,11 @@
    "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
-    "name": "우리집첫째 양산점",
+    "name": "양산 애견호텔유치원 우리집첫째",
     "match_step": 1,
     "address": "경상남도 양산시 물금읍 부산대학로 ***, 에이원메트로 ***호",
-    "licensed_on": "2024-07-18",
-    "years": 2,
+    "licensed_on": "2021-03-26",
+    "years": 5,
     "open": true,
     "status": "정상",
     "closed_on": null,
@@ -1493,31 +1527,20 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "partial",
-   "record": {
-    "ledger": "위탁관리업",
-    "name": "Dog.(독점)",
-    "match_step": 4,
-    "address": "경상남도 양산시 명동*길 *(명동)",
-    "licensed_on": "2022-12-19",
-    "years": 4,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 35.395502,
-    "lon": 129.164874,
-    "nearest_vet": {
-     "name": "서창사랑동물의료센터",
-     "distance_m": 1986
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "record": null,
+   "candidates": [
+    {
+     "name": "Dog.(독점)",
+     "address": "경상남도 양산시 명동*길 *(명동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1779,20 +1802,20 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "partial",
+   "ambiguous_reason": "several",
+   "match_level": "exact",
    "record": null,
    "candidates": [
     {
-     "name": "올리스24 양산",
-     "address": "경상남도 양산시 동면 금오*길 **-**",
+     "name": "올리스24 펫셀프워시엔호텔",
+     "address": "경상남도 양산시 물금읍 가촌새터길 **, *층",
      "open": true,
      "status": "정상",
      "closed_on": null
     },
     {
-     "name": "올리스24 펫셀프워시엔호텔",
-     "address": "경상남도 양산시 물금읍 가촌새터길 **, *층",
+     "name": "올리스24 양산",
+     "address": "경상남도 양산시 동면 금오*길 **-**",
      "open": true,
      "status": "정상",
      "closed_on": null
@@ -2128,8 +2151,8 @@
     "lat": 35.320096,
     "lon": 128.996349,
     "nearest_vet": {
-     "name": "낙동가축병원",
-     "distance_m": 734
+     "name": "물금 본 동물병원",
+     "distance_m": 797
     },
     "closed_boarding_within_30m": 0
    },

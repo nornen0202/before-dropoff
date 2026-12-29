@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "cheongju",
@@ -233,8 +233,8 @@
     "lat": 36.653258,
     "lon": 127.473678,
     "nearest_vet": {
-     "name": "청주축협동물병원",
-     "distance_m": 864
+     "name": "로로동물의료센터",
+     "distance_m": 1142
     },
     "closed_boarding_within_30m": 0
    },
@@ -2555,8 +2555,8 @@
     "lat": 36.653258,
     "lon": 127.473678,
     "nearest_vet": {
-     "name": "청주축협동물병원",
-     "distance_m": 864
+     "name": "로로동물의료센터",
+     "distance_m": 1142
     },
     "closed_boarding_within_30m": 0
    },
@@ -3900,10 +3900,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "(주)야옹아멍멍해봐펫 분평점",
+     "address": "충청북도 청주시 서원구 *순환로 **** (분평동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "(주)야옹아멍멍해봐펫",
+     "address": "충청북도 청주시 청원구 *순환로 *** (율량동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

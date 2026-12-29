@@ -18,14 +18,27 @@ def hide_mobile(text):
     return MOBILE.sub(r"0\1-○○○○-○○○○", text)
 
 
+def spaced(name):
+    """네 글자가 넘는 이름은 띄어쓰기가 달라도 찾는다("컴피 포우"와 "컴피포우"). 짧은 이름은 다른 말에 걸리므로 그대로 찾는다."""
+    letters = "".join(name.split())
+    return r"\s*".join(map(re.escape, letters)) if len(letters) >= 4 else re.escape(name)
+
+
 def first_other(text, others):
-    """다른 이름이 처음 나오는 자리. 없으면 글 길이."""
-    return min((i for o in others if (i := text.find(o)) >= 0), default=len(text))
+    """다른 이름이 처음 나오는 자리. 없으면 글 길이. others는 finder()가 만든 정규식이거나 None."""
+    found = others and others.search(text)
+    return found.start() if found else len(text)
+
+
+def finder(others):
+    return re.compile("|".join(map(spaced, others))) if others else None
 
 
 def blocks(name, text, others):
     """[(문장, 이름과 같은 문장인지)]."""
     others = [o for o in others if o != name]
+    letters = "".join(name.split())
+    rest = finder([o for o in others if "".join(o.split()) not in letters])
     lines = [line for line in text.split("\n") if line.strip()]
     for at, line in enumerate(lines):
         start = line.find(name)
@@ -34,7 +47,6 @@ def blocks(name, text, others):
         # 이름이 다른 긴 이름의 일부면 그 이름의 줄이다
         if any(name in o and o in line for o in others):
             continue
-        rest = [o for o in others if o not in name]
         after = start + len(name)
         end = after + first_other(line[after:], rest)
         spot = 0

@@ -3,13 +3,13 @@
 import { KINDS, type Kind, type Name, type Place } from '../lib/data.ts';
 import { cardSummary, checklistUrl, cleanQuote, formatDistance, formatPhone, licensed, localityText, mapUrl, placeQuote, sameName, serviceName } from '../lib/view.ts';
 
-interface Props { kind: Kind; place: Place; names: Name[]; region: string; area: string; services: Record<string, string> }
-const { kind, place, names, region, area, services } = Astro.props;
+interface Props { kind: Kind; place: Place; names: Name[]; region: string; area: string; services: Record<string, string>; asOf: string }
+const { kind, place, names, region, area, services, asOf } = Astro.props;
 const r = place.record!;
 const partial = place.match_level === 'partial';
 const quote = placeQuote(place, names);
 const total = Object.keys(services).length;
-const since = licensed(r);
+const since = licensed(r, asOf);
 const also = place.names.slice(1);
 const [when, rest] = cardSummary(place, kind, total);
 ---

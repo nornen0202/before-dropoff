@@ -4,7 +4,8 @@
 2. 앞방향: 핵심이 등록 별칭의 앞부분과 같거나, 별칭의 낱말(이어진 낱말 묶음)과 같다.
    뒷방향: 등록 이름의 핵심이 AI 이름의 낱말(이어진 낱말 묶음)과 같다. 등록 핵심에도 1의 길이 조건을 쓴다.
 3. AI 이름에 든 지점·지역 이름은 등록 이름이나 주소에 모두 나와야 한다.
-4. 후보가 서로 다른 곳 둘 이상이면 모호하다. 좌표가 30m 안이거나, 같은 읍·면·동에서 핵심이 같으면 한 곳으로 본다.
+4. 후보가 서로 다른 곳 둘 이상이면 모호하다. 좌표가 둘 다 있으면 30m 안일 때, 없으면 같은 읍·면·동(리)에서 핵심이 같을 때 한 곳으로 본다.
+   두 글자가 다른 말의 앞부분으로만 겹치거나(제이와 제이앤독) 등록 이름의 두 글자가 AI 이름에 섞여 있으면 지점까지 같을 때만 잇고, 아니면 후보로 보이기만 한다. 업종이나 시설을 말하는 흔한 말(COMMON)만 겹치면 후보로도 두지 않는다.
 5. 겹친 말이 지점 이름이나 몇 호점뿐이면 후보로 두지 않는다. 어느 한쪽에서라도 지점 이름이면 그렇다.
 별칭: 전체, 괄호 밖, 괄호 안, 법인 표기를 뗀 것, 각각의 핵심. 낱말끼리 견줄 때는 낱말 끝의 업종어·지역어를 뗀 모양도 같이 본다.
 """
@@ -13,9 +14,10 @@ import re
 import unicodedata
 
 from . import geo
-from .names import CORPORATE, GENERIC_TOKEN, KIND_SUFFIX, LOOSE_SUFFIX, NOT_BRANCH, address, branch, branch_compatible, compact, place, strip_tail
+from .names import ANIMAL, KIND, LOOSE, SAME_SPOT_M, CORPORATE, GENERIC_TOKEN, KIND_SUFFIX, LOOSE_SUFFIX, NOT_BRANCH, address, branch, branch_compatible, branch_relation, same_trade, compact, place, strip_tail
 
-SAME_SPOT_M = 30
+# 이 말만 겹치면 같은 상호라는 근거가 아니다: 부평애견사와 산곡 애견사랑
+COMMON = re.compile(rf"(?:{ANIMAL}|{KIND}|{LOOSE}|테마파크|테마|파크|하우스|타운|월드|랜드|마을|나라|세상|이야기|사|the)+")
 BRANCH = re.compile(r"(?:본점|직영점|지점|점)$")
 ORDINAL = re.compile(r"\d+호점?")
 LODGE_TYPE = r"관광호텔|비즈니스호텔|호텔|모텔|펜션|풀빌라|레지던스|게스트하우스|호스텔|리조트|콘도|여관|민박"
@@ -41,6 +43,15 @@ LODGE = re.compile(rf"^(?:{LODGE_TYPE})*$"), lodge_tail
 
 def long_enough(text):
     return len(re.findall(r"[가-힣]", text)) >= 2 or len(re.findall(r"[a-z]", text)) >= 3
+
+
+# 등록 이름에 이 말만 더 붙은 것은 같은 상호로 본다: The 돌봄, pet salon 몽끌, 준독 트레이닝센터
+ADDED = re.compile(r"^the|pet|salon|grooming|hotel|트레이닝")
+
+
+def distinct(text):
+    """그 말이 겹친 것만으로 이을 만큼 긴지: 한글·숫자 3자나 영문 5자 이상. 제이, 캐슬, 폼나 같은 두 글자는 다른 상호의 앞부분에도 흔하다."""
+    return len(re.findall(r"[가-힣0-9]", text)) >= 3 or len(re.findall(r"[a-z]", text)) >= 5
 
 
 def tokens_of(text):
@@ -179,25 +190,34 @@ class Partial:
 
     def find(self, name, fits=branch_compatible):
         """후보 식별자 목록."""
+        return sorted(self.search(name, fits))
+
+    def search(self, name, fits=branch_compatible):
+        """{후보 식별자: 이을 만큼 분명한지}. 분명하지 않은 후보는 보여 주기만 하고 잇지 않는다.
+
+        AI가 부른 핵심이 등록 이름의 온전한 낱말이거나, 겹친 말이 충분히 길거나(distinct), 지점까지 같으면 분명하다.
+        """
         core, words, hints = self.query(name)
         only_branch = self.branch_words(name)
         if not long_enough(core) or core in only_branch or ORDINAL.fullmatch(core):
-            return []
+            return {}
         words -= only_branch
         need = {p for h in hints for p in self.pieces(h)}
-        out = []
+        out = {}
         for ident, (heads, entry_words, cores) in self.entries.items():
-            if core in entry_words or any(h.startswith(core) for h in heads) or cores & words:
+            shared = {w for w in cores & words | ({core} if core in entry_words or any(h.startswith(core) for h in heads) else set())
+                      if not COMMON.fullmatch(w)}
+            if shared:
                 row = self.rows[ident]
                 where = compact((row["사업장명"] + address(row) + row["지번주소"]).lower())
-                if all(p in where for p in need) and fits(name, row):
-                    out.append(ident)
-        return sorted(out)
+                if all(p in where for p in need) and fits(name, row) and same_trade(name, row):
+                    out[ident] = core in entry_words or ADDED.sub("", core) in cores or any(distinct(w) for w in shared) or branch_relation(name, row) == "same"
+        return out
 
     def same_spot(self, a, b):
         p, q = geo.point(self.rows[a]), geo.point(self.rows[b])
-        if p and q and math.dist(p, q) <= SAME_SPOT_M:
-            return True
+        if p and q and (math.dist(p, q) <= SAME_SPOT_M or self.generic is GENERIC_TOKEN):
+            return math.dist(p, q) <= SAME_SPOT_M   # 숙소는 같은 동의 같은 상호를 한 곳으로 본다(기록이 아니라 숙소라는 것만 쓴다)
         return place(self.rows[a]) == place(self.rows[b]) and bool(self.entries[a][2] & self.entries[b][2])
 
     def spots(self, idents):

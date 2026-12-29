@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "jeju",
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 3,
+  "total": 2,
   "cut": 0,
-  "link": 2,
+  "link": 1,
   "unlink": 0,
   "doubt": 1
  },
@@ -376,7 +376,7 @@
    "name": "그루밍 제주",
    "class": "registered_open",
    "detail": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "name_ids": [
     "b861e3a0-7d26-4c66-9818-e045cafff203"
    ],
@@ -392,7 +392,7 @@
    "record": {
     "ledger": "미용업",
     "name": "그루밍제주",
-    "match_step": 0,
+    "match_step": 1,
     "address": "제주특별자치도 서귀포시 천제연로 *** (회수동)",
     "licensed_on": "2020-01-29",
     "years": 6,
@@ -1618,8 +1618,8 @@
     "lat": 33.32675,
     "lon": 126.832709,
     "nearest_vet": {
-     "name": "표선가축병원",
-     "distance_m": 332
+     "name": "표선동물병원",
+     "distance_m": 1069
     },
     "closed_boarding_within_30m": 0
    },
@@ -1868,8 +1868,8 @@
     "lat": 33.512759,
     "lon": 126.533116,
     "nearest_vet": {
-     "name": "제주축산업협동조합 동물병원",
-     "distance_m": 207
+     "name": "으뜸동물병원",
+     "distance_m": 297
     },
     "closed_boarding_within_30m": 0
    },
@@ -2269,11 +2269,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "그루밍제주",
-    "match_step": 0,
+    "match_step": 1,
     "address": "제주특별자치도 서귀포시 천제연로 *** (회수동)",
     "licensed_on": "2020-01-29",
     "years": 6,
@@ -2293,11 +2293,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "link",
-    "reason": "답은 서귀포시 천제연로이고, 천제연로(회수동)에 \"그루밍제주\"가 미용업으로 영업 중이다. 띄어쓰기만 다르다",
-    "date": "2026-12-28"
-   },
+   "override": null,
    "quotes": []
   },
   {
@@ -3457,8 +3453,8 @@
     "lat": 33.512759,
     "lon": 126.533116,
     "nearest_vet": {
-     "name": "제주축산업협동조합 동물병원",
-     "distance_m": 207
+     "name": "으뜸동물병원",
+     "distance_m": 297
     },
     "closed_boarding_within_30m": 0
    },
@@ -3827,8 +3823,8 @@
     "lat": 33.32675,
     "lon": 126.832709,
     "nearest_vet": {
-     "name": "표선가축병원",
-     "distance_m": 332
+     "name": "표선동물병원",
+     "distance_m": 1069
     },
     "closed_boarding_within_30m": 0
    },
@@ -3964,7 +3960,7 @@
    "override": {
     "action": "doubt",
     "reason": "삼도이동의 판매업 \"퍼피홀릭\"은 2024-12-11에 말소됐고, 노형동에 미용업 \"퍼피홀릭 제주\"가 영업 중이다. 답에 위치가 없어 어느 곳인지 정할 수 없다",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    },
    "quotes": []
   },

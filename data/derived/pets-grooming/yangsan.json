@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "yangsan",
@@ -19,20 +19,20 @@
   "registered_open": 40,
   "registered_not_open": 0,
   "other_pet_license": 1,
-  "not_in_ledger": 14,
-  "ambiguous": 3,
+  "not_in_ledger": 15,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 3,
-   "unverified": 11
+   "unverified": 12
   },
   "partial": {
-   "registered_open": 4,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
-   "ambiguous": 3,
+   "ambiguous": 2,
    "not_in_ledger_detail": {
     "human_lodging": 0,
     "other_region": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 2,
   "cut": 0,
-  "link": 1,
+  "link": 2,
   "unlink": 0,
   "doubt": 0
  },
@@ -165,7 +165,7 @@
    "name": "그루밍안나",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "041369cd-abe5-4e95-a963-91e9c42df75b"
    ],
@@ -179,7 +179,7 @@
    "record": {
     "ledger": "미용업",
     "name": "그루밍, 안나",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경상남도 양산시 동면 금오**길 **, 채움리더스 ***호",
     "licensed_on": "2024-09-09",
     "years": 2,
@@ -866,7 +866,7 @@
    "name": "보라애견 보라펫살롱",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "manual",
    "name_ids": [
     "31c3f046-e2a2-45b0-b622-d0092b6ad308"
    ],
@@ -881,7 +881,7 @@
    "record": {
     "ledger": "미용업",
     "name": "보라애견",
-    "match_step": 4,
+    "match_step": 0,
     "address": "경상남도 양산시 서일동*길 **, *층 (중부동)",
     "licensed_on": "2021-04-12",
     "years": 5,
@@ -1932,11 +1932,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "manual",
    "record": {
     "ledger": "미용업",
     "name": "보라애견",
-    "match_step": 4,
+    "match_step": 0,
     "address": "경상남도 양산시 서일동*길 **, *층 (중부동)",
     "licensed_on": "2021-04-12",
     "years": 5,
@@ -1956,7 +1956,11 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "같은 상호를 두 가지로 적은 이름이고, 중부동에 \"보라애견\"이 미용업으로 영업 중이다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {
@@ -2568,11 +2572,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "그루밍, 안나",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경상남도 양산시 동면 금오**길 **, 채움리더스 ***호",
     "licensed_on": "2024-09-09",
     "years": 2,
@@ -3187,27 +3191,12 @@
    "services": [
     "anthropic/claude-haiku-5.5"
    ],
-   "class": "ambiguous",
-   "detail": null,
+   "class": "not_in_ledger",
+   "detail": "unverified",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
-   "candidates": [
-    {
-     "name": "코코별",
-     "address": "경상남도 양산시 동면 내송큰들로 **, 사송웰시빌딩 *층 ***호",
-     "open": true,
-     "status": "정상",
-     "closed_on": null
-    },
-    {
-     "name": "코코미용할개",
-     "address": "경상남도 양산시 양산역*길 **, 청림타워 *층 ***호 (중부동)",
-     "open": true,
-     "status": "정상",
-     "closed_on": null
-    }
-   ],
+   "candidates": [],
    "lodging": null,
    "other_region": null,
    "override": null,

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "daejeon",
   "name": "대전광역시",
@@ -528,8 +528,8 @@
     "lat": 36.296463,
     "lon": 127.322734,
     "nearest_vet": {
-     "name": "도드람양돈협동조합동물병원",
-     "distance_m": 182
+     "name": "대전본동물병원",
+     "distance_m": 307
     },
     "closed_boarding_within_30m": 0
    },
@@ -1702,10 +1702,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "헤이독",
+     "address": "대전광역시 중구 대흥로***번길 **, *층 (대흥동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "헤이독",
+     "address": "대전광역시 유성구 죽동로***번길 ** (죽동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -1934,10 +1949,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "옐레드 애견유치원&애견호텔 대전선화점",
+     "address": "대전광역시 중구 동서대로 ****, *, *층 (선화동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "옐레드 애견유치원 & 애견호텔 대전노은점",
+     "address": "대전광역시 유성구 지족동로 ***, *층 (지족동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2395,8 +2425,8 @@
     "lat": 36.296463,
     "lon": 127.322734,
     "nearest_vet": {
-     "name": "도드람양돈협동조합동물병원",
-     "distance_m": 182
+     "name": "대전본동물병원",
+     "distance_m": 307
     },
     "closed_boarding_within_30m": 0
    },
@@ -2534,10 +2564,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "헤이독",
+     "address": "대전광역시 중구 대흥로***번길 **, *층 (대흥동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "헤이독",
+     "address": "대전광역시 유성구 죽동로***번길 ** (죽동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

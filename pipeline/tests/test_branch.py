@@ -4,7 +4,7 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from pipeline.build_pets import CLOSED_UNCLEAR, Facts, describe
+from pipeline.build_pets import CLOSED_UNCLEAR, OPEN_TOO, PLACE_DIFFERS, SEVERAL, Facts, describe
 from pipeline.build_pets import decide as settle
 from pipeline.names import branch, branch_compatible, branch_in_doubt, branch_relation, build_index, classify
 from pipeline.tests.test_pets_boarding import resolve, shop
@@ -93,7 +93,8 @@ class ClosedLabel(unittest.TestCase):
 
     def test_prefix_and_partial_matches(self):
         self.check("구름살롱 수원점", "구름살롱 수원광교점", False)
-        self.check("구름", "구름하우스", False)
+        self.assertEqual(shown("구름", suwon("구름하우스", state="폐업")), ("ambiguous", CLOSED_UNCLEAR, None, ["구름하우스"]))
+        self.assertEqual(shown("구름", suwon("구름하우스")), ("ambiguous", None, None, ["구름하우스"]))   # 두 글자가 앞부분으로만 겹치면 영업 중이어도 후보로만 보인다
         self.check("구름 광교점", "구름하우스 광교점", False)
 
     def test_candidate_tells_when_it_closed(self):
@@ -121,7 +122,7 @@ class ClosedLabel(unittest.TestCase):
                     self.assertNotEqual((n["class"], n["detail"]), ("other_pet_license", None), n["name"])
                     self.assertNotEqual(n["detail"], "other_region", n["name"])
         self.assertTrue(closed)
-        self.assertEqual(set(seen), {CLOSED_UNCLEAR})
+        self.assertEqual(set(seen), {CLOSED_UNCLEAR, PLACE_DIFFERS, OPEN_TOO, SEVERAL})
 
 
 class BranchFirst(unittest.TestCase):
@@ -226,7 +227,7 @@ class Prefix(unittest.TestCase):
 class Reading(unittest.TestCase):
     def test_relations(self):
         for asked, found, relation in (("역삼점", "역삼역점", "same"), ("수원점", "수원광교점", "prefix"), ("송도점", "송도1호점", "prefix"),
-                                       ("1호점", "논현점", "free"), ("본점", "논현점", "free"), ("역삼점", "논현점", "clash"),
+                                       ("1호점", "논현점", "free"), ("본점", "논현점", "clash"), ("본점", "강남본점", "free"), ("역삼점", "논현점", "clash"),
                                        ("송도1호점", "송도2호점", "clash"), ("1호점", "1호점", "same")):
             self.assertEqual(branch_relation(f"구름살롱 {asked}", suwon(f"구름살롱 {found}")), relation, (asked, found))
 
@@ -235,7 +236,7 @@ class Reading(unittest.TestCase):
         self.assertTrue(same("구름살롱 논현점", "구름살롱"))
 
     def test_words_that_do_not_name_a_branch(self):
-        for word in ("본점", "직영점", "전문점", "백화점", "1호점"):
+        for word in ("직영점", "전문점", "백화점", "1호점"):
             self.assertTrue(same(f"구름살롱 {word}", "구름살롱 논현점"), word)
         self.assertEqual(branch("구름살롱 강남본점")[0], {"강남"})
 

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "jinju",
@@ -1961,14 +1961,6 @@
       "예약제"
      ],
      "text": "| 엘리몽 | 가위컷 전문, 안전 및 청결 최우선, 미용 과정 외부 확인 가능 | 진주시 가좌동 위치, 1인 예약제 운영 |"
-    },
-    {
-     "service": "serpapi/naver-ai-overview",
-     "scope": "block",
-     "terms": [
-      "1:1"
-     ],
-     "text": "| 혁신애견미용 | 강아지 컨디션 우선 고려, 1:1 케어 분위기 | 진주 혁신도시 위치, 컨디션에 맞춰 천천히 진행 |"
     }
    ]
   },
@@ -3643,10 +3635,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "야옹아멍멍해봐(초전점)",
+     "address": "경상남도 진주시 대신로 *** (초전동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "야옹아 멍멍해봐 평거점",
+     "address": "경상남도 진주시 진양호로 ***, *층 (평거동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

@@ -2,7 +2,7 @@
 import { SITE } from '../../site.config.ts';
 import Base from '../layouts/Base.astro';
 import { KIND_LIST, KINDS, loadIndex, loadRegions, type Counts, type Linked, type Overrides } from '../lib/data.ts';
-import { byProvince, closedTitle, formatDate, lodgingText, placesAndNames, regionLabel, serviceName } from '../lib/view.ts';
+import { byProvince, closedTitle, formatDate, lodgingText, placesAndNames, regionLabel, serviceName, sourceDates } from '../lib/view.ts';
 
 const kinds = KIND_LIST.map((kind) => {
   const regions = loadRegions(kind);
@@ -15,7 +15,10 @@ const kinds = KIND_LIST.map((kind) => {
   };
 });
 const [hotel, groom] = kinds;
-const { index } = hotel;
+// 두 업종의 색인을 모두 반영한다. 같은 자료는 한 번만 적고, 기록 수나 기준일이 다르면 둘 다 적는다
+const services: Record<string, string> = Object.assign({}, ...kinds.map((k) => k.index.services));
+const sources = [...new Map(kinds.flatMap((k) => k.index.sources).map((s) => [`${s.ledger} ${s.rows} ${s.as_of.slice(0, 10)}`, s])).values()];
+const asOf = [...new Set(kinds.map((k) => k.index.as_of))].sort().map(formatDate).join(', ');
 const total = kinds.reduce((s, k) => s + k.index.counts.total, 0);
 const fixes = (key: keyof Overrides) => kinds.reduce((s, k) => s + k.fixed[key], 0);
 const hidden = kinds.reduce((s, k) => s + k.index.withheld, 0);
@@ -37,7 +40,7 @@ const second: Trial = [
 ];
 const did = { cut: '기록을 끊음', link: '대조한 기록에 이음', unlink: '숙소의 지점 기록만 뗌', doubt: '정하지 못한 이름에 둠' };
 // 두 시험의 지역에서 폐업·말소로 나온 이름을 모두 본 결과. 고치기 전에 센 것이라 자료가 바뀌어도 그대로 둔다
-const closed = { all: 123, right: 50, wrong: 10, reopened: 6, unknown: 63 };
+const closed = { all: 123, right: 50, wrong: 10, reopened: 6, branch: 1, unknown: 63 };
 const closedLater = { all: 19, right: 8, unknown: 11 };
 const checked = (key: 'checked' | 'unchecked') => kinds.reduce((s, k) => s + k.index.closed_checked[key], 0);
 const place = (key: Linked) => kinds.map((k) => placesAndNames(k.places, key));
@@ -48,7 +51,7 @@ const classes: [name: string, sizes: string[], text: string][] = [
   ['다른 동물 업종 기록만 있는 곳', place('other_pet_license'), '판매업, 동물병원 같은 다른 업종 자료에만 기록이 있어요. 이름 전체가 같거나 하나씩 대조해 맞은 것만 이었어요.'],
   ['사람이 묵는 숙소', place('human_lodging'), lodgingText(groom.places.names.human_lodging)],
   ['다른 지역에 등록된 곳', place('other_region'), '같은 시·도의 다른 시·군·구 등록 자료에만 기록이 있어요. 이름 전체가 같은 곳이 하나뿐이거나 하나씩 대조해 맞은 것만 이었어요.'],
-  ['어느 곳인지 정하지 못한 이름', name((c) => c.ambiguous), '맞는 기록이 둘 이상이거나, 폐업 기록이 있지만 같은 지점인지 알 수 없거나, 이름이 일부만 맞는데 위치를 견줄 수 없어요. 하나씩 대조해 보니 등록 기록의 동네가 AI 답과 다른 이름도 여기에 둬요.'],
+  ['어느 곳인지 정하지 못한 이름', name((c) => c.ambiguous), '맞는 기록이 둘 이상이거나, 폐업 기록이 있지만 같은 지점인지 알 수 없거나, 이름이 조금만 겹쳐 같은 곳이라고 하기 어려워요. 등록 기록의 동네가 AI 답이나 이름에 든 동네와 다른 이름도 여기에 둬요.'],
   ['같은 이름을 찾지 못한 이름', name((c) => c.not_in_ledger_detail.unverified), '위의 자료 어디에서도 같은 이름을 찾지 못했어요. 등록이 없다는 뜻은 아니에요.'],
   ['업체가 아닌 이름', name((c) => c.not_in_ledger_detail.not_business), '예약 서비스, 앱, 지도처럼 맡기는 곳이 아닌 이름이에요.'],
   ['모두', name((c) => c.total), 'AI가 한 곳을 여러 이름으로 부르기도 해요. 같은 등록 기록에 이어진 이름은 한 곳으로 묶고 이름 수를 함께 적었어요. 찾지 못한 이름은 서로 같은 곳인지 알 수 없어 이름으로만 셌어요.'],
@@ -61,7 +64,7 @@ const classes: [name: string, sizes: string[], text: string][] = [
 
     <section aria-labelledby="names">
       <h2 id="names">AI가 부른 이름</h2>
-      <p>GenRank가 “{hotel.index.regions[0].question}”, “{groom.index.regions[0].question}” 같은 질문을 AI {Object.keys(index.services).length}곳에 묻고 답에서 뽑은 이름이에요. 4주 동안 한 번이라도 나온 이름을 모두 넣었어요.</p>
+      <p>GenRank가 “{hotel.index.regions[0].question}”, “{groom.index.regions[0].question}” 같은 질문을 AI {Object.keys(services).length}곳에 묻고 답에서 뽑은 이름이에요. 4주 동안 한 번이라도 나온 이름을 모두 넣었어요.</p>
       <p>상호 없이 사람 이름만 적힌 것으로 보이는 이름 {hidden}개는 적지 않고 수에만 넣었어요. AI 답에서 옮긴 문장에 휴대전화 번호가 있으면 가렸어요.</p>
       <dl class="scope">
         {kinds.map((k) => <div><dt>{k.choice}</dt><dd>{k.regions.length}개 지역, {formatDate(k.index.week)}에 시작한 주까지</dd></div>)}
@@ -73,7 +76,7 @@ const classes: [name: string, sizes: string[], text: string][] = [
         </details>
       ))}
       <ul class="models">
-        {Object.entries(index.services).map(([id, full]) => <li>{serviceName(id, index.services)} <span>{full}</span></li>)}
+        {Object.entries(services).map(([id, full]) => <li>{serviceName(id, services)} <span>{full}</span></li>)}
       </ul>
     </section>
 
@@ -126,16 +129,20 @@ const classes: [name: string, sizes: string[], text: string][] = [
       <p>첫째, 다른 동물 업종이나 다른 지역의 기록은 띄어쓰기와 지역 이름만 떼고 견줘 이름 전체가 같을 때만 잇고, 그렇지 않으면 후보로도 보이지 않아요. 그렇게 풀린 이름은 AI 답의 위치와 업종을 하나씩 견줘, 같은 곳이라는 근거가 있는 것만 다시 이었어요. 답에 위치가 없으면 이름 전체나 이름에 든 지점·동네를 보고 이었어요.</p>
       <p>둘째, 같은 지역의 폐업·말소·휴업 기록은 이름 전체가 같거나, 업종 말을 떼어야 같은 이름이면 위치까지 맞을 때만 보여 줘요. 그렇지 않으면 후보로도 보이지 않고 ‘같은 이름을 찾지 못한 이름’에 둬요. 문을 연 곳 옆에 다른 업체의 폐업 기록이 붙는 것을 줄이려는 거예요.</p>
 
+      <h3>12월 29일에 바꾼 규칙</h3>
+      <p>공개한 코드와 자료를 다른 AI 도구(Gemini)가 따로 훑었고, 짚은 것을 Claude가 등록 기록과 AI 답에서 확인해 맞는 것만 고쳤어요. 이름이 일부 맞아도 한쪽이 학원이거나, 이름에 든 동네가 등록 주소와 다르거나, 본점과 다른 지점이면 잇지 않아요. 두 글자만 겹치면 후보로만 보여 줘요. 폐업 기록과 같은 자리에 업종 말만 다른 이름의 영업 중 기록이 있으면 영업 중인 쪽에 이어요. 다른 자리에 있으면 정하지 못한 이름에 둬요.</p>
+      <p>바꾸기 전과 후의 결과를 견줘 달라진 이름은 모두 봤고, 규칙을 만들지 않은 다른 Claude 작업자가 한 번 더 봐서 찾은 틀린 연결도 고쳤어요. 하지만 <b>표본을 새로 뽑아 재지는 않았어요. 위의 두 표는 지금 규칙의 정확도가 아니에요.</b></p>
+
       <h3>폐업·말소로 나온 이름</h3>
-      <p>첫 시험의 지역에서 폐업·말소로 나온 이름 {closed.all}개는 표본을 뽑지 않고 모두 같은 방법으로 대조했어요. {closed.right}개는 위치가 맞았고, {closed.wrong}개는 틀렸고, {closed.unknown}개는 위치를 견줄 수 없어 확인하지 못했어요. 틀린 {closed.wrong}개는 고쳤어요. 그중 {closed.reopened}개는 다른 등록으로 영업 중인 곳이었어요.</p>
+      <p>첫 시험의 지역에서 폐업·말소로 나온 이름 {closed.all}개는 표본을 뽑지 않고 모두 같은 방법으로 대조했어요. {closed.right}개는 위치가 맞았고, {closed.wrong}개는 틀렸고, {closed.unknown}개는 위치를 견줄 수 없어 확인하지 못했어요. 틀린 {closed.wrong}개는 고쳤어요. 그중 {closed.reopened}개는 같은 곳이 다른 등록으로 영업 중이었고, {closed.branch}개는 AI가 말한 다른 지점이 영업 중이었어요.</p>
       <p>둘째 시험의 미용 10개 지역에서 폐업·말소로 나온 이름 {closedLater.all}개도 모두 대조했어요. {closedLater.right}개는 위치가 맞았고, 틀린 것은 없었고, {closedLater.unknown}개는 확인하지 못했어요.</p>
-      <p>지금 화면에서 영업 중이 아닌 기록에 이어진 이름은 {checked('checked') + checked('unchecked')}개예요. 위치를 견줘 맞은 {checked('checked')}개와 확인하지 못한 {checked('unchecked')}개를 이름마다 나눠 적어요. 확인하지 못한 것은 모두 이름 전체가 같은 기록이에요. 위치가 맞다는 것은 동네나 도로가 같다는 뜻이고, 지금 문을 닫았는지까지 본 것은 아니에요.</p>
+      <p>{asOf} 기준 등록 자료에서 영업 중이 아닌 기록에 이어진 이름은 {checked('checked') + checked('unchecked')}개예요. 위치를 견줘 맞은 {checked('checked')}개와 확인하지 못한 {checked('unchecked')}개를 이름마다 나눠 적어요. 확인하지 못한 것은 모두 이름 전체가 같은 기록이에요. 위치가 맞다는 것은 동네나 도로가 같다는 뜻이고, 지금 문을 닫았는지까지 본 것은 아니에요.</p>
 
       <h3>지점 이름이 다를 때</h3>
       <p>두 이름에 모두 지점 이름이 있고 서로 다르면 잇지 않아요. 문을 연 곳에 다른 지점의 폐업 기록을 붙이는 것이 찾지 못했다고 적는 것보다 해로워서예요. 다만 ‘수원점’과 ‘수원광교점’처럼 한쪽이 다른 쪽의 앞부분이면 같은 지점일 수 있어요. 그런 곳이 하나뿐일 때만 잇고, 일부만 맞은 이름으로 적었어요. 그래도 ‘광명점’을 ‘광명소하점’에 잇는 것처럼 다른 지점일 수 있어서, 등록 이름을 함께 보여 줘요.</p>
 
-      <h3>지금 화면에서 일부만 맞은 곳</h3>
-      <p>지금 등록·영업이 확인된 곳 가운데 호텔 {hotel.places.partial.registered_open}곳, 미용 {groom.places.partial.registered_open}곳은 이렇게 일부만 맞은 이름으로 이었어요. 카드에 “이름이 일부만 맞는 등록 기록”이라고 적고 등록 이름을 함께 보여 줘요.</p>
+      <h3>일부만 맞은 이름으로 이은 곳</h3>
+      <p>{asOf} 기준 등록 자료에서 등록·영업이 확인된 곳 가운데 호텔 {hotel.places.partial.registered_open}곳, 미용 {groom.places.partial.registered_open}곳은 이렇게 일부만 맞은 이름으로 이었어요. 카드에 “이름이 일부만 맞는 등록 기록”이라고 적고 등록 이름을 함께 보여 줘요.</p>
 
       {fixes('total') > 0 && (
         <>
@@ -153,7 +160,7 @@ const classes: [name: string, sizes: string[], text: string][] = [
 
     <section aria-labelledby="both">
       <h2 id="both">두 가지 등록이 함께 있는 곳</h2>
-      <p>확인된 곳과 같은 자리에 이름이 비슷한 다른 업종 등록이 영업 중이면 카드에 함께 적어요. 지금은 호텔 {hotel.twins}곳에 동물미용업 등록이, 미용 {groom.twins}곳에 위탁관리업 등록이 함께 있어요.</p>
+      <p>확인된 곳과 같은 자리에 이름이 비슷한 다른 업종 등록이 영업 중이면 카드에 함께 적어요. {asOf} 기준으로는 호텔 {hotel.twins}곳에 동물미용업 등록이, 미용 {groom.twins}곳에 위탁관리업 등록이 함께 있어요.</p>
       <p>같은 자리는 두 기록의 좌표가 20m 안에 있는 것이고, 좌표가 없으면 적힌 주소가 같은 것이에요. 이름이 비슷하고 자리가 같다는 뜻이라, 같은 업체인지까지 확인한 것은 아니에요.</p>
       <p>표시가 없다고 다른 등록이 없다는 뜻은 아니에요. 이름을 다르게 등록했으면 찾지 못해요.</p>
     </section>
@@ -167,18 +174,18 @@ const classes: [name: string, sizes: string[], text: string][] = [
         <li><b>폐업·말소 기록은 이름이 같은 다른 곳의 것일 수 있어요.</b> 지점 이름이 없으면 이름만으로 가를 수 없어서, 같은 시·군·구의 다른 동에 같은 상호의 폐업 기록만 있으면 그 기록이 나와요.</li>
         <li><b>폐업 기록이 있어도 지금 문을 연 곳일 수 있어요.</b> 이름이나 대표가 바뀌어 다시 등록했을 수 있어요.</li>
         <li><b>‘등록’, ‘CCTV’를 말한 답은 낱말만 센 것이에요.</b> 지도에 등록됐다는 말처럼 다른 뜻으로 쓴 것도 들어 있어요.</li>
-        <li><b>병원 거리는 직선거리예요.</b> 등록 자료의 좌표로 쟀고, 영업 중이면서 좌표가 있는 동물병원만 봤어요. 진료 시간은 확인하지 않았어요.</li>
+        <li><b>병원 거리는 직선거리예요.</b> 등록 자료의 좌표로 쟀고, 영업 중이면서 좌표가 있는 동물병원만 봤어요. 이름에 출장진료, 가축, 산업동물, 축협, 공공진료 같은 말이 들어 데려가기 어려워 보이는 곳은 뺐어요. 진료 시간은 확인하지 않았어요.</li>
         <li><b>번지는 가려져 있어요.</b> 공개된 등록 자료의 주소가 가려져 있어 동까지만 적었어요.</li>
       </ul>
     </section>
 
     <section aria-labelledby="sources">
       <h2 id="sources">자료와 갱신</h2>
-      <p>등록 자료는 공공데이터포털에 있는 행정안전부 지방행정 인허가 데이터예요. 이 화면은 {formatDate(index.as_of)} 기준 파일로 만들었고, 새 파일을 받아 다시 만들 때 바뀌어요. 보는 동안 저절로 바뀌지는 않아요.</p>
+      <p>등록 자료는 공공데이터포털에 있는 행정안전부 지방행정 인허가 데이터예요. 이 화면은 {sourceDates(sources)} 기준 파일로 만들었고, 새 파일을 받아 다시 만들 때 바뀌어요. 보는 동안 저절로 바뀌지는 않아요.</p>
       <table>
         <thead><tr><th scope="col">자료</th><th scope="col">기록 수</th><th scope="col">기준일</th></tr></thead>
         <tbody>
-          {index.sources.map((s) => (
+          {sources.map((s) => (
             <tr><th scope="row"><a href={`https://www.data.go.kr/data/${s.portal_id}/fileData.do`} rel="noopener">{s.ledger}</a></th><td>{number.format(s.rows)}</td><td>{s.as_of.slice(0, 10)}</td></tr>
           ))}
         </tbody>

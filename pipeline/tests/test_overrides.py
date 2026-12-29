@@ -129,9 +129,9 @@ class WholeCity(unittest.TestCase):
         self.assertEqual(told, ["정보: 이번 자료에서 쓰이지 않은 고침: haeundae 버블독스 해운대점"])
 
     def test_cut_still_works_for_a_name_with_a_branch(self):
-        """등록 이름에 지점이 없으면 지점 검사로는 막지 못한다. 그때는 대조해서 끊은 짝이 막는다."""
+        """등록 이름에 지점이 없고 동네가 다르면 규칙은 정하지 못함으로 둔다. 다른 곳이라고 대조한 짝은 끊는다."""
         name = "멍무 해운대점"
-        self.assertEqual(self.build({}, name)[0]["busan"][name], ("registered_open", None, "멍무", None))
+        self.assertEqual(self.build({}, name)[0]["busan"][name], ("ambiguous", None, None, None))
         got, _ = self.build(self.pair(name, "cut", "901"), name)
         self.assertEqual(got["busan"][name], ("not_in_ledger", "unverified", None, "cut"))
         self.assertEqual(got["haeundae"][name], self.GONE)   # 다른 지역은 이름 전체가 같을 때만 이으므로 끊을 것이 없다
@@ -213,6 +213,16 @@ class Output(unittest.TestCase):
               ("grooming", "gg-bucheon", "딜라잇펫"): GONE,
               ("grooming", "gg-paju", "컴피 포우"): GONE,
               ("grooming", "gg-dongtan", "동탄에이스애견미용학원"): GONE,
+              ("grooming", "gg-ilsan", "컴피 포우"): GONE,
+              # 아래는 띄어쓰기만 다른 영업 중 기록을 먼저 보게 되어 규칙이 같은 기록에 바로 잇는다
+              ("grooming", "cheonan", "그루밍스튜디오"): ("registered_open", None, "그루밍 스튜디오"),
+              ("grooming", "busan", "버블독스 대연푸르지오점"): ("registered_open", None, "버블독스 대연 푸르지오점"),
+              ("grooming", "seoul-nowon", "마이뷰티독 이마트월계점"): ("registered_open", None, "마이뷰티독 이마트 월계점"),
+              ("grooming", "ulsan", "강아지테마파크"): ("registered_open", None, "강아지 테마파크"),
+              ("grooming", "jeju", "그루밍 제주"): ("registered_open", None, "그루밍제주"),
+              # 아래는 지역 이름을 뗀 상호도 찾게 되어 규칙이 같은 기록에 바로 잇는다
+              ("grooming", "busan-haeundae", "소중하개 (애견미용실)"): ("registered_open", None, "소중하개 해운대 강아지 애견미용"),
+              ("boarding", "gg-suwon", "바우스쿨"): ("registered_open", None, "광교 애견유치원 애견호텔 바우스쿨"),
               ("grooming", "daegu-suseong", "멍무"): GONE}   # 대구 질문에서는 이 고침이 쓰인다
 
     def test_json_marks_only_the_listed_names(self):

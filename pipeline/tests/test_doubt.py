@@ -68,8 +68,9 @@ class WholeNameElsewhere(unittest.TestCase):
         self.nothing("구름나라", elsewhere=[away("구름나라"), shop("구름나라", "경기도 광명시", "하안동", ident="2")])
         self.nothing("구름나라 애견", elsewhere=[away("구름나라 애견미용"), shop("구름나라 애견살롱", "경기도 광명시", "하안동")])
 
-    def test_same_trade_in_the_region_is_as_before(self):
-        self.assertEqual(say("에이스애견미용학원", grooming=[near("에이스 애견살롱")])["class"], "registered_open")
+    def test_a_school_and_a_salon_of_the_same_trade(self):
+        self.nothing("에이스애견미용학원", grooming=[near("에이스 애견살롱")])   # 가르치는 곳과 해 주는 곳
+        self.assertEqual(say("에이스 강아지미용실", grooming=[near("에이스 애견살롱")])["class"], "registered_open")
 
 
 class Unlinked(unittest.TestCase):
@@ -112,7 +113,7 @@ class Namesakes(unittest.TestCase):
         a = near("구름나라")
         for other in ("구름 나라", "구름나라 광교점"):
             self.assertEqual(self.found("구름나라", a, near(other, ident="2", **self.ROAD)), 1, other)
-        self.assertEqual(self.found("구름펫", near("구름나라 놀이터"), near("구름나라 놀이터", ident="2", **self.ROAD)), 1)   # 일부만 맞은 이름
+        self.assertEqual(self.found("구름나라펫", near("구름나라월드 놀이터"), near("구름나라월드 놀이터", ident="2", **self.ROAD)), 1)   # 일부만 맞은 이름
         self.assertEqual(self.found("구름나라", a, near("구름나라", ident="2", **self.ROAD), manual=True), 0)   # 하나씩 보고 이은 것
 
     def test_one_place_or_another_name_is_not_told(self):
@@ -123,7 +124,8 @@ class Namesakes(unittest.TestCase):
 
 class Partial(unittest.TestCase):
     def test_open_place_and_lodging_by_part_of_the_name_stay(self):
-        self.assertEqual(say("구름펫", grooming=[near("구름나라 놀이터")])["class"], "registered_open")
+        self.assertEqual(say("구름나라펫", grooming=[near("구름나라월드 놀이터")])["class"], "registered_open")
+        self.assertEqual(say("구름펫", grooming=[near("구름나라 놀이터")])["class"], "ambiguous")   # 겹친 말이 두 글자뿐이면 후보로만 보인다
         self.assertEqual(say("구름호텔", lodging=[near("구름나라 스테이")])["detail"], "human_lodging")
 
 

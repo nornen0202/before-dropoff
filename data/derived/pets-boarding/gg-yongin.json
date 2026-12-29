@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "gg-yongin",
   "name": "용인시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 55,
-  "registered_open": 25,
+  "registered_open": 26,
   "registered_not_open": 2,
   "other_pet_license": 0,
   "not_in_ledger": 24,
-  "ambiguous": 4,
+  "ambiguous": 3,
   "not_in_ledger_detail": {
    "human_lodging": 5,
    "other_region": 1,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 24,
+  "registered_open": 25,
   "registered_not_open": 2,
   "other_pet_license": 0,
   "human_lodging": 5,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 25,
+   "registered_open": 26,
    "registered_not_open": 2,
    "other_pet_license": 0,
    "human_lodging": 5,
@@ -492,6 +492,48 @@
    "lodging": null,
    "other_region": null,
    "also_registered": []
+  },
+  {
+   "id": "30d958bb-1652-425e-bae8-270b6cb74096",
+   "name": "도그레이 본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "30d958bb-1652-425e-bae8-270b6cb74096"
+   ],
+   "names": [
+    "도그레이 본점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그레이",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 용구대로 ****, *층 (신갈동)",
+    "licensed_on": "2022-01-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.285572,
+    "lon": 127.106242,
+    "nearest_vet": {
+     "name": "에어벳동물병원",
+     "distance_m": 567
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
   },
   {
    "id": "015a9956-96ca-4cc5-9871-dbcc728319f9",
@@ -2170,11 +2212,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "ambiguous",
+   "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "exact",
-   "record": null,
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그레이",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 용구대로 ****, *층 (신갈동)",
+    "licensed_on": "2022-01-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.285572,
+    "lon": 127.106242,
+    "nearest_vet": {
+     "name": "에어벳동물병원",
+     "distance_m": 567
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -2499,10 +2560,46 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "놀러오개 애견유치원 애견호텔 죽전점",
+     "address": "경기도 용인시 수지구 죽전로 ***, 보람프라자 *층 (죽전동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "놀러오개 애견유치원 애견호텔 기흥점",
+     "address": "경기도 용인시 기흥구 구성로 ***, *층 (언남동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "놀러오개 애견유치원 애견호텔 에버랜드점",
+     "address": "경기도 용인시 처인구 포곡읍 영문로 ***-*, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "놀러오개 애견유치원 호텔 고기점",
+     "address": "경기도 용인시 수지구 동천로 *** (고기동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "놀러오개 애견유치원 애견호텔",
+     "address": "경기도 용인시 처인구 모현읍 오포로 **, *-*층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -3049,10 +3146,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "헬로우버디 애견유치원 애견호텔 용인죽전점",
+     "address": "경기도 용인시 수지구 현암로 **, *,*층 (죽전동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "헬로우버디 애견유치원 애견호텔 수지본점",
+     "address": "경기도 용인시 수지구 고기로**번길 **, 용인동천동우체국 *층 (동천동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

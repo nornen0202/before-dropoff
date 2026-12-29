@@ -14,6 +14,7 @@ from .names import active, address, compact, keys, parse, place
 from .partial import CORPORATE, long_enough
 
 SAME_SPOT_M = 20
+WALK_M, LONG_NAME = 300, 8   # 이 거리 안에 이만큼 긴 상호가 똑같으면 같은 업체로 본다
 
 
 def name_keys(name):
@@ -50,7 +51,9 @@ def same_registration_name(row, other):
         return False
     if same_spot(row, other):
         return True
-    # 좌표가 달라도 같은 읍면동의 동일 전화번호를 보조 근거로 쓴다.
+    # 좌표가 달라도 같은 읍면동의 동일 전화번호나, 걸어갈 거리의 똑같은 긴 상호를 보조 근거로 쓴다. 가까이 옮긴 곳이다.
     phone = re.sub(r"\D", "", row.get("전화번호") or "")
-    return (len(phone) >= 8 and len(set(phone)) > 1 and phone == re.sub(r"\D", "", other.get("전화번호") or "")
-            and bool(place(row)) and place(row) == place(other))
+    if len(phone) >= 8 and len(set(phone)) > 1 and phone == re.sub(r"\D", "", other.get("전화번호") or "") and place(row) == place(other) != "":
+        return True
+    p, q = geo.point(row), geo.point(other)
+    return bool(p and q) and len(normalized(row)) >= LONG_NAME and math.dist(p, q) <= WALK_M

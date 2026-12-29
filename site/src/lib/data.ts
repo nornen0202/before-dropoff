@@ -48,8 +48,12 @@ export interface Name {
   mentions_4w: number;
   services: string[];
   record: LedgerRecord | null;
-  /** ambiguous의 까닭. 폐업 기록에 이어졌지만 같은 지점인지 분명하지 않으면 closed_branch_unclear, 나머지는 null */
-  ambiguous_reason: 'closed_branch_unclear' | null;
+  /**
+   * ambiguous의 까닭. 나머지는 null.
+   * closed_branch_unclear: 폐업 기록에 이어졌지만 같은 지점인지 분명하지 않다. place_differs: 이름에 든 동네가 등록 주소와 다르다.
+   * open_too: 폐업 기록과, 이름이 맞는 영업 중 기록이 함께 있다. several: 이름이 맞는 기록이 여러 곳에 있다.
+   */
+  ambiguous_reason: 'closed_branch_unclear' | 'place_differs' | 'open_too' | 'several' | null;
   candidates: Candidate[];
   lodging: { ledgers: string[]; names: string[]; matches: number; address: string } | null;
   other_region: { area: string; name: string; open: boolean; status: string; address: string } | null;
@@ -140,7 +144,7 @@ export const KINDS = {
 export type Kind = keyof typeof KINDS;
 export const KIND_LIST = Object.keys(KINDS) as Kind[];
 
-const SCHEMA = 9;
+const SCHEMA = 10;
 const root = () => path.resolve(process.cwd(), process.env.DATA_DIR ?? '../data/derived');
 const read = (kind: Kind, file: string) => JSON.parse(readFileSync(path.join(root(), KINDS[kind].dir, file), 'utf8'));
 

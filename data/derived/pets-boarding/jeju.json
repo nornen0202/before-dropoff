@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "jeju",
   "name": "제주특별자치도",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 72,
-  "registered_open": 12,
+  "registered_open": 14,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "not_in_ledger": 58,
-  "ambiguous": 2,
+  "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 42,
    "other_region": 0,
@@ -27,7 +27,7 @@
    "unverified": 16
   },
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 6,
@@ -41,20 +41,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 12,
+  "registered_open": 13,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "human_lodging": 37,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 4,
    "other_region": 0
   },
   "names": {
-   "registered_open": 12,
+   "registered_open": 14,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 42,
@@ -109,6 +109,52 @@
     "nearest_vet": {
      "name": "제주동물메디컬센터",
      "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7fbe8930-5c76-4357-a138-45af75122c1e",
+   "name": "댕댕놀이터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7fbe8930-5c76-4357-a138-45af75122c1e",
+    "daaa3538-cf04-4131-b024-ec0a3f04c0bc"
+   ],
+   "names": [
+    "댕댕놀이터",
+    "댕댕놀이터 본점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕놀이터",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 도근내길 **, *층 (내도동)",
+    "licensed_on": "2020-05-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.491947,
+    "lon": 126.436924,
+    "nearest_vet": {
+     "name": "마음동물의료센터",
+     "distance_m": 330
     },
     "closed_boarding_within_30m": 0
    },
@@ -455,7 +501,7 @@
    "name": "포썸도그 센터",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "d3b2a073-bc11-47c7-9461-fcbe0bd3a08a"
    ],
@@ -469,7 +515,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "제주 포썸도그센터",
-    "match_step": 4,
+    "match_step": 1,
     "address": "제주특별자치도 서귀포시 대정읍 영어도시로 **",
     "licensed_on": "2024-05-28",
     "years": 2,
@@ -2015,33 +2061,35 @@
     "openai/gpt-6-luna",
     "serpapi/naver-ai-mode"
    ],
-   "class": "ambiguous",
+   "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "exact",
-   "record": null,
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕놀이터",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 도근내길 **, *층 (내도동)",
+    "licensed_on": "2020-05-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.491947,
+    "lon": 126.436924,
+    "nearest_vet": {
+     "name": "마음동물의료센터",
+     "distance_m": 330
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "openai/gpt-6-luna",
-     "scope": "block",
-     "terms": [
-      "대형견"
-     ],
-     "text": "**공항 접근성이 우선이면 오멍가멍, 넓은 공간과 대형견 가능 여부가 중요하면 베콩스**부터 문의해 보세요."
-    },
-    {
-     "service": "openai/gpt-6-luna",
-     "scope": "block",
-     "terms": [
-      "상주"
-     ],
-     "text": "예약 전에는 체중·견종, 예방접종 요건, 1박 요금, 밤에도 사람이 상주하는지, 사진 전송 여부를 확인하는 게 좋아요."
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "890c7a42-6e77-4235-9c9d-71367db9d538",
@@ -3080,11 +3128,30 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "ambiguous",
+   "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "exact",
-   "record": null,
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕놀이터",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 도근내길 **, *층 (내도동)",
+    "licensed_on": "2020-05-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.491947,
+    "lon": 126.436924,
+    "nearest_vet": {
+     "name": "마음동물의료센터",
+     "distance_m": 330
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -3745,11 +3812,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "제주 포썸도그센터",
-    "match_step": 4,
+    "match_step": 1,
     "address": "제주특별자치도 서귀포시 대정읍 영어도시로 **",
     "licensed_on": "2024-05-28",
     "years": 2,

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "pohang",
   "name": "포항시",
@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 59,
-  "registered_open": 23,
+  "registered_open": 24,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "not_in_ledger": 34,
-  "ambiguous": 2,
+  "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 24,
    "other_region": 0,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 20,
+  "registered_open": 21,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "human_lodging": 21,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 23,
+   "registered_open": 24,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 24,
@@ -456,6 +456,46 @@
    "also_registered": [
     "grooming"
    ]
+  },
+  {
+   "id": "2bba346c-e4df-44f6-a17f-de0574f788bf",
+   "name": "봉봉",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2bba346c-e4df-44f6-a17f-de0574f788bf"
+   ],
+   "names": [
+    "봉봉"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "봉봉",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 상공로 **, *층 (상도동)",
+    "licensed_on": "2024-01-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.016394,
+    "lon": 129.35939,
+    "nearest_vet": {
+     "name": "조은동물병원",
+     "distance_m": 610
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
   },
   {
    "id": "6fbc8943-ed2e-46a3-b66b-0ad3b985e3d7",
@@ -2259,11 +2299,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "ambiguous",
+   "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "exact",
-   "record": null,
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "봉봉",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 상공로 **, *층 (상도동)",
+    "licensed_on": "2024-01-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.016394,
+    "lon": 129.35939,
+    "nearest_vet": {
+     "name": "조은동물병원",
+     "distance_m": 610
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -2840,10 +2899,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "마오네 문덕점",
+     "address": "경상북도 포항시 남구 오천읍 냉천로 ***, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "마오네(1호점)",
+     "address": "경상북도 포항시 북구 환호로 **-* (장성동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

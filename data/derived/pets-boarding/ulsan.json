@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "ulsan",
   "name": "울산광역시",
@@ -27,7 +27,7 @@
    "unverified": 8
   },
   "partial": {
-   "registered_open": 9,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 4,
@@ -47,7 +47,7 @@
   "human_lodging": 15,
   "other_region": 0,
   "partial": {
-   "registered_open": 5,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 4,
@@ -62,9 +62,9 @@
   }
  },
  "overrides": {
-  "total": 0,
+  "total": 2,
   "cut": 0,
-  "link": 0,
+  "link": 2,
   "unlink": 0,
   "doubt": 0
  },
@@ -874,7 +874,7 @@
    "name": "애견포레스트",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "b91e700b-026a-4167-aa6b-14927684a793"
    ],
@@ -888,7 +888,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "애견 포레스트",
-    "match_step": 4,
+    "match_step": 1,
     "address": "울산광역시 북구 상연암길 **-*, 순하우스 ***호 (연암동)",
     "licensed_on": "2026-06-17",
     "years": 0,
@@ -914,7 +914,7 @@
    "name": "어멍",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "0b256249-0a11-4568-9c37-0ad0ebbaabd3",
     "c7155488-3da1-4603-b290-32c77cf173ca"
@@ -933,7 +933,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "어멍 애견유치원 애견미용 애견호텔 울산",
-    "match_step": 4,
+    "match_step": 2,
     "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
     "licensed_on": "2025-04-28",
     "years": 1,
@@ -1004,7 +1004,7 @@
    "name": "캐슬 애견호텔 애견유치원",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "manual",
    "name_ids": [
     "7f9fa159-f532-4335-ab23-769b10756b30",
     "5076af6b-c040-4a3f-af7a-63d95b0fd582"
@@ -1022,7 +1022,7 @@
    "record": {
     "ledger": "위탁관리업",
     "name": "캐슬앤제이펫살롱",
-    "match_step": 4,
+    "match_step": 0,
     "address": "울산광역시 남구 왕생로**번길 **-*, *층 (달동)",
     "licensed_on": "2020-10-15",
     "years": 6,
@@ -1990,11 +1990,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "어멍 애견유치원 애견미용 애견호텔 울산",
-    "match_step": 4,
+    "match_step": 2,
     "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
     "licensed_on": "2025-04-28",
     "years": 1,
@@ -2154,11 +2154,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "manual",
    "record": {
     "ledger": "위탁관리업",
     "name": "캐슬앤제이펫살롱",
-    "match_step": 4,
+    "match_step": 0,
     "address": "울산광역시 남구 왕생로**번길 **-*, *층 (달동)",
     "licensed_on": "2020-10-15",
     "years": 6,
@@ -2178,7 +2178,11 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 달동이고, 달동에 \"캐슬앤제이펫살롱\"이 위탁관리업으로 영업 중이다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {
@@ -3682,11 +3686,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "애견 포레스트",
-    "match_step": 4,
+    "match_step": 1,
     "address": "울산광역시 북구 상연암길 **-*, 순하우스 ***호 (연암동)",
     "licensed_on": "2026-06-17",
     "years": 0,
@@ -3737,11 +3741,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "위탁관리업",
     "name": "어멍 애견유치원 애견미용 애견호텔 울산",
-    "match_step": 4,
+    "match_step": 2,
     "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
     "licensed_on": "2025-04-28",
     "years": 1,
@@ -3828,11 +3832,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "manual",
    "record": {
     "ledger": "위탁관리업",
     "name": "캐슬앤제이펫살롱",
-    "match_step": 4,
+    "match_step": 0,
     "address": "울산광역시 남구 왕생로**번길 **-*, *층 (달동)",
     "licensed_on": "2020-10-15",
     "years": 6,
@@ -3852,7 +3856,11 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 달동이고, 달동에 \"캐슬앤제이펫살롱\"이 위탁관리업으로 영업 중이다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {

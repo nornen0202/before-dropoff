@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-uijeongbu",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 52,
-  "registered_open": 42,
+  "registered_open": 41,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "not_in_ledger": 5,
-  "ambiguous": 3,
+  "ambiguous": 4,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
@@ -28,11 +28,11 @@
    "unverified": 5
   },
   "partial": {
-   "registered_open": 5,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
-   "ambiguous": 0,
+   "ambiguous": 1,
    "not_in_ledger_detail": {
     "human_lodging": 0,
     "other_region": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 41,
+  "registered_open": 40,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 5,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 42,
+   "registered_open": 41,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -1264,48 +1264,6 @@
    "lodging": null,
    "other_region": null,
    "also_registered": []
-  },
-  {
-   "id": "68d170ec-df6b-4ac2-9479-7cecf9fba23b",
-   "name": "우프살롱",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "68d170ec-df6b-4ac2-9479-7cecf9fba23b"
-   ],
-   "names": [
-    "우프살롱"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/naver-ai-overview"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "우프라운지",
-    "match_step": 4,
-    "address": "경기도 의정부시 평화로***번길 *, *층 (호원동)",
-    "licensed_on": "2026-02-24",
-    "years": 0,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.72742,
-    "lon": 127.04847,
-    "nearest_vet": {
-     "name": "호원종합동물병원",
-     "distance_m": 235
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": [
-    "boarding"
-   ]
   },
   {
    "id": "f300ad0f-c06c-49a2-8cea-51e5ecf2ecf6",
@@ -2833,10 +2791,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "올댓독",
+     "address": "경기도 의정부시 범골로***번길 **, *층 ***호 (의정부동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "올댓독",
+     "address": "경기도 의정부시 시민로 ***, 신곡신일유토빌*차아파트 ***호 (신곡동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -3370,10 +3343,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "올댓독",
+     "address": "경기도 의정부시 범골로***번길 **, *층 ***호 (의정부동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "올댓독",
+     "address": "경기도 의정부시 시민로 ***, 신곡신일유토빌*차아파트 ***호 (신곡동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -3388,10 +3376,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "올댓독",
+     "address": "경기도 의정부시 범골로***번길 **, *층 ***호 (의정부동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "올댓독",
+     "address": "경기도 의정부시 시민로 ***, 신곡신일유토빌*차아파트 ***호 (신곡동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -3404,31 +3407,20 @@
    "services": [
     "serpapi/naver-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "partial",
-   "record": {
-    "ledger": "미용업",
-    "name": "우프라운지",
-    "match_step": 4,
-    "address": "경기도 의정부시 평화로***번길 *, *층 (호원동)",
-    "licensed_on": "2026-02-24",
-    "years": 0,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.72742,
-    "lon": 127.04847,
-    "nearest_vet": {
-     "name": "호원종합동물병원",
-     "distance_m": 235
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "record": null,
+   "candidates": [
+    {
+     "name": "우프라운지",
+     "address": "경기도 의정부시 평화로***번길 *, *층 (호원동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

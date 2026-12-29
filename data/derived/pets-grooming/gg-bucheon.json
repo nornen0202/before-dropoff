@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-bucheon",
@@ -1996,10 +1996,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "똥강아지 미용",
+     "address": "경기도 부천시 소사구 양지로 ***, 부천옥길 서영아너시티* ***호 (옥길동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "똥강아지",
+     "address": "경기도 부천시 오정구 역곡로***번길 **, 동림빌딩 (고강동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2135,10 +2150,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "오늘도 이쁘개",
+     "address": "경기도 부천시 원미구 송내대로***번길 **, 대신프라자 ***호 (상동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "오늘도, 이쁘개",
+     "address": "경기도 부천시 오정구 역곡로***번길 **, *호 (고강동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2153,10 +2183,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "개편한세상",
+     "address": "경기도 부천시 소사구 안곡로 **, *층 (괴안동, 투윈파크)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "개편한 세상",
+     "address": "경기도 부천시 오정구 오정로***번길 **, *층 (오정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2753,17 +2798,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "serpapi/naver-ai-overview",
-     "scope": "block",
-     "terms": [
-      "CCTV",
-      "대형견"
-     ],
-     "text": "*   글로시퍼는 대형견 전문 미용샵으로, 보호자가 외부에서 CCTV로 미용 과정을 확인할 수 있는 점이 특징입니다.[10]"
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "fabb240d-da34-4d2b-bba6-53b14c039c7c",

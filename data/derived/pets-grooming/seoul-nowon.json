@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "seoul-nowon",
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 0,
   "cut": 0,
-  "link": 1,
+  "link": 0,
   "unlink": 0,
   "doubt": 0
  },
@@ -452,7 +452,7 @@
    "name": "마이뷰티독 이마트월계점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "name_ids": [
     "158c8f52-20d0-4a47-9269-6bc1f9985512"
    ],
@@ -466,7 +466,7 @@
    "record": {
     "ledger": "미용업",
     "name": "마이뷰티독 이마트 월계점",
-    "match_step": 0,
+    "match_step": 1,
     "address": "서울특별시 노원구 마들로*길 **, 월계이마트 *층 몰리스샵 내부호 (월계동)",
     "licensed_on": "2023-04-10",
     "years": 3,
@@ -2767,11 +2767,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "manual",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "마이뷰티독 이마트 월계점",
-    "match_step": 0,
+    "match_step": 1,
     "address": "서울특별시 노원구 마들로*길 **, 월계이마트 *층 몰리스샵 내부호 (월계동)",
     "licensed_on": "2023-04-10",
     "years": 3,
@@ -2791,11 +2791,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "link",
-    "reason": "이름에 든 이마트 월계점과 등록 주소(월계동 월계이마트)가 맞다. \"마이뷰티독 이마트 월계점\"이 미용업으로 영업 중이고 띄어쓰기만 다르다. 답에는 위치가 없다",
-    "date": "2026-12-28"
-   },
+   "override": null,
    "quotes": []
   },
   {

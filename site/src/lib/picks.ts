@@ -1,5 +1,6 @@
 // 후보와 확인 목록의 체크를 이 기기에만 저장한다. 저장할 수 없으면 화면을 닫을 때까지만 기억한다.
 import type { Kind } from './data.ts';
+import { isDate } from './ics.ts';
 
 export interface Candidate {
   name: string;
@@ -50,7 +51,8 @@ export function openStore(kind: Kind, storage: () => Storage) {
   const picks = (): Candidate[] => {
     const saved = read(PICKS);
     if (!Array.isArray(saved)) return [];
-    return saved.filter((c) => typeof c?.name === 'string' && c.name && typeof c.region === 'string').map(({ name, region }) => ({ name, region }));
+    const list: Candidate[] = saved.filter((c) => typeof c?.name === 'string' && c.name && typeof c.region === 'string').map(({ name, region }) => ({ name, region }));
+    return list.filter((c, i) => list.findIndex((o) => same(o, c)) === i);
   };
   return {
     /** 기기에 저장되고 있는지. 저장에 한 번 실패하면 거짓이 된다. */
@@ -59,11 +61,16 @@ export function openStore(kind: Kind, storage: () => Storage) {
     has: (c: Candidate) => picks().some((p) => same(p, c)),
     add: (c: Candidate) => write(PICKS, [...picks().filter((p) => !same(p, c)), { name: c.name, region: c.region }]),
     remove: (c: Candidate) => write(PICKS, picks().filter((p) => !same(p, c))),
-    checks: (c: Candidate) => strings(read(checksKey(c))),
+    checks: (c: Candidate) => [...new Set(strings(read(checksKey(c))))],
     setChecks: (c: Candidate, ids: string[]) => write(checksKey(c), ids),
-    date: () => { const d = read(DATE); return typeof d === 'string' ? d : ''; },
+    date: () => { const d = read(DATE); return typeof d === 'string' && isDate(d) ? d : ''; },
     setDate: (d: string) => write(DATE, d),
   };
+}
+
+/** 화면에 부를 이름. 이름이 같은 후보가 둘 이상이면 지역을 붙여 가른다. */
+export function candidateLabels(list: Candidate[], regionName: (region: string) => string): string[] {
+  return list.map((c, i) => (list.some((o, j) => j !== i && o.name === c.name) ? `${c.name} (${regionName(c.region) || '직접 적은 곳'})` : c.name));
 }
 
 /** 주소에 적힌 후보. place와 region은 같은 순서로 짝을 이룬다. */

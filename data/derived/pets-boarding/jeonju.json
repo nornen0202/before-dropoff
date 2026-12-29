@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "jeonju",
   "name": "전주시",
@@ -30,10 +30,10 @@
    "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 6,
+   "not_in_ledger": 4,
    "ambiguous": 1,
    "not_in_ledger_detail": {
-    "human_lodging": 6,
+    "human_lodging": 4,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -44,13 +44,13 @@
   "registered_open": 18,
   "registered_not_open": 0,
   "other_pet_license": 0,
-  "human_lodging": 12,
+  "human_lodging": 13,
   "other_region": 0,
   "partial": {
    "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "human_lodging": 5,
+   "human_lodging": 4,
    "other_region": 0
   },
   "names": {
@@ -993,35 +993,45 @@
    "also_registered": []
   },
   {
+   "id": "77a8b178-5268-4b2c-a53c-d8afc00a539f",
+   "name": "아늑호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": null,
+   "name_ids": [
+    "77a8b178-5268-4b2c-a53c-d8afc00a539f"
+   ],
+   "names": [
+    "아늑호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
    "id": "0df95e5a-25b5-42b8-afc0-daebbdaec489",
    "name": "아늑호텔 전주",
    "class": "not_in_ledger",
    "detail": "human_lodging",
-   "match_level": "partial",
+   "match_level": null,
    "name_ids": [
-    "0df95e5a-25b5-42b8-afc0-daebbdaec489",
-    "77a8b178-5268-4b2c-a53c-d8afc00a539f"
+    "0df95e5a-25b5-42b8-afc0-daebbdaec489"
    ],
    "names": [
-    "아늑호텔 전주",
-    "아늑호텔"
+    "아늑호텔 전주"
    ],
-   "mentions_4w": 3,
+   "mentions_4w": 2,
    "services": [
     "google/gemini-3.5-flash-lite",
     "serpapi/naver-ai-overview"
    ],
    "record": null,
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "아늑료칸호텔전주점"
-    ],
-    "matches": 1,
-    "address": "전북특별자치도 전주시 덕진구 용산2길 17 (금암동)"
-   },
+   "lodging": null,
    "other_region": null,
    "also_registered": []
   },
@@ -1657,19 +1667,10 @@
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "아늑료칸호텔전주점"
-    ],
-    "matches": 1,
-    "address": "전북특별자치도 전주시 덕진구 용산2길 17 (금암동)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []
@@ -1962,10 +1963,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "뽀짝뽀짝",
+     "address": "전북특별자치도 전주시 완산구 홍산중앙로 **, *층 (효자동*가)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "뽀짝뽀짝",
+     "address": "전북특별자치도 전주시 완산구 홍산남로 **, *층 (효자동*가)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -2484,19 +2500,10 @@
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "아늑료칸호텔전주점"
-    ],
-    "matches": 1,
-    "address": "전북특별자치도 전주시 덕진구 용산2길 17 (금암동)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []

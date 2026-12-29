@@ -51,7 +51,7 @@ const lists = [
                 <li data-item={item.id}>
                   <input type="checkbox" id={`c-${item.id}`} data-check={item.id} aria-describedby={`w-${item.id}`} />
                   <div>
-                    <label for={`c-${item.id}`} id={`c-${item.id}-label`}>{l.ordered && `${i + 1}. `}{item.text}</label>
+                    <label class="q" for={`c-${item.id}`} id={`c-${item.id}-label`}>{l.ordered && `${i + 1}. `}{item.text}</label>
                     <p id={`w-${item.id}`}>{item.why} <span class="law">{item.law}</span></p>
                     <div class="cells" role="group" aria-labelledby={`c-${item.id}-label`} hidden></div>
                   </div>
@@ -96,8 +96,8 @@ const lists = [
   import { CHECKLISTS, checklistText } from '../../lib/checklist.ts';
   import type { Kind } from '../../lib/data.ts';
   import { to } from '../../lib/url.ts';
-  import { makeIcs } from '../../lib/ics.ts';
-  import { candidatesFrom, candidatesTo, openStore, same, type Candidate } from '../../lib/picks.ts';
+  import { isDate, makeIcs } from '../../lib/ics.ts';
+  import { candidateLabels, candidatesFrom, candidatesTo, openStore, same, type Candidate } from '../../lib/picks.ts';
 
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const make = <K extends keyof HTMLElementTagNameMap>(tag: K, text = '', className = '') => {
@@ -112,7 +112,7 @@ const lists = [
   const date = $<HTMLInputElement>('date');
   const said = $('said');
   const items = [...root.querySelectorAll<HTMLElement>('[data-item]')].map((el) => ({
-    id: el.dataset.item!, el, box: el.querySelector<HTMLInputElement>('[data-check]')!, cells: el.querySelector<HTMLElement>('.cells')!,
+    id: el.dataset.item!, el, box: el.querySelector<HTMLInputElement>('[data-check]')!, label: el.querySelector<HTMLElement>('.q')!, cells: el.querySelector<HTMLElement>('.cells')!,
   }));
   const regions: Record<string, string> = JSON.parse(root.dataset.regions!);
   const regionName = (slug: string) => (Object.hasOwn(regions, slug) ? regions[slug] : '');
@@ -144,26 +144,34 @@ const lists = [
     const list = all();
     $('nobody').hidden = list.length > 0;
     $('who').textContent = list.length ? `${words.who} ${list.length}곳` : '담은 후보';
-    $('candidates').replaceChildren(...list.map((c) => {
+    const labels = candidateLabels(list, regionName);
+    $('candidates').replaceChildren(...list.map((c, n) => {
       const li = make('li');
       const about = make('div');
       const title = make('b', c.name);
       about.append(title, make('span', '', 'progress'));
       if (regionName(c.region)) about.append(make('span', regionName(c.region)));
+      const acts = make('div', '', 'acts');
+      const act = (text: string, run: () => void) => {
+        const button = make('button', text);
+        button.type = 'button';
+        button.append(make('span', `: ${labels[n]}`, 'sr'));
+        button.addEventListener('click', () => {
+          run();
+          draw();
+          $('who').focus();
+        });
+        acts.append(button);
+      };
       const picked = store.has(c);
-      const button = make('button', picked ? '빼기' : '후보에 담기');
-      button.type = 'button';
-      button.append(make('span', `: ${c.name}`, 'sr'));
-      button.addEventListener('click', () => {
-        if (picked) {
-          store.remove(c);
-          const guest = guests.findIndex((g) => same(g, c));
-          if (guest >= 0) guests.splice(guest, 1);
-        } else store.add(c);
-        draw();
-        $('who').focus();
+      if (!picked) act('후보에 담기', () => store.add(c));
+      // 주소로 받아 담지 않은 곳도 한 번에 뺀다
+      act('빼기', () => {
+        if (picked) store.remove(c);
+        const guest = guests.findIndex((g) => same(g, c));
+        if (guest >= 0) guests.splice(guest, 1);
       });
-      li.append(about, button);
+      li.append(about, acts);
       return li;
     }));
 
@@ -171,15 +179,18 @@ const lists = [
     root.classList.toggle('side-by-side', !one);
     for (const item of items) {
       item.box.hidden = item.box.disabled = !one; // 숨긴 칸이 질문을 눌렀을 때 몰래 켜지지 않게 한다
+      // 나란히 볼 때는 질문 글이 숨긴 칸의 이름표로 남지 않게 한다
+      if (one) item.label.setAttribute('for', `c-${item.id}`);
+      else item.label.removeAttribute('for');
       item.cells.hidden = one;
       item.box.checked = store.checks(list[0] ?? unnamed).includes(item.id);
-      item.cells.replaceChildren(...(one ? [] : list.map((c) => {
+      item.cells.replaceChildren(...(one ? [] : list.map((c, n) => {
         const cell = make('label', '', 'cell');
         const box = make('input');
         box.type = 'checkbox';
         box.checked = store.checks(c).includes(item.id);
         box.addEventListener('change', () => setCheck(c, item.id, box.checked));
-        cell.append(box, make('span', c.name));
+        cell.append(box, make('span', labels[n]));
         return cell;
       })));
     }
@@ -214,7 +225,7 @@ const lists = [
   }
   draw();
 
-  const names = () => all().map((c) => c.name);
+  const names = () => candidateLabels(all(), regionName);
   const link = () => new URL(to(`/checklist/${kind}/${candidatesTo(all())}`), location.href).href;
 
   $('share').addEventListener('click', async () => {
@@ -245,8 +256,8 @@ const lists = [
   });
 
   $('ics').addEventListener('click', () => {
-    if (!date.value) {
-      said.textContent = words.noDate;
+    if (!isDate(date.value)) {
+      said.textContent = date.value ? '날짜를 다시 골라 주세요.' : words.noDate;
       date.focus();
       return;
     }
@@ -274,12 +285,12 @@ const lists = [
   .notice { margin-top: 1rem; padding: .7em 1em; background: var(--tongue-soft); border-radius: 10px; }
   .who { margin-top: 1.6rem; padding: 20px 22px 20px; background: var(--tongue); border-radius: 30px 30px 14px 14px; max-width: 40rem; }
   .who h2 { font-size: 1.4rem; }
-  .who h2:focus { outline: none; }
   .who p { margin-top: .4rem; }
   /* 후보 줄은 스크립트가 만든다 */
   #candidates :global(li) { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; border-bottom: 1.5px solid #e58f9e; }
   #candidates :global(b) { display: block; line-height: 1.4; }
   #candidates :global(div span) { font-size: .92rem; }
+  #candidates :global(.acts) { display: flex; flex: none; gap: .6rem; }
   #candidates :global(.progress + span::before) { content: ', '; }
   #candidates :global(button) { flex: none; min-height: 44px; padding: 0 .3rem; background: none; border: 0; color: var(--strap-deep); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
   #add { margin-top: 1rem; }
@@ -295,7 +306,8 @@ const lists = [
   .items { margin-top: .8rem; }
   .items li { display: grid; grid-template-columns: 30px 1fr; gap: 14px; padding-block: 1rem; border-top: 1.5px solid var(--line); }
   .side-by-side .items li { grid-template-columns: 1fr; }
-  .items label[for] { display: block; font-size: 1.14rem; font-weight: 700; line-height: 1.45; cursor: pointer; }
+  .items .q { display: block; font-size: 1.14rem; font-weight: 700; line-height: 1.45; }
+  .items .q[for] { cursor: pointer; }
   .items p { margin-top: .25rem; color: var(--ink-soft); font-size: .97rem; }
   .law { display: block; font-size: .85rem; }
   .items :global(input[type='checkbox']) {

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-dongtan",
@@ -16,19 +16,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 50,
-  "registered_open": 41,
+  "registered_open": 40,
   "registered_not_open": 2,
   "other_pet_license": 0,
-  "not_in_ledger": 6,
+  "not_in_ledger": 7,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 2,
-   "unverified": 4
+   "unverified": 5
   },
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 37,
+  "registered_open": 36,
   "registered_not_open": 2,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 41,
+   "registered_open": 40,
    "registered_not_open": 2,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -865,48 +865,6 @@
    "also_registered": []
   },
   {
-   "id": "3a9c0c49-6622-403f-9959-f386f0e1f3da",
-   "name": "벨라루시 애견미용학원 동탄점",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "3a9c0c49-6622-403f-9959-f386f0e1f3da"
-   ],
-   "names": [
-    "벨라루시 애견미용학원 동탄점"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "anthropic/claude-haiku-5.5"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "벨라루시 펫살롱",
-    "match_step": 2,
-    "address": "경기도 화성시 동탄구 동탄대로시범길 ***, ****호 (청계동, 시범 반도유보라 아이비파크*.*)",
-    "licensed_on": "2018-06-25",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "0313768812",
-    "work_type": null,
-    "lat": 37.199174,
-    "lon": 127.114278,
-    "nearest_vet": {
-     "name": "플로동물병원",
-     "distance_m": 0
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": [
-    "boarding"
-   ]
-  },
-  {
    "id": "af6d041f-3614-4074-a460-70b326a86dec",
    "name": "샤인멍 노작공원점",
    "class": "registered_open",
@@ -1482,7 +1440,7 @@
    "name": "펫바스로 동탄본점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "469ef34f-4366-4d0f-a7ae-f3006fc64e06"
    ],
@@ -1497,7 +1455,7 @@
    "record": {
     "ledger": "미용업",
     "name": "펫바스로 동탄",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 화성시 동탄구 지산*길 **-*, ***호 (영천동)",
     "licensed_on": "2022-01-13",
     "years": 4,
@@ -2001,11 +1959,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "펫바스로 동탄",
-    "match_step": 4,
+    "match_step": 1,
     "address": "경기도 화성시 동탄구 지산*길 **-*, ***호 (영천동)",
     "licensed_on": "2022-01-13",
     "years": 4,
@@ -3077,30 +3035,11 @@
    "services": [
     "anthropic/claude-haiku-5.5"
    ],
-   "class": "registered_open",
-   "detail": null,
+   "class": "not_in_ledger",
+   "detail": "unverified",
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "벨라루시 펫살롱",
-    "match_step": 2,
-    "address": "경기도 화성시 동탄구 동탄대로시범길 ***, ****호 (청계동, 시범 반도유보라 아이비파크*.*)",
-    "licensed_on": "2018-06-25",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "0313768812",
-    "work_type": null,
-    "lat": 37.199174,
-    "lon": 127.114278,
-    "nearest_vet": {
-     "name": "플로동물병원",
-     "distance_m": 0
-    },
-    "closed_boarding_within_30m": 0
-   },
+   "match_level": null,
+   "record": null,
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -3116,10 +3055,25 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
+   "ambiguous_reason": "several",
    "match_level": "exact",
    "record": null,
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "샤인멍 노작공원점",
+     "address": "경기도 화성시 동탄구 노작로*길 *, ***호 (반송동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "샤인멍 동탄호수점",
+     "address": "경기도 화성시 동탄구 동탄대로*길 **, *층 ***호 (산척동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,

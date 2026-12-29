@@ -33,6 +33,13 @@ edit('gwangju', (d) => {
 // 미용만 새 주로 바뀐 경우
 const groom = path.join(tmp, 'pets-grooming');
 for (const f of readdirSync(groom)) writeFileSync(path.join(groom, f), JSON.stringify({ ...JSON.parse(readFileSync(path.join(groom, f), 'utf8')), week: '2027-01-03' }));
+// 미용 색인만 새 자료로 바뀐 경우
+const groomIndex = path.join(groom, 'index.json');
+const index = JSON.parse(readFileSync(groomIndex, 'utf8'));
+index.as_of = '2027-01-05';
+index.services['new/model-1'] = '새 AI 1';
+Object.assign(index.sources.find((s: any) => s.ledger === '미용업'), { rows: 12345, as_of: '2027-01-05 09:00:00' });
+writeFileSync(groomIndex, JSON.stringify(index));
 // GitHub Pages는 저장소 이름이 주소에 붙는다. 끝의 빗금이 없어도 된다
 const ADDRESS = 'https://someone.example/any-repo';
 astroBuild(out, { DATA_DIR: tmp, SITE_URL: ADDRESS });
@@ -67,6 +74,19 @@ test('업종마다 측정 주가 다르면 화면마다 맞는 주를 적는다'
   assert.equal(foot('grooming/daejeon'), '2027년 1월 3일');
   const text = visible(page('grooming/daejeon', out));
   assert.ok(text.includes('AI 답은 2027년 1월 3일에 시작한 주까지 4주 동안'));
-  assert.ok(text.includes('이번 주 AI 답') && !text.includes('12월 27일'));
+  assert.ok(text.includes('1월 3일 주 AI 답') && !text.includes('12월 27일'));
   assert.match(visible(page('method', out)), /며칠 맡기기 [^/]*?2026년 12월 27일에 시작한 주까지 미용 맡기기 [^/]*?2027년 1월 3일에 시작한 주까지/);
+});
+
+test('방법 화면은 두 업종의 기준일, 출처, AI 서비스를 모두 반영한다', () => {
+  const html = page('method', out);
+  const text = visible(html);
+  const boarding = JSON.parse(readFileSync(path.join(tmp, 'pets-boarding/index.json'), 'utf8'));
+  const services = new Set([...Object.keys(boarding.services), ...Object.keys(index.services)]);
+  assert.ok(text.includes(`질문을 AI ${services.size}곳에 묻고`));
+  assert.ok(text.includes('새 AI 1'));
+  // 두 업종이 쓴 미용업 파일이 다르면 둘 다 적는다
+  const rows = html.match(/<tr[\s\S]*?<\/tr>/g)!.map(visible).filter((r) => r.includes('미용업'));
+  assert.ok(rows.some((r) => r.includes('12,345') && r.includes('2027-01-05')) && rows.some((r) => r.includes('2026-12-24')));
+  assert.ok(text.includes('미용업은 2027년 1월 5일'));
 });

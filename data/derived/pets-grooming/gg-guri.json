@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-guri",
@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 47,
-  "registered_open": 32,
+  "registered_open": 31,
   "registered_not_open": 2,
   "other_pet_license": 2,
-  "not_in_ledger": 11,
+  "not_in_ledger": 12,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 1,
    "not_business": 0,
-   "unverified": 10
+   "unverified": 11
   },
   "partial": {
    "registered_open": 3,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 30,
+  "registered_open": 29,
   "registered_not_open": 2,
   "other_pet_license": 2,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 32,
+   "registered_open": 31,
    "registered_not_open": 2,
    "other_pet_license": 2,
    "human_lodging": 0,
@@ -948,46 +948,6 @@
      "distance_m": 418
     },
     "closed_boarding_within_30m": 2
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "a5750eba-d412-46ed-aae3-a094e707ce7f",
-   "name": "아마존애견미용학원",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "a5750eba-d412-46ed-aae3-a094e707ce7f"
-   ],
-   "names": [
-    "아마존애견미용학원"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/naver-ai-overview"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "아마존",
-    "match_step": 2,
-    "address": "경기도 구리시 경춘로 *** (교문동)",
-    "licensed_on": "2018-05-03",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "0315640075",
-    "work_type": null,
-    "lat": 37.600621,
-    "lon": 127.12957,
-    "nearest_vet": {
-     "name": "아마존동물병원",
-     "distance_m": 0
-    },
-    "closed_boarding_within_30m": 0
    },
    "lodging": null,
    "other_region": null,
@@ -2914,30 +2874,11 @@
    "services": [
     "serpapi/naver-ai-overview"
    ],
-   "class": "registered_open",
-   "detail": null,
+   "class": "not_in_ledger",
+   "detail": "unverified",
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "아마존",
-    "match_step": 2,
-    "address": "경기도 구리시 경춘로 *** (교문동)",
-    "licensed_on": "2018-05-03",
-    "years": 8,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": "0315640075",
-    "work_type": null,
-    "lat": 37.600621,
-    "lon": 127.12957,
-    "nearest_vet": {
-     "name": "아마존동물병원",
-     "distance_m": 0
-    },
-    "closed_boarding_within_30m": 0
-   },
+   "match_level": null,
+   "record": null,
    "candidates": [],
    "lodging": null,
    "other_region": null,

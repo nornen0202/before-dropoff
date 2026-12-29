@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "suncheon",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 41,
-  "registered_open": 28,
+  "registered_open": 27,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "not_in_ledger": 12,
-  "ambiguous": 1,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 1,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 26,
+  "registered_open": 25,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 28,
+   "registered_open": 27,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -63,11 +63,11 @@
   }
  },
  "overrides": {
-  "total": 0,
+  "total": 1,
   "cut": 0,
   "link": 0,
   "unlink": 0,
-  "doubt": 0
+  "doubt": 1
  },
  "withheld": 0,
  "answer_terms": {
@@ -414,46 +414,6 @@
    "also_registered": [
     "boarding"
    ]
-  },
-  {
-   "id": "df1012f5-f015-4292-a21b-28d4efe19e6b",
-   "name": "그루미재이",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "exact",
-   "name_ids": [
-    "df1012f5-f015-4292-a21b-28d4efe19e6b"
-   ],
-   "names": [
-    "그루미재이"
-   ],
-   "mentions_4w": 2,
-   "services": [
-    "openai/gpt-6-luna"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "그루미재이",
-    "match_step": 1,
-    "address": "전남광주통합특별시 순천시 구암*길 **, ***동 ***호 (연향동, 송보파인빌아파트)",
-    "licensed_on": "2024-01-24",
-    "years": 2,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 34.946325,
-    "lon": 127.511353,
-    "nearest_vet": {
-     "name": "연향동물병원",
-     "distance_m": 251
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
   },
   {
    "id": "eb067032-fca1-4fce-bcd0-b8a4826646ac",
@@ -1804,34 +1764,27 @@
    "services": [
     "openai/gpt-6-luna"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "exact",
-   "record": {
-    "ledger": "미용업",
-    "name": "그루미재이",
-    "match_step": 1,
-    "address": "전남광주통합특별시 순천시 구암*길 **, ***동 ***호 (연향동, 송보파인빌아파트)",
-    "licensed_on": "2024-01-24",
-    "years": 2,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 34.946325,
-    "lon": 127.511353,
-    "nearest_vet": {
-     "name": "연향동물병원",
-     "distance_m": 251
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "그루미재이",
+     "address": "전남광주통합특별시 순천시 구암*길 **, ***동 ***호 (연향동, 송보파인빌아파트)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "doubt",
+    "reason": "답의 주소는 오천2길 18-4(오천동)인데 같은 이름의 등록 기록은 연향동 구암길이다. 옮긴 곳인지 확인하지 못했다",
+    "date": "2026-12-29"
+   },
    "quotes": [
     {
      "service": "openai/gpt-6-luna",

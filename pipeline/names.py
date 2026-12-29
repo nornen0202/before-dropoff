@@ -1,8 +1,10 @@
 """동물 영업 이름의 정규화, 단계별 정합, (가)~(마) 분류. 지점 충돌 검사는 나중에 더했다."""
+import math
 import re
 import unicodedata
 from collections import defaultdict
 
+from . import geo
 from .answers import PUNCT
 
 ANIMAL = r"애견|애완견|애완동물|애완|반려견|반려동물|반려묘|강아지|고양이|펫"
@@ -97,15 +99,30 @@ def active(row):
 
 
 def place(row):
-    """같은 곳인지 볼 때 쓰는 값: 지번주소의 읍면동까지(번지는 원본에서 가려져 있다)."""
-    lot = re.match(r"(.*?[가-힣0-9]+(?:동|읍|면|리|가))(?=\s|$)", row["지번주소"].strip())
-    return lot.group(1) if lot else address(row)
+    """같은 곳인지 볼 때 쓰는 값: 지번주소의 읍면동까지, 읍·면이면 그 뒤의 리까지(번지는 원본에서 가려져 있다)."""
+    lot = re.match(r"(.*?[가-힣0-9]+(?:동|리|가|[읍면](?:\s+[가-힣0-9]+리)?))(?=\s|$)", row["지번주소"].strip())
+    if lot:
+        return lot.group(1)
+    road = row["도로명주소"].strip()   # 지번주소가 빈 기록은 도로명주소의 시·군·구와 괄호 안의 동으로 본다
+    dong = re.search(r"\(([가-힣0-9]+[동리가])[,)]", road)
+    area = re.match(r"(?:\S+[도시군구](?=\s)\s*)+", road)
+    return f"{area.group().strip()} {dong.group(1)}" if dong and area else address(row)
+
+
+SAME_SPOT_M = 30
+
+
+def apart(a, b):
+    """다른 자리인지. 좌표가 둘 다 있으면 거리로, 아니면 읍면동(리)으로 본다."""
+    p, q = geo.point(a), geo.point(b)
+    return math.dist(p, q) > SAME_SPOT_M if p and q else place(a) != place(b)
 
 
 def build_index(rows, words=(), aliases=False):
+    """words를 주면 지역 이름을 뗀 열쇠와 떼지 않은 열쇠를 모두 넣는다. 한쪽만 넣으면 "옐레드 부천 신중동점"이 "옐레드"의 후보에서 빠진다."""
     index = [defaultdict(set), defaultdict(set), defaultdict(set)]
     for ident, row in rows.items():
-        for full, core in parse(row["사업장명"], words, aliases)[0]:
+        for full, core in {pair for w in ((), words) for pair in parse(row["사업장명"], w, aliases)[0]}:
             for tier, key in enumerate(keys(full, core)):
                 if key:
                     index[tier][key].add(ident)
@@ -148,7 +165,8 @@ def branch(name, regions=()):
             for region in sorted(regions, key=len, reverse=True):
                 if len(word) - len(region) >= 2:
                     word = word.removeprefix(region)
-            word = re.sub(r"[시군구읍면동역]$", "", word) if len(word) > 2 else word
+            if word.removesuffix("역") not in regions:   # "강릉역"은 강릉 전체가 아니라 역 앞이다
+                word = re.sub(r"[시군구읍면동역]$", "", word) if len(word) > 2 else word
             if len(word) >= 2:
                 places.add(word)
     return frozenset(places), number and int(number.group(1))
@@ -161,13 +179,37 @@ def regions_of(row):
     return short | {"광주"} if tokens and tokens[0].startswith("전남광주") else short
 
 
+def main_and_branch(name, row):
+    """한쪽은 자리를 말하지 않는 본점이고, 다른 쪽은 본점이 아닌 지점(역삼점, 스타필드수원직영점)인지."""
+    def says(text):
+        ends = [t for t in re.split(r"[\s()]+", unicodedata.normalize("NFKC", text).lower()) if t.endswith("점") and not NOT_BRANCH.search(t)]
+        return any(t == "본점" for t in ends), any(t.endswith("본점") for t in ends), bool(ends)
+
+    (bare_a, main_a, any_a), (bare_b, main_b, any_b) = says(name), says(row["사업장명"])
+    here = any(w in address(row) + row["지번주소"] for w in branch(name)[0])   # 논현점과 논현동에 있는 본점은 같은 곳일 수 있다
+    return bare_a and any_b and not main_b or bare_b and any_a and not main_a and not here
+
+
+def raw(name):
+    """지역을 떼지 않고 읽은 지점 이름. 역 앞의 지점은 "역"을 남긴다: 강릉역점은 강릉교동점의 앞부분이 아니다."""
+    return {w + "역" if w + "역점" in compact(name) else w for w in branch(name)[0]}
+
+
+def same_trade(name, row):
+    """한쪽에만 "학원"이 있으면 가르치는 곳과 해 주는 곳이다. 기준 업종에서는 잇지 않는다."""
+    return ("학원" in compact(name)) == ("학원" in compact(row["사업장명"]))
+
+
 def branch_relation(name, row):
     """두 이름의 지점 관계.
 
     same: 같은 지점. free: 한쪽에 견줄 지점 이름이 없다. clash: 서로 다르다.
     prefix: 한쪽이 다른 쪽의 앞부분이라 같은 지점일 수 있다(수원점과 수원광교점, 송도점과 송도1호점).
+    한쪽은 자리를 말하지 않는 본점인데 다른 쪽은 본점이 아닌 지점이면 clash다.
     """
     regions = regions_of(row)
+    if main_and_branch(name, row):
+        return "clash"
     (asked, n), (found, m) = branch(name, regions), branch(row["사업장명"], regions)
     if n and m and n != m:
         return "clash"
@@ -175,7 +217,7 @@ def branch_relation(name, row):
         return "same" if n and n == m and not asked and not found else "free"
     if asked & found:
         return "same" if n == m else "prefix"
-    asked, found = asked | branch(name)[0], found | branch(row["사업장명"])[0]
+    asked, found = asked | raw(name), found | raw(row["사업장명"])
     return "prefix" if any(a.startswith(b) or b.startswith(a) for a in asked for b in found) else "clash"
 
 
@@ -221,10 +263,14 @@ def match(name, words, rows, index, aliases=False, fits=branch_compatible):
 
 
 def settle(found, rows):
-    """영업 중인 기록이 있으면 그것만 본다. (대표 기록 식별자, 서로 다른 곳의 수)."""
-    live = [i for i in found if active(rows[i])] or list(found)
-    live.sort(key=lambda i: rows[i]["인허가일자"], reverse=True)
-    return live[0], len({place(rows[i]) for i in live})
+    """영업 중인 기록이 있으면 그것만 본다. 최근 인허가 순으로 (볼 기록 식별자들, 서로 다른 곳이 섞였는지).
+
+    영업 중인 기록은 좌표가 떨어져 있으면 같은 동이라도 다른 곳이다. 폐업 기록만 있으면 읍면동(리)으로만 가른다.
+    """
+    live = [i for i in found if active(rows[i])]
+    mine = sorted(live or found, key=lambda i: rows[i]["인허가일자"], reverse=True)
+    first = rows[mine[0]]
+    return mine, any(apart(rows[i], first) if live else place(rows[i]) != place(first) for i in mine)
 
 
 def bare(text, row):
@@ -268,17 +314,17 @@ def same_name(name, row):
 
 
 def classify(name, words, books, base, aliases=False, fits=branch_compatible):
-    """books: {업종: (행, 색인)}. (분류, 단계, 업종, 대표 행).
+    """books: {업종: (행, 색인)}. (분류, 단계, 업종, 대표 행. "마"면 후보 행들).
 
     다른 업종은 이름 전체가 같을 때만 잇는다. 업종 말을 떼야 같은 기록만 있으면 단계만 적은 (라)다. 흔한 말만 겹친 것일 수 있어 더 찾지 않는다.
     """
     rows, index = books[base]
-    found, tier = match(name, words, rows, index, aliases, fits)
+    found, tier = match(name, words, rows, index, aliases, lambda asked, row: fits(asked, row) and same_trade(asked, row))
     if found:
-        one, places = settle(found, rows)
-        if places > 1:
-            return "마", tier, base, None
-        return ("가" if active(rows[one]) else "나"), tier, base, rows[one]
+        mine, many = settle(found, rows)
+        if many:
+            return "마", tier, base, [rows[i] for i in mine]
+        return ("가" if active(rows[mine[0]]) else "나"), tier, base, rows[mine[0]]
     hits = []
     for kind, (rows, index) in books.items():
         if kind != base:
@@ -294,5 +340,5 @@ def classify(name, words, books, base, aliases=False, fits=branch_compatible):
     hits = [h for h in hits if h[0] == best]
     hits = [h for h in hits if active(h[2])] or hits
     if len({place(h[2]) for h in hits}) > 1:
-        return "마", best, "+".join(sorted({h[1] for h in hits})), None
+        return "마", best, "+".join(sorted({h[1] for h in hits})), [h[2] for h in hits]
     return "다", best, "+".join(sorted({h[1] for h in hits})), hits[0][2]

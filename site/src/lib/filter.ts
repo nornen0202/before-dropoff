@@ -21,6 +21,14 @@ export function km([a, b]: Spot, [c, d]: Spot): number {
   return 12742 * Math.asin(Math.sqrt(h));
 }
 
+/** 거리순으로 바꾼 뒤에 적는 말. 화면에 보이는 곳의 좌표만 본다. 좌표가 하나도 없으면 null */
+export function nearNote(items: { at: Spot | null; hidden: boolean }[], here: Spot): string | null {
+  const far = items.flatMap((i) => (!i.hidden && i.at ? [km(here, i.at)] : []));
+  if (!far.length) return null;
+  const first = Math.min(...far);
+  return first > 40 ? `가장 가까운 곳도 ${Math.round(first)}km쯤 떨어져 있어요.` : '가까운 순서로 바꿨어요.';
+}
+
 /** 가까운 순. 좌표가 없는 곳은 뒤에 두고 원래 순서를 지킨다. */
 export function byDistance<T extends { at: Spot | null }>(items: T[], here: Spot): { item: T; km: number | null }[] {
   return items

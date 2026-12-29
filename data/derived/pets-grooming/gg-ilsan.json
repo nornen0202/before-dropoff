@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gg-ilsan",
@@ -16,11 +16,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 64,
-  "registered_open": 47,
+  "registered_open": 46,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "not_in_ledger": 14,
-  "ambiguous": 1,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 2,
@@ -28,11 +28,11 @@
    "unverified": 12
   },
   "partial": {
-   "registered_open": 5,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
-   "ambiguous": 0,
+   "ambiguous": 1,
    "not_in_ledger_detail": {
     "human_lodging": 0,
     "other_region": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 42,
+  "registered_open": 41,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "human_lodging": 0,
   "other_region": 2,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 47,
+   "registered_open": 46,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -63,8 +63,8 @@
   }
  },
  "overrides": {
-  "total": 1,
-  "cut": 1,
+  "total": 0,
+  "cut": 0,
   "link": 0,
   "unlink": 0,
   "doubt": 0
@@ -111,46 +111,6 @@
     "nearest_vet": {
      "name": "현대동물병원",
      "distance_m": 232
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
-  {
-   "id": "5aec1e37-fbb0-4cd9-949c-20e9de694bd0",
-   "name": "hygge 휘게",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "5aec1e37-fbb0-4cd9-949c-20e9de694bd0"
-   ],
-   "names": [
-    "hygge 휘게"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/google-ai-overview"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "휘게",
-    "match_step": 4,
-    "address": "경기도 고양시 일산동구 대산로**번길 **-**, *층 (정발산동)",
-    "licensed_on": "2024-05-20",
-    "years": 2,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.668349,
-    "lon": 126.772078,
-    "nearest_vet": {
-     "name": "김 S 동물병원",
-     "distance_m": 226
     },
     "closed_boarding_within_30m": 0
    },
@@ -2221,16 +2181,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "anthropic/claude-haiku-5.5",
-     "scope": "block",
-     "terms": [
-      "대형견"
-     ],
-     "text": "- **컴피포우 (야당동)**: 국가 공인 반려견 스타일리스트 자격을 가진 미용사가 있고, 대형견 미용과 동시 미용이 가능하며, 미용 과정을 볼 수 있는 오픈형 공간입니다."
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "e8760c70-25b0-4793-a8ed-10898603f533",
@@ -3116,31 +3067,20 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "registered_open",
+   "class": "ambiguous",
    "detail": null,
    "ambiguous_reason": null,
    "match_level": "partial",
-   "record": {
-    "ledger": "미용업",
-    "name": "휘게",
-    "match_step": 4,
-    "address": "경기도 고양시 일산동구 대산로**번길 **-**, *층 (정발산동)",
-    "licensed_on": "2024-05-20",
-    "years": 2,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.668349,
-    "lon": 126.772078,
-    "nearest_vet": {
-     "name": "김 S 동물병원",
-     "distance_m": 226
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "candidates": [],
+   "record": null,
+   "candidates": [
+    {
+     "name": "휘게",
+     "address": "경기도 고양시 일산동구 대산로**번길 **-**, *층 (정발산동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
    "lodging": null,
    "other_region": null,
    "override": null,
@@ -4032,11 +3972,7 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": {
-    "action": "cut",
-    "reason": "답은 야당동의 미용실인데 백석동의 사람 숙소 \"컴피백석\"에 이어졌다. 상호가 다르다",
-    "date": "2026-12-27"
-   },
+   "override": null,
    "quotes": []
   },
   {

@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "kind": "grooming",
  "region": {
   "slug": "gangneung",
@@ -28,11 +28,11 @@
    "unverified": 6
   },
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
-   "ambiguous": 1,
+   "ambiguous": 0,
    "not_in_ledger_detail": {
     "human_lodging": 0,
     "other_region": 0,
@@ -48,7 +48,7 @@
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 1,
+   "registered_open": 0,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -153,8 +153,8 @@
     "lat": 37.763925,
     "lon": 128.87496,
     "nearest_vet": {
-     "name": "강원양돈축산업협동조합동물병원",
-     "distance_m": 215
+     "name": "나은동물병원",
+     "distance_m": 243
     },
     "closed_boarding_within_30m": 0
    },
@@ -448,8 +448,8 @@
     "lat": 37.768129,
     "lon": 128.910192,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 405
+     "name": "유동물병원",
+     "distance_m": 628
     },
     "closed_boarding_within_30m": 0
    },
@@ -532,8 +532,8 @@
     "lat": 37.779673,
     "lon": 128.915429,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 1715
+     "name": "유동물병원",
+     "distance_m": 1838
     },
     "closed_boarding_within_30m": 0
    },
@@ -613,8 +613,8 @@
     "lat": 37.754129,
     "lon": 128.916883,
     "nearest_vet": {
-     "name": "강릉축협동물병원",
-     "distance_m": 343
+     "name": "주주동물병원",
+     "distance_m": 1003
     },
     "closed_boarding_within_30m": 0
    },
@@ -667,7 +667,7 @@
    "name": "로젯펫살롱 교동본점",
    "class": "registered_open",
    "detail": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "name_ids": [
     "8174b888-20d4-4e98-bb0b-dafc8aa4083f"
    ],
@@ -682,7 +682,7 @@
    "record": {
     "ledger": "미용업",
     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
     "licensed_on": "2019-11-18",
     "years": 7,
@@ -904,8 +904,8 @@
     "lat": 37.766833,
     "lon": 128.909984,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 322
+     "name": "바른동물병원",
+     "distance_m": 529
     },
     "closed_boarding_within_30m": 0
    },
@@ -949,8 +949,8 @@
     "lat": 37.791307,
     "lon": 128.921048,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 3094
+     "name": "주주동물병원",
+     "distance_m": 3193
     },
     "closed_boarding_within_30m": 1
    },
@@ -1194,8 +1194,8 @@
     "lat": 37.757165,
     "lon": 128.92123,
     "nearest_vet": {
-     "name": "강릉축협동물병원",
-     "distance_m": 812
+     "name": "주주동물병원",
+     "distance_m": 866
     },
     "closed_boarding_within_30m": 0
    },
@@ -1435,8 +1435,8 @@
     "lat": 37.763924,
     "lon": 128.882928,
     "nearest_vet": {
-     "name": "강원양돈축산업협동조합동물병원",
-     "distance_m": 502
+     "name": "나은동물병원",
+     "distance_m": 520
     },
     "closed_boarding_within_30m": 0
    },
@@ -1598,8 +1598,8 @@
     "lat": 37.757165,
     "lon": 128.92123,
     "nearest_vet": {
-     "name": "강릉축협동물병원",
-     "distance_m": 812
+     "name": "주주동물병원",
+     "distance_m": 866
     },
     "closed_boarding_within_30m": 0
    },
@@ -1722,8 +1722,8 @@
     "lat": 37.754129,
     "lon": 128.916883,
     "nearest_vet": {
-     "name": "강릉축협동물병원",
-     "distance_m": 343
+     "name": "주주동물병원",
+     "distance_m": 1003
     },
     "closed_boarding_within_30m": 0
    },
@@ -1988,16 +1988,7 @@
    "lodging": null,
    "other_region": null,
    "override": null,
-   "quotes": [
-    {
-     "service": "serpapi/naver-ai-overview",
-     "scope": "block",
-     "terms": [
-      "예약제"
-     ],
-     "text": "| 그루머 댄 | 꼼꼼한 케어와 실력, 분리불안/시크한 성향 강아지 케어 가능 | 더휴 아파트 후문 위치, 예약제 운영 |"
-    }
-   ]
+   "quotes": []
   },
   {
    "id": "823fc50c-5630-44c3-9961-b120e2f8c2e2",
@@ -2026,8 +2017,8 @@
     "lat": 37.763925,
     "lon": 128.87496,
     "nearest_vet": {
-     "name": "강원양돈축산업협동조합동물병원",
-     "distance_m": 215
+     "name": "나은동물병원",
+     "distance_m": 243
     },
     "closed_boarding_within_30m": 0
    },
@@ -2102,8 +2093,8 @@
     "lat": 37.763924,
     "lon": 128.882928,
     "nearest_vet": {
-     "name": "강원양돈축산업협동조합동물병원",
-     "distance_m": 502
+     "name": "나은동물병원",
+     "distance_m": 520
     },
     "closed_boarding_within_30m": 0
    },
@@ -2361,11 +2352,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "exact",
    "record": {
     "ledger": "미용업",
     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
-    "match_step": 4,
+    "match_step": 1,
     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
     "licensed_on": "2019-11-18",
     "years": 7,
@@ -2900,8 +2891,8 @@
     "lat": 37.779673,
     "lon": 128.915429,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 1715
+     "name": "유동물병원",
+     "distance_m": 1838
     },
     "closed_boarding_within_30m": 0
    },
@@ -2957,17 +2948,10 @@
    ],
    "class": "ambiguous",
    "detail": null,
-   "ambiguous_reason": null,
-   "match_level": "partial",
+   "ambiguous_reason": "several",
+   "match_level": "exact",
    "record": null,
    "candidates": [
-    {
-     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
-     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
-     "open": true,
-     "status": "정상",
-     "closed_on": null
-    },
     {
      "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
      "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
@@ -2976,8 +2960,8 @@
      "closed_on": null
     },
     {
-     "name": "로젯펫 트레이닝 센터",
-     "address": "강원특별자치도 강릉시 성덕포남로***번길 ** (포남동)",
+     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
      "open": true,
      "status": "정상",
      "closed_on": null
@@ -3198,8 +3182,8 @@
     "lat": 37.768129,
     "lon": 128.910192,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 405
+     "name": "유동물병원",
+     "distance_m": 628
     },
     "closed_boarding_within_30m": 0
    },
@@ -3252,8 +3236,8 @@
     "lat": 37.768129,
     "lon": 128.910192,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 405
+     "name": "유동물병원",
+     "distance_m": 628
     },
     "closed_boarding_within_30m": 0
    },
@@ -3289,8 +3273,8 @@
     "lat": 37.766833,
     "lon": 128.909984,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 322
+     "name": "바른동물병원",
+     "distance_m": 529
     },
     "closed_boarding_within_30m": 0
    },
@@ -3326,8 +3310,8 @@
     "lat": 37.791307,
     "lon": 128.921048,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 3094
+     "name": "주주동물병원",
+     "distance_m": 3193
     },
     "closed_boarding_within_30m": 1
    },
@@ -3404,8 +3388,8 @@
     "lat": 37.791307,
     "lon": 128.921048,
     "nearest_vet": {
-     "name": "강남가축병원",
-     "distance_m": 3094
+     "name": "주주동물병원",
+     "distance_m": 3193
     },
     "closed_boarding_within_30m": 1
    },
@@ -3445,8 +3429,8 @@
     "lat": 37.757165,
     "lon": 128.92123,
     "nearest_vet": {
-     "name": "강릉축협동물병원",
-     "distance_m": 812
+     "name": "주주동물병원",
+     "distance_m": 866
     },
     "closed_boarding_within_30m": 0
    },
@@ -3556,8 +3540,8 @@
     "lat": 37.757165,
     "lon": 128.92123,
     "nearest_vet": {
-     "name": "강릉축협동물병원",
-     "distance_m": 812
+     "name": "주주동물병원",
+     "distance_m": 866
     },
     "closed_boarding_within_30m": 0
    },

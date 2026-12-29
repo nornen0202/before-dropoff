@@ -1,5 +1,5 @@
 {
- "schema": 9,
+ "schema": 10,
  "region": {
   "slug": "iksan",
   "name": "익산시",
@@ -27,13 +27,13 @@
    "unverified": 6
   },
   "partial": {
-   "registered_open": 2,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "not_in_ledger": 2,
+   "not_in_ledger": 1,
    "ambiguous": 0,
    "not_in_ledger_detail": {
-    "human_lodging": 2,
+    "human_lodging": 1,
     "other_region": 0,
     "not_business": 0,
     "unverified": 0
@@ -50,7 +50,7 @@
    "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
-   "human_lodging": 2,
+   "human_lodging": 1,
    "other_region": 0
   },
   "names": {
@@ -62,9 +62,9 @@
   }
  },
  "overrides": {
-  "total": 3,
+  "total": 4,
   "cut": 0,
-  "link": 3,
+  "link": 4,
   "unlink": 0,
   "doubt": 0
  },
@@ -195,8 +195,8 @@
     "lat": 35.96351,
     "lon": 126.93637,
     "nearest_vet": {
-     "name": "익산산업동물병원",
-     "distance_m": 1415
+     "name": "모현동물병원",
+     "distance_m": 1801
     },
     "closed_boarding_within_30m": 0
    },
@@ -318,8 +318,8 @@
     "lat": 35.952139,
     "lon": 126.941007,
     "nearest_vet": {
-     "name": "익산산업동물병원",
-     "distance_m": 171
+     "name": "모현동물병원",
+     "distance_m": 474
     },
     "closed_boarding_within_30m": 0
    },
@@ -1174,7 +1174,7 @@
    "name": "익산 호텔 커브",
    "class": "not_in_ledger",
    "detail": "human_lodging",
-   "match_level": "partial",
+   "match_level": null,
    "name_ids": [
     "07789312-8877-41f2-afac-4324fd53b3ad"
    ],
@@ -1186,17 +1186,7 @@
     "serpapi/naver-ai-overview"
    ],
    "record": null,
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "커브호텔A",
-     "커브호텔B"
-    ],
-    "matches": 2,
-    "address": "전북특별자치도 익산시 인북로1길 39 (인화동1가)"
-   },
+   "lodging": null,
    "other_region": null,
    "also_registered": []
   },
@@ -1312,8 +1302,8 @@
     "lat": 35.96351,
     "lon": 126.93637,
     "nearest_vet": {
-     "name": "익산산업동물병원",
-     "distance_m": 1415
+     "name": "모현동물병원",
+     "distance_m": 1801
     },
     "closed_boarding_within_30m": 0
    },
@@ -1360,8 +1350,8 @@
     "lat": 35.952139,
     "lon": 126.941007,
     "nearest_vet": {
-     "name": "익산산업동물병원",
-     "distance_m": 171
+     "name": "모현동물병원",
+     "distance_m": 474
     },
     "closed_boarding_within_30m": 0
    },
@@ -2151,11 +2141,11 @@
    "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": "manual",
    "record": {
     "ledger": "위탁관리업",
     "name": "익산애견테마파크",
-    "match_step": 4,
+    "match_step": 0,
     "address": "전북특별자치도 익산시 삼기면 진북로 ***-**",
     "licensed_on": "2021-06-02",
     "years": 5,
@@ -2175,7 +2165,11 @@
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 주소는 삼기면 진북로 294-18이고, 같은 길에 \"익산애견테마파크\"가 위탁관리업으로 영업 중이다",
+    "date": "2026-12-29"
+   },
    "quotes": []
   },
   {
@@ -2464,20 +2458,10 @@
    "class": "not_in_ledger",
    "detail": "human_lodging",
    "ambiguous_reason": null,
-   "match_level": "partial",
+   "match_level": null,
    "record": null,
    "candidates": [],
-   "lodging": {
-    "ledgers": [
-     "숙박업"
-    ],
-    "names": [
-     "커브호텔A",
-     "커브호텔B"
-    ],
-    "matches": 2,
-    "address": "전북특별자치도 익산시 인북로1길 39 (인화동1가)"
-   },
+   "lodging": null,
    "other_region": null,
    "override": null,
    "quotes": []
