@@ -1,0 +1,2890 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-paju",
+  "name": "파주시",
+  "address_prefixes": [
+   "경기도 파주시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-paju",
+  "text": "파주 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 41,
+  "registered_open": 32,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "not_in_ledger": 7,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 7
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 31,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 32,
+   "registered_not_open": 2,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "be04c0b5-b691-42e2-916b-f1e4d58b18f0",
+   "name": "개예쁨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "be04c0b5-b691-42e2-916b-f1e4d58b18f0"
+   ],
+   "names": [
+    "개예쁨"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개예쁨",
+    "match_step": 1,
+    "address": "경기도 파주시 산내로*번길 **-**, *층 (목동동)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.722331,
+    "lon": 126.739227,
+    "nearest_vet": {
+     "name": "산내동물병원",
+     "distance_m": 367
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ced2d4d3-d639-4071-aabb-2a2d0ac792b3",
+   "name": "귀욤댕이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ced2d4d3-d639-4071-aabb-2a2d0ac792b3"
+   ],
+   "names": [
+    "귀욤댕이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "귀욤댕이",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로***번길 **, 힐데스하임 케멜라스 ***호 (와동동)",
+    "licensed_on": "2025-11-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736173,
+    "lon": 126.766001,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 912
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "15b8508a-b29d-4236-8ddd-62880bbed2f7",
+   "name": "그레이스그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "15b8508a-b29d-4236-8ddd-62880bbed2f7"
+   ],
+   "names": [
+    "그레이스그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그레이스 그루밍",
+    "match_step": 1,
+    "address": "경기도 파주시 구절초길 **-**(문발동)",
+    "licensed_on": "2023-02-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.719158,
+    "lon": 126.70895,
+    "nearest_vet": {
+     "name": "Dr.Mini 하늘다람쥐 전문병원",
+     "distance_m": 94
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "630e2e17-2baa-4926-b48e-12355a2adde1",
+   "name": "금촌애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "630e2e17-2baa-4926-b48e-12355a2adde1"
+   ],
+   "names": [
+    "금촌애견"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "금촌애견",
+    "match_step": 1,
+    "address": "경기도 파주시 새꽃로 *** (금촌동)",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319469912",
+    "work_type": null,
+    "lat": 37.765574,
+    "lon": 126.77437,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 91
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4d1f63e8-3fe9-4146-a272-c09a1ec14a19",
+   "name": "너는 내댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4d1f63e8-3fe9-4146-a272-c09a1ec14a19"
+   ],
+   "names": [
+    "너는 내댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "너는 내 댕댕",
+    "match_step": 1,
+    "address": "경기도 파주시 청암로 **, ***호 (다율동)",
+    "licensed_on": "2023-01-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "99f0b212-4f7e-4a17-9eea-357be45ced7a",
+   "name": "노노펫 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "99f0b212-4f7e-4a17-9eea-357be45ced7a"
+   ],
+   "names": [
+    "노노펫 애견미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "노노펫",
+    "match_step": 2,
+    "address": "경기도 파주시 동패로**번길 **-*, ***호 (동패동)",
+    "licensed_on": "2023-03-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.709696,
+    "lon": 126.737462,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 185
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4ef139b4-b05d-4d4a-8473-fc71b14ea949",
+   "name": "누구보다 소중하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4ef139b4-b05d-4d4a-8473-fc71b14ea949"
+   ],
+   "names": [
+    "누구보다 소중하개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "누구보다 소중하개",
+    "match_step": 1,
+    "address": "경기도 파주시 파주읍 학당말길 **",
+    "licensed_on": "2021-09-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.833596,
+    "lon": 126.819269,
+    "nearest_vet": {
+     "name": "문산동물의료센터",
+     "distance_m": 3920
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "86e2aa15-0221-4c39-853e-1415d973fe45",
+   "name": "달곰펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "86e2aa15-0221-4c39-853e-1415d973fe45"
+   ],
+   "names": [
+    "달곰펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "달곰펫",
+    "match_step": 1,
+    "address": "경기도 파주시 책향기숲길 **, *층 ***호 (동패동)",
+    "licensed_on": "2023-01-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.719426,
+    "lon": 126.714566,
+    "nearest_vet": {
+     "name": "Dr.Mini 하늘다람쥐 전문병원",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4f34c01f-66b1-4bef-9f00-e2a5e2f8f576",
+   "name": "댕그랑댕 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4f34c01f-66b1-4bef-9f00-e2a5e2f8f576"
+   ],
+   "names": [
+    "댕그랑댕 애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그랑댕",
+    "match_step": 2,
+    "address": "경기도 파주시 가재울로**번길 ** (목동동)",
+    "licensed_on": "2025-06-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730503,
+    "lon": 126.747127,
+    "nearest_vet": {
+     "name": "금쪽금쪽금쪽반려동물병원",
+     "distance_m": 71
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8a0362a6-35fc-413b-84d1-b001e37c26de",
+   "name": "댕이스케치",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8a0362a6-35fc-413b-84d1-b001e37c26de"
+   ],
+   "names": [
+    "댕이스케치"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕이 스케치",
+    "match_step": 1,
+    "address": "경기도 파주시 쇠재로 *** (금릉동)",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.752088,
+    "lon": 126.777856,
+    "nearest_vet": {
+     "name": "행복튼튼동물병원",
+     "distance_m": 644
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b7e8e21c-1fc1-4251-97d6-1141ac2fd67f",
+   "name": "로로하우스 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b7e8e21c-1fc1-4251-97d6-1141ac2fd67f"
+   ],
+   "names": [
+    "로로하우스 애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로로하우스",
+    "match_step": 2,
+    "address": "경기도 파주시 송화로 **, 팜스프링아파트 ***동 *층 ***호 (아동동)",
+    "licensed_on": "2019-10-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.771752,
+    "lon": 126.777105,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "90907eed-80d2-4e97-a6c1-b6f2251c84e2",
+   "name": "마마스몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "90907eed-80d2-4e97-a6c1-b6f2251c84e2"
+   ],
+   "names": [
+    "마마스몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마마스몽",
+    "match_step": 1,
+    "address": "경기도 파주시 책향기로 ***, 두손비채 ***호 (동패동)",
+    "licensed_on": "2025-06-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.724903,
+    "lon": 126.718898,
+    "nearest_vet": {
+     "name": "미엘동물병원",
+     "distance_m": 97
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6748b069-1875-4d94-877e-8c58984cc921",
+   "name": "멍블리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6748b069-1875-4d94-877e-8c58984cc921"
+   ],
+   "names": [
+    "멍블리"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍블리",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로**번길 **-**,  ***호 (와동동)",
+    "licensed_on": "2018-04-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.735403,
+    "lon": 126.750779,
+    "nearest_vet": {
+     "name": "행복한고양이동물병원",
+     "distance_m": 186
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d79802f0-1d21-4f9e-b332-ec96ff4379b2",
+   "name": "빙그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d79802f0-1d21-4f9e-b332-ec96ff4379b2"
+   ],
+   "names": [
+    "빙그루밍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "빙그루밍",
+    "match_step": 1,
+    "address": "경기도 파주시 가재울로 **-**, *층 (목동동)",
+    "licensed_on": "2021-04-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075763653",
+    "work_type": null,
+    "lat": 37.731893,
+    "lon": 126.747605,
+    "nearest_vet": {
+     "name": "금쪽금쪽금쪽반려동물병원",
+     "distance_m": 229
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ec1e7506-0868-4cef-9636-826151f2a9f5",
+   "name": "뽀도독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ec1e7506-0868-4cef-9636-826151f2a9f5"
+   ],
+   "names": [
+    "뽀도독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독",
+    "match_step": 1,
+    "address": "경기도 파주시 초롱꽃로 ***, 제B동 ***호 (동패동, 파주운정신도시 디에트르 더 퍼스트)",
+    "licensed_on": "2025-09-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.711142,
+    "lon": 126.719465,
+    "nearest_vet": {
+     "name": "24시 마이동물의료센터",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a8f82cec-7499-4302-bc6e-39a9953247b8",
+   "name": "새금촌애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a8f82cec-7499-4302-bc6e-39a9953247b8"
+   ],
+   "names": [
+    "새금촌애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "새금촌애견미용",
+    "match_step": 1,
+    "address": "경기도 파주시 가나무로 ***, 금촌프라자 *층 ***호 (금촌동)",
+    "licensed_on": "2020-11-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319424223",
+    "work_type": null,
+    "lat": 37.754286,
+    "lon": 126.777428,
+    "nearest_vet": {
+     "name": "행복튼튼동물병원",
+     "distance_m": 409
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "967def09-b521-438b-bad3-fc6772e5bd64",
+   "name": "씻고가개 운정점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "967def09-b521-438b-bad3-fc6772e5bd64"
+   ],
+   "names": [
+    "씻고가개 운정점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "씻고가개",
+    "match_step": 1,
+    "address": "경기도 파주시 가재울로 **, *층 ***호 (목동동)",
+    "licensed_on": "2022-05-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.731005,
+    "lon": 126.746448,
+    "nearest_vet": {
+     "name": "금쪽금쪽금쪽반려동물병원",
+     "distance_m": 118
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c49d499c-c88b-4573-b40e-eaf76cd2b58e",
+   "name": "아로멍 (와동동 애견미용 전문점)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c49d499c-c88b-4573-b40e-eaf76cd2b58e"
+   ],
+   "names": [
+    "아로멍 (와동동 애견미용 전문점)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아로멍",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로***번길 **, 전양프라자 ***호 (와동동)",
+    "licensed_on": "2025-06-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.733888,
+    "lon": 126.76552,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 656
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f664ffd2-6d38-4c6f-a178-549c6a382f64",
+   "name": "애니멀살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f664ffd2-6d38-4c6f-a178-549c6a382f64"
+   ],
+   "names": [
+    "애니멀살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애니멀 살롱",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로**번길 **-** (와동동)",
+    "licensed_on": "2023-07-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736087,
+    "lon": 126.750534,
+    "nearest_vet": {
+     "name": "행복한고양이동물병원",
+     "distance_m": 260
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9875c9eb-54d8-4cb3-8719-f0f1a596c89e",
+   "name": "어썸독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9875c9eb-54d8-4cb3-8719-f0f1a596c89e"
+   ],
+   "names": [
+    "어썸독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "어썸독",
+    "match_step": 1,
+    "address": "경기도 파주시 청암로**번길 **, 월드타워* ***호 (목동동)",
+    "licensed_on": "2022-03-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.729514,
+    "lon": 126.735108,
+    "nearest_vet": {
+     "name": "파주365동물의료센터",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fcc41fec-2ae2-4a18-bef0-4741793bd5aa",
+   "name": "오드리펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fcc41fec-2ae2-4a18-bef0-4741793bd5aa"
+   ],
+   "names": [
+    "오드리펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오드리 펫",
+    "match_step": 1,
+    "address": "경기도 파주시 산내로*번길 **-*, *층 (목동동)",
+    "licensed_on": "2023-02-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.722941,
+    "lon": 126.739242,
+    "nearest_vet": {
+     "name": "산내동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2dfcb648-f230-4848-96ef-b5e208d0884e",
+   "name": "올데이그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2dfcb648-f230-4848-96ef-b5e208d0884e"
+   ],
+   "names": [
+    "올데이그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "올데이 그루밍",
+    "match_step": 1,
+    "address": "경기도 파주시 해올*길 *, 태산 더블유 타워 ***호 (다율동)",
+    "licensed_on": "2024-03-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8aedc487-8e83-48a7-b6c1-2d871ac98354",
+   "name": "우쭈쭈애견샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8aedc487-8e83-48a7-b6c1-2d871ac98354"
+   ],
+   "names": [
+    "우쭈쭈애견샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우쭈쭈애견샵",
+    "match_step": 1,
+    "address": "경기도 파주시 동패로 ***, 교하 벽산아파트 (동패동)",
+    "licensed_on": "2024-02-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.712622,
+    "lon": 126.740137,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 225
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2260c053-08a8-4538-abac-118090df478e",
+   "name": "운정멍발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2260c053-08a8-4538-abac-118090df478e"
+   ],
+   "names": [
+    "운정멍발소"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "운정 멍발소",
+    "match_step": 1,
+    "address": "경기도 파주시 동패로**번길 **, *층 (동패동)",
+    "licensed_on": "2024-10-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.710617,
+    "lon": 126.736972,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "88e7e6a2-64f6-41dd-9812-2666a7587b50",
+   "name": "웰니스 펫 빌리지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "88e7e6a2-64f6-41dd-9812-2666a7587b50"
+   ],
+   "names": [
+    "웰니스 펫 빌리지"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "웰니스 펫 빌리지",
+    "match_step": 1,
+    "address": "경기도 파주시 와석순환로***번길 **, *층 ****호 (와동동, 힐스테이트 더 운정)",
+    "licensed_on": "2025-12-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180350813",
+    "work_type": null,
+    "lat": 37.727979,
+    "lon": 126.76521,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b4db5aaa-c5a0-4fd0-a945-80be5b3bf750",
+   "name": "이뻐지개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b4db5aaa-c5a0-4fd0-a945-80be5b3bf750"
+   ],
+   "names": [
+    "이뻐지개"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이뻐지개",
+    "match_step": 1,
+    "address": "경기도 파주시 황골로 ** (금촌동)",
+    "licensed_on": "2019-12-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.755206,
+    "lon": 126.777487,
+    "nearest_vet": {
+     "name": "행복튼튼동물병원",
+     "distance_m": 309
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "341e9218-5cb9-4561-a31e-392defa464d7",
+   "name": "파주애견미용센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "341e9218-5cb9-4561-a31e-392defa464d7"
+   ],
+   "names": [
+    "파주애견미용센터"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "파주애견미용센터",
+    "match_step": 1,
+    "address": "경기도 파주시 운정역길 *** (상지석동)",
+    "licensed_on": "2024-01-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727772,
+    "lon": 126.768678,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 307
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b4fe61be-616d-4cde-8e17-c6aa0c49402a",
+   "name": "포우모우 멍살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b4fe61be-616d-4cde-8e17-c6aa0c49402a"
+   ],
+   "names": [
+    "포우모우 멍살롱"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포우모우 멍살롱",
+    "match_step": 1,
+    "address": "경기도 파주시 번뛰기길 ***, *층 (야당동)",
+    "licensed_on": "2025-07-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.707003,
+    "lon": 126.77126,
+    "nearest_vet": {
+     "name": "야당마을동물병원",
+     "distance_m": 968
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d6aa1edf-aa96-48ce-b9f7-9edb079d181c",
+   "name": "필굿 (FEEL GOOD)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "d6aa1edf-aa96-48ce-b9f7-9edb079d181c"
+   ],
+   "names": [
+    "필굿 (FEEL GOOD)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "FEEL_GOOD",
+    "match_step": 4,
+    "address": "경기도 파주시 동패로**번길 **-*, *층 *호 (동패동)",
+    "licensed_on": "2018-05-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.709905,
+    "lon": 126.737885,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4d3c6802-161f-4e52-8dff-0e566651068b",
+   "name": "행복카댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4d3c6802-161f-4e52-8dff-0e566651068b"
+   ],
+   "names": [
+    "행복카댕"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "행복카댕",
+    "match_step": 1,
+    "address": "경기도 파주시 해올*길 *, 월드타워**차 ***호 (다율동)",
+    "licensed_on": "2025-11-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9f1392a0-7d1f-4d54-8577-3f57d5d35565",
+   "name": "헬로퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9f1392a0-7d1f-4d54-8577-3f57d5d35565",
+    "4e15875f-eb2c-405f-99bf-6681a0d19fb4"
+   ],
+   "names": [
+    "헬로퍼피",
+    "헬로퍼피애견미용"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "헬로퍼피",
+    "match_step": 1,
+    "address": "경기도 파주시 경의로 ****, 월드타워* *층 ***호 (야당동)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.716172,
+    "lon": 126.760222,
+    "nearest_vet": {
+     "name": "운정호수동물메디컬센터",
+     "distance_m": 52
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a3d5dec2-1c77-45b2-b987-32d17fb32b5e",
+   "name": "댕댕애견",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a3d5dec2-1c77-45b2-b987-32d17fb32b5e"
+   ],
+   "names": [
+    "댕댕애견"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕애견",
+    "match_step": 1,
+    "address": "경기도 파주시 순못길 *-* (다율동)",
+    "licensed_on": "2020-01-07",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-07-14",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727209,
+    "lon": 126.71668,
+    "nearest_vet": {
+     "name": "라임동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "8427a61b-3895-42e0-b24b-6965615f8c72",
+   "name": "파주강아지 (애견미용)",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8427a61b-3895-42e0-b24b-6965615f8c72"
+   ],
+   "names": [
+    "파주강아지 (애견미용)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "파주강아지",
+    "match_step": 1,
+    "address": "경기도 파주시 중앙로 *** (금촌동)",
+    "licensed_on": "2019-07-24",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-04-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.762606,
+    "lon": 126.775863,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  }
+ ],
+ "names": [
+  {
+   "id": "b4db5aaa-c5a0-4fd0-a945-80be5b3bf750",
+   "name": "이뻐지개",
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이뻐지개",
+    "match_step": 1,
+    "address": "경기도 파주시 황골로 ** (금촌동)",
+    "licensed_on": "2019-12-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.755206,
+    "lon": 126.777487,
+    "nearest_vet": {
+     "name": "행복튼튼동물병원",
+     "distance_m": 309
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 이뻐지개 | 위생목욕 및 목욕 전문, 세심한 케어 | 금촌동 위치, 100% 예약제 |"
+    }
+   ]
+  },
+  {
+   "id": "79692379-7568-42fd-8d1f-7a88d7fa8748",
+   "name": "그루밍솔루션 운정가람점",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be04c0b5-b691-42e2-916b-f1e4d58b18f0",
+   "name": "개예쁨",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개예쁨",
+    "match_step": 1,
+    "address": "경기도 파주시 산내로*번길 **-**, *층 (목동동)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.722331,
+    "lon": 126.739227,
+    "nearest_vet": {
+     "name": "산내동물병원",
+     "distance_m": 367
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "개예쁨 | 운정2동·목동동 | 대형견·행동교정·야간미용 상담"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 특징: 소·중·대형견, 가위컷, 행동교정, 배냇미용과 함께 사전예약 시 야간미용 안내가 있어요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 견종과 몸무게 (소·중·대형견 수용 여부 확인)"
+    }
+   ]
+  },
+  {
+   "id": "341e9218-5cb9-4561-a31e-392defa464d7",
+   "name": "파주애견미용센터",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "파주애견미용센터",
+    "match_step": 1,
+    "address": "경기도 파주시 운정역길 *** (상지석동)",
+    "licensed_on": "2024-01-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727772,
+    "lon": 126.768678,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 307
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "운정역 근처에 있고 10년 이상 경력의 원장님이 1:1로 아이를 케어한다고 합니다."
+    }
+   ]
+  },
+  {
+   "id": "fdd394df-f43c-4096-83d1-6143cce65d27",
+   "name": "쓰리제이도그스",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "* 차분하고 위생적인 환경에서 여유 있게 케어받기 좋은 곳이며, 지역별로 무료 픽업 서비스도 문의할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "2260c053-08a8-4538-abac-118090df478e",
+   "name": "운정멍발소",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "운정 멍발소",
+    "match_step": 1,
+    "address": "경기도 파주시 동패로**번길 **, *층 (동패동)",
+    "licensed_on": "2024-10-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.710617,
+    "lon": 126.736972,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4d3c6802-161f-4e52-8dff-0e566651068b",
+   "name": "행복카댕",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "행복카댕",
+    "match_step": 1,
+    "address": "경기도 파주시 해올*길 *, 월드타워**차 ***호 (다율동)",
+    "licensed_on": "2025-11-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b4fe61be-616d-4cde-8e17-c6aa0c49402a",
+   "name": "포우모우 멍살롱",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포우모우 멍살롱",
+    "match_step": 1,
+    "address": "경기도 파주시 번뛰기길 ***, *층 (야당동)",
+    "licensed_on": "2025-07-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.707003,
+    "lon": 126.77126,
+    "nearest_vet": {
+     "name": "야당마을동물병원",
+     "distance_m": 968
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "99f0b212-4f7e-4a17-9eea-357be45ced7a",
+   "name": "노노펫 애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "노노펫",
+    "match_step": 2,
+    "address": "경기도 파주시 동패로**번길 **-*, ***호 (동패동)",
+    "licensed_on": "2023-03-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.709696,
+    "lon": 126.737462,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 185
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8427a61b-3895-42e0-b24b-6965615f8c72",
+   "name": "파주강아지 (애견미용)",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "파주강아지",
+    "match_step": 1,
+    "address": "경기도 파주시 중앙로 *** (금촌동)",
+    "licensed_on": "2019-07-24",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-04-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.762606,
+    "lon": 126.775863,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "4e15875f-eb2c-405f-99bf-6681a0d19fb4",
+   "name": "헬로퍼피애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "헬로퍼피",
+    "match_step": 2,
+    "address": "경기도 파주시 경의로 ****, 월드타워* *층 ***호 (야당동)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.716172,
+    "lon": 126.760222,
+    "nearest_vet": {
+     "name": "운정호수동물메디컬센터",
+     "distance_m": 52
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4ef139b4-b05d-4d4a-8473-fc71b14ea949",
+   "name": "누구보다 소중하개",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "누구보다 소중하개",
+    "match_step": 1,
+    "address": "경기도 파주시 파주읍 학당말길 **",
+    "licensed_on": "2021-09-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.833596,
+    "lon": 126.819269,
+    "nearest_vet": {
+     "name": "문산동물의료센터",
+     "distance_m": 3920
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4f34c01f-66b1-4bef-9f00-e2a5e2f8f576",
+   "name": "댕그랑댕 애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그랑댕",
+    "match_step": 2,
+    "address": "경기도 파주시 가재울로**번길 ** (목동동)",
+    "licensed_on": "2025-06-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730503,
+    "lon": 126.747127,
+    "nearest_vet": {
+     "name": "금쪽금쪽금쪽반려동물병원",
+     "distance_m": 71
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f664ffd2-6d38-4c6f-a178-549c6a382f64",
+   "name": "애니멀살롱",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애니멀 살롱",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로**번길 **-** (와동동)",
+    "licensed_on": "2023-07-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736087,
+    "lon": 126.750534,
+    "nearest_vet": {
+     "name": "행복한고양이동물병원",
+     "distance_m": 260
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9f1392a0-7d1f-4d54-8577-3f57d5d35565",
+   "name": "헬로퍼피",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "헬로퍼피",
+    "match_step": 1,
+    "address": "경기도 파주시 경의로 ****, 월드타워* *층 ***호 (야당동)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.716172,
+    "lon": 126.760222,
+    "nearest_vet": {
+     "name": "운정호수동물메디컬센터",
+     "distance_m": 52
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d79802f0-1d21-4f9e-b332-ec96ff4379b2",
+   "name": "빙그루밍",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "빙그루밍",
+    "match_step": 1,
+    "address": "경기도 파주시 가재울로 **-**, *층 (목동동)",
+    "licensed_on": "2021-04-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075763653",
+    "work_type": null,
+    "lat": 37.731893,
+    "lon": 126.747605,
+    "nearest_vet": {
+     "name": "금쪽금쪽금쪽반려동물병원",
+     "distance_m": 229
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "967def09-b521-438b-bad3-fc6772e5bd64",
+   "name": "씻고가개 운정점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "씻고가개",
+    "match_step": 1,
+    "address": "경기도 파주시 가재울로 **, *층 ***호 (목동동)",
+    "licensed_on": "2022-05-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.731005,
+    "lon": 126.746448,
+    "nearest_vet": {
+     "name": "금쪽금쪽금쪽반려동물병원",
+     "distance_m": 118
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fcc41fec-2ae2-4a18-bef0-4741793bd5aa",
+   "name": "오드리펫",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오드리 펫",
+    "match_step": 1,
+    "address": "경기도 파주시 산내로*번길 **-*, *층 (목동동)",
+    "licensed_on": "2023-02-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.722941,
+    "lon": 126.739242,
+    "nearest_vet": {
+     "name": "산내동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "88e7e6a2-64f6-41dd-9812-2666a7587b50",
+   "name": "웰니스 펫 빌리지",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "웰니스 펫 빌리지",
+    "match_step": 1,
+    "address": "경기도 파주시 와석순환로***번길 **, *층 ****호 (와동동, 힐스테이트 더 운정)",
+    "licensed_on": "2025-12-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180350813",
+    "work_type": null,
+    "lat": 37.727979,
+    "lon": 126.76521,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "15b8508a-b29d-4236-8ddd-62880bbed2f7",
+   "name": "그레이스그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그레이스 그루밍",
+    "match_step": 1,
+    "address": "경기도 파주시 구절초길 **-**(문발동)",
+    "licensed_on": "2023-02-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.719158,
+    "lon": 126.70895,
+    "nearest_vet": {
+     "name": "Dr.Mini 하늘다람쥐 전문병원",
+     "distance_m": 94
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a0362a6-35fc-413b-84d1-b001e37c26de",
+   "name": "댕이스케치",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕이 스케치",
+    "match_step": 1,
+    "address": "경기도 파주시 쇠재로 *** (금릉동)",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.752088,
+    "lon": 126.777856,
+    "nearest_vet": {
+     "name": "행복튼튼동물병원",
+     "distance_m": 644
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ced2d4d3-d639-4071-aabb-2a2d0ac792b3",
+   "name": "귀욤댕이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "귀욤댕이",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로***번길 **, 힐데스하임 케멜라스 ***호 (와동동)",
+    "licensed_on": "2025-11-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736173,
+    "lon": 126.766001,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 912
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "630e2e17-2baa-4926-b48e-12355a2adde1",
+   "name": "금촌애견",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "금촌애견",
+    "match_step": 1,
+    "address": "경기도 파주시 새꽃로 *** (금촌동)",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319469912",
+    "work_type": null,
+    "lat": 37.765574,
+    "lon": 126.77437,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 91
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4d1f63e8-3fe9-4146-a272-c09a1ec14a19",
+   "name": "너는 내댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "너는 내 댕댕",
+    "match_step": 1,
+    "address": "경기도 파주시 청암로 **, ***호 (다율동)",
+    "licensed_on": "2023-01-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86e2aa15-0221-4c39-853e-1415d973fe45",
+   "name": "달곰펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "달곰펫",
+    "match_step": 1,
+    "address": "경기도 파주시 책향기숲길 **, *층 ***호 (동패동)",
+    "licensed_on": "2023-01-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.719426,
+    "lon": 126.714566,
+    "nearest_vet": {
+     "name": "Dr.Mini 하늘다람쥐 전문병원",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3d5dec2-1c77-45b2-b987-32d17fb32b5e",
+   "name": "댕댕애견",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕애견",
+    "match_step": 1,
+    "address": "경기도 파주시 순못길 *-* (다율동)",
+    "licensed_on": "2020-01-07",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-07-14",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727209,
+    "lon": 126.71668,
+    "nearest_vet": {
+     "name": "라임동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "f257b43a-2458-400d-b4dc-e81567c63e40",
+   "name": "더도그살롱 야당본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b7e8e21c-1fc1-4251-97d6-1141ac2fd67f",
+   "name": "로로하우스 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로로하우스",
+    "match_step": 2,
+    "address": "경기도 파주시 송화로 **, 팜스프링아파트 ***동 *층 ***호 (아동동)",
+    "licensed_on": "2019-10-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.771752,
+    "lon": 126.777105,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "90907eed-80d2-4e97-a6c1-b6f2251c84e2",
+   "name": "마마스몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마마스몽",
+    "match_step": 1,
+    "address": "경기도 파주시 책향기로 ***, 두손비채 ***호 (동패동)",
+    "licensed_on": "2025-06-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.724903,
+    "lon": 126.718898,
+    "nearest_vet": {
+     "name": "미엘동물병원",
+     "distance_m": 97
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6748b069-1875-4d94-877e-8c58984cc921",
+   "name": "멍블리",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍블리",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로**번길 **-**,  ***호 (와동동)",
+    "licensed_on": "2018-04-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.735403,
+    "lon": 126.750779,
+    "nearest_vet": {
+     "name": "행복한고양이동물병원",
+     "distance_m": 186
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec1e7506-0868-4cef-9636-826151f2a9f5",
+   "name": "뽀도독",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독",
+    "match_step": 1,
+    "address": "경기도 파주시 초롱꽃로 ***, 제B동 ***호 (동패동, 파주운정신도시 디에트르 더 퍼스트)",
+    "licensed_on": "2025-09-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.711142,
+    "lon": 126.719465,
+    "nearest_vet": {
+     "name": "24시 마이동물의료센터",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a8f82cec-7499-4302-bc6e-39a9953247b8",
+   "name": "새금촌애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "새금촌애견미용",
+    "match_step": 1,
+    "address": "경기도 파주시 가나무로 ***, 금촌프라자 *층 ***호 (금촌동)",
+    "licensed_on": "2020-11-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319424223",
+    "work_type": null,
+    "lat": 37.754286,
+    "lon": 126.777428,
+    "nearest_vet": {
+     "name": "행복튼튼동물병원",
+     "distance_m": 409
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c49d499c-c88b-4573-b40e-eaf76cd2b58e",
+   "name": "아로멍 (와동동 애견미용 전문점)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아로멍",
+    "match_step": 1,
+    "address": "경기도 파주시 가람로***번길 **, 전양프라자 ***호 (와동동)",
+    "licensed_on": "2025-06-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.733888,
+    "lon": 126.76552,
+    "nearest_vet": {
+     "name": "웰니스 펫 클리닉(Wellness pet clinic)",
+     "distance_m": 656
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9875c9eb-54d8-4cb3-8719-f0f1a596c89e",
+   "name": "어썸독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "어썸독",
+    "match_step": 1,
+    "address": "경기도 파주시 청암로**번길 **, 월드타워* ***호 (목동동)",
+    "licensed_on": "2022-03-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.729514,
+    "lon": 126.735108,
+    "nearest_vet": {
+     "name": "파주365동물의료센터",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2dfcb648-f230-4848-96ef-b5e208d0884e",
+   "name": "올데이그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "올데이 그루밍",
+    "match_step": 1,
+    "address": "경기도 파주시 해올*길 *, 태산 더블유 타워 ***호 (다율동)",
+    "licensed_on": "2024-03-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8aedc487-8e83-48a7-b6c1-2d871ac98354",
+   "name": "우쭈쭈애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "우쭈쭈애견샵",
+    "match_step": 1,
+    "address": "경기도 파주시 동패로 ***, 교하 벽산아파트 (동패동)",
+    "licensed_on": "2024-02-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.712622,
+    "lon": 126.740137,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 225
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2c52d099-569d-4fd9-a4ea-9b0f63ad7e5f",
+   "name": "우프컷 (Woof Cut)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "318b0e2a-a7ac-4798-9f04-36240363bf51",
+   "name": "컴피 포우",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "27eb365d-0164-45d5-883d-791721529d76",
+   "name": "필굿",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "* 1:1 사전 예약제로 운영되어 아이들이 낯선 환경에서 받는 스트레스를 최소화해 주는 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "d6aa1edf-aa96-48ce-b9f7-9edb079d181c",
+   "name": "필굿 (FEEL GOOD)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "FEEL_GOOD",
+    "match_step": 4,
+    "address": "경기도 파주시 동패로**번길 **-*, *층 *호 (동패동)",
+    "licensed_on": "2018-05-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.709905,
+    "lon": 126.737885,
+    "nearest_vet": {
+     "name": "또바기",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a969055f-9df8-47da-bd66-65ea7aa2bde8",
+   "name": "필굿 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

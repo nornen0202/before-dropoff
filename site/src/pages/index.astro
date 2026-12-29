@@ -1,0 +1,153 @@
+---
+import { SITE } from '../../site.config.ts';
+import Strap from '../components/Strap.astro';
+import Base from '../layouts/Base.astro';
+import { KIND_LIST, KINDS, loadIndex, loadRegions } from '../lib/data.ts';
+import { to } from '../lib/url.ts';
+import { byProvince, center, placesAndNames } from '../lib/view.ts';
+
+const kinds = KIND_LIST.map((kind) => {
+  const { counts, place_counts: places } = loadIndex(kind);
+  const regions = loadRegions(kind);
+  const provinces = byProvince(regions);
+  const labels = new Map(provinces.flatMap((p) => p.regions.map((r) => [r.slug, r.label])));
+  const spots = regions.map((r) => ({ href: to(`/${KINDS[kind].slug}/${r.region.slug}/`), label: labels.get(r.region.slug), at: center(r) })).filter((s) => s.at);
+  return { kind, ...KINDS[kind], counts, places, regions, provinces, spots };
+});
+const found = kinds.map((k) => `${k.noun} ${placesAndNames(k.places, 'registered_open')}`).join(', ');
+---
+<Base title={`${SITE.name}: AI가 부른 애견호텔과 미용실, 등록 기록부터 확인`} description={`AI가 부른 이름을 등록 자료와 맞춰 보니 등록·영업이 확인된 곳은 ${found}이에요. 맡길 곳을 고를 때 전화로 물어볼 것까지 챙겨 드려요.`}>
+  <div class="wrap intro">
+    <h1>AI가 알려 준 호텔과 미용실, 등록된 곳부터 확인하세요</h1>
+    <p>AI가 부른 이름을 행정안전부 등록 자료와 맞춰 보고, 맡기기 전에 물어볼 것을 챙겨 드려요.</p>
+  </div>
+  <div class="choose">
+    {kinds.map((k) => <div data-for={k.kind}><Strap counts={k.counts} places={k.places} /></div>)}
+    <fieldset class="wrap">
+      <legend class="sr">무엇을 맡기나요?</legend>
+      {kinds.map((k, i) => (
+        <label class={k.kind}>
+          <span class="ring" aria-hidden="true"></span>
+          <span class="tag">
+            <span class="name"><input type="radio" name="kind" value={k.kind} checked={i === 0} />{k.choice}</span>
+            <span>{k.covers}</span>
+            <span>{k.regions.length}개 지역</span>
+          </span>
+        </label>
+      ))}
+    </fieldset>
+  </div>
+
+  {kinds.map((k) => (
+    <section class="wrap pick" aria-labelledby={`${k.kind}-title`} data-for={k.kind}>
+      <p class="fact"><b>AI가 부른 {k.noun} 이름은 {k.counts.total}개, 등록·영업이 확인된 곳은 {placesAndNames(k.places, 'registered_open')}이에요.</b> AI가 한 곳을 여러 이름으로 불러서 이름이 곳보다 많아요. 여러 지역 질문에 함께 나온 곳은 한 번만 셌어요.{k.places.human_lodging > 0 && ` 나머지 이름에는 사람이 묵는 숙소 ${placesAndNames(k.places, 'human_lodging')}도 섞여 있어요.`}</p>
+      <h2 id={`${k.kind}-title`}>어디에서 {k.choice.replace('맡기기', '맡기나요?')}</h2>
+      <div class="near" hidden data-spots={JSON.stringify(k.spots)}>
+        <button class="button" type="button">내 위치로 가까운 지역 고르기</button>
+        <p class="small soft">위치는 이 화면에서 거리만 재고 어디로도 보내지 않아요.</p>
+      </div>
+      <p class="near-result" role="status"></p>
+      <p class="small soft guide">숫자는 등록·영업이 확인된 곳이에요.</p>
+      <ul class="provinces">
+        {k.provinces.map((p) => (
+          <li>
+            <h3>{p.name}</h3>
+            <ul>
+              {p.regions.map((r) => <li><a href={to(`/${k.slug}/${r.slug}/`)}><b>{r.label}</b> {r.open}곳</a></li>)}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
+
+<script>
+  import { km, type Spot } from '../lib/filter.ts';
+
+  // 다른 화면에서 돌아올 때 주소 끝(#grooming)으로 업종을 고른다.
+  const radios = [...document.querySelectorAll<HTMLInputElement>('input[name=kind]')];
+  const fromHash = () => { for (const r of radios) if (`#${r.value}` === location.hash) r.checked = true; };
+  fromHash();
+  addEventListener('hashchange', fromHash);
+  // 지역 화면에 갔다가 뒤로 와도 고른 업종이 남게 한다.
+  for (const r of radios) r.addEventListener('change', () => history.replaceState(history.state, '', `#${r.value}`));
+
+  for (const box of document.querySelectorAll<HTMLElement>('.near')) {
+    const button = box.querySelector('button')!;
+    const result = box.nextElementSibling as HTMLElement;
+    const spots: { href: string; label: string; at: Spot }[] = JSON.parse(box.dataset.spots!);
+    const say = (text: string) => { result.textContent = text; button.disabled = false; };
+
+    box.hidden = spots.length === 0;
+    button.addEventListener('click', () => {
+      if (!navigator.geolocation) return say('이 브라우저는 위치를 알려 주지 않아요. 아래 목록에서 지역을 골라 주세요.');
+      button.disabled = true;
+      result.textContent = '위치를 확인하고 있어요.';
+      navigator.geolocation.getCurrentPosition(
+        ({ coords }) => {
+          const here: Spot = [coords.latitude, coords.longitude];
+          const [first] = spots.map((s) => ({ ...s, km: km(here, s.at) })).sort((a, b) => a.km - b.km);
+          const link = document.createElement('a');
+          link.href = first.href;
+          link.textContent = `${first.label} 보기`;
+          say(first.km > 40
+            ? `아직 가까운 지역 자료가 없어요. 그나마 가까운 곳이 ${Math.round(first.km)}km쯤 떨어져 있어요. `
+            : '가장 가까운 지역을 찾았어요. ');
+          result.append(link);
+        },
+        (error) => say(error.code === error.PERMISSION_DENIED
+          ? '위치를 쓰지 않도록 되어 있어요. 아래 목록에서 지역을 골라 주세요.'
+          : '지금은 위치를 찾지 못했어요. 다시 누르거나 아래 목록에서 골라 주세요.'),
+        { timeout: 10000, maximumAge: 600000 },
+      );
+    });
+  }
+</script>
+
+<style>
+  .intro { padding-top: 20px; padding-bottom: 34px; }
+  .intro h1 { max-width: 12em; }
+  .intro p { margin-top: 1rem; max-width: 34em; font-size: 1.1rem; }
+
+  /* 고르지 않은 업종의 막대와 목록은 감춘다 */
+  :global(main:has([value='boarding']:checked) [data-for='grooming']), :global(main:has([value='grooming']:checked) [data-for='boarding']) { display: none; }
+
+  /* 목줄에 매달린 이름표 두 개. 고른 쪽이 진하고 길게 내려온다 */
+  fieldset { display: flex; justify-content: center; gap: clamp(10px, 4vw, 40px); margin-block: 0; border: 0; padding-block: 0; min-width: 0; }
+  label { position: relative; flex: 0 1 17rem; padding-top: 22px; cursor: pointer; }
+  .ring { position: absolute; z-index: 1; top: -13px; left: 50%; width: 30px; height: 56px; margin-left: -15px; border: 5px solid var(--ink); border-radius: 15px; }
+  .tag { position: relative; display: block; padding: 42px 10px 18px; background: var(--tongue-soft); border-radius: 46px 46px 22px 22px; text-align: center; line-height: 1.5; }
+  .tag::before { content: ''; position: absolute; top: 9px; left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: var(--floor); }
+  .grooming .tag {
+    padding-bottom: 32px; border-radius: 46px 46px 0 0;
+    mask: linear-gradient(#000 0 0) top / 100% calc(100% - 16px) no-repeat, linear-gradient(90deg, transparent 22%, #000 22% 78%, transparent 78%) bottom / 14px 17px round no-repeat;
+  }
+  .tag span { display: block; }
+  .tag .name { display: flex; align-items: center; justify-content: center; gap: .35em; margin-bottom: .2rem; font-family: var(--display); font-size: clamp(1.3rem, .7rem + 2.8vw, 1.9rem); line-height: 1.25; }
+  input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--strap); }
+  label:has(:checked) .tag { padding-top: 52px; background: var(--tongue); }
+  label:hover .name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  label:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 12px; }
+
+  .pick { margin-top: 30px; }
+  .fact { max-width: 42em; }
+  .pick h2 { margin-top: 34px; }
+  .near { margin-top: 1rem; }
+  .near p { margin-top: .4rem; }
+  .near-result:not(:empty) { margin-top: .8rem; padding: .7em 1em; background: var(--paper); border-radius: 10px; }
+  .guide { margin-top: 1.2rem; }
+  /* 시·도마다 한 줄. 이름은 왼쪽에 서고 지역은 옆으로 이어진다 */
+  .provinces { margin-top: .5rem; border-bottom: 1.5px solid var(--line); }
+  .provinces > li { display: grid; grid-template-columns: 5rem 1fr; padding-block: .2rem; border-top: 1.5px solid var(--line); }
+  h3 { font-family: var(--body); font-size: 1rem; font-weight: 400; line-height: 44px; color: var(--ink-soft); }
+  .provinces ul { display: flex; flex-wrap: wrap; column-gap: 1.15rem; }
+  .provinces a { display: inline-flex; align-items: center; gap: .35em; min-height: 44px; color: var(--ink-soft); font-size: .95rem; text-decoration: none; }
+  .provinces b { color: var(--strap); font-size: 1.08rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+  .provinces a:hover b { text-decoration-thickness: 3px; }
+  @media (min-width: 800px) {
+    .intro { padding-top: 44px; padding-bottom: 48px; }
+    .provinces { columns: 2; column-gap: 48px; border-bottom: 0; }
+    .provinces > li { break-inside: avoid; }
+  }
+</style>

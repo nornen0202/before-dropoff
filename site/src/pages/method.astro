@@ -1,0 +1,238 @@
+---
+import { SITE } from '../../site.config.ts';
+import Base from '../layouts/Base.astro';
+import { KIND_LIST, KINDS, loadIndex, loadRegions, type Counts, type Linked, type Overrides } from '../lib/data.ts';
+import { byProvince, closedTitle, formatDate, lodgingText, placesAndNames, regionLabel, serviceName } from '../lib/view.ts';
+
+const kinds = KIND_LIST.map((kind) => {
+  const regions = loadRegions(kind);
+  const index = loadIndex(kind);
+  return {
+    kind, ...KINDS[kind], index, places: index.place_counts, fixed: index.overrides,
+    regions, provinces: byProvince(regions),
+    fixedNames: index.fixed.map((f) => ({ ...f, region: f.regions.map((s) => regionLabel(regions.find((r) => r.region.slug === s)!.question.text)).join(', ') })),
+    twins: index.also_registered,
+  };
+});
+const [hotel, groom] = kinds;
+const { index } = hotel;
+const total = kinds.reduce((s, k) => s + k.index.counts.total, 0);
+const fixes = (key: keyof Overrides) => kinds.reduce((s, k) => s + k.fixed[key], 0);
+const hidden = kinds.reduce((s, k) => s + k.index.withheld, 0);
+const number = new Intl.NumberFormat('ko-KR');
+// 두 시험의 결과. 이름을 고치기 전에 센 것이라 자료가 바뀌어도 그대로 둔다. 뽑은 지역과 규칙이 달라서 합치지 않는다
+type Trial = [name: string, right: number, wrong: number, unknown: number][];
+const first: Trial = [
+  ['호텔, 같은 이름으로 이은 30개', 20, 0, 10],
+  ['호텔, 일부만 맞아 이은 30개', 14, 3, 13],
+  ['호텔, 찾지 못했다고 한 20개', 7, 9, 4],
+  ['미용, 같은 이름으로 이은 30개', 14, 1, 15],
+  ['미용, 일부만 맞아 이은 30개', 13, 4, 13],
+  ['미용, 찾지 못했다고 한 20개', 16, 4, 0],
+];
+const second: Trial = [
+  ['미용, 같은 이름으로 이은 20개', 10, 0, 10],
+  ['미용, 일부만 맞아 이은 20개', 14, 1, 5],
+  ['미용, 찾지 못했다고 한 20개', 13, 5, 2],
+];
+const did = { cut: '기록을 끊음', link: '대조한 기록에 이음', unlink: '숙소의 지점 기록만 뗌', doubt: '정하지 못한 이름에 둠' };
+// 두 시험의 지역에서 폐업·말소로 나온 이름을 모두 본 결과. 고치기 전에 센 것이라 자료가 바뀌어도 그대로 둔다
+const closed = { all: 123, right: 50, wrong: 10, reopened: 6, unknown: 63 };
+const closedLater = { all: 19, right: 8, unknown: 11 };
+const checked = (key: 'checked' | 'unchecked') => kinds.reduce((s, k) => s + k.index.closed_checked[key], 0);
+const place = (key: Linked) => kinds.map((k) => placesAndNames(k.places, key));
+const name = (count: (c: Counts) => number) => kinds.map((k) => `이름 ${count(k.index.counts)}개`);
+const classes: [name: string, sizes: string[], text: string][] = [
+  ['등록·영업이 확인된 곳', place('registered_open'), '같은 지역의 등록 자료(호텔은 동물위탁관리업, 미용은 동물미용업)에 이름이 맞는 기록이 있고, 상태가 영업 중이에요.'],
+  [closedTitle(kinds.flatMap((k) => k.regions.flatMap((r) => r.places))), place('registered_not_open'), '그 업종의 기록은 있지만 영업 중이 아니에요. AI가 부른 가게가 문을 닫았다는 뜻은 아니에요. 폐업 표시는 이름 전체와 지점이 맞을 때만 붙여요. 업종 말을 떼어야 같은 이름이면 위치까지 맞아야 해요.'],
+  ['다른 동물 업종 기록만 있는 곳', place('other_pet_license'), '판매업, 동물병원 같은 다른 업종 자료에만 기록이 있어요. 이름 전체가 같거나 하나씩 대조해 맞은 것만 이었어요.'],
+  ['사람이 묵는 숙소', place('human_lodging'), lodgingText(groom.places.names.human_lodging)],
+  ['다른 지역에 등록된 곳', place('other_region'), '같은 시·도의 다른 시·군·구 등록 자료에만 기록이 있어요. 이름 전체가 같은 곳이 하나뿐이거나 하나씩 대조해 맞은 것만 이었어요.'],
+  ['어느 곳인지 정하지 못한 이름', name((c) => c.ambiguous), '맞는 기록이 둘 이상이거나, 폐업 기록이 있지만 같은 지점인지 알 수 없거나, 이름이 일부만 맞는데 위치를 견줄 수 없어요. 하나씩 대조해 보니 등록 기록의 동네가 AI 답과 다른 이름도 여기에 둬요.'],
+  ['같은 이름을 찾지 못한 이름', name((c) => c.not_in_ledger_detail.unverified), '위의 자료 어디에서도 같은 이름을 찾지 못했어요. 등록이 없다는 뜻은 아니에요.'],
+  ['업체가 아닌 이름', name((c) => c.not_in_ledger_detail.not_business), '예약 서비스, 앱, 지도처럼 맡기는 곳이 아닌 이름이에요.'],
+  ['모두', name((c) => c.total), 'AI가 한 곳을 여러 이름으로 부르기도 해요. 같은 등록 기록에 이어진 이름은 한 곳으로 묶고 이름 수를 함께 적었어요. 찾지 못한 이름은 서로 같은 곳인지 알 수 없어 이름으로만 셌어요.'],
+];
+---
+<Base title={`방법과 한계 | ${SITE.name}`} description={`AI가 부른 애견호텔과 미용실 이름 ${total}개를 등록 자료와 어떻게 맞췄고 얼마나 맞았는지, 이 자료로 알 수 없는 것은 무엇인지 적었어요.`}>
+  <article class="wrap">
+    <h1>방법과 한계</h1>
+    <p class="intro">AI가 부른 이름을 등록 자료에서 찾아 이은 것이에요. 어떻게 이었고 얼마나 맞았는지, 무엇을 알 수 없는지 적어요.</p>
+
+    <section aria-labelledby="names">
+      <h2 id="names">AI가 부른 이름</h2>
+      <p>GenRank가 “{hotel.index.regions[0].question}”, “{groom.index.regions[0].question}” 같은 질문을 AI {Object.keys(index.services).length}곳에 묻고 답에서 뽑은 이름이에요. 4주 동안 한 번이라도 나온 이름을 모두 넣었어요.</p>
+      <p>상호 없이 사람 이름만 적힌 것으로 보이는 이름 {hidden}개는 적지 않고 수에만 넣었어요. AI 답에서 옮긴 문장에 휴대전화 번호가 있으면 가렸어요.</p>
+      <dl class="scope">
+        {kinds.map((k) => <div><dt>{k.choice}</dt><dd>{k.regions.length}개 지역, {formatDate(k.index.week)}에 시작한 주까지</dd></div>)}
+      </dl>
+      {kinds.map((k) => (
+        <details class="where">
+          <summary>{k.choice} 지역 이름 보기</summary>
+          <dl>{k.provinces.map((p) => <div><dt>{p.name}</dt><dd>{p.regions.map((r) => r.label).join(', ')}</dd></div>)}</dl>
+        </details>
+      ))}
+      <ul class="models">
+        {Object.entries(index.services).map(([id, full]) => <li>{serviceName(id, index.services)} <span>{full}</span></li>)}
+      </ul>
+    </section>
+
+    <section aria-labelledby="classes">
+      <h2 id="classes">이름을 나눈 기준</h2>
+      <p>여러 지역 질문에 함께 나온 곳은 한 번만 셌어요. 같은 곳이 좁은 지역 질문에서는 ‘다른 지역’으로, 넓은 지역 질문에서는 ‘확인된 곳’으로 나올 수 있어서, 지역 화면의 숫자를 더하면 이 숫자보다 클 수 있어요.</p>
+      <dl class="classes">
+        {classes.map(([name, sizes, text]) => (
+          <div>
+            <dt>{name}</dt>
+            <dd class="sizes">{kinds.map((k, i) => <span>{k.short} <b>{sizes[i]}</b></span>)}</dd>
+            <dd>{text}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section aria-labelledby="accuracy">
+      <h2 id="accuracy">이름 잇기는 얼마나 맞았나</h2>
+      <p>이름의 띄어쓰기, 지역 이름, “애견호텔” 같은 업종 말을 떼고 같은 이름을 찾아요. 남은 이름은 일부만 맞아도 후보로 보고, 후보가 한 곳일 때만 이어요. 다른 동물 업종이나 다른 지역의 기록은 업종 말까지 이름 전체가 같을 때만 이어요.</p>
+
+      <h3>첫 시험: 규칙을 바꾸기 전, 처음 보는 지역</h3>
+      <p>처음 받은 지역의 호텔과 미용 이름에서 160개를 무작위로 뽑았어요. 규칙을 멈춘 뒤 표본을 먼저 고정하고, 그다음에 규칙을 만든 AI 도구(Claude)가 AI 답의 동네와 등록 주소를 대조해 판정했어요. 사람이 따로 검수하지는 않았어요. 아래는 규칙을 바꾸기 전의 결과예요.</p>
+      <table class="trial">
+        <thead><tr><th scope="col">본 이름</th><th scope="col">맞음</th><th scope="col">틀림</th><th scope="col">확인 못 함</th></tr></thead>
+        <tbody>
+          {first.map(([name, ...counts]) => <tr><th scope="row">{name}</th>{counts.map((n) => <td>{n}</td>)}</tr>)}
+        </tbody>
+      </table>
+      <p>확인 못 한 것은 대부분 그 주의 AI 답에 이름이 다시 나오지 않아 위치를 견줄 수 없던 것이에요. 찾지 못했다고 한 이름은 업종마다 20개씩 봤는데, 호텔 9개와 미용 4개는 자료에 있는데 놓친 것이었어요. 대부분 한글과 영문처럼 표기가 달랐어요.</p>
+      <p>틀린 21개는 모두 고쳤어요. 그중 미용 1개는 같은 이름의 등록 기록이 하나 있지만 AI 답과 동네가 달라서 ‘정하지 못한 이름’으로 옮겼어요. 위의 표는 고치기 전에 센 것이에요.</p>
+
+      <h3>첫 시험 뒤에 바꾼 규칙</h3>
+      <p>틀린 것을 보고 잘못 잇는 일을 줄이는 쪽으로만 세 가지를 바꿨어요. 이름이 일부만 맞는 기록이 다른 업종이나 다른 지역에만 있으면 단정하지 않고 ‘정하지 못한 이름’에 뒀어요. 이 규칙은 둘째 시험 뒤에 더 좁혔어요. ‘배방애견’처럼 업종 말을 떼면 지역 이름만 남는 상호는 이름 전체가 같은 기록에만 이어요. 겹친 말이 지점 이름이나 ‘2호점’ 같은 호점뿐이면 잇지 않아요. 바꾼 뒤에는 미용만 쟀고, 호텔은 재지 않았어요.</p>
+
+      <h3>둘째 시험: 규칙을 바꾼 뒤, 미용만</h3>
+      <p>규칙을 바꾼 뒤, 새로 받은 미용 10개 지역에서 60개를 무작위로 뽑았어요. 첫 시험처럼 표본을 먼저 고정하고 Claude가 같은 방법으로 판정했어요. 사람이 따로 검수하지는 않았어요.</p>
+      <table class="trial">
+        <thead><tr><th scope="col">본 이름</th><th scope="col">맞음</th><th scope="col">틀림</th><th scope="col">확인 못 함</th></tr></thead>
+        <tbody>
+          {second.map(([name, ...counts]) => <tr><th scope="row">{name}</th>{counts.map((n) => <td>{n}</td>)}</tr>)}
+        </tbody>
+      </table>
+      <p>표본이 작아서, 두 시험의 차이를 규칙이 좋아졌다는 뜻으로 읽을 수는 없어요.</p>
+      <p>일부만 맞아 이은 이름의 맞음 14개 중 5개는 AI 답에 적힌 위치가 아니라 이름에 든 동네로만 판정했어요. 첫 시험의 미용에도 그런 것이 13개 중 4개 있어요.</p>
+      <p>찾지 못했다고 한 이름의 틀림 5개는 자료에 있는데 놓친 것이에요. 둘째 시험의 틀린 6개는 모두 고쳤어요. 그중 1개는 후보가 두 곳이라 ‘정하지 못한 이름’으로 옮겼어요.</p>
+
+      <h3>둘째 시험과 검수 뒤에 바꾼 규칙</h3>
+      <p>이 사이트를 만들지 않은 다른 Claude 작업자가 따로 검수했더니, 흔한 말만 겹친 다른 업체의 기록에 이어진 이름이 있었어요. ‘에이스애견미용학원’에서 업종 말을 떼면 ‘에이스’만 남아 ‘에이스동물병원’과 같아지는 식이었어요. 그래서 둘째 시험과 검수 뒤에 두 가지를 더 바꿨고, 그 뒤에는 재지 않았어요.</p>
+      <p>첫째, 다른 동물 업종이나 다른 지역의 기록은 띄어쓰기와 지역 이름만 떼고 견줘 이름 전체가 같을 때만 잇고, 그렇지 않으면 후보로도 보이지 않아요. 그렇게 풀린 이름은 AI 답의 위치와 업종을 하나씩 견줘, 같은 곳이라는 근거가 있는 것만 다시 이었어요. 답에 위치가 없으면 이름 전체나 이름에 든 지점·동네를 보고 이었어요.</p>
+      <p>둘째, 같은 지역의 폐업·말소·휴업 기록은 이름 전체가 같거나, 업종 말을 떼어야 같은 이름이면 위치까지 맞을 때만 보여 줘요. 그렇지 않으면 후보로도 보이지 않고 ‘같은 이름을 찾지 못한 이름’에 둬요. 문을 연 곳 옆에 다른 업체의 폐업 기록이 붙는 것을 줄이려는 거예요.</p>
+
+      <h3>폐업·말소로 나온 이름</h3>
+      <p>첫 시험의 지역에서 폐업·말소로 나온 이름 {closed.all}개는 표본을 뽑지 않고 모두 같은 방법으로 대조했어요. {closed.right}개는 위치가 맞았고, {closed.wrong}개는 틀렸고, {closed.unknown}개는 위치를 견줄 수 없어 확인하지 못했어요. 틀린 {closed.wrong}개는 고쳤어요. 그중 {closed.reopened}개는 다른 등록으로 영업 중인 곳이었어요.</p>
+      <p>둘째 시험의 미용 10개 지역에서 폐업·말소로 나온 이름 {closedLater.all}개도 모두 대조했어요. {closedLater.right}개는 위치가 맞았고, 틀린 것은 없었고, {closedLater.unknown}개는 확인하지 못했어요.</p>
+      <p>지금 화면에서 영업 중이 아닌 기록에 이어진 이름은 {checked('checked') + checked('unchecked')}개예요. 위치를 견줘 맞은 {checked('checked')}개와 확인하지 못한 {checked('unchecked')}개를 이름마다 나눠 적어요. 확인하지 못한 것은 모두 이름 전체가 같은 기록이에요. 위치가 맞다는 것은 동네나 도로가 같다는 뜻이고, 지금 문을 닫았는지까지 본 것은 아니에요.</p>
+
+      <h3>지점 이름이 다를 때</h3>
+      <p>두 이름에 모두 지점 이름이 있고 서로 다르면 잇지 않아요. 문을 연 곳에 다른 지점의 폐업 기록을 붙이는 것이 찾지 못했다고 적는 것보다 해로워서예요. 다만 ‘수원점’과 ‘수원광교점’처럼 한쪽이 다른 쪽의 앞부분이면 같은 지점일 수 있어요. 그런 곳이 하나뿐일 때만 잇고, 일부만 맞은 이름으로 적었어요. 그래도 ‘광명점’을 ‘광명소하점’에 잇는 것처럼 다른 지점일 수 있어서, 등록 이름을 함께 보여 줘요.</p>
+
+      <h3>지금 화면에서 일부만 맞은 곳</h3>
+      <p>지금 등록·영업이 확인된 곳 가운데 호텔 {hotel.places.partial.registered_open}곳, 미용 {groom.places.partial.registered_open}곳은 이렇게 일부만 맞은 이름으로 이었어요. 카드에 “이름이 일부만 맞는 등록 기록”이라고 적고 등록 이름을 함께 보여 줘요.</p>
+
+      {fixes('total') > 0 && (
+        <>
+          <h3>하나씩 대조해 고친 이름 {fixes('total')}개</h3>
+          <p>규칙이 이은 결과를 Claude가 AI 답, 등록 기록과 하나씩 대조해서, 다른 곳에 이어졌거나 정하지 못했거나 놓친 것을 고쳤어요. {fixes('cut') > 0 && `${fixes('cut')}개는 이은 기록을 끊어 ‘같은 이름을 찾지 못한 이름’으로 옮겼어요. `}{fixes('link') > 0 && `${fixes('link')}개는 대조해서 찾은 등록 기록에 이었어요. `}{fixes('unlink') > 0 && `${fixes('unlink')}개는 사람이 묵는 숙소로 두고 지점 기록만 뗐어요. `}{fixes('doubt') > 0 && `${fixes('doubt')}개는 어느 곳인지 정할 수 없어 ‘정하지 못한 이름’에 두고 후보를 함께 적었어요. `}모든 이름을 대조한 것은 아니어서 잘못 이어진 이름이 더 있을 수 있어요.</p>
+          <details class="where fixes">
+            <summary>고친 이름 보기</summary>
+            <ul class="fixed">
+              {kinds.flatMap((k) => k.fixedNames.map((f) => <li><b>{f.name}</b> <span>{f.region} {k.noun}, {did[f.action]}</span></li>))}
+            </ul>
+          </details>
+        </>
+      )}
+    </section>
+
+    <section aria-labelledby="both">
+      <h2 id="both">두 가지 등록이 함께 있는 곳</h2>
+      <p>확인된 곳과 같은 자리에 이름이 비슷한 다른 업종 등록이 영업 중이면 카드에 함께 적어요. 지금은 호텔 {hotel.twins}곳에 동물미용업 등록이, 미용 {groom.twins}곳에 위탁관리업 등록이 함께 있어요.</p>
+      <p>같은 자리는 두 기록의 좌표가 20m 안에 있는 것이고, 좌표가 없으면 적힌 주소가 같은 것이에요. 이름이 비슷하고 자리가 같다는 뜻이라, 같은 업체인지까지 확인한 것은 아니에요.</p>
+      <p>표시가 없다고 다른 등록이 없다는 뜻은 아니에요. 이름을 다르게 등록했으면 찾지 못해요.</p>
+    </section>
+
+    <section aria-labelledby="limits">
+      <h2 id="limits">이 자료로 알 수 없는 것</h2>
+      <ul class="limits">
+        <li><b>찾지 못한 이름이 등록하지 않은 곳이라는 뜻은 아니에요.</b> 간판과 등록 이름이 다르거나, 한글과 영문 표기가 다르면 잇지 못해요. 그래서 등록번호를 물어보라고 안내해요.</li>
+        <li><b>등록·영업은 자료에 적힌 상태예요.</b> 시설이 좋은지, 지금 자리가 있는지, 잘 돌보는지는 알 수 없어요.</li>
+        <li><b>AI가 부른 횟수는 품질이 아니에요.</b> 그래서 많이 부른 순서로 줄 세우지 않고 동네별 가나다순으로 놓았어요.</li>
+        <li><b>폐업·말소 기록은 이름이 같은 다른 곳의 것일 수 있어요.</b> 지점 이름이 없으면 이름만으로 가를 수 없어서, 같은 시·군·구의 다른 동에 같은 상호의 폐업 기록만 있으면 그 기록이 나와요.</li>
+        <li><b>폐업 기록이 있어도 지금 문을 연 곳일 수 있어요.</b> 이름이나 대표가 바뀌어 다시 등록했을 수 있어요.</li>
+        <li><b>‘등록’, ‘CCTV’를 말한 답은 낱말만 센 것이에요.</b> 지도에 등록됐다는 말처럼 다른 뜻으로 쓴 것도 들어 있어요.</li>
+        <li><b>병원 거리는 직선거리예요.</b> 등록 자료의 좌표로 쟀고, 영업 중이면서 좌표가 있는 동물병원만 봤어요. 진료 시간은 확인하지 않았어요.</li>
+        <li><b>번지는 가려져 있어요.</b> 공개된 등록 자료의 주소가 가려져 있어 동까지만 적었어요.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="sources">
+      <h2 id="sources">자료와 갱신</h2>
+      <p>등록 자료는 공공데이터포털에 있는 행정안전부 지방행정 인허가 데이터예요. 이 화면은 {formatDate(index.as_of)} 기준 파일로 만들었고, 새 파일을 받아 다시 만들 때 바뀌어요. 보는 동안 저절로 바뀌지는 않아요.</p>
+      <table>
+        <thead><tr><th scope="col">자료</th><th scope="col">기록 수</th><th scope="col">기준일</th></tr></thead>
+        <tbody>
+          {index.sources.map((s) => (
+            <tr><th scope="row"><a href={`https://www.data.go.kr/data/${s.portal_id}/fileData.do`} rel="noopener">{s.ledger}</a></th><td>{number.format(s.rows)}</td><td>{s.as_of.slice(0, 10)}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <p>AI 답과 이름은 <a href="https://genrank.com" rel="noopener">GenRank.com</a>에서 가져왔어요. 등록 자료와 맞춘 결과, 정확도, 건수는 이 사이트가 계산한 것이고 GenRank의 수치가 아니에요.</p>
+      <p>확인 목록의 근거는 국가법령정보센터의 <a href="https://www.law.go.kr/법령/동물보호법" rel="noopener">동물보호법</a>, <a href="https://www.law.go.kr/법령/동물보호법시행령" rel="noopener">시행령</a>, <a href="https://www.law.go.kr/법령/동물보호법시행규칙" rel="noopener">시행규칙</a>이에요. 질문마다 조문을 함께 적었어요.</p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  article { padding-top: 14px; }
+  .intro { margin-top: .7rem; max-width: 36em; font-size: 1.08rem; }
+  section { margin-top: 48px; }
+  section > p { margin-top: .8rem; max-width: 42em; }
+  h3 { margin-top: 1.8rem; font-size: 1.3rem; }
+  h3 + p { margin-top: .5rem; max-width: 42em; }
+  h3 + p + p, .fixes { margin-top: .8rem; }
+  h3 + p + p { max-width: 42em; }
+  .fixed { padding-bottom: .8rem; }
+  .fixed li { padding-block: .2rem; }
+  .fixed span { color: var(--ink-soft); font-size: .95rem; }
+  .models { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: .3rem 2rem; margin-top: 1rem; }
+  .models li { font-weight: 700; }
+  .models span { font-weight: 400; color: var(--ink-soft); font-size: .92rem; }
+  .scope { margin-top: .8rem; max-width: 42em; }
+  .scope div { padding-block: .3rem; }
+  .scope dt { font-weight: 700; }
+  .where { max-width: 42em; border-top: 1.5px solid var(--line); }
+  .where summary { display: flex; align-items: center; min-height: 44px; color: var(--strap); font-weight: 700; cursor: pointer; list-style: none; }
+  .where summary::-webkit-details-marker { display: none; }
+  .where summary::after { content: ''; width: .55em; height: .55em; margin: -.25em 0 0 .7em; border: solid; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+  .where[open] summary::after { margin-top: .25em; transform: rotate(-135deg); }
+  .where dl { padding-bottom: .8rem; }
+  .where dl div { display: grid; grid-template-columns: 5rem 1fr; padding-block: .2rem; }
+  .where dt { color: var(--ink-soft); }
+  .trial + p { margin-top: 1rem; }
+  .trial tbody th { font-weight: 400; }
+  .classes { margin-top: 1rem; }
+  .classes div { padding-block: .75rem; border-top: 1.5px solid var(--line); }
+  .classes dt { font-weight: 700; }
+  .sizes { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
+  .classes .sizes { color: var(--ink); }
+  .classes dd { color: var(--ink-soft); }
+  .classes div:last-child { border-top-color: var(--strap); }
+  .limits { max-width: 44em; }
+  .limits li { margin-top: 1rem; }
+  .limits b { display: block; }
+  table { width: 100%; max-width: 40rem; margin-top: 1.1rem; border-collapse: collapse; font-size: .95rem; }
+  th, td { padding: .55em .5em .55em 0; text-align: left; border-top: 1.5px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; color: var(--ink-soft); font-weight: 400; }
+  td, th + th { text-align: right; padding-right: 0; padding-left: .5em; white-space: nowrap; }
+  @media (min-width: 800px) {
+    article { padding-top: 32px; }
+    .classes div { display: grid; grid-template-columns: 15rem 21rem 1fr; gap: 1.5rem; }
+  }
+</style>

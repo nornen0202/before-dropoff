@@ -1,0 +1,2845 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gwangju",
+  "name": "광주광역시",
+  "address_prefixes": [
+   "전남광주통합특별시 동구",
+   "전남광주통합특별시 서구",
+   "전남광주통합특별시 남구",
+   "전남광주통합특별시 북구",
+   "전남광주통합특별시 광산구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gwangju",
+  "text": "광주 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 49,
+  "registered_open": 23,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "not_in_ledger": 22,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 6,
+   "other_region": 0,
+   "not_business": 5,
+   "unverified": 11
+  },
+  "partial": {
+   "registered_open": 7,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 23,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "human_lodging": 6,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 7,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 23,
+   "registered_not_open": 1,
+   "other_pet_license": 1,
+   "human_lodging": 6,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 3,
+  "cut": 0,
+  "link": 3,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 3
+ },
+ "places": [
+  {
+   "id": "7c330224-40a4-4e08-8624-ee086ddc7ab5",
+   "name": "24시블루밍동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7c330224-40a4-4e08-8624-ee086ddc7ab5"
+   ],
+   "names": [
+    "24시블루밍동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "24시 블루밍 동물병원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서강로**번길 **, ***호 (운암동, 벽산 블루밍 메가씨티)",
+    "licensed_on": "2019-05-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0624167975",
+    "work_type": null,
+    "lat": 35.174611,
+    "lon": 126.876795,
+    "nearest_vet": {
+     "name": "블루밍동물의료센터",
+     "distance_m": 159
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "619bef81-7450-42ca-8991-d09a7a9c4e69",
+   "name": "P&M 반려견전문유치원 광주본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "619bef81-7450-42ca-8991-d09a7a9c4e69"
+   ],
+   "names": [
+    "P&M 반려견전문유치원 광주본점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "P&M반려견전문유치원 애견유치원 광주본점",
+    "match_step": 2,
+    "address": "전남광주통합특별시 광산구 풍영로***번길 **, *층 (장덕동)",
+    "licensed_on": "2026-03-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.189784,
+    "lon": 126.816376,
+    "nearest_vet": {
+     "name": "공감동물메디컬센터",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5cf32b2c-1307-4909-96dd-390af9e25d42",
+   "name": "P&M반려견교육센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "5cf32b2c-1307-4909-96dd-390af9e25d42"
+   ],
+   "names": [
+    "P&M반려견교육센터"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "피앤엠(P&M) 반려견 교육 센터 애견호텔",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 도천남길 **-** (도천동)",
+    "licensed_on": "2019-10-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.204664,
+    "lon": 126.816242,
+    "nearest_vet": {
+     "name": "미르동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f53e6b49-f36d-40ec-85b9-8f1ae09cc251",
+   "name": "mung",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f53e6b49-f36d-40ec-85b9-8f1ae09cc251"
+   ],
+   "names": [
+    "mung"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍(Mung)",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 풍영로 ***, *층 (장덕동)",
+    "licensed_on": "2022-01-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.191916,
+    "lon": 126.813976,
+    "nearest_vet": {
+     "name": "치유동물병원",
+     "distance_m": 393
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c8d4bbfc-b53d-4c10-aff4-71094f43e94a",
+   "name": "광주동물보육원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "c8d4bbfc-b53d-4c10-aff4-71094f43e94a"
+   ],
+   "names": [
+    "광주동물보육원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "동물보육원 광주신촌동지부",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 상무대로 ***, *층 (신촌동)",
+    "licensed_on": "2023-04-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.14385,
+    "lon": 126.799609,
+    "nearest_vet": {
+     "name": "녹십자동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "94b91cc4-bc11-4142-8bf7-73fa05c4e591",
+   "name": "꼬순내 애견유치원&애견호텔&애견카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "94b91cc4-bc11-4142-8bf7-73fa05c4e591"
+   ],
+   "names": [
+    "꼬순내 애견유치원&애견호텔&애견카페"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꼬순내 애견유치원 & 애견호텔 & 애견카페",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 동운로 ***, *층 (운암동)",
+    "licensed_on": "2026-11-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.174247,
+    "lon": 126.873066,
+    "nearest_vet": {
+     "name": "블루밍동물의료센터",
+     "distance_m": 291
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dbf0d878-8663-403e-bd9a-54676d45c47b",
+   "name": "독스테이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dbf0d878-8663-403e-bd9a-54676d45c47b"
+   ],
+   "names": [
+    "독스테이"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독스테이",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 양산제로 **, *층 (연제동)",
+    "licensed_on": "2026-06-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.201354,
+    "lon": 126.868682,
+    "nearest_vet": {
+     "name": "광주첨단YB동물병원",
+     "distance_m": 680
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3caff5b3-1432-482f-b888-d0eaf882dcbf",
+   "name": "독크루 북구점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3caff5b3-1432-482f-b888-d0eaf882dcbf"
+   ],
+   "names": [
+    "독크루 북구점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독크루",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 수완로**번안길 ** (수완동)",
+    "licensed_on": "2020-06-08",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187013,
+    "lon": 126.826882,
+    "nearest_vet": {
+     "name": "수완종합동물병원",
+     "distance_m": 386
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8f366c42-6554-4d1b-b39e-8c40518f4963",
+   "name": "마마스미독펜트하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8f366c42-6554-4d1b-b39e-8c40518f4963"
+   ],
+   "names": [
+    "마마스미독펜트하우스"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마마스미독펜트하우스 광주애견유치원&애견호텔&애견미용 본점",
+    "match_step": 4,
+    "address": "전남광주통합특별시 북구 운용로**번길 **-*, *층 (용봉동)",
+    "licensed_on": "2022-08-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177851,
+    "lon": 126.896523,
+    "nearest_vet": {
+     "name": "아나푸게안과동물병원",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f30b4004-2bc1-407c-9098-35ec6b3ed2ff",
+   "name": "멍쥬르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f30b4004-2bc1-407c-9098-35ec6b3ed2ff"
+   ],
+   "names": [
+    "멍쥬르"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍쥬르",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 화개*로 **-* (금호동)",
+    "licensed_on": "2025-11-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.12984,
+    "lon": 126.854317,
+    "nearest_vet": {
+     "name": "금호동물병원",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ae8ec402-5547-44e5-80d7-309baebe3c27",
+   "name": "멍크루",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ae8ec402-5547-44e5-80d7-309baebe3c27"
+   ],
+   "names": [
+    "멍크루"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍크루",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 마륵로 **, *,*층 (마륵동)",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.144722,
+    "lon": 126.838083,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 1441
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c8f7373-4e14-4339-ac16-44ec4a0cf113",
+   "name": "멍테소리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c8f7373-4e14-4339-ac16-44ec4a0cf113"
+   ],
+   "names": [
+    "멍테소리"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍테소리",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상일로**번길 *, 초원아트빌 *층 (쌍촌동)",
+    "licensed_on": "2020-08-05",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159419,
+    "lon": 126.863651,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 25
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d2e0769a-3f64-47ca-bf48-ca4a4744860b",
+   "name": "미유펫 광주점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "d2e0769a-3f64-47ca-bf48-ca4a4744860b"
+   ],
+   "names": [
+    "미유펫 광주점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "광주강아지분양 고양이분양 미유펫 본점",
+    "match_step": 0,
+    "address": "전남광주통합특별시 서구 마륵복개로 *** (쌍촌동)",
+    "licensed_on": "2018-07-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.146703,
+    "lon": 126.853714,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "91dc8feb-a9be-4a2c-aa8e-129c48f87b3b",
+   "name": "반려식탁 강아지유치원·호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "91dc8feb-a9be-4a2c-aa8e-129c48f87b3b"
+   ],
+   "names": [
+    "반려식탁 강아지유치원·호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "반려식탁",
+    "match_step": 2,
+    "address": "전남광주통합특별시 서구 풍암순환로***번길 **, *층 (풍암동)",
+    "licensed_on": "2019-06-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128551,
+    "lon": 126.884926,
+    "nearest_vet": {
+     "name": "한결동물의료센터",
+     "distance_m": 171
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "074d1816-0730-4ef9-8149-c3f3714c167e",
+   "name": "보스애견호텔&유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "074d1816-0730-4ef9-8149-c3f3714c167e"
+   ],
+   "names": [
+    "보스애견호텔&유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "보스 애견호텔&유치원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 운천로***번길 *, *층 (쌍촌동)",
+    "licensed_on": "2022-10-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.14292,
+    "lon": 126.858198,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 41
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "613b82db-095f-4e5f-a7e5-f9de8ecd7a21",
+   "name": "소유펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "613b82db-095f-4e5f-a7e5-f9de8ecd7a21"
+   ],
+   "names": [
+    "소유펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "광주애견호텔유치원소유펫",
+    "match_step": 0,
+    "address": "전남광주통합특별시 북구 설죽로 ***, *층 (신안동)",
+    "licensed_on": "2019-08-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.171669,
+    "lon": 126.897088,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 559
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1da0a462-022c-41bd-8470-09f4e463549d",
+   "name": "와따개 애견유치원 & 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1da0a462-022c-41bd-8470-09f4e463549d"
+   ],
+   "names": [
+    "와따개 애견유치원 & 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "와따개",
+    "match_step": 2,
+    "address": "전남광주통합특별시 남구 봉선*로 **, *층 (봉선동)",
+    "licensed_on": "2024-01-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128059,
+    "lon": 126.910921,
+    "nearest_vet": {
+     "name": "루나동물병원",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ca97d287-150a-46cd-a129-179a465818e1",
+   "name": "커몬댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "ca97d287-150a-46cd-a129-179a465818e1"
+   ],
+   "names": [
+    "커몬댕댕"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커몬댕댕 광주애견유치원&애견호텔",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 사암로***번안길 *-*, *층 (월곡동)",
+    "licensed_on": "2024-08-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.175662,
+    "lon": 126.810994,
+    "nearest_vet": {
+     "name": "하남동물병원",
+     "distance_m": 461
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7f120ea2-50fa-4fde-b3ac-695ac60ba8c9",
+   "name": "크리스타일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7f120ea2-50fa-4fde-b3ac-695ac60ba8c9"
+   ],
+   "names": [
+    "크리스타일"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "크리스타일",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상일로**번길 *-*, *층 (쌍촌동)",
+    "licensed_on": "2026-05-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159701,
+    "lon": 126.864185,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "04f78285-3a96-4b9f-9108-eb8e54daab99",
+   "name": "퍼피토피아 (쌍촌점)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "04f78285-3a96-4b9f-9108-eb8e54daab99"
+   ],
+   "names": [
+    "퍼피토피아 (쌍촌점)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피토피아 애견유치원&애견호텔",
+    "match_step": 2,
+    "address": "전남광주통합특별시 서구 월드컵*강로 ***, *층 (쌍촌동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.157157,
+    "lon": 126.868935,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 565
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "13867d66-00f5-47f3-a7c7-712354668d30",
+   "name": "퍼피토피아 첨단점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "13867d66-00f5-47f3-a7c7-712354668d30"
+   ],
+   "names": [
+    "퍼피토피아 첨단점"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피토피아 애견유치원 애견호텔 첨단점",
+    "match_step": 2,
+    "address": "전남광주통합특별시 광산구 첨단중앙로***번길 **, ***호 (쌍암동, 첨단 대라수 어썸시티)",
+    "licensed_on": "2026-07-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.22135,
+    "lon": 126.851194,
+    "nearest_vet": {
+     "name": "다나은 동물병원",
+     "distance_m": 619
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "87fb9fdf-91cb-4dea-8484-07961e524409",
+   "name": "프렌즈도그 호텔 광주 서구점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "87fb9fdf-91cb-4dea-8484-07961e524409"
+   ],
+   "names": [
+    "프렌즈도그 호텔 광주 서구점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프렌즈도그 유치원·호텔 광주 서구점",
+    "match_step": 4,
+    "address": "전남광주통합특별시 서구 마륵복개로 ***, 운천빌딩 *층 (쌍촌동)",
+    "licensed_on": "2022-11-18",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0623713201",
+    "work_type": null,
+    "lat": 35.146703,
+    "lon": 126.853714,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6c53dccd-2ca5-4f43-81c3-8706f8a8bfad",
+   "name": "플레이멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "6c53dccd-2ca5-4f43-81c3-8706f8a8bfad"
+   ],
+   "names": [
+    "플레이멍"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "플레이멍 광주애견유치원&애견호텔",
+    "match_step": 4,
+    "address": "전남광주통합특별시 북구 서방로**번길 **, *층 (중흥동)",
+    "licensed_on": "2024-09-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172204,
+    "lon": 126.916689,
+    "nearest_vet": {
+     "name": "말바우동물병원",
+     "distance_m": 544
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "02aec374-40fd-44c7-87ed-4fb5856559df",
+   "name": "더펫하우스 협동조합",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "02aec374-40fd-44c7-87ed-4fb5856559df"
+   ],
+   "names": [
+    "더펫하우스 협동조합"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더펫하우스협동조합",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 풍금로**번길 **, *층 (풍암동)",
+    "licensed_on": "2019-07-17",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-11-27",
+    "phone": "0626529414",
+    "work_type": null,
+    "lat": 35.124643,
+    "lon": 126.866957,
+    "nearest_vet": {
+     "name": "사랑가득 동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "992e8ff3-a9b1-401a-8806-7b3de2f63883",
+   "name": "도로시펫",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "992e8ff3-a9b1-401a-8806-7b3de2f63883"
+   ],
+   "names": [
+    "도로시펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "판매업",
+    "name": "광주강아지분양 도로시펫",
+    "match_step": 0,
+    "address": "전남광주통합특별시 남구 서문대로 ***, SK텔레콤 *층 (주월동)",
+    "licensed_on": "2025-12-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.130606,
+    "lon": 126.898801,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2fb8f594-22f6-4233-bf33-9bd2de16bec0",
+   "name": "광주 백운동 OK호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2fb8f594-22f6-4233-bf33-9bd2de16bec0"
+   ],
+   "names": [
+    "광주 백운동 OK호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "OK호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 남구 독립로 9-9 (백운동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "40faf2e1-478a-4b00-a4bf-7243fa7911f2",
+   "name": "어반스테이 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "40faf2e1-478a-4b00-a4bf-7243fa7911f2"
+   ],
+   "names": [
+    "어반스테이 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "어반스테이"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 광산구 무진대로232번길 7 (우산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "43dc7776-8871-43c2-8a43-2ef1f2d59f20",
+   "name": "위드유호텔 광주역점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "43dc7776-8871-43c2-8a43-2ef1f2d59f20"
+   ],
+   "names": [
+    "위드유호텔 광주역점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "위드유호텔(광주역점)"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 북구 중흥로 153, 1~5층 (중흥동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "28192edc-a6a8-449c-ad19-d9f6615c43ee",
+   "name": "프린스모텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "28192edc-a6a8-449c-ad19-d9f6615c43ee"
+   ],
+   "names": [
+    "프린스모텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "프린스모텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 남구 독립로 9-14 (백운동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2280b3bb-03a0-46bf-a20b-52ed257fe0b3",
+   "name": "호텔 더테라스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2280b3bb-03a0-46bf-a20b-52ed257fe0b3"
+   ],
+   "names": [
+    "호텔 더테라스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "(유)호텔더테라스"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 광산구 무진대로212번길 29-9 (우산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "26aa3c5a-f780-4766-9a42-9f1e7845fad5",
+   "name": "호텔B",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "26aa3c5a-f780-4766-9a42-9f1e7845fad5"
+   ],
+   "names": [
+    "호텔B"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔B"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 서구 시청로60번길 6, 1~9층 (치평동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "8f366c42-6554-4d1b-b39e-8c40518f4963",
+   "name": "마마스미독펜트하우스",
+   "mentions_4w": 11,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마마스미독펜트하우스 광주애견유치원&애견호텔&애견미용 본점",
+    "match_step": 4,
+    "address": "전남광주통합특별시 북구 운용로**번길 **-*, *층 (용봉동)",
+    "licensed_on": "2022-08-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177851,
+    "lon": 126.896523,
+    "nearest_vet": {
+     "name": "아나푸게안과동물병원",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13867d66-00f5-47f3-a7c7-712354668d30",
+   "name": "퍼피토피아 첨단점",
+   "mentions_4w": 11,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피토피아 애견유치원 애견호텔 첨단점",
+    "match_step": 2,
+    "address": "전남광주통합특별시 광산구 첨단중앙로***번길 **, ***호 (쌍암동, 첨단 대라수 어썸시티)",
+    "licensed_on": "2026-07-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.22135,
+    "lon": 126.851194,
+    "nearest_vet": {
+     "name": "다나은 동물병원",
+     "distance_m": 619
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "CCTV"
+     ],
+     "text": "*   퍼피토피아 첨단점은 CCTV를 통해 24시간 아이 모습을 확인할 수 있으며, 실내 공기질 측정기로 건강 관리에 신경 쓰는 점이 특징입니다.[3]"
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "다만 **CCTV 열람과 야간 직원 상주는 별개**일 수 있으니 밤에도 사람이 있는지 확인해 보세요."
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "| 퍼피토피아 첨단점 | CCTV 설치, 넓은 실내외 공간, 공기질 관리 | 광주첨단 |"
+    }
+   ]
+  },
+  {
+   "id": "91dc8feb-a9be-4a2c-aa8e-129c48f87b3b",
+   "name": "반려식탁 강아지유치원·호텔",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "반려식탁",
+    "match_step": 2,
+    "address": "전남광주통합특별시 서구 풍암순환로***번길 **, *층 (풍암동)",
+    "licensed_on": "2019-06-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128551,
+    "lon": 126.884926,
+    "nearest_vet": {
+     "name": "한결동물의료센터",
+     "distance_m": 171
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "613b82db-095f-4e5f-a7e5-f9de8ecd7a21",
+   "name": "소유펫",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "광주애견호텔유치원소유펫",
+    "match_step": 0,
+    "address": "전남광주통합특별시 북구 설죽로 ***, *층 (신안동)",
+    "licensed_on": "2019-08-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.171669,
+    "lon": 126.897088,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 559
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 북구 신안동이고, 신안동 설죽로에 \"광주애견호텔유치원소유펫\"이 위탁관리업으로 영업 중이다. 앞서 판매업 기록 \"소유 광주점\"에 이어진 것을 끊었던 이름이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "ca97d287-150a-46cd-a129-179a465818e1",
+   "name": "커몬댕댕",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커몬댕댕 광주애견유치원&애견호텔",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 사암로***번안길 *-*, *층 (월곡동)",
+    "licensed_on": "2024-08-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.175662,
+    "lon": 126.810994,
+    "nearest_vet": {
+     "name": "하남동물병원",
+     "distance_m": 461
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "- 커몬댕댕 광주애견유치원&애견호텔 — 8kg 미만 반려견 케어 중심으로 안내되며, 24시간 기준 1박 35,000원대 요금 정보가 확인됩니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "소형 케어 | 커몬댕댕 | 광산구 | 1박(24시간) 35,000원대, 8kg 미만 위주 안내"
+    }
+   ]
+  },
+  {
+   "id": "87fb9fdf-91cb-4dea-8484-07961e524409",
+   "name": "프렌즈도그 호텔 광주 서구점",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프렌즈도그 유치원·호텔 광주 서구점",
+    "match_step": 4,
+    "address": "전남광주통합특별시 서구 마륵복개로 ***, 운천빌딩 *층 (쌍촌동)",
+    "licensed_on": "2022-11-18",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0623713201",
+    "work_type": null,
+    "lat": 35.146703,
+    "lon": 126.853714,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "세 곳 모두 네이버 예약을 지원하며, 프렌즈도그는 24시간 운영으로 안내돼 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "6c53dccd-2ca5-4f43-81c3-8706f8a8bfad",
+   "name": "플레이멍",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "플레이멍 광주애견유치원&애견호텔",
+    "match_step": 4,
+    "address": "전남광주통합특별시 북구 서방로**번길 **, *층 (중흥동)",
+    "licensed_on": "2024-09-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172204,
+    "lon": 126.916689,
+    "nearest_vet": {
+     "name": "말바우동물병원",
+     "distance_m": 544
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주",
+      "CCTV"
+     ],
+     "text": "저라면 **24시간 상주가 중요하면 멍**, **CCTV 확인이 중요하면 퍼피토피아**부터 상담해볼 것 같아요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "애견유치원·호텔을 함께 운영하고, 주차와 미용 픽업이 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "04f78285-3a96-4b9f-9108-eb8e54daab99",
+   "name": "퍼피토피아 (쌍촌점)",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피토피아 애견유치원&애견호텔",
+    "match_step": 2,
+    "address": "전남광주통합특별시 서구 월드컵*강로 ***, *층 (쌍촌동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.157157,
+    "lon": 126.868935,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 565
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "074d1816-0730-4ef9-8149-c3f3714c167e",
+   "name": "보스애견호텔&유치원",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "보스 애견호텔&유치원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 운천로***번길 *, *층 (쌍촌동)",
+    "licensed_on": "2022-10-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.14292,
+    "lon": 126.858198,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 41
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1da0a462-022c-41bd-8470-09f4e463549d",
+   "name": "와따개 애견유치원 & 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "와따개",
+    "match_step": 2,
+    "address": "전남광주통합특별시 남구 봉선*로 **, *층 (봉선동)",
+    "licensed_on": "2024-01-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128059,
+    "lon": 126.910921,
+    "nearest_vet": {
+     "name": "루나동물병원",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "619bef81-7450-42ca-8991-d09a7a9c4e69",
+   "name": "P&M 반려견전문유치원 광주본점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "P&M반려견전문유치원 애견유치원 광주본점",
+    "match_step": 2,
+    "address": "전남광주통합특별시 광산구 풍영로***번길 **, *층 (장덕동)",
+    "licensed_on": "2026-03-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.189784,
+    "lon": 126.816376,
+    "nearest_vet": {
+     "name": "공감동물메디컬센터",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5cf32b2c-1307-4909-96dd-390af9e25d42",
+   "name": "P&M반려견교육센터",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "피앤엠(P&M) 반려견 교육 센터 애견호텔",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 도천남길 **-** (도천동)",
+    "licensed_on": "2019-10-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.204664,
+    "lon": 126.816242,
+    "nearest_vet": {
+     "name": "미르동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "픽업"
+     ],
+     "text": "(참고: 애견호텔은 체중 구간, 성수기·연말 할증, 픽업·드롭 시간 기준(24시간 vs 당일 마감)에 따라 최종 금액이 크게 달라집니다.)"
+    }
+   ]
+  },
+  {
+   "id": "3caff5b3-1432-482f-b888-d0eaf882dcbf",
+   "name": "독크루 북구점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독크루",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 수완로**번안길 ** (수완동)",
+    "licensed_on": "2020-06-08",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187013,
+    "lon": 126.826882,
+    "nearest_vet": {
+     "name": "수완종합동물병원",
+     "distance_m": 386
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "상주견과 함께 사회화 및 케어가 이루어지며, 체중별 합리적인 가격대로 운영됩니다."
+    }
+   ]
+  },
+  {
+   "id": "ae8ec402-5547-44e5-80d7-309baebe3c27",
+   "name": "멍크루",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍크루",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 마륵로 **, *,*층 (마륵동)",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.144722,
+    "lon": 126.838083,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 1441
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c7da0594-d14d-471a-80a7-43a4e3717f1e",
+   "name": "광주 충장로 호텔 STAY",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "60c47dd2-3ed2-4296-a88e-d8f9d9b7665d",
+   "name": "퍼피토피아 애견유치원애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dbf0d878-8663-403e-bd9a-54676d45c47b",
+   "name": "독스테이",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독스테이",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 양산제로 **, *층 (연제동)",
+    "licensed_on": "2026-06-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.201354,
+    "lon": 126.868682,
+    "nearest_vet": {
+     "name": "광주첨단YB동물병원",
+     "distance_m": 680
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "500c6234-7fc6-40b1-9a2b-9bb5815d977d",
+   "name": "자운당",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f53e6b49-f36d-40ec-85b9-8f1ae09cc251",
+   "name": "mung",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍(Mung)",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 풍영로 ***, *층 (장덕동)",
+    "licensed_on": "2022-01-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.191916,
+    "lon": 126.813976,
+    "nearest_vet": {
+     "name": "치유동물병원",
+     "distance_m": 393
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2fb8f594-22f6-4233-bf33-9bd2de16bec0",
+   "name": "광주 백운동 OK호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "OK호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 남구 독립로 9-9 (백운동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5f61b44d-8453-4427-88f5-8f6d0e64b1bd",
+   "name": "네이버 예약",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "세 곳 모두 네이버 예약을 지원하며, 프렌즈도그는 24시간 운영으로 안내돼 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "f30b4004-2bc1-407c-9098-35ec6b3ed2ff",
+   "name": "멍쥬르",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍쥬르",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 화개*로 **-* (금호동)",
+    "licensed_on": "2025-11-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.12984,
+    "lon": 126.854317,
+    "nearest_vet": {
+     "name": "금호동물병원",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d2e0769a-3f64-47ca-bf48-ca4a4744860b",
+   "name": "미유펫 광주점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "광주강아지분양 고양이분양 미유펫 본점",
+    "match_step": 0,
+    "address": "전남광주통합특별시 서구 마륵복개로 *** (쌍촌동)",
+    "licensed_on": "2018-07-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.146703,
+    "lon": 126.853714,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 상무지구 가까운 서구이고, 같은 이름의 미용 답은 분양을 함께 하는 쌍촌동이라고 적었다. 쌍촌동에 \"광주강아지분양 고양이분양 미유펫 본점\"이 위탁관리업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "c749a295-fe8a-471c-8f37-e2d2d846d8e4",
+   "name": "숨고",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c5dd8035-b417-4f0f-bd1a-41e4a18b227e",
+   "name": "우쭈쭈플렉스 애견 유치원 호텔 미용",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "exact",
+   "record": null,
+   "candidates": [
+    {
+     "name": "우쭈쭈플렉스 애견유치원 호텔 광주점",
+     "address": "전남광주통합특별시 서구 월산로 *** (농성동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-07-23"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ccd02a00-13fa-4755-a8a4-6c2824b0e088",
+   "name": "정온펜션",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c330224-40a4-4e08-8624-ee086ddc7ab5",
+   "name": "24시블루밍동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "24시 블루밍 동물병원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서강로**번길 **, ***호 (운암동, 벽산 블루밍 메가씨티)",
+    "licensed_on": "2019-05-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0624167975",
+    "work_type": null,
+    "lat": 35.174611,
+    "lon": 126.876795,
+    "nearest_vet": {
+     "name": "블루밍동물의료센터",
+     "distance_m": 159
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d218d724-5257-4956-bed3-b8ea800b5913",
+   "name": "광주 드라이브인 호텔 문",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c8d4bbfc-b53d-4c10-aff4-71094f43e94a",
+   "name": "광주동물보육원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "동물보육원 광주신촌동지부",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 상무대로 ***, *층 (신촌동)",
+    "licensed_on": "2023-04-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.14385,
+    "lon": 126.799609,
+    "nearest_vet": {
+     "name": "녹십자동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "94b91cc4-bc11-4142-8bf7-73fa05c4e591",
+   "name": "꼬순내 애견유치원&애견호텔&애견카페",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꼬순내 애견유치원 & 애견호텔 & 애견카페",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 동운로 ***, *층 (운암동)",
+    "licensed_on": "2026-11-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.174247,
+    "lon": 126.873066,
+    "nearest_vet": {
+     "name": "블루밍동물의료센터",
+     "distance_m": 291
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0d0f2c3-8c7a-4358-aabf-f2964d4513f9",
+   "name": "네이버 지도",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ba88537a-7716-44cd-9cfc-c1cb74f0eaff",
+   "name": "눈보뛰",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e16f10d-fd43-463c-b231-90b3eeca397c",
+   "name": "담양반딧불펜션",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "02aec374-40fd-44c7-87ed-4fb5856559df",
+   "name": "더펫하우스 협동조합",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더펫하우스협동조합",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 풍금로**번길 **, *층 (풍암동)",
+    "licensed_on": "2019-07-17",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-11-27",
+    "phone": "0626529414",
+    "work_type": null,
+    "lat": 35.124643,
+    "lon": 126.866957,
+    "nearest_vet": {
+     "name": "사랑가득 동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "992e8ff3-a9b1-401a-8806-7b3de2f63883",
+   "name": "도로시펫",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "판매업",
+    "name": "광주강아지분양 도로시펫",
+    "match_step": 0,
+    "address": "전남광주통합특별시 남구 서문대로 ***, SK텔레콤 *층 (주월동)",
+    "licensed_on": "2025-12-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.130606,
+    "lon": 126.898801,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 남구 주월동이고, 주월동 서문대로에 \"광주강아지분양 도로시펫\"이 동물판매업으로 영업 중이다. 같은 주소의 \"광주고양이분양 도로시펫\"과 한 곳이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "4c8f7373-4e14-4339-ac16-44ec4a0cf113",
+   "name": "멍테소리",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍테소리",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상일로**번길 *, 초원아트빌 *층 (쌍촌동)",
+    "licensed_on": "2020-08-05",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159419,
+    "lon": 126.863651,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 25
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fcca2612-71f2-438c-af97-cc1efedd9f05",
+   "name": "스테이원호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c72c3ea-9120-4067-a1e6-f66c85e8c084",
+   "name": "시영재 OK호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "40faf2e1-478a-4b00-a4bf-7243fa7911f2",
+   "name": "어반스테이 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "어반스테이"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 광산구 무진대로232번길 7 (우산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "43dc7776-8871-43c2-8a43-2ef1f2d59f20",
+   "name": "위드유호텔 광주역점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "위드유호텔(광주역점)"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 북구 중흥로 153, 1~5층 (중흥동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "40b0e57f-bd21-4865-9432-be5e921b0f30",
+   "name": "카카오맵",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7f120ea2-50fa-4fde-b3ac-695ac60ba8c9",
+   "name": "크리스타일",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "크리스타일",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상일로**번길 *-*, *층 (쌍촌동)",
+    "licensed_on": "2026-05-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159701,
+    "lon": 126.864185,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13804fd2-fcd8-4a01-af66-b55996ff4d40",
+   "name": "퇴촌 푸른솔펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "84ede256-32ad-4ac3-9de8-22ee43a733c0",
+   "name": "트립닷컴",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d378abc-12bd-449e-a211-95aa2fb5a1da",
+   "name": "티파니 가든",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "28192edc-a6a8-449c-ad19-d9f6615c43ee",
+   "name": "프린스모텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "프린스모텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 남구 독립로 9-14 (백운동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "549e8703-2ed2-44a2-823e-fbdd7300a745",
+   "name": "한국동물보육원 광주지부",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2280b3bb-03a0-46bf-a20b-52ed257fe0b3",
+   "name": "호텔 더테라스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "(유)호텔더테라스"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 광산구 무진대로212번길 29-9 (우산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "26aa3c5a-f780-4766-9a42-9f1e7845fad5",
+   "name": "호텔B",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔B"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 서구 시청로60번길 6, 1~9층 (치평동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

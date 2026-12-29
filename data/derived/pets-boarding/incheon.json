@@ -1,0 +1,3361 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "incheon",
+  "name": "인천광역시",
+  "address_prefixes": [
+   "인천광역시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--incheon",
+  "text": "인천 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 53,
+  "registered_open": 34,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 17,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 9,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 8
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 2,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 2,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 30,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 8,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 2,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 34,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 9,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "2fe33d06-1ae1-4824-9c93-a2e8a09cc27d",
+   "name": "개편한세상",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2fe33d06-1ae1-4824-9c93-a2e8a09cc27d"
+   ],
+   "names": [
+    "개편한세상"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한세상",
+    "match_step": 1,
+    "address": "인천광역시 남동구 인주대로 ***, *층 (구월동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.449777,
+    "lon": 126.711784,
+    "nearest_vet": {
+     "name": "9월의 소원 동물병원",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "178c19a0-9027-4855-9b8f-33b6c3b2d505",
+   "name": "그루머솔 애견미용호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "178c19a0-9027-4855-9b8f-33b6c3b2d505"
+   ],
+   "names": [
+    "그루머솔 애견미용호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "그루머솔",
+    "match_step": 2,
+    "address": "인천광역시 연수구 센트럴로 ***, C동 ***호 (송도동, 송도센트럴파크푸르지오)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.392575,
+    "lon": 126.644005,
+    "nearest_vet": {
+     "name": "ACE동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3cd32adf-1366-4d87-a722-8c7bef0df52b",
+   "name": "글로리퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3cd32adf-1366-4d87-a722-8c7bef0df52b"
+   ],
+   "names": [
+    "글로리퍼피"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "글로리퍼피",
+    "match_step": 1,
+    "address": "인천광역시 서해구 보석로**번안길 *, 청라주차타워 *동 *층 (청라동)",
+    "licensed_on": "2023-11-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7251a584-3689-4c4b-ba8e-51879c2427d8",
+   "name": "꿈꾸는개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7251a584-3689-4c4b-ba8e-51879c2427d8"
+   ],
+   "names": [
+    "꿈꾸는개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꿈꾸는개",
+    "match_step": 1,
+    "address": "인천광역시 서해구 새오개로***번안길 **, *층 (신현동)",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6a613b2d-2f14-49c3-9889-1a0f30de439f",
+   "name": "놀러오개 도화점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6a613b2d-2f14-49c3-9889-1a0f30de439f"
+   ],
+   "names": [
+    "놀러오개 도화점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 도화점",
+    "match_step": 2,
+    "address": "인천광역시 미추홀구 염전로***번길 **, ***호 (도화동)",
+    "licensed_on": "2024-05-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.476958,
+    "lon": 126.660863,
+    "nearest_vet": {
+     "name": "노아 동물병원",
+     "distance_m": 759
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e0f62ad3-9cfd-4292-bc7f-11ed12154782",
+   "name": "댕교오겠습니다 대형견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "e0f62ad3-9cfd-4292-bc7f-11ed12154782"
+   ],
+   "names": [
+    "댕교오겠습니다 대형견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕교오겠습니다",
+    "match_step": 4,
+    "address": "인천광역시 남동구 인주대로 ***, *층 (구월동)",
+    "licensed_on": "2023-03-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.450565,
+    "lon": 126.697174,
+    "nearest_vet": {
+     "name": "백슬동물병원",
+     "distance_m": 444
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2bf5e34e-1852-49ac-98f6-e67d6e64958c",
+   "name": "더위크앤 리조트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2bf5e34e-1852-49ac-98f6-e67d6e64958c",
+    "cbd98675-98dd-4f4f-b19a-fac4efab4d5a"
+   ],
+   "names": [
+    "더위크앤 리조트",
+    "더우프앤"
+   ],
+   "mentions_4w": 19,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더위크앤리조트(더우프앤)",
+    "match_step": 1,
+    "address": "인천광역시 영종구 용유서로 ***, 더위크앤리조트 (을왕동)",
+    "licensed_on": "2024-04-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fd1e3e1e-abe5-417d-8309-b1526598f306",
+   "name": "도그 아틀리에",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fd1e3e1e-abe5-417d-8309-b1526598f306"
+   ],
+   "names": [
+    "도그 아틀리에"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그 아틀리에",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 **, 송도북일프라자 ***, ***호 (송도동)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.378768,
+    "lon": 126.645416,
+    "nearest_vet": {
+     "name": "송도 클로버동물병원",
+     "distance_m": 627
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "fef8a92e-edd2-4a1d-985e-73b8c601e581",
+   "name": "도그라운지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fef8a92e-edd2-4a1d-985e-73b8c601e581"
+   ],
+   "names": [
+    "도그라운지"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그라운지",
+    "match_step": 1,
+    "address": "인천광역시 남동구 서창남로 **-**, *층 (서창동)",
+    "licensed_on": "2023-07-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.422242,
+    "lon": 126.752433,
+    "nearest_vet": {
+     "name": "보듬동물병원",
+     "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "710422ee-d817-436b-b21a-09069c972f5a",
+   "name": "도그유토피아 강아지유치원&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "710422ee-d817-436b-b21a-09069c972f5a"
+   ],
+   "names": [
+    "도그유토피아 강아지유치원&애견호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그유토피아",
+    "match_step": 2,
+    "address": "인천광역시 연수구 해돋이로***번길 *, 인피니티타워 ***호 (송도동)",
+    "licensed_on": "2022-03-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328315070",
+    "work_type": null,
+    "lat": 37.393996,
+    "lon": 126.645956,
+    "nearest_vet": {
+     "name": "아인동물의료센터",
+     "distance_m": 77
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "efe5d509-ad71-4fcf-8ca2-65e7dd1cbdef",
+   "name": "독독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "efe5d509-ad71-4fcf-8ca2-65e7dd1cbdef"
+   ],
+   "names": [
+    "독독"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독독",
+    "match_step": 1,
+    "address": "인천광역시 영종구 공항서로 *** (남북동)",
+    "licensed_on": "2018-12-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0327465055",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9c65f8b6-6677-4ba2-af54-a86d7d8c6c43",
+   "name": "돌봐줄개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9c65f8b6-6677-4ba2-af54-a86d7d8c6c43"
+   ],
+   "names": [
+    "돌봐줄개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봐줄개",
+    "match_step": 1,
+    "address": "인천광역시 서해구 탁옥로 **, 영성상가 *층 (심곡동)",
+    "licensed_on": "2021-01-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f042336c-2537-4f17-a4a7-3e28f72fbde0",
+   "name": "땡큐독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f042336c-2537-4f17-a4a7-3e28f72fbde0"
+   ],
+   "names": [
+    "땡큐독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "땡큐독",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부흥로***번길 **, *층 (부평동)",
+    "licensed_on": "2018-06-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.498938,
+    "lon": 126.728217,
+    "nearest_vet": {
+     "name": "부평24시 SKY 동물의료센터",
+     "distance_m": 273
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b2c9a8dd-fc56-422b-9211-a6fddc013d51",
+   "name": "라미네 놀이터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b2c9a8dd-fc56-422b-9211-a6fddc013d51"
+   ],
+   "names": [
+    "라미네 놀이터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라미네 놀이터",
+    "match_step": 1,
+    "address": "인천광역시 서해구 서곶로 **, 판매*동 ***호 (가정동, 루원시티 대성베르힐 더 센트로)",
+    "licensed_on": "2025-12-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f22d4619-a484-418d-ba98-4f834fe297a0",
+   "name": "루나펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f22d4619-a484-418d-ba98-4f834fe297a0"
+   ],
+   "names": [
+    "루나펫"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루나펫",
+    "match_step": 1,
+    "address": "인천광역시 연수구 청량로***번길 **(옥련동)",
+    "licensed_on": "2022-09-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.416356,
+    "lon": 126.653705,
+    "nearest_vet": {
+     "name": "송도 아이본 동물의료센터",
+     "distance_m": 421
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "737cbdeb-866c-4bfb-a595-aa4f35e5ccbd",
+   "name": "멍시앙",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "737cbdeb-866c-4bfb-a595-aa4f35e5ccbd"
+   ],
+   "names": [
+    "멍시앙"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍시앙",
+    "match_step": 1,
+    "address": "인천광역시 영종구 용유서로 *** (을왕동)",
+    "licensed_on": "2019-03-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0327468843",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4884cbef-d5ba-4868-9b7e-7cbdeae4a87c",
+   "name": "멍하임",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4884cbef-d5ba-4868-9b7e-7cbdeae4a87c"
+   ],
+   "names": [
+    "멍하임"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍하임",
+    "match_step": 1,
+    "address": "인천광역시 남동구 에코중앙로***번길 **, *층 (논현동)",
+    "licensed_on": "2025-10-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.390786,
+    "lon": 126.72628,
+    "nearest_vet": {
+     "name": "우리집동물병원",
+     "distance_m": 805
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "24d6b37f-0c09-4c7b-93cb-499d4d238e64",
+   "name": "바베르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "24d6b37f-0c09-4c7b-93cb-499d4d238e64",
+    "f5cb1c6b-0091-4af4-bd74-ac9ba240c45d"
+   ],
+   "names": [
+    "바베르",
+    "바베르애견호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바베르 애견 유치원,호텔",
+    "match_step": 2,
+    "address": "인천광역시 검단구 원당대로 ***, *층 ***호 (원당동)",
+    "licensed_on": "2026-01-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5ca76ff7-3339-4d77-8795-5c42659b636f",
+   "name": "사이좋개 송도강아지유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "5ca76ff7-3339-4d77-8795-5c42659b636f"
+   ],
+   "names": [
+    "사이좋개 송도강아지유치원 애견호텔"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사이좋개송도강아지유치원애견호텔 주식회사",
+    "match_step": 4,
+    "address": "인천광역시 연수구 테크노파크로 ***, 프리스페이스 ***호 (송도동)",
+    "licensed_on": "2024-02-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.386238,
+    "lon": 126.644368,
+    "nearest_vet": {
+     "name": "아롬동물암센터",
+     "distance_m": 94
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6d389c44-1fe2-4be4-8141-2175fe5dc07b",
+   "name": "설밤스테이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6d389c44-1fe2-4be4-8141-2175fe5dc07b"
+   ],
+   "names": [
+    "설밤스테이"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "설밤스테이 애견호텔",
+    "match_step": 2,
+    "address": "인천광역시 영종구 용유로***번길 ** (남북동)",
+    "licensed_on": "2026-10-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.447349,
+    "lon": 126.4084,
+    "nearest_vet": {
+     "name": "바른동물병원",
+     "distance_m": 19008
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fbbd7faf-7144-4478-ae2b-32ab5b17dfb1",
+   "name": "씨씨캠독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fbbd7faf-7144-4478-ae2b-32ab5b17dfb1"
+   ],
+   "names": [
+    "씨씨캠독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "씨씨캠독",
+    "match_step": 1,
+    "address": "인천광역시 서해구 가정로 ***, 루원센텀시티 ***호 (가정동)",
+    "licensed_on": "2025-06-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7e97cc76-4d47-47f9-818f-9f81c551912b",
+   "name": "아따멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7e97cc76-4d47-47f9-818f-9f81c551912b"
+   ],
+   "names": [
+    "아따멍멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아따멍멍",
+    "match_step": 1,
+    "address": "인천광역시 남동구 선수촌공원로**번길 *-**, ***호 (구월동)",
+    "licensed_on": "2022-02-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.441893,
+    "lon": 126.709363,
+    "nearest_vet": {
+     "name": "구월숲동물병원",
+     "distance_m": 140
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "19006a93-854f-4cec-a71a-6536060aecbb",
+   "name": "아따멍멍 미용앤호텔 인천동암점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "19006a93-854f-4cec-a71a-6536060aecbb"
+   ],
+   "names": [
+    "아따멍멍 미용앤호텔 인천동암점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아따멍멍 미용앤호텔 인천동암점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 열우물로 **, *층 (십정동)",
+    "licensed_on": "2026-09-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.473914,
+    "lon": 126.698542,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 176
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "1da31f63-60e2-48d4-8016-bc61a5ca4bf3",
+   "name": "안녕, 멍냥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1da31f63-60e2-48d4-8016-bc61a5ca4bf3"
+   ],
+   "names": [
+    "안녕, 멍냥"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안녕, 멍냥",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, I동 지하*층 *,*호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328347042",
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7dad2d66-dba6-44cb-81b8-b186ff200d82",
+   "name": "앙쥬레브 애견호텔&애견유치원 송도점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7dad2d66-dba6-44cb-81b8-b186ff200d82",
+    "ed87afb4-60ee-4707-9dcc-d6ce1eea56af"
+   ],
+   "names": [
+    "앙쥬레브 애견호텔&애견유치원 송도점",
+    "앙쥬레브 애견호텔·애견유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "앙쥬레브 애견호텔&애견유치원 송도점",
+    "match_step": 1,
+    "address": "인천광역시 연수구 송도과학로**번길 **-*, 송도 트리플스트리트 B동 ***호 (송도동)",
+    "licensed_on": "2020-01-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0323109828",
+    "work_type": null,
+    "lat": 37.379705,
+    "lon": 126.661109,
+    "nearest_vet": {
+     "name": "플러스동물병원",
+     "distance_m": 602
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "71b35c96-de05-4893-817a-f2bd9e152ee1",
+   "name": "영종독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "71b35c96-de05-4893-817a-f2bd9e152ee1"
+   ],
+   "names": [
+    "영종독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영종독 반려견 호텔, 유치원",
+    "match_step": 2,
+    "address": "인천광역시 영종구 운중로**번길 ***, A동 (운남동)",
+    "licensed_on": "2019-01-15",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6b7628e0-d232-46f4-b3d9-a5aa176c71c1",
+   "name": "옐레드 인천구월점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b7628e0-d232-46f4-b3d9-a5aa176c71c1",
+    "5331c607-011e-4ecf-869c-f83ae4b57d0d"
+   ],
+   "names": [
+    "옐레드 인천구월점",
+    "옐레드"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 인천구월점",
+    "match_step": 1,
+    "address": "인천광역시 남동구 인주대로 ***, *층 (구월동)",
+    "licensed_on": "2026-05-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.449632,
+    "lon": 126.704173,
+    "nearest_vet": {
+     "name": "웰동물메디컬센터",
+     "distance_m": 268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6a9b0f55-8a9a-4bda-b196-6231f4fa04da",
+   "name": "잘어울리개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6a9b0f55-8a9a-4bda-b196-6231f4fa04da"
+   ],
+   "names": [
+    "잘어울리개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "잘어울리개",
+    "match_step": 1,
+    "address": "인천광역시 서해구 염곡로***번안길 **-*, 퍼스트프라자 *층 ***호 (가정동)",
+    "licensed_on": "2024-12-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a7d9283f-750d-466a-b72f-365e1dfc632b",
+   "name": "하이포우",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a7d9283f-750d-466a-b72f-365e1dfc632b"
+   ],
+   "names": [
+    "하이포우"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이포우(hipaw)",
+    "match_step": 1,
+    "address": "인천광역시 연수구 하모니로 ***, 송도타임스페이스 D층 ***호 (송도동)",
+    "licensed_on": "2021-08-19",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0322286138",
+    "work_type": null,
+    "lat": 37.384079,
+    "lon": 126.64191,
+    "nearest_vet": {
+     "name": "송도 클로버동물병원",
+     "distance_m": 144
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ce70a12e-07b4-48b2-92f2-9d20ba7f45ee",
+   "name": "해멍달멍 애견호텔&놀이방&유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ce70a12e-07b4-48b2-92f2-9d20ba7f45ee"
+   ],
+   "names": [
+    "해멍달멍 애견호텔&놀이방&유치원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해멍달멍",
+    "match_step": 2,
+    "address": "인천광역시 검단구 원당대로 ***, 제일아이조움 *층 ***호 (당하동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9a087af5-2b47-4b7e-b37a-2b002ff138e6",
+   "name": "루나비치선재",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "9a087af5-2b47-4b7e-b37a-2b002ff138e6"
+   ],
+   "names": [
+    "루나비치선재"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "루나비치선재 호텔엔펜션"
+    ],
+    "matches": 1,
+    "address": "인천광역시 옹진군 영흥면 선재로 318-38"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fe76d22e-822f-4936-9a13-3e6c706a7776",
+   "name": "송도 센트럴파크 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "fe76d22e-822f-4936-9a13-3e6c706a7776"
+   ],
+   "names": [
+    "송도 센트럴파크 호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "송도센트럴파크호텔"
+    ],
+    "matches": 1,
+    "address": "인천광역시 연수구 테크노파크로 193, 송도센트럴파크호텔 (송도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "215ad748-5284-4226-9894-2471959a1701",
+   "name": "에어스카이 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "215ad748-5284-4226-9894-2471959a1701"
+   ],
+   "names": [
+    "에어스카이 호텔"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "에어스카이호텔"
+    ],
+    "matches": 1,
+    "address": "인천광역시 영종구 은하수로29번길 31, RGB SKY HOTEL 지하1층부터 17층 일부 (중산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cdf2dd4c-cf0c-4599-b7cc-0684a11d31b3",
+   "name": "오션 솔레뷰 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "cdf2dd4c-cf0c-4599-b7cc-0684a11d31b3"
+   ],
+   "names": [
+    "오션 솔레뷰 호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "오션솔레뷰 호텔"
+    ],
+    "matches": 1,
+    "address": "인천광역시 영종구 영종진광장로 32, 오션 솔레뷰 1층~18층 일부 (중산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e7b49a66-0944-4705-ae50-9dfa00452deb",
+   "name": "오크우드 프리미어 인천",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e7b49a66-0944-4705-ae50-9dfa00452deb"
+   ],
+   "names": [
+    "오크우드 프리미어 인천"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "오크우드 프리미어 인천"
+    ],
+    "matches": 1,
+    "address": "인천광역시 연수구 컨벤시아대로 165 (송도동, 동북아트레이드타워, 36층~64층)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8d2cbb37-b934-427e-8ace-a41e6787c570",
+   "name": "을왕리 롱비치하우스펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "8d2cbb37-b934-427e-8ace-a41e6787c570"
+   ],
+   "names": [
+    "을왕리 롱비치하우스펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "을왕롱비치하우스"
+    ],
+    "matches": 2,
+    "address": "인천광역시 영종구 용유서로302번길 14-4, 롱비취하우스 (을왕동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b6d8c653-87d7-474b-9278-b84e4cd1ff0f",
+   "name": "하얏트 리젠시 인천 파라다이스시티",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b6d8c653-87d7-474b-9278-b84e4cd1ff0f"
+   ],
+   "names": [
+    "하얏트 리젠시 인천 파라다이스시티"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "하얏트리젠시인천파라다이스시티"
+    ],
+    "matches": 1,
+    "address": "인천광역시 영종구 영종해안남로321번길 190 (운서동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b8101a38-35d4-46f7-8285-158d7548e26d",
+   "name": "호텔 더 디자이너스 인천",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b8101a38-35d4-46f7-8285-158d7548e26d",
+    "f0f2811e-b0c5-4120-928e-e9e181603150"
+   ],
+   "names": [
+    "호텔 더 디자이너스 인천",
+    "호텔더디자이너스 인천점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "호텔 더 디자이너스 인천"
+    ],
+    "matches": 1,
+    "address": "인천광역시 남동구 남동대로765번길 8 (구월동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "cbd98675-98dd-4f4f-b19a-fac4efab4d5a",
+   "name": "더우프앤",
+   "mentions_4w": 14,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더위크앤리조트(더우프앤)",
+    "match_step": 4,
+    "address": "인천광역시 영종구 용유서로 ***, 더위크앤리조트 (을왕동)",
+    "licensed_on": "2024-04-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "전문 트레이너가 상주하며 체계적인 보딩 케어와 산책, 트레이닝 프로그램을 제공합니다."
+    }
+   ]
+  },
+  {
+   "id": "efe5d509-ad71-4fcf-8ca2-65e7dd1cbdef",
+   "name": "독독",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독독",
+    "match_step": 1,
+    "address": "인천광역시 영종구 공항서로 *** (남북동)",
+    "licensed_on": "2018-12-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0327465055",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "해외여행 중 맡기는 용도로 적합하고, 공식 홈페이지에 따르면 24시간 상주하는 매니저가 우리아이에게 맞는 맞춤 케어를 해드릴게요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "**간단히 고르면:** 공항 이용은 독독, 구월동·남동구는 개편한세상, 실시간 CCTV가 중요하면 씨씨캠독, 송도 소형견이면 하이포우부터 문의해 보세요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "개별 객실, 실내·야외 놀이터와 숲길 산책을 내세우고, 안내상 9kg 이하 반려견을 받으며 관리자가 24시간 상주해요."
+    }
+   ]
+  },
+  {
+   "id": "e7b49a66-0944-4705-ae50-9dfa00452deb",
+   "name": "오크우드 프리미어 인천",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "오크우드 프리미어 인천"
+    ],
+    "matches": 1,
+    "address": "인천광역시 연수구 컨벤시아대로 165 (송도동, 동북아트레이드타워, 36층~64층)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d975bef4-417b-45f0-82ac-191e429be644",
+   "name": "UH 플랫 더 송도",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주",
+      "CCTV"
+     ],
+     "text": "실제 이용 전에는 24시간 상주 여부, CCTV 제공, 분리/자유형 공간, 예방접종·항체가 서류, 중성화·입질 기준을 매장별로 꼭 다시 확인하는 것이 안전합니다."
+    }
+   ]
+  },
+  {
+   "id": "5ca76ff7-3339-4d77-8795-5c42659b636f",
+   "name": "사이좋개 송도강아지유치원 애견호텔",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사이좋개송도강아지유치원애견호텔 주식회사",
+    "match_step": 4,
+    "address": "인천광역시 연수구 테크노파크로 ***, 프리스페이스 ***호 (송도동)",
+    "licensed_on": "2024-02-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.386238,
+    "lon": 126.644368,
+    "nearest_vet": {
+     "name": "아롬동물암센터",
+     "distance_m": 94
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2fe33d06-1ae1-4824-9c93-a2e8a09cc27d",
+   "name": "개편한세상",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한세상",
+    "match_step": 1,
+    "address": "인천광역시 남동구 인주대로 ***, *층 (구월동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.449777,
+    "lon": 126.711784,
+    "nearest_vet": {
+     "name": "9월의 소원 동물병원",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "**간단히 고르면:** 공항 이용은 독독, 구월동·남동구는 개편한세상, 실시간 CCTV가 중요하면 씨씨캠독, 송도 소형견이면 하이포우부터 문의해 보세요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "픽업과 사진 전송 후기도 있어 **남동구 쪽에서 익숙한 돌봄·픽업을 원할 때** 살펴볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "87f5f04d-c0a0-4563-a381-1975dd9b5243",
+   "name": "쉐라톤 그랜드 인천",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "215ad748-5284-4226-9894-2471959a1701",
+   "name": "에어스카이 호텔",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "에어스카이호텔"
+    ],
+    "matches": 1,
+    "address": "인천광역시 영종구 은하수로29번길 31, RGB SKY HOTEL 지하1층부터 17층 일부 (중산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2bf5e34e-1852-49ac-98f6-e67d6e64958c",
+   "name": "더위크앤 리조트",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더위크앤리조트(더우프앤)",
+    "match_step": 1,
+    "address": "인천광역시 영종구 용유서로 ***, 더위크앤리조트 (을왕동)",
+    "licensed_on": "2024-04-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b7628e0-d232-46f4-b3d9-a5aa176c71c1",
+   "name": "옐레드 인천구월점",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 인천구월점",
+    "match_step": 1,
+    "address": "인천광역시 남동구 인주대로 ***, *층 (구월동)",
+    "licensed_on": "2026-05-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.449632,
+    "lon": 126.704173,
+    "nearest_vet": {
+     "name": "웰동물메디컬센터",
+     "distance_m": 268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "24d6b37f-0c09-4c7b-93cb-499d4d238e64",
+   "name": "바베르",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바베르 애견 유치원,호텔",
+    "match_step": 2,
+    "address": "인천광역시 검단구 원당대로 ***, *층 ***호 (원당동)",
+    "licensed_on": "2026-01-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fe76d22e-822f-4936-9a13-3e6c706a7776",
+   "name": "송도 센트럴파크 호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "송도센트럴파크호텔"
+    ],
+    "matches": 1,
+    "address": "인천광역시 연수구 테크노파크로 193, 송도센트럴파크호텔 (송도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6d389c44-1fe2-4be4-8141-2175fe5dc07b",
+   "name": "설밤스테이",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "설밤스테이 애견호텔",
+    "match_step": 2,
+    "address": "인천광역시 영종구 용유로***번길 ** (남북동)",
+    "licensed_on": "2026-10-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.447349,
+    "lon": 126.4084,
+    "nearest_vet": {
+     "name": "바른동물병원",
+     "distance_m": 19008
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "71b35c96-de05-4893-817a-f2bd9e152ee1",
+   "name": "영종독",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영종독 반려견 호텔, 유치원",
+    "match_step": 2,
+    "address": "인천광역시 영종구 운중로**번길 ***, A동 (운남동)",
+    "licensed_on": "2019-01-15",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7dad2d66-dba6-44cb-81b8-b186ff200d82",
+   "name": "앙쥬레브 애견호텔&애견유치원 송도점",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "앙쥬레브 애견호텔&애견유치원 송도점",
+    "match_step": 1,
+    "address": "인천광역시 연수구 송도과학로**번길 **-*, 송도 트리플스트리트 B동 ***호 (송도동)",
+    "licensed_on": "2020-01-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0323109828",
+    "work_type": null,
+    "lat": 37.379705,
+    "lon": 126.661109,
+    "nearest_vet": {
+     "name": "플러스동물병원",
+     "distance_m": 602
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fef8a92e-edd2-4a1d-985e-73b8c601e581",
+   "name": "도그라운지",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그라운지",
+    "match_step": 1,
+    "address": "인천광역시 남동구 서창남로 **-**, *층 (서창동)",
+    "licensed_on": "2023-07-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.422242,
+    "lon": 126.752433,
+    "nearest_vet": {
+     "name": "보듬동물병원",
+     "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f22d4619-a484-418d-ba98-4f834fe297a0",
+   "name": "루나펫",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루나펫",
+    "match_step": 1,
+    "address": "인천광역시 연수구 청량로***번길 **(옥련동)",
+    "licensed_on": "2022-09-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.416356,
+    "lon": 126.653705,
+    "nearest_vet": {
+     "name": "송도 아이본 동물의료센터",
+     "distance_m": 421
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "737cbdeb-866c-4bfb-a595-aa4f35e5ccbd",
+   "name": "멍시앙",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍시앙",
+    "match_step": 1,
+    "address": "인천광역시 영종구 용유서로 *** (을왕동)",
+    "licensed_on": "2019-03-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0327468843",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "픽업"
+     ],
+     "text": "| 멍시앙 | 인천 영종도, 공항 근처 | 24시간 운영, 넓은 실외/실내 공간, 왕복 픽업 서비스, 크기별 분리 케어 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견",
+      "픽업"
+     ],
+     "text": "*   멍시앙은 대형견과 소형/중형견의 공간이 분리되어 안전하며, 공항 이용객을 위한 무료 주차 및 왕복 픽업 서비스를 제공합니다.[8] [9]"
+    }
+   ]
+  },
+  {
+   "id": "5398a15e-ef8d-4db7-8ea9-10b25c2fa326",
+   "name": "AND Pet Hotel",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "A.N.D (에이앤디)",
+     "address": "인천광역시 영종구 백운로***번길 **-* (운남동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "러브 그루밍&펫호텔(Love Grooming and Pet Hotel)",
+     "address": "인천광역시 미추홀구 구월남로 *, *층 (주안동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "710422ee-d817-436b-b21a-09069c972f5a",
+   "name": "도그유토피아 강아지유치원&애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그유토피아",
+    "match_step": 2,
+    "address": "인천광역시 연수구 해돋이로***번길 *, 인피니티타워 ***호 (송도동)",
+    "licensed_on": "2022-03-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328315070",
+    "work_type": null,
+    "lat": 37.393996,
+    "lon": 126.645956,
+    "nearest_vet": {
+     "name": "아인동물의료센터",
+     "distance_m": 77
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3cd32adf-1366-4d87-a722-8c7bef0df52b",
+   "name": "글로리퍼피",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "글로리퍼피",
+    "match_step": 1,
+    "address": "인천광역시 서해구 보석로**번안길 *, 청라주차타워 *동 *층 (청라동)",
+    "licensed_on": "2023-11-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9c65f8b6-6677-4ba2-af54-a86d7d8c6c43",
+   "name": "돌봐줄개",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봐줄개",
+    "match_step": 1,
+    "address": "인천광역시 서해구 탁옥로 **, 영성상가 *층 (심곡동)",
+    "licensed_on": "2021-01-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19006a93-854f-4cec-a71a-6536060aecbb",
+   "name": "아따멍멍 미용앤호텔 인천동암점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아따멍멍 미용앤호텔 인천동암점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 열우물로 **, *층 (십정동)",
+    "licensed_on": "2026-09-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.473914,
+    "lon": 126.698542,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 176
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cdf2dd4c-cf0c-4599-b7cc-0684a11d31b3",
+   "name": "오션 솔레뷰 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "오션솔레뷰 호텔"
+    ],
+    "matches": 1,
+    "address": "인천광역시 영종구 영종진광장로 32, 오션 솔레뷰 1층~18층 일부 (중산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b6d8c653-87d7-474b-9278-b84e4cd1ff0f",
+   "name": "하얏트 리젠시 인천 파라다이스시티",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "하얏트리젠시인천파라다이스시티"
+    ],
+    "matches": 1,
+    "address": "인천광역시 영종구 영종해안남로321번길 190 (운서동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce70a12e-07b4-48b2-92f2-9d20ba7f45ee",
+   "name": "해멍달멍 애견호텔&놀이방&유치원",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해멍달멍",
+    "match_step": 2,
+    "address": "인천광역시 검단구 원당대로 ***, 제일아이조움 *층 ***호 (당하동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b8101a38-35d4-46f7-8285-158d7548e26d",
+   "name": "호텔 더 디자이너스 인천",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "호텔 더 디자이너스 인천"
+    ],
+    "matches": 1,
+    "address": "인천광역시 남동구 남동대로765번길 8 (구월동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e61cd03a-dea5-49c0-8d31-b23ca3b36b4f",
+   "name": "호텔 애저",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "178c19a0-9027-4855-9b8f-33b6c3b2d505",
+   "name": "그루머솔 애견미용호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "그루머솔",
+    "match_step": 2,
+    "address": "인천광역시 연수구 센트럴로 ***, C동 ***호 (송도동, 송도센트럴파크푸르지오)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.392575,
+    "lon": 126.644005,
+    "nearest_vet": {
+     "name": "ACE동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7251a584-3689-4c4b-ba8e-51879c2427d8",
+   "name": "꿈꾸는개",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꿈꾸는개",
+    "match_step": 1,
+    "address": "인천광역시 서해구 새오개로***번안길 **, *층 (신현동)",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6a613b2d-2f14-49c3-9889-1a0f30de439f",
+   "name": "놀러오개 도화점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 도화점",
+    "match_step": 2,
+    "address": "인천광역시 미추홀구 염전로***번길 **, ***호 (도화동)",
+    "licensed_on": "2024-05-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.476958,
+    "lon": 126.660863,
+    "nearest_vet": {
+     "name": "노아 동물병원",
+     "distance_m": 759
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0f62ad3-9cfd-4292-bc7f-11ed12154782",
+   "name": "댕교오겠습니다 대형견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕교오겠습니다",
+    "match_step": 4,
+    "address": "인천광역시 남동구 인주대로 ***, *층 (구월동)",
+    "licensed_on": "2023-03-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.450565,
+    "lon": 126.697174,
+    "nearest_vet": {
+     "name": "백슬동물병원",
+     "distance_m": 444
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fd1e3e1e-abe5-417d-8309-b1526598f306",
+   "name": "도그 아틀리에",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그 아틀리에",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 **, 송도북일프라자 ***, ***호 (송도동)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.378768,
+    "lon": 126.645416,
+    "nearest_vet": {
+     "name": "송도 클로버동물병원",
+     "distance_m": 627
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f042336c-2537-4f17-a4a7-3e28f72fbde0",
+   "name": "땡큐독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "땡큐독",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부흥로***번길 **, *층 (부평동)",
+    "licensed_on": "2018-06-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.498938,
+    "lon": 126.728217,
+    "nearest_vet": {
+     "name": "부평24시 SKY 동물의료센터",
+     "distance_m": 273
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b2c9a8dd-fc56-422b-9211-a6fddc013d51",
+   "name": "라미네 놀이터",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라미네 놀이터",
+    "match_step": 1,
+    "address": "인천광역시 서해구 서곶로 **, 판매*동 ***호 (가정동, 루원시티 대성베르힐 더 센트로)",
+    "licensed_on": "2025-12-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb690223-abba-4d17-bada-f650842b0dfc",
+   "name": "럭셔리 지 모텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9a087af5-2b47-4b7e-b37a-2b002ff138e6",
+   "name": "루나비치선재",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "루나비치선재 호텔엔펜션"
+    ],
+    "matches": 1,
+    "address": "인천광역시 옹진군 영흥면 선재로 318-38"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "객실에 따라 중·대형견을 수용하는 곳도 많고, 반려견 전용 수영장이나 운동장이 딸린 곳이 많아 인기가 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "4ce3b069-a219-4f52-b8a5-305496f4ab25",
+   "name": "멍머니 애견호텔, 애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4884cbef-d5ba-4868-9b7e-7cbdeae4a87c",
+   "name": "멍하임",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍하임",
+    "match_step": 1,
+    "address": "인천광역시 남동구 에코중앙로***번길 **, *층 (논현동)",
+    "licensed_on": "2025-10-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.390786,
+    "lon": 126.72628,
+    "nearest_vet": {
+     "name": "우리집동물병원",
+     "distance_m": 805
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f5cb1c6b-0091-4af4-bd74-ac9ba240c45d",
+   "name": "바베르애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바베르 애견 유치원,호텔",
+    "match_step": 2,
+    "address": "인천광역시 검단구 원당대로 ***, *층 ***호 (원당동)",
+    "licensed_on": "2026-01-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fbbd7faf-7144-4478-ae2b-32ab5b17dfb1",
+   "name": "씨씨캠독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "씨씨캠독",
+    "match_step": 1,
+    "address": "인천광역시 서해구 가정로 ***, 루원센텀시티 ***호 (가정동)",
+    "licensed_on": "2025-06-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "**간단히 고르면:** 공항 이용은 독독, 구월동·남동구는 개편한세상, 실시간 CCTV가 중요하면 씨씨캠독, 송도 소형견이면 하이포우부터 문의해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "7e97cc76-4d47-47f9-818f-9f81c551912b",
+   "name": "아따멍멍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아따멍멍",
+    "match_step": 1,
+    "address": "인천광역시 남동구 선수촌공원로**번길 *-**, ***호 (구월동)",
+    "licensed_on": "2022-02-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.441893,
+    "lon": 126.709363,
+    "nearest_vet": {
+     "name": "구월숲동물병원",
+     "distance_m": 140
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "상주 케어 선생님이 아이들을 밀착 케어하며, 소통이 원활해 장기간 맡기는 보호자들에게 인기가 높습니다."
+    }
+   ]
+  },
+  {
+   "id": "1da31f63-60e2-48d4-8016-bc61a5ca4bf3",
+   "name": "안녕, 멍냥",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안녕, 멍냥",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, I동 지하*층 *,*호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328347042",
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ed87afb4-60ee-4707-9dcc-d6ce1eea56af",
+   "name": "앙쥬레브 애견호텔·애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "앙쥬레브 애견호텔&애견유치원 송도점",
+    "match_step": 1,
+    "address": "인천광역시 연수구 송도과학로**번길 **-*, 송도 트리플스트리트 B동 ***호 (송도동)",
+    "licensed_on": "2020-01-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0323109828",
+    "work_type": null,
+    "lat": 37.379705,
+    "lon": 126.661109,
+    "nearest_vet": {
+     "name": "플러스동물병원",
+     "distance_m": 602
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5331c607-011e-4ecf-869c-f83ae4b57d0d",
+   "name": "옐레드",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 인천구월점",
+    "match_step": 1,
+    "address": "인천광역시 남동구 인주대로 ***, *층 (구월동)",
+    "licensed_on": "2026-05-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.449632,
+    "lon": 126.704173,
+    "nearest_vet": {
+     "name": "웰동물메디컬센터",
+     "distance_m": 268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d2cbb37-b934-427e-8ace-a41e6787c570",
+   "name": "을왕리 롱비치하우스펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "을왕롱비치하우스"
+    ],
+    "matches": 2,
+    "address": "인천광역시 영종구 용유서로302번길 14-4, 롱비취하우스 (을왕동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "00ad6bfb-a824-4deb-bd42-9dedb613e577",
+   "name": "인천 송도 스테이 소탐",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2a39e7fc-ae8e-4cab-858a-840e202db33f",
+   "name": "인천(주안) H Avenue 인천주안역점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6a9b0f55-8a9a-4bda-b196-6231f4fa04da",
+   "name": "잘어울리개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "잘어울리개",
+    "match_step": 1,
+    "address": "인천광역시 서해구 염곡로***번안길 **-*, 퍼스트프라자 *층 ***호 (가정동)",
+    "licensed_on": "2024-12-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a2ec589a-bec2-491d-a7a4-3efca53db412",
+   "name": "청라애견호텔 돌봐줄개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "78af06cd-6ccb-4973-98d6-afca1ae48936",
+   "name": "청라애견호텔&애견카페&애견유치원 꿈꾸는개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a7d9283f-750d-466a-b72f-365e1dfc632b",
+   "name": "하이포우",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이포우(hipaw)",
+    "match_step": 1,
+    "address": "인천광역시 연수구 하모니로 ***, 송도타임스페이스 D층 ***호 (송도동)",
+    "licensed_on": "2021-08-19",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0322286138",
+    "work_type": null,
+    "lat": 37.384079,
+    "lon": 126.64191,
+    "nearest_vet": {
+     "name": "송도 클로버동물병원",
+     "distance_m": 144
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "**간단히 고르면:** 공항 이용은 독독, 구월동·남동구는 개편한세상, 실시간 CCTV가 중요하면 씨씨캠독, 송도 소형견이면 하이포우부터 문의해 보세요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "안내상 10kg 이하 소형견을 받으며, 하루 두 번 사진·영상을 보내고 호텔링은 24시간 기준 6만 원으로 표시돼 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "예약 전에는 **밤에도 직원이 실제 상주하는지, 다른 개와 분리 가능한지, 응급 시 연계 동물병원, 투약 가능 여부, 추가 요금**을 확인하는 걸 권해요."
+    }
+   ]
+  },
+  {
+   "id": "f0f2811e-b0c5-4120-928e-e9e181603150",
+   "name": "호텔더디자이너스 인천점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "호텔 더 디자이너스 인천"
+    ],
+    "matches": 1,
+    "address": "인천광역시 남동구 남동대로765번길 8 (구월동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

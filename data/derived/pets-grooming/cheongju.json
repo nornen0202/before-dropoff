@@ -1,0 +1,4218 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "cheongju",
+  "name": "청주시",
+  "address_prefixes": [
+   "충청북도 청주시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--cheongju",
+  "text": "청주 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 57,
+  "registered_open": 47,
+  "registered_not_open": 2,
+  "other_pet_license": 2,
+  "not_in_ledger": 3,
+  "ambiguous": 3,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 3
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 2,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 45,
+  "registered_not_open": 2,
+  "other_pet_license": 2,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 47,
+   "registered_not_open": 2,
+   "other_pet_license": 2,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 2,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "c9350d06-a8ab-473a-b17f-2664cacb0427",
+   "name": "Clean me",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c9350d06-a8ab-473a-b17f-2664cacb0427"
+   ],
+   "names": [
+    "Clean me"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Clean me",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 월운로 ***, A동 ***호 (용암동, 동남 힐데스하임)",
+    "licensed_on": "2023-03-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.604566,
+    "lon": 127.518726,
+    "nearest_vet": {
+     "name": "티앤디 동물병원",
+     "distance_m": 487
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6a4d1b61-49e4-4921-a268-fe7199a4be61",
+   "name": "GROOFLUFFY",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6a4d1b61-49e4-4921-a268-fe7199a4be61"
+   ],
+   "names": [
+    "GROOFLUFFY"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "GROOFLUFFY",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 원봉로 **-*, 차돌합기도장 *층 (용암동)",
+    "licensed_on": "2025-05-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0437152991",
+    "work_type": null,
+    "lat": 36.614892,
+    "lon": 127.507468,
+    "nearest_vet": {
+     "name": "도도동물병원",
+     "distance_m": 607
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "44420e20-79df-4728-9612-98f0ee72f99b",
+   "name": "굿댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "44420e20-79df-4728-9612-98f0ee72f99b"
+   ],
+   "names": [
+    "굿댕"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "굿댕",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 영운천로 **, *층 (영운동)",
+    "licensed_on": "2023-08-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.617338,
+    "lon": 127.502491,
+    "nearest_vet": {
+     "name": "도도동물병원",
+     "distance_m": 618
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "063172c8-2435-4a50-ab13-b5c885a414be",
+   "name": "그루밍맨션",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "063172c8-2435-4a50-ab13-b5c885a414be"
+   ],
+   "names": [
+    "그루밍맨션"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍맨션",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 사운로***번길 **, *층 (운천동)",
+    "licensed_on": "2025-09-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.653258,
+    "lon": 127.473678,
+    "nearest_vet": {
+     "name": "청주축협동물병원",
+     "distance_m": 864
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1f08e4c9-e4b5-4647-b741-c4f385d36520",
+   "name": "그루밍존",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1f08e4c9-e4b5-4647-b741-c4f385d36520"
+   ],
+   "names": [
+    "그루밍존"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍존",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 서현서로 ** (가경동, 가로수마을 대원칸타빌)",
+    "licensed_on": "2020-05-11",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0437143077",
+    "work_type": null,
+    "lat": 36.619884,
+    "lon": 127.425307,
+    "nearest_vet": {
+     "name": "강서하이동물병원",
+     "distance_m": 116
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "de5b3d00-8b57-4b61-a1f3-c2bc6911d6d3",
+   "name": "끌레르독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "de5b3d00-8b57-4b61-a1f3-c2bc6911d6d3"
+   ],
+   "names": [
+    "끌레르독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "끌레르독",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 분평로*번길 **, ***호 (분평동)",
+    "licensed_on": "2023-04-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.607559,
+    "lon": 127.486119,
+    "nearest_vet": {
+     "name": "늘품동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ffd413a9-d681-4a25-8bf3-a2789d8a4ac5",
+   "name": "댕그루프",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ffd413a9-d681-4a25-8bf3-a2789d8a4ac5"
+   ],
+   "names": [
+    "댕그루프"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루프",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 두꺼비로 **, *층 ***호 (산남동)",
+    "licensed_on": "2026-01-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.608611,
+    "lon": 127.466367,
+    "nearest_vet": {
+     "name": "세솔동물병원",
+     "distance_m": 90
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "11f37121-c415-4f23-9bb8-3467f5134cbe",
+   "name": "댕글 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "11f37121-c415-4f23-9bb8-3467f5134cbe",
+    "337b2f4f-6fa5-4d6a-b32a-fd051fc652d0"
+   ],
+   "names": [
+    "댕글 애견미용실",
+    "댕글 애견미용실 애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글",
+    "match_step": 2,
+    "address": "충청북도 청주시 청원구 율량로 ***, ***호 (율량동)",
+    "licensed_on": "2022-06-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.667362,
+    "lon": 127.499338,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 415
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "652ec260-5a7e-4dfd-99ae-8e20dd941115",
+   "name": "댕댕이미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "652ec260-5a7e-4dfd-99ae-8e20dd941115"
+   ],
+   "names": [
+    "댕댕이미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이 미용실",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 영운천로***번길 *, *층 (용정동)",
+    "licensed_on": "2018-12-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.621425,
+    "lon": 127.511377,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 249
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7c8f04ba-80dc-4ee3-9e3c-fd59cfcaa05c",
+   "name": "도그살롱올치",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7c8f04ba-80dc-4ee3-9e3c-fd59cfcaa05c"
+   ],
+   "names": [
+    "도그살롱올치"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그살롱올치",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 단재로***번길 *, ***동 ***호 (용암동, 용암서희스타힐스)",
+    "licensed_on": "2020-05-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.612518,
+    "lon": 127.49943,
+    "nearest_vet": {
+     "name": "도도동물병원",
+     "distance_m": 233
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d63df8df-4300-49c8-9b10-3b428108c087",
+   "name": "라라독(LaLaDOG)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "d63df8df-4300-49c8-9b10-3b428108c087"
+   ],
+   "names": [
+    "라라독(LaLaDOG)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "라라독(LaLaDOG) 프리미엄 청주강아지분양",
+    "match_step": 4,
+    "address": "충청북도 청주시 상당구 중고개로 ***, ***호 (용암동)",
+    "licensed_on": "2024-08-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.618114,
+    "lon": 127.517172,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "86d09a6e-49d8-4aed-8571-e04d220abfa0",
+   "name": "레빈 반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "86d09a6e-49d8-4aed-8571-e04d220abfa0"
+   ],
+   "names": [
+    "레빈 반려견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "레빈",
+    "match_step": 2,
+    "address": "충청북도 청주시 흥덕구 서현중로**번길 **, *층 ***호 (가경동)",
+    "licensed_on": "2026-02-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.620776,
+    "lon": 127.428572,
+    "nearest_vet": {
+     "name": "강서하이동물병원",
+     "distance_m": 208
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9028aa46-3add-4f6c-ab8c-75c371624086",
+   "name": "멍구름 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9028aa46-3add-4f6c-ab8c-75c371624086"
+   ],
+   "names": [
+    "멍구름 애견미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍구름",
+    "match_step": 2,
+    "address": "충청북도 청주시 서원구 두꺼비로**번길 *-**, ***호 (산남동)",
+    "licensed_on": "2026-03-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.61208,
+    "lon": 127.464574,
+    "nearest_vet": {
+     "name": "산남동물병원",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17a202ca-2b45-496e-8374-2cb9faec1279",
+   "name": "멍멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17a202ca-2b45-496e-8374-2cb9faec1279"
+   ],
+   "names": [
+    "멍멍멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍멍",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 수영로 ***, *층 ***호 (금천동)",
+    "licensed_on": "2024-10-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.629159,
+    "lon": 127.505656,
+    "nearest_vet": {
+     "name": "다산동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "5246a00e-daa5-450c-83cb-9d1e15477d5e",
+   "name": "멍멍하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5246a00e-daa5-450c-83cb-9d1e15477d5e"
+   ],
+   "names": [
+    "멍멍하개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍하개",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 증안로**번길 **, 정한빌딩 (복대동)",
+    "licensed_on": "2021-01-25",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432345972",
+    "work_type": null,
+    "lat": 36.634951,
+    "lon": 127.426446,
+    "nearest_vet": {
+     "name": "푸른별안과동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "26a673ef-69b2-4357-966e-d7e23ac796c5",
+   "name": "멍세권",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "26a673ef-69b2-4357-966e-d7e23ac796c5"
+   ],
+   "names": [
+    "멍세권"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍세권",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 목련로 ***, *층 (운동동)",
+    "licensed_on": "2022-10-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.607117,
+    "lon": 127.528784,
+    "nearest_vet": {
+     "name": "내아이 동물병원",
+     "distance_m": 1040
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "4a3317e2-f800-4d52-bed0-ffcd89b58f8d",
+   "name": "멍이랑데이트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4a3317e2-f800-4d52-bed0-ffcd89b58f8d"
+   ],
+   "names": [
+    "멍이랑데이트"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이랑데이트",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 성봉로 ***, *층 (개신동)",
+    "licensed_on": "2026-10-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.620884,
+    "lon": 127.451132,
+    "nearest_vet": {
+     "name": "메이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aad879c7-ba1b-4d1c-a8d3-e858b5faddb4",
+   "name": "메모르드몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aad879c7-ba1b-4d1c-a8d3-e858b5faddb4"
+   ],
+   "names": [
+    "메모르드몽"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메모르드몽",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 *순환로 ****-**, *층 (비하동)",
+    "licensed_on": "2023-06-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07086571352",
+    "work_type": null,
+    "lat": 36.641188,
+    "lon": 127.423259,
+    "nearest_vet": {
+     "name": "청주지웰동물병원",
+     "distance_m": 613
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3f839875-56ea-4335-8ecc-ba7c84fb69e9",
+   "name": "몽글몽글",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3f839875-56ea-4335-8ecc-ba7c84fb69e9"
+   ],
+   "names": [
+    "몽글몽글"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글몽글",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 예체로**번길 **-* (사창동)",
+    "licensed_on": "2025-08-07",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.632453,
+    "lon": 127.467894,
+    "nearest_vet": {
+     "name": "한빛동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "744e495e-abbd-4540-b74f-c4547bfe3733",
+   "name": "미유펫 청주점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "744e495e-abbd-4540-b74f-c4547bfe3733"
+   ],
+   "names": [
+    "미유펫 청주점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지고양이 미유펫 청주점",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 청남로 ****, *층 (수곡동)",
+    "licensed_on": "2024-01-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.617726,
+    "lon": 127.486319,
+    "nearest_vet": {
+     "name": "정겨운 동물병원",
+     "distance_m": 85
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6c963f28-0c04-4086-8b9e-4f0ea1d3803e",
+   "name": "바른펫 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "6c963f28-0c04-4086-8b9e-4f0ea1d3803e"
+   ],
+   "names": [
+    "바른펫 애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "청주강아지분양 애견입양 애견미용 바른펫",
+    "match_step": 4,
+    "address": "충청북도 청주시 흥덕구 대농로 **, ***호 (복대동)",
+    "licensed_on": "2024-09-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.642431,
+    "lon": 127.425906,
+    "nearest_vet": {
+     "name": "청주지웰동물병원",
+     "distance_m": 389
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "803ec6a7-ba96-47ac-9322-47bd9387aac0",
+   "name": "반디멍 (애견미용실)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "803ec6a7-ba96-47ac-9322-47bd9387aac0"
+   ],
+   "names": [
+    "반디멍 (애견미용실)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "반디멍",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율량로 ***-*, *층 중간상가 (율량동)",
+    "licensed_on": "2026-07-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.667765,
+    "lon": 127.498961,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 429
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "577e1545-cf7b-49a8-ba61-2713618a74ab",
+   "name": "버블리독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "577e1545-cf7b-49a8-ba61-2713618a74ab"
+   ],
+   "names": [
+    "버블리독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블리독",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 중흥로 ***-*, *층 (용암동)",
+    "licensed_on": "2024-03-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.616023,
+    "lon": 127.508882,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 732
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "da0a91f3-91ce-48e0-981a-add17cb06eca",
+   "name": "버터멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "da0a91f3-91ce-48e0-981a-add17cb06eca"
+   ],
+   "names": [
+    "버터멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버터멍",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 꽃산동로 *-*, 경희아파트 상가동 ***호 (금천동)",
+    "licensed_on": "2022-07-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.626621,
+    "lon": 127.508941,
+    "nearest_vet": {
+     "name": "다산동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "784803c7-7ba9-444e-916a-5358329fbe76",
+   "name": "보나마나이쁘개반려동물미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "784803c7-7ba9-444e-916a-5358329fbe76"
+   ],
+   "names": [
+    "보나마나이쁘개반려동물미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "보나마나 이쁘개",
+    "match_step": 2,
+    "address": "충청북도 청주시 서원구 용호로**번길 ** (성화동)",
+    "licensed_on": "2019-11-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.613805,
+    "lon": 127.445829,
+    "nearest_vet": {
+     "name": "에이스동물병원",
+     "distance_m": 492
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8443a19e-95fb-41d6-8b1e-41d49838ea55",
+   "name": "뽀송뽀송",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8443a19e-95fb-41d6-8b1e-41d49838ea55"
+   ],
+   "names": [
+    "뽀송뽀송"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀송뽀송 애견미용",
+    "match_step": 2,
+    "address": "충청북도 청주시 상당구 단재로***번길 * (영운동)",
+    "licensed_on": "2018-07-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432232363",
+    "work_type": null,
+    "lat": 36.619196,
+    "lon": 127.497645,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 587
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fb5244be-c49e-4b29-a84e-f1738d2ef6a9",
+   "name": "아이그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fb5244be-c49e-4b29-a84e-f1738d2ef6a9"
+   ],
+   "names": [
+    "아이그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아이그루밍",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 중고개로 ***, 상가동 ***호 (용암동, 칸타빌 더 테라스 *단지)",
+    "licensed_on": "2023-04-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.614455,
+    "lon": 127.521547,
+    "nearest_vet": {
+     "name": "내아이 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6da64f4d-dfac-4ee0-846b-a05ca39a3734",
+   "name": "아임댕댕 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6da64f4d-dfac-4ee0-846b-a05ca39a3734"
+   ],
+   "names": [
+    "아임댕댕 애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아임댕댕",
+    "match_step": 2,
+    "address": "충청북도 청주시 서원구 수곡로**번길 **, *층 (수곡동)",
+    "licensed_on": "2023-06-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.615299,
+    "lon": 127.473139,
+    "nearest_vet": {
+     "name": "아크 동물병원",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e8169793-3930-4047-b623-8a7c0ae9b6e8",
+   "name": "안온",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e8169793-3930-4047-b623-8a7c0ae9b6e8"
+   ],
+   "names": [
+    "안온"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "안온(ANON)",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율봉로 ***, 라나빌 ***호 (율량동)",
+    "licensed_on": "2026-03-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.666442,
+    "lon": 127.499611,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 366
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0c34b9a0-c798-44e2-bf6f-25227d3c158f",
+   "name": "알콩달콩 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0c34b9a0-c798-44e2-bf6f-25227d3c158f"
+   ],
+   "names": [
+    "알콩달콩 애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "알콩달콩 애견미용실",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 쇠내로 ** (금천동)",
+    "licensed_on": "2018-10-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432956737",
+    "work_type": null,
+    "lat": 36.62497,
+    "lon": 127.500307,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "49ec3e96-0582-4912-b777-8bba9691f7bb",
+   "name": "어벤독스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "49ec3e96-0582-4912-b777-8bba9691f7bb"
+   ],
+   "names": [
+    "어벤독스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "어벤독스",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 주성로***번길 *-** (주중동)",
+    "licensed_on": "2020-07-13",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432870928",
+    "work_type": null,
+    "lat": 36.671372,
+    "lon": 127.493376,
+    "nearest_vet": {
+     "name": "24시청주i동물병원",
+     "distance_m": 608
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "cfabfe43-f48d-470d-9122-3031b415b298",
+   "name": "예쁘개멍애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cfabfe43-f48d-470d-9122-3031b415b298"
+   ],
+   "names": [
+    "예쁘개멍애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "예쁘개 멍 애견미용실",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 풍년로***번길 **, ***호 (가경동)",
+    "licensed_on": "2026-07-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.629266,
+    "lon": 127.434272,
+    "nearest_vet": {
+     "name": "블루동물종합병원",
+     "distance_m": 267
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8da81023-4b79-4693-ab93-c371c35a22ab",
+   "name": "오송애견미용 도그지음",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8da81023-4b79-4693-ab93-c371c35a22ab"
+   ],
+   "names": [
+    "오송애견미용 도그지음"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그지음",
+    "match_step": 4,
+    "address": "충청북도 청주시 흥덕구 오송읍 오송생명*로 ***, *층",
+    "licensed_on": "2023-05-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.620276,
+    "lon": 127.320954,
+    "nearest_vet": {
+     "name": "오송 봄봄 동물병원",
+     "distance_m": 295
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "dfbfb91f-f67d-4c3c-866c-559f4407d3ca",
+   "name": "온더도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dfbfb91f-f67d-4c3c-866c-559f4407d3ca"
+   ],
+   "names": [
+    "온더도그"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "온더도그",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 매봉로 **, *층 (수곡동)",
+    "licensed_on": "2022-08-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.616343,
+    "lon": 127.478428,
+    "nearest_vet": {
+     "name": "분평종합동물병원",
+     "distance_m": 742
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "17c76d69-115e-45fc-9bab-38f6b12ba4b8",
+   "name": "온리퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17c76d69-115e-45fc-9bab-38f6b12ba4b8"
+   ],
+   "names": [
+    "온리퍼피"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "온리퍼피",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 중고개로***번길 **-*, ***호 (용암동)",
+    "licensed_on": "2023-05-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.614577,
+    "lon": 127.516208,
+    "nearest_vet": {
+     "name": "내아이 동물병원",
+     "distance_m": 478
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "038a1139-6b9b-415f-981b-6160f95a1e7f",
+   "name": "유얼도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "038a1139-6b9b-415f-981b-6160f95a1e7f"
+   ],
+   "names": [
+    "유얼도그"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "유얼도그",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 용암북로***번길 **, 혜도빌딩 ***호 (용암동)",
+    "licensed_on": "2024-06-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.621052,
+    "lon": 127.515787,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 149
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d4868694-d2df-4975-a08d-a015293ea4ab",
+   "name": "제로네펫쌀롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d4868694-d2df-4975-a08d-a015293ea4ab"
+   ],
+   "names": [
+    "제로네펫쌀롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "제로네 펫쌀롱",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 두꺼비로**번길 **, 하모니마트 ***호 (산남동)",
+    "licensed_on": "2022-03-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.611298,
+    "lon": 127.465321,
+    "nearest_vet": {
+     "name": "산남동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "644bb848-e27e-4340-acf1-cdad2d96768f",
+   "name": "치즈펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "644bb848-e27e-4340-acf1-cdad2d96768f"
+   ],
+   "names": [
+    "치즈펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "치즈펫살롱",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 오송읍 오송생명로 ***, 오송H호텔세종시티 *층 ***호",
+    "licensed_on": "2026-02-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.631413,
+    "lon": 127.328772,
+    "nearest_vet": {
+     "name": "별담동물병원",
+     "distance_m": 1673
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9f560a5d-c34d-45aa-bf16-8fd017c89e25",
+   "name": "코코그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9f560a5d-c34d-45aa-bf16-8fd017c89e25"
+   ],
+   "names": [
+    "코코그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "코코 그루밍",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율량로 ***, ***호 (주성동)",
+    "licensed_on": "2026-03-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.671431,
+    "lon": 127.499276,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 806
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fc9bf1a0-54be-4b33-b4d9-7870796a2815",
+   "name": "퍼피안",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fc9bf1a0-54be-4b33-b4d9-7870796a2815"
+   ],
+   "names": [
+    "퍼피안"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피안",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 주성로 ***, ***호 (사천동)",
+    "licensed_on": "2022-05-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.669657,
+    "lon": 127.478735,
+    "nearest_vet": {
+     "name": "프렌즈 동물병원",
+     "distance_m": 733
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f9f3dd6e-d126-420a-b97b-bd68dc144d1e",
+   "name": "포근하개 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f9f3dd6e-d126-420a-b97b-bd68dc144d1e",
+    "827384f3-793e-4c24-ae97-e75703497b8e"
+   ],
+   "names": [
+    "포근하개 애견미용실",
+    "포근하개애견샵"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포근하개",
+    "match_step": 2,
+    "address": "충청북도 청주시 흥덕구 봉명로***번길 **, ***호 (봉명동)",
+    "licensed_on": "2026-05-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.640048,
+    "lon": 127.455355,
+    "nearest_vet": {
+     "name": "달동물병원",
+     "distance_m": 322
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5bc8d49d-b37b-4fb3-b45f-2d3a4b595381",
+   "name": "프리펫시티",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5bc8d49d-b37b-4fb3-b45f-2d3a4b595381"
+   ],
+   "names": [
+    "프리펫시티"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "프리펫시티",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 풍년로 ***, ***호 (가경동)",
+    "licensed_on": "2021-05-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432629096",
+    "work_type": null,
+    "lat": 36.621904,
+    "lon": 127.435796,
+    "nearest_vet": {
+     "name": "가경 나음 동물병원",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ec14f011-0dac-4fb5-850d-dc28388d1472",
+   "name": "플러프도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ec14f011-0dac-4fb5-850d-dc28388d1472"
+   ],
+   "names": [
+    "플러프도그"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "플러프도그",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율량로 *, *층 ***호 (주중동)",
+    "licensed_on": "2025-03-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.672617,
+    "lon": 127.488165,
+    "nearest_vet": {
+     "name": "프렌즈 동물병원",
+     "distance_m": 637
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "382687b4-b927-4601-8a82-20091deda7fe",
+   "name": "허그멍뭉이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "382687b4-b927-4601-8a82-20091deda7fe"
+   ],
+   "names": [
+    "허그멍뭉이"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "허그멍뭉이#",
+    "match_step": 4,
+    "address": "충청북도 청주시 상당구 용정로**번길 **, *층 (용정동)",
+    "licensed_on": "2024-06-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.628219,
+    "lon": 127.517725,
+    "nearest_vet": {
+     "name": "다산동물병원",
+     "distance_m": 690
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "def0be0c-493e-47d0-b975-4333df5ca1a8",
+   "name": "힐링펫스테이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "def0be0c-493e-47d0-b975-4333df5ca1a8"
+   ],
+   "names": [
+    "힐링펫스테이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "힐링펫스테이",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 *순환로 ****, *층 (용정동)",
+    "licensed_on": "2025-08-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.628208,
+    "lon": 127.519071,
+    "nearest_vet": {
+     "name": "이즈동물병원",
+     "distance_m": 804
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "11c7a2f8-b755-4097-acf4-37b5af930322",
+   "name": "댕댕이연구소",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "11c7a2f8-b755-4097-acf4-37b5af930322"
+   ],
+   "names": [
+    "댕댕이연구소"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이연구소",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 충청대로 ** (율량동)",
+    "licensed_on": "2019-04-01",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2020-12-01",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.6653,
+    "lon": 127.492908,
+    "nearest_vet": {
+     "name": "정동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "587d49be-a396-4e0e-a0bd-de91921e2aac",
+   "name": "해피독애견샵",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "587d49be-a396-4e0e-a0bd-de91921e2aac"
+   ],
+   "names": [
+    "해피독애견샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "해피독",
+    "match_step": 3,
+    "address": "충청북도 청주시 청원구 내수읍 내수로 ***-*",
+    "licensed_on": "2018-07-24",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-12-28",
+    "phone": "0432177269",
+    "work_type": null,
+    "lat": 36.725329,
+    "lon": 127.534302,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "3d1cde6d-76bd-472b-86af-8e7f8db9c0bf",
+   "name": "하이댕댕",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d1cde6d-76bd-472b-86af-8e7f8db9c0bf"
+   ],
+   "names": [
+    "하이댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이댕댕",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 주성로**번길 **, 카이스트빌딩 ***호 (율량동)",
+    "licensed_on": "2025-04-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.667397,
+    "lon": 127.478702,
+    "nearest_vet": {
+     "name": "로로동물의료센터",
+     "distance_m": 550
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "676d43e4-dbe9-4c70-af03-771f80d2e637",
+   "name": "하이애견호텔앤유치원앤그루밍",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "676d43e4-dbe9-4c70-af03-771f80d2e637"
+   ],
+   "names": [
+    "하이애견호텔앤유치원앤그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이애견호텔앤유치원앤그루밍",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 *순환로 *** (주중동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.675426,
+    "lon": 127.489054,
+    "nearest_vet": {
+     "name": "프렌즈 동물병원",
+     "distance_m": 958
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "ec14f011-0dac-4fb5-850d-dc28388d1472",
+   "name": "플러프도그",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "플러프도그",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율량로 *, *층 ***호 (주중동)",
+    "licensed_on": "2025-03-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.672617,
+    "lon": 127.488165,
+    "nearest_vet": {
+     "name": "프렌즈 동물병원",
+     "distance_m": 637
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5bc8d49d-b37b-4fb3-b45f-2d3a4b595381",
+   "name": "프리펫시티",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "프리펫시티",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 풍년로 ***, ***호 (가경동)",
+    "licensed_on": "2021-05-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432629096",
+    "work_type": null,
+    "lat": 36.621904,
+    "lon": 127.435796,
+    "nearest_vet": {
+     "name": "가경 나음 동물병원",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "038a1139-6b9b-415f-981b-6160f95a1e7f",
+   "name": "유얼도그",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "유얼도그",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 용암북로***번길 **, 혜도빌딩 ***호 (용암동)",
+    "licensed_on": "2024-06-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.621052,
+    "lon": 127.515787,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 149
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9028aa46-3add-4f6c-ab8c-75c371624086",
+   "name": "멍구름 애견미용실",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍구름",
+    "match_step": 2,
+    "address": "충청북도 청주시 서원구 두꺼비로**번길 *-**, ***호 (산남동)",
+    "licensed_on": "2026-03-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.61208,
+    "lon": 127.464574,
+    "nearest_vet": {
+     "name": "산남동물병원",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "11c7a2f8-b755-4097-acf4-37b5af930322",
+   "name": "댕댕이연구소",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이연구소",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 충청대로 ** (율량동)",
+    "licensed_on": "2019-04-01",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2020-12-01",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.6653,
+    "lon": 127.492908,
+    "nearest_vet": {
+     "name": "정동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "aad879c7-ba1b-4d1c-a8d3-e858b5faddb4",
+   "name": "메모르드몽",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메모르드몽",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 *순환로 ****-**, *층 (비하동)",
+    "licensed_on": "2023-06-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07086571352",
+    "work_type": null,
+    "lat": 36.641188,
+    "lon": 127.423259,
+    "nearest_vet": {
+     "name": "청주지웰동물병원",
+     "distance_m": 613
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3f839875-56ea-4335-8ecc-ba7c84fb69e9",
+   "name": "몽글몽글",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글몽글",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 예체로**번길 **-* (사창동)",
+    "licensed_on": "2025-08-07",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.632453,
+    "lon": 127.467894,
+    "nearest_vet": {
+     "name": "한빛동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **1:1 맞춤·피부/모질 상담 — 몽글몽글 (사창동)**"
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "23년 경력 미용사의 1:1 케어와 피부·모질 맞춤 관리를 내세우고, 주차 가능하다고 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "0c34b9a0-c798-44e2-bf6f-25227d3c158f",
+   "name": "알콩달콩 애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "알콩달콩 애견미용실",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 쇠내로 ** (금천동)",
+    "licensed_on": "2018-10-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432956737",
+    "work_type": null,
+    "lat": 36.62497,
+    "lon": 127.500307,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86d09a6e-49d8-4aed-8571-e04d220abfa0",
+   "name": "레빈 반려견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "레빈",
+    "match_step": 2,
+    "address": "충청북도 청주시 흥덕구 서현중로**번길 **, *층 ***호 (가경동)",
+    "licensed_on": "2026-02-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.620776,
+    "lon": 127.428572,
+    "nearest_vet": {
+     "name": "강서하이동물병원",
+     "distance_m": 208
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cfabfe43-f48d-470d-9122-3031b415b298",
+   "name": "예쁘개멍애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "예쁘개 멍 애견미용실",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 풍년로***번길 **, ***호 (가경동)",
+    "licensed_on": "2026-07-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.629266,
+    "lon": 127.434272,
+    "nearest_vet": {
+     "name": "블루동물종합병원",
+     "distance_m": 267
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d4868694-d2df-4975-a08d-a015293ea4ab",
+   "name": "제로네펫쌀롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "제로네 펫쌀롱",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 두꺼비로**번길 **, 하모니마트 ***호 (산남동)",
+    "licensed_on": "2022-03-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.611298,
+    "lon": 127.465321,
+    "nearest_vet": {
+     "name": "산남동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "063172c8-2435-4a50-ab13-b5c885a414be",
+   "name": "그루밍맨션",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍맨션",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 사운로***번길 **, *층 (운천동)",
+    "licensed_on": "2025-09-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.653258,
+    "lon": 127.473678,
+    "nearest_vet": {
+     "name": "청주축협동물병원",
+     "distance_m": 864
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86b647ae-b7f9-47d3-ba3a-c986cfb98f67",
+   "name": "멍,멍샵",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "멍멍하개",
+     "address": "충청북도 청주시 흥덕구 증안로**번길 **, 정한빌딩 (복대동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍,멍#",
+     "address": "충청북도 청주시 상당구 영운로**번길 **-*, 주님제일교회 ***호 (영운동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "씻고가자,멍멍",
+     "address": "충청북도 청주시 흥덕구 *순환로 ****, 신해블루지움 ***호 (강서동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍멍회관 펫살롱",
+     "address": "충청북도 청주시 청원구 내수읍 청암로 **, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍멍이네",
+     "address": "충청북도 청주시 상당구 용암북로 **, *층 (용암동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5246a00e-daa5-450c-83cb-9d1e15477d5e",
+   "name": "멍멍하개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍하개",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 증안로**번길 **, 정한빌딩 (복대동)",
+    "licensed_on": "2021-01-25",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432345972",
+    "work_type": null,
+    "lat": 36.634951,
+    "lon": 127.426446,
+    "nearest_vet": {
+     "name": "푸른별안과동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4a3317e2-f800-4d52-bed0-ffcd89b58f8d",
+   "name": "멍이랑데이트",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이랑데이트",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 성봉로 ***, *층 (개신동)",
+    "licensed_on": "2026-10-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.620884,
+    "lon": 127.451132,
+    "nearest_vet": {
+     "name": "메이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ffd413a9-d681-4a25-8bf3-a2789d8a4ac5",
+   "name": "댕그루프",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루프",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 두꺼비로 **, *층 ***호 (산남동)",
+    "licensed_on": "2026-01-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.608611,
+    "lon": 127.466367,
+    "nearest_vet": {
+     "name": "세솔동물병원",
+     "distance_m": 90
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c8f04ba-80dc-4ee3-9e3c-fd59cfcaa05c",
+   "name": "도그살롱올치",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그살롱올치",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 단재로***번길 *, ***동 ***호 (용암동, 용암서희스타힐스)",
+    "licensed_on": "2020-05-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.612518,
+    "lon": 127.49943,
+    "nearest_vet": {
+     "name": "도도동물병원",
+     "distance_m": 233
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6da64f4d-dfac-4ee0-846b-a05ca39a3734",
+   "name": "아임댕댕 애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아임댕댕",
+    "match_step": 2,
+    "address": "충청북도 청주시 서원구 수곡로**번길 **, *층 (수곡동)",
+    "licensed_on": "2023-06-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.615299,
+    "lon": 127.473139,
+    "nearest_vet": {
+     "name": "아크 동물병원",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "44420e20-79df-4728-9612-98f0ee72f99b",
+   "name": "굿댕",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "굿댕",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 영운천로 **, *층 (영운동)",
+    "licensed_on": "2023-08-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.617338,
+    "lon": 127.502491,
+    "nearest_vet": {
+     "name": "도도동물병원",
+     "distance_m": 618
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "652ec260-5a7e-4dfd-99ae-8e20dd941115",
+   "name": "댕댕이미용실",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이 미용실",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 영운천로***번길 *, *층 (용정동)",
+    "licensed_on": "2018-12-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.621425,
+    "lon": 127.511377,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 249
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d63df8df-4300-49c8-9b10-3b428108c087",
+   "name": "라라독(LaLaDOG)",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "라라독(LaLaDOG) 프리미엄 청주강아지분양",
+    "match_step": 4,
+    "address": "충청북도 청주시 상당구 중고개로 ***, ***호 (용암동)",
+    "licensed_on": "2024-08-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.618114,
+    "lon": 127.517172,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "784803c7-7ba9-444e-916a-5358329fbe76",
+   "name": "보나마나이쁘개반려동물미용",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "보나마나 이쁘개",
+    "match_step": 2,
+    "address": "충청북도 청주시 서원구 용호로**번길 ** (성화동)",
+    "licensed_on": "2019-11-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.613805,
+    "lon": 127.445829,
+    "nearest_vet": {
+     "name": "에이스동물병원",
+     "distance_m": 492
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e8169793-3930-4047-b623-8a7c0ae9b6e8",
+   "name": "안온",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "안온(ANON)",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율봉로 ***, 라나빌 ***호 (율량동)",
+    "licensed_on": "2026-03-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.666442,
+    "lon": 127.499611,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 366
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "49ec3e96-0582-4912-b777-8bba9691f7bb",
+   "name": "어벤독스",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "어벤독스",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 주성로***번길 *-** (주중동)",
+    "licensed_on": "2020-07-13",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432870928",
+    "work_type": null,
+    "lat": 36.671372,
+    "lon": 127.493376,
+    "nearest_vet": {
+     "name": "24시청주i동물병원",
+     "distance_m": 608
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- **청원구 주중동·픽업 필요 — 어벤독스**"
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "미용·호텔을 함께 운영하고 청주 전 지역 픽업 서비스를 안내하고 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "다만 픽업 가능 지역과 비용은 예약 때 확인해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "8da81023-4b79-4693-ab93-c371c35a22ab",
+   "name": "오송애견미용 도그지음",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그지음",
+    "match_step": 4,
+    "address": "충청북도 청주시 흥덕구 오송읍 오송생명*로 ***, *층",
+    "licensed_on": "2023-05-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.620276,
+    "lon": 127.320954,
+    "nearest_vet": {
+     "name": "오송 봄봄 동물병원",
+     "distance_m": 295
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17c76d69-115e-45fc-9bab-38f6b12ba4b8",
+   "name": "온리퍼피",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "온리퍼피",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 중고개로***번길 **-*, ***호 (용암동)",
+    "licensed_on": "2023-05-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.614577,
+    "lon": 127.516208,
+    "nearest_vet": {
+     "name": "내아이 동물병원",
+     "distance_m": 478
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9f560a5d-c34d-45aa-bf16-8fd017c89e25",
+   "name": "코코그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "코코 그루밍",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율량로 ***, ***호 (주성동)",
+    "licensed_on": "2026-03-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.671431,
+    "lon": 127.499276,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 806
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "| 코코그루밍 | 1:1 맞춤 상담, 강아지 스트레스 최소화에 중점 | 예민한 강아지에게 적합, 과정의 안정감을 중시 |"
+    }
+   ]
+  },
+  {
+   "id": "f9f3dd6e-d126-420a-b97b-bd68dc144d1e",
+   "name": "포근하개 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포근하개",
+    "match_step": 2,
+    "address": "충청북도 청주시 흥덕구 봉명로***번길 **, ***호 (봉명동)",
+    "licensed_on": "2026-05-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.640048,
+    "lon": 127.455355,
+    "nearest_vet": {
+     "name": "달동물병원",
+     "distance_m": 322
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "676d43e4-dbe9-4c70-af03-771f80d2e637",
+   "name": "하이애견호텔앤유치원앤그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이애견호텔앤유치원앤그루밍",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 *순환로 *** (주중동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.675426,
+    "lon": 127.489054,
+    "nearest_vet": {
+     "name": "프렌즈 동물병원",
+     "distance_m": 958
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "382687b4-b927-4601-8a82-20091deda7fe",
+   "name": "허그멍뭉이",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "허그멍뭉이#",
+    "match_step": 4,
+    "address": "충청북도 청주시 상당구 용정로**번길 **, *층 (용정동)",
+    "licensed_on": "2024-06-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.628219,
+    "lon": 127.517725,
+    "nearest_vet": {
+     "name": "다산동물병원",
+     "distance_m": 690
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c9350d06-a8ab-473a-b17f-2664cacb0427",
+   "name": "Clean me",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "Clean me",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 월운로 ***, A동 ***호 (용암동, 동남 힐데스하임)",
+    "licensed_on": "2023-03-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.604566,
+    "lon": 127.518726,
+    "nearest_vet": {
+     "name": "티앤디 동물병원",
+     "distance_m": 487
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6a4d1b61-49e4-4921-a268-fe7199a4be61",
+   "name": "GROOFLUFFY",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "GROOFLUFFY",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 원봉로 **-*, 차돌합기도장 *층 (용암동)",
+    "licensed_on": "2025-05-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0437152991",
+    "work_type": null,
+    "lat": 36.614892,
+    "lon": 127.507468,
+    "nearest_vet": {
+     "name": "도도동물병원",
+     "distance_m": 607
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0d8d20de-fde3-459a-902b-e6ea174178a4",
+   "name": "강아지이발소",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "강아지 이발소",
+     "address": "충청북도 청주시 흥덕구 백봉로 *** (봉명동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2024-12-30"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1f08e4c9-e4b5-4647-b741-c4f385d36520",
+   "name": "그루밍존",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍존",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 서현서로 ** (가경동, 가로수마을 대원칸타빌)",
+    "licensed_on": "2020-05-11",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0437143077",
+    "work_type": null,
+    "lat": 36.619884,
+    "lon": 127.425307,
+    "nearest_vet": {
+     "name": "강서하이동물병원",
+     "distance_m": 116
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de5b3d00-8b57-4b61-a1f3-c2bc6911d6d3",
+   "name": "끌레르독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "끌레르독",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 분평로*번길 **, ***호 (분평동)",
+    "licensed_on": "2023-04-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.607559,
+    "lon": 127.486119,
+    "nearest_vet": {
+     "name": "늘품동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fdf3f020-b310-4edb-8323-592f126f5664",
+   "name": "댕그라운드",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "11f37121-c415-4f23-9bb8-3467f5134cbe",
+   "name": "댕글 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글",
+    "match_step": 2,
+    "address": "충청북도 청주시 청원구 율량로 ***, ***호 (율량동)",
+    "licensed_on": "2022-06-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.667362,
+    "lon": 127.499338,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 415
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "100% 예약제로 운영하며 아이 컨디션에 맞춘 미용을 한다고 소개돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "337b2f4f-6fa5-4d6a-b32a-fd051fc652d0",
+   "name": "댕글 애견미용실 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글",
+    "match_step": 2,
+    "address": "충청북도 청주시 청원구 율량로 ***, ***호 (율량동)",
+    "licensed_on": "2022-06-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.667362,
+    "lon": 127.499338,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 415
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17a202ca-2b45-496e-8374-2cb9faec1279",
+   "name": "멍멍멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍멍",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 수영로 ***, *층 ***호 (금천동)",
+    "licensed_on": "2024-10-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.629159,
+    "lon": 127.505656,
+    "nearest_vet": {
+     "name": "다산동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "26a673ef-69b2-4357-966e-d7e23ac796c5",
+   "name": "멍세권",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍세권",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 목련로 ***, *층 (운동동)",
+    "licensed_on": "2022-10-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.607117,
+    "lon": 127.528784,
+    "nearest_vet": {
+     "name": "내아이 동물병원",
+     "distance_m": 1040
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "744e495e-abbd-4540-b74f-c4547bfe3733",
+   "name": "미유펫 청주점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지고양이 미유펫 청주점",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 청남로 ****, *층 (수곡동)",
+    "licensed_on": "2024-01-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.617726,
+    "lon": 127.486319,
+    "nearest_vet": {
+     "name": "정겨운 동물병원",
+     "distance_m": 85
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c963f28-0c04-4086-8b9e-4f0ea1d3803e",
+   "name": "바른펫 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "청주강아지분양 애견입양 애견미용 바른펫",
+    "match_step": 4,
+    "address": "충청북도 청주시 흥덕구 대농로 **, ***호 (복대동)",
+    "licensed_on": "2024-09-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.642431,
+    "lon": 127.425906,
+    "nearest_vet": {
+     "name": "청주지웰동물병원",
+     "distance_m": 389
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "803ec6a7-ba96-47ac-9322-47bd9387aac0",
+   "name": "반디멍 (애견미용실)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "반디멍",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 율량로 ***-*, *층 중간상가 (율량동)",
+    "licensed_on": "2026-07-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.667765,
+    "lon": 127.498961,
+    "nearest_vet": {
+     "name": "티플러스동물메디컬센터",
+     "distance_m": 429
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "577e1545-cf7b-49a8-ba61-2713618a74ab",
+   "name": "버블리독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블리독",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 중흥로 ***-*, *층 (용암동)",
+    "licensed_on": "2024-03-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.616023,
+    "lon": 127.508882,
+    "nearest_vet": {
+     "name": "엘케이동물의료센터",
+     "distance_m": 732
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "da0a91f3-91ce-48e0-981a-add17cb06eca",
+   "name": "버터멍",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버터멍",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 꽃산동로 *-*, 경희아파트 상가동 ***호 (금천동)",
+    "licensed_on": "2022-07-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.626621,
+    "lon": 127.508941,
+    "nearest_vet": {
+     "name": "다산동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8443a19e-95fb-41d6-8b1e-41d49838ea55",
+   "name": "뽀송뽀송",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀송뽀송 애견미용",
+    "match_step": 2,
+    "address": "충청북도 청주시 상당구 단재로***번길 * (영운동)",
+    "licensed_on": "2018-07-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0432232363",
+    "work_type": null,
+    "lat": 36.619196,
+    "lon": 127.497645,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 587
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb5244be-c49e-4b29-a84e-f1738d2ef6a9",
+   "name": "아이그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아이그루밍",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 중고개로 ***, 상가동 ***호 (용암동, 칸타빌 더 테라스 *단지)",
+    "licensed_on": "2023-04-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.614455,
+    "lon": 127.521547,
+    "nearest_vet": {
+     "name": "내아이 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6f0db8ca-d77a-419b-9ba0-336f09864119",
+   "name": "야옹아멍멍해봐펫",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "587280fc-58a4-4da9-9c32-96ebaf3d2c0d",
+   "name": "예쁘게멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dfbfb91f-f67d-4c3c-866c-559f4407d3ca",
+   "name": "온더도그",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "온더도그",
+    "match_step": 1,
+    "address": "충청북도 청주시 서원구 매봉로 **, *층 (수곡동)",
+    "licensed_on": "2022-08-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.616343,
+    "lon": 127.478428,
+    "nearest_vet": {
+     "name": "분평종합동물병원",
+     "distance_m": 742
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "644bb848-e27e-4340-acf1-cdad2d96768f",
+   "name": "치즈펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "치즈펫살롱",
+    "match_step": 1,
+    "address": "충청북도 청주시 흥덕구 오송읍 오송생명로 ***, 오송H호텔세종시티 *층 ***호",
+    "licensed_on": "2026-02-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.631413,
+    "lon": 127.328772,
+    "nearest_vet": {
+     "name": "별담동물병원",
+     "distance_m": 1673
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc9bf1a0-54be-4b33-b4d9-7870796a2815",
+   "name": "퍼피안",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피안",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 주성로 ***, ***호 (사천동)",
+    "licensed_on": "2022-05-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.669657,
+    "lon": 127.478735,
+    "nearest_vet": {
+     "name": "프렌즈 동물병원",
+     "distance_m": 733
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "827384f3-793e-4c24-ae97-e75703497b8e",
+   "name": "포근하개애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포근하개",
+    "match_step": 3,
+    "address": "충청북도 청주시 흥덕구 봉명로***번길 **, ***호 (봉명동)",
+    "licensed_on": "2026-05-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.640048,
+    "lon": 127.455355,
+    "nearest_vet": {
+     "name": "달동물병원",
+     "distance_m": 322
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3d1cde6d-76bd-472b-86af-8e7f8db9c0bf",
+   "name": "하이댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이댕댕",
+    "match_step": 1,
+    "address": "충청북도 청주시 청원구 주성로**번길 **, 카이스트빌딩 ***호 (율량동)",
+    "licensed_on": "2025-04-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.667397,
+    "lon": 127.478702,
+    "nearest_vet": {
+     "name": "로로동물의료센터",
+     "distance_m": 550
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "587d49be-a396-4e0e-a0bd-de91921e2aac",
+   "name": "해피독애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "해피독",
+    "match_step": 3,
+    "address": "충청북도 청주시 청원구 내수읍 내수로 ***-*",
+    "licensed_on": "2018-07-24",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-12-28",
+    "phone": "0432177269",
+    "work_type": null,
+    "lat": 36.725329,
+    "lon": 127.534302,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "7d6e5bb5-7d38-43a9-9959-1383a78e9f11",
+   "name": "해피애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- 미용학원 참고: 자격증·실습 위주의 해피애견미용학원이나 더그룸애견미용학원은 일반 펫샵과 목적이 다르므로 반려견 스타일링 목적이라면 1:1 샵 위주로 문의하세요."
+    }
+   ]
+  },
+  {
+   "id": "def0be0c-493e-47d0-b975-4333df5ca1a8",
+   "name": "힐링펫스테이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "힐링펫스테이",
+    "match_step": 1,
+    "address": "충청북도 청주시 상당구 *순환로 ****, *층 (용정동)",
+    "licensed_on": "2025-08-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.628208,
+    "lon": 127.519071,
+    "nearest_vet": {
+     "name": "이즈동물병원",
+     "distance_m": 804
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

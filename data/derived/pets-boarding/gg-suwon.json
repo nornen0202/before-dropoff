@@ -1,0 +1,3781 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gg-suwon",
+  "name": "수원시",
+  "address_prefixes": [
+   "경기도 수원시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gg-suwon",
+  "text": "수원 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 56,
+  "registered_open": 42,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "not_in_ledger": 11,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 8,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 2
+  },
+  "partial": {
+   "registered_open": 5,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 33,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "human_lodging": 7,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 42,
+   "registered_not_open": 2,
+   "other_pet_license": 0,
+   "human_lodging": 8,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 4,
+  "cut": 0,
+  "link": 3,
+  "unlink": 1,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "a0ad655a-323b-4386-b01c-24d6d9885f36",
+   "name": "50K 수원 광교 본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a0ad655a-323b-4386-b01c-24d6d9885f36"
+   ],
+   "names": [
+    "50K 수원 광교 본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "50k 반려견 유치원",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 웰빙타운로**번길 **-***, *층 (이의동)",
+    "licensed_on": "2021-04-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.312245,
+    "lon": 127.054433,
+    "nearest_vet": {
+     "name": "아침동물병원",
+     "distance_m": 1036
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c8344686-f789-4b80-9b71-4901a6b22fb8",
+   "name": "널스앤독 애견유치원·애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c8344686-f789-4b80-9b71-4901a6b22fb8"
+   ],
+   "names": [
+    "널스앤독 애견유치원·애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "널스앤독",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 서수원로 ***, ***호 (금곡동)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.272903,
+    "lon": 126.958693,
+    "nearest_vet": {
+     "name": "티움동물병원",
+     "distance_m": 220
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4d36ce13-e40e-4f33-961b-682b774d8c5d",
+   "name": "놀러오개 금곡점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4d36ce13-e40e-4f33-961b-682b774d8c5d"
+   ],
+   "names": [
+    "놀러오개 금곡점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 수원금곡점",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 서수원로 ***, 성광프라자 *층 ***호 (금곡동)",
+    "licensed_on": "2026-01-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.272451,
+    "lon": 126.959468,
+    "nearest_vet": {
+     "name": "티움동물병원",
+     "distance_m": 239
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8e54d8ec-7e8b-4d8b-b1bf-5fbc8ca1ffa0",
+   "name": "놀러오개 애견유치원 애견호텔 수원세류점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8e54d8ec-7e8b-4d8b-b1bf-5fbc8ca1ffa0"
+   ],
+   "names": [
+    "놀러오개 애견유치원 애견호텔 수원세류점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 수원세류점",
+    "match_step": 1,
+    "address": "경기도 수원시 권선구 세류로 **-*, *,*층 (세류동)",
+    "licensed_on": "2025-04-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.262366,
+    "lon": 127.007765,
+    "nearest_vet": {
+     "name": "은쌤동물병원",
+     "distance_m": 530
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d4fc55ed-efa6-4f95-9bc0-ac8e1fab77ea",
+   "name": "놀러오개 천천점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "d4fc55ed-efa6-4f95-9bc0-ac8e1fab77ea"
+   ],
+   "names": [
+    "놀러오개 천천점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 수원 천천점",
+    "match_step": 4,
+    "address": "경기도 수원시 장안구 하률로**번길 **, 대지빌딩 *층 (천천동)",
+    "licensed_on": "2025-07-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.300865,
+    "lon": 126.976926,
+    "nearest_vet": {
+     "name": "소담동물병원",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "2e4d89a3-ce8c-4183-8609-24ffb8d91dfb",
+   "name": "댕글댕글유치원 애견유치원 애견호텔 강아지유치원 수원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2e4d89a3-ce8c-4183-8609-24ffb8d91dfb"
+   ],
+   "names": [
+    "댕글댕글유치원 애견유치원 애견호텔 강아지유치원 수원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕글댕글유치원 애견유치원 애견호텔 강아지유치원 수원점",
+    "match_step": 1,
+    "address": "경기도 수원시 권선구 권광로 **, ***호 (권선동)",
+    "licensed_on": "2026-01-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.255407,
+    "lon": 127.029129,
+    "nearest_vet": {
+     "name": "정동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fbd136ec-4972-4855-84dd-ab1af8e15514",
+   "name": "더도그맨션",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fbd136ec-4972-4855-84dd-ab1af8e15514"
+   ],
+   "names": [
+    "더도그맨션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더도그맨션",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 중부대로 ***, *층 (우만동)",
+    "licensed_on": "2018-10-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.277342,
+    "lon": 127.036553,
+    "nearest_vet": {
+     "name": "돌봄동물의료센터",
+     "distance_m": 666
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e6a4863-ed68-463e-b50c-587ea4698f48",
+   "name": "두부랑놀개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3e6a4863-ed68-463e-b50c-587ea4698f48"
+   ],
+   "names": [
+    "두부랑놀개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "두부랑놀개",
+    "match_step": 1,
+    "address": "경기도 수원시 장안구 송원로**번길 **, *층 일부호 (송죽동)",
+    "licensed_on": "2026-01-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.29637,
+    "lon": 127.007721,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aa2c2a66-f481-4e67-97c8-549eae76ba39",
+   "name": "마이하우스퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aa2c2a66-f481-4e67-97c8-549eae76ba39"
+   ],
+   "names": [
+    "마이하우스퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마이하우스퍼피 애견호텔유치원",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 정조로 ***-*, 청계 *(일부)층 (세류동)",
+    "licensed_on": "2022-12-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.250438,
+    "lon": 127.011844,
+    "nearest_vet": {
+     "name": "순풍동물병원",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a816a88b-e2f3-4cc2-9d82-c44b5c2b7436",
+   "name": "마이히어로 유치원 미용 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a816a88b-e2f3-4cc2-9d82-c44b5c2b7436"
+   ],
+   "names": [
+    "마이히어로 유치원 미용 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마이히어로",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 영통로 ***, 세호프라자 ***(일부)호 (망포동)",
+    "licensed_on": "2023-05-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.237908,
+    "lon": 127.058828,
+    "nearest_vet": {
+     "name": "신영통동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b438f479-3893-4f02-8c4f-e0ecbfdcb632",
+   "name": "멍's스테이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b438f479-3893-4f02-8c4f-e0ecbfdcb632"
+   ],
+   "names": [
+    "멍's스테이"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍's 스테이",
+    "match_step": 1,
+    "address": "경기도 수원시 권선구 덕영대로 ****, 미래타운빌딩 ***(일부)호 (권선동)",
+    "licensed_on": "2025-09-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.249258,
+    "lon": 127.022539,
+    "nearest_vet": {
+     "name": "고병기동물병원",
+     "distance_m": 63
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d0a02691-ac3b-4c50-841a-4f2f47a4a245",
+   "name": "멍그니엘 수원점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d0a02691-ac3b-4c50-841a-4f2f47a4a245",
+    "88115b66-9417-4131-a48a-69123b0a5489"
+   ],
+   "names": [
+    "멍그니엘 수원점",
+    "멍그니엘 애견호텔 수원점"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그니엘 애견호텔 수원점",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 월드컵로**번길 **, 지*층 (원천동)",
+    "licensed_on": "2023-05-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.274191,
+    "lon": 127.050565,
+    "nearest_vet": {
+     "name": "공감＋동물의료센터",
+     "distance_m": 259
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7012503e-7561-4c60-8f98-7bb142a41d05",
+   "name": "멍그라운드 애견카페·애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7012503e-7561-4c60-8f98-7bb142a41d05"
+   ],
+   "names": [
+    "멍그라운드 애견카페·애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그라운드",
+    "match_step": 2,
+    "address": "경기도 수원시 팔달구 경수대로 ***-*, *층 (인계동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.264036,
+    "lon": 127.025977,
+    "nearest_vet": {
+     "name": "정직한동물의료센터",
+     "distance_m": 143
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "85164970-b54c-411c-b9d5-29bb91c00208",
+   "name": "멍스스쿨애견유치원강아지유치원애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "85164970-b54c-411c-b9d5-29bb91c00208"
+   ],
+   "names": [
+    "멍스스쿨애견유치원강아지유치원애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스 스쿨",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 세권로 ***, *층 (권선동)",
+    "licensed_on": "2021-06-25",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312221866",
+    "work_type": null,
+    "lat": 37.255659,
+    "lon": 127.023499,
+    "nearest_vet": {
+     "name": "수원펫 동물병원",
+     "distance_m": 175
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3d42a841-8eb4-4e89-b2ab-c20b2603e3fb",
+   "name": "멍스테이 애견호텔 애견미용 수원광교점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d42a841-8eb4-4e89-b2ab-c20b2603e3fb",
+    "1c603c1d-4ebd-468b-9cab-4a30f9093f83",
+    "a441026b-a79b-402a-a118-0455201cdfe7"
+   ],
+   "names": [
+    "멍스테이 애견호텔 애견미용 수원광교점",
+    "멍스테이 수원광교점",
+    "멍스테이 애견미용 애견호텔 수원점"
+   ],
+   "mentions_4w": 18,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이 애견미용 애견호텔 수원광교점",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 광교호수공원로 **, 근린생활시설-*동 ***(일부)호 (원천동, 더샵 광교레이크시티)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.271916,
+    "lon": 127.060424,
+    "nearest_vet": {
+     "name": "광교튼튼 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "40d55020-ebf0-46b4-a958-3e4fad32e363",
+   "name": "바우스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "40d55020-ebf0-46b4-a958-3e4fad32e363"
+   ],
+   "names": [
+    "바우스쿨"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "광교 애견유치원 애견호텔 바우스쿨",
+    "match_step": 0,
+    "address": "경기도 수원시 영통구 센트럴파크로***번길 **, *층 (이의동)",
+    "licensed_on": "2022-12-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.295657,
+    "lon": 127.057477,
+    "nearest_vet": {
+     "name": "봄나래 재활 한방 동물병원",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2903660a-b1da-4e78-a152-9ee9e3404d71",
+   "name": "브릿지 애견카페·애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2903660a-b1da-4e78-a152-9ee9e3404d71"
+   ],
+   "names": [
+    "브릿지 애견카페·애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "브릿지 애견카페애견호텔",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 경수대로 ***, B*일부,*일부층 (우만동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.286862,
+    "lon": 127.027351,
+    "nearest_vet": {
+     "name": "펫콤동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "15348f68-f786-4470-baca-9e982a26c8e4",
+   "name": "스누독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "15348f68-f786-4470-baca-9e982a26c8e4"
+   ],
+   "names": [
+    "스누독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스누독",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 권광로***번길 **-**, ***호 (인계동)",
+    "licensed_on": "2020-03-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07076400440",
+    "work_type": null,
+    "lat": 37.263466,
+    "lon": 127.035451,
+    "nearest_vet": {
+     "name": "눈이튼튼 동물병원",
+     "distance_m": 302
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "230a6666-5200-495b-8dbc-696a3cb85268",
+   "name": "스위트독 반려견 호텔 (Sweet Dog Pet Hotel)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "230a6666-5200-495b-8dbc-696a3cb85268"
+   ],
+   "names": [
+    "스위트독 반려견 호텔 (Sweet Dog Pet Hotel)"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스위트독",
+    "match_step": 2,
+    "address": "경기도 수원시 장안구 만석로***번길 **, 경남프라임코아 ***호 (정자동)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.30315,
+    "lon": 126.996804,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 372
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b70a1a1c-1641-4fd3-af2f-7dae63157cba",
+   "name": "스테이영 애견학교",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b70a1a1c-1641-4fd3-af2f-7dae63157cba"
+   ],
+   "names": [
+    "스테이영 애견학교"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스테이영 애견학교",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 매영로**번길 *, 엠메디칼빌딩*** 지*,*,*,*층 *층(일부)호 (매탄동)",
+    "licensed_on": "2024-03-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.269791,
+    "lon": 127.047256,
+    "nearest_vet": {
+     "name": "공감＋동물의료센터",
+     "distance_m": 474
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "47273554-be7f-430b-b18c-3d4cdf547b85",
+   "name": "아리엘언니 애견유치원·호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "47273554-be7f-430b-b18c-3d4cdf547b85"
+   ],
+   "names": [
+    "아리엘언니 애견유치원·호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아리엘언니",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 곡선로**번길 **, 한양프라자 *층 (곡반정동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.239303,
+    "lon": 127.03035,
+    "nearest_vet": {
+     "name": "sun동물병원",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "1c7e2778-9f32-4622-b620-5e9f7f16f990",
+   "name": "옐레드애견유치원&애견호텔 수원신동점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1c7e2778-9f32-4622-b620-5e9f7f16f990"
+   ],
+   "names": [
+    "옐레드애견유치원&애견호텔 수원신동점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 수원신동점",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 권선로***번길 **-**, Acro 서우 *층 (신동)",
+    "licensed_on": "2026-07-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.247592,
+    "lon": 127.044121,
+    "nearest_vet": {
+     "name": "새싹 동물병원",
+     "distance_m": 88
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a251b950-d94c-4c6d-9afc-54a9fd580728",
+   "name": "오십케이 (50K Dog Life Center) 본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a251b950-d94c-4c6d-9afc-54a9fd580728",
+    "8d63cb58-5911-47e7-9a1b-c54d6df83b29",
+    "e98cdcb9-c4a5-40f5-8beb-f47c9463c6cf"
+   ],
+   "names": [
+    "오십케이 (50K Dog Life Center) 본점",
+    "오십케이 반려견 센터",
+    "오십케이 스타필드수원직영점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오십케이 스타필드수원직영점",
+    "match_step": 1,
+    "address": "경기도 수원시 장안구 수성로 ***, 스타필드수원 *층 ****-*호 (정자동)",
+    "licensed_on": "2026-02-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.287553,
+    "lon": 126.991334,
+    "nearest_vet": {
+     "name": "스타필드 수원 화서점 웰니스 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3a31aa74-bebf-4b6f-b487-62acdf79826c",
+   "name": "올데이멍스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3a31aa74-bebf-4b6f-b487-62acdf79826c"
+   ],
+   "names": [
+    "올데이멍스쿨"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올데이멍스쿨",
+    "match_step": 1,
+    "address": "경기도 수원시 장안구 덕영대로***번길 **-**, ***호 (율전동)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.302921,
+    "lon": 126.968572,
+    "nearest_vet": {
+     "name": "소담동물병원",
+     "distance_m": 509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1dccc4ee-7e09-4884-9f42-9c903ba9060b",
+   "name": "웰컴댕댕 애견호텔 애견유치원 강아지유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1dccc4ee-7e09-4884-9f42-9c903ba9060b"
+   ],
+   "names": [
+    "웰컴댕댕 애견호텔 애견유치원 강아지유치원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웰컴댕댕",
+    "match_step": 2,
+    "address": "경기도 수원시 장안구 조원로**번길 *, 유일빌딩 *,*층 (조원동)",
+    "licensed_on": "2025-01-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.298465,
+    "lon": 127.01898,
+    "nearest_vet": {
+     "name": "조원 동물병원",
+     "distance_m": 278
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "de1752d6-a4f0-41d8-867b-727dc480f658",
+   "name": "커멍요 애견카페·애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "de1752d6-a4f0-41d8-867b-727dc480f658"
+   ],
+   "names": [
+    "커멍요 애견카페·애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커멍요",
+    "match_step": 2,
+    "address": "경기도 수원시 팔달구 효원로***번길 **, *(일부),*층 (인계동)",
+    "licensed_on": "2023-10-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.265134,
+    "lon": 127.028668,
+    "nearest_vet": {
+     "name": "애니존동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "968c9e73-28d8-48a1-a5bd-749c9be61d45",
+   "name": "털로덮인친구들 광교본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "968c9e73-28d8-48a1-a5bd-749c9be61d45"
+   ],
+   "names": [
+    "털로덮인친구들 광교본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털로 덮인 친구들",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 대학로 **, *(일부)층 (이의동)",
+    "licensed_on": "2018-10-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "18332328",
+    "work_type": null,
+    "lat": 37.297546,
+    "lon": 127.042064,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 광교이마트점",
+     "distance_m": 512
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7da482fc-2c4b-44ac-abd6-30303078d3eb",
+   "name": "털로덮인친구들 애견유치원 & 애견호텔 수원매교점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7da482fc-2c4b-44ac-abd6-30303078d3eb"
+   ],
+   "names": [
+    "털로덮인친구들 애견유치원 & 애견호텔 수원매교점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털로덮인친구들 수원매교점",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 세류로**번길 **, *층 ***호 (세류동)",
+    "licensed_on": "2023-09-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.266321,
+    "lon": 127.011055,
+    "nearest_vet": {
+     "name": "은쌤동물병원",
+     "distance_m": 48
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ffece40f-cd0e-4fec-858b-487e560d9717",
+   "name": "프라독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "ffece40f-cd0e-4fec-858b-487e560d9717",
+    "6a9cfdd8-5441-48a7-8325-4d6af47e4e69",
+    "f4115d16-50aa-4025-841e-5365edec62b1"
+   ],
+   "names": [
+    "프라독",
+    "프라독 강아지유치원 애견호텔 수원인계본점",
+    "프라독 인계본점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프라독 강아지유치원 애견호텔 미용 교육 수원인계본점",
+    "match_step": 4,
+    "address": "경기도 수원시 팔달구 인계로**번길 *, *(일부)층 (인계동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.268726,
+    "lon": 127.02483,
+    "nearest_vet": {
+     "name": "마음반려 동물의료원",
+     "distance_m": 199
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "becca897-fed9-4eda-952b-5ed323c17fa3",
+   "name": "플레이도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "becca897-fed9-4eda-952b-5ed323c17fa3"
+   ],
+   "names": [
+    "플레이도그"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "플레이도그 광교점",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 광교로 ***, 스페이스 광교 ***~***호 (이의동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.291164,
+    "lon": 127.046472,
+    "nearest_vet": {
+     "name": "오아시스 정형외과 신경외과 동물병원",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f1736172-a872-4238-843c-684bccca16cc",
+   "name": "헬로우버디 광교점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f1736172-a872-4238-843c-684bccca16cc",
+    "d0d74e76-a3c8-472c-8ec0-c631e0b04541"
+   ],
+   "names": [
+    "헬로우버디 광교점",
+    "헬로우버디 애견유치원 애견호텔 수원광교점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우버디 애견유치원 애견호텔 수원광교점",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 대학*로 *, 광교 나보나 스퀘어 ***(일부)호 (이의동)",
+    "licensed_on": "2024-06-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299829,
+    "lon": 127.04194,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 광교이마트점",
+     "distance_m": 626
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "c195ff68-91c6-429a-b704-e6c4331f7362",
+   "name": "호다다 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c195ff68-91c6-429a-b704-e6c4331f7362"
+   ],
+   "names": [
+    "호다다 애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호다다애견유치원",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 영통로 **, 망포동근생빌딩 *층 (망포동)",
+    "licensed_on": "2024-07-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.23763,
+    "lon": 127.059375,
+    "nearest_vet": {
+     "name": "신영통동물병원",
+     "distance_m": 106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8035bf78-57d7-4609-a122-ab968d604999",
+   "name": "휘게펫케어",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8035bf78-57d7-4609-a122-ab968d604999",
+    "52396373-716f-4fab-be9d-e1ed7e10a7e6"
+   ],
+   "names": [
+    "휘게펫케어",
+    "휘게펫케어 수원영통점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "휘게 펫케어",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 반달로 **, *층 일부호 (영통동)",
+    "licensed_on": "2023-06-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.252087,
+    "lon": 127.078527,
+    "nearest_vet": {
+     "name": "플러스동물의료센터",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0584dd4b-fc70-4832-9e67-5dcc0c9cb93b",
+   "name": "웅희네 애견호텔",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0584dd4b-fc70-4832-9e67-5dcc0c9cb93b"
+   ],
+   "names": [
+    "웅희네 애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웅희네 애견호텔",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 효원로 ***, 근생***호 (인계동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-02",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.260954,
+    "lon": 127.032235,
+    "nearest_vet": {
+     "name": "파비오동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "caabd253-c00b-48be-8156-969f1cfc73f5",
+   "name": "코코마펫 멀티펫샵 수원영통점",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "caabd253-c00b-48be-8156-969f1cfc73f5"
+   ],
+   "names": [
+    "코코마펫 멀티펫샵 수원영통점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코마펫",
+    "match_step": 0,
+    "address": "경기도 수원시 영통구 반달로 **, *층 (영통동)",
+    "licensed_on": "2019-06-14",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-03-28",
+    "phone": "0312040407",
+    "work_type": null,
+    "lat": 37.252087,
+    "lon": 127.078527,
+    "nearest_vet": {
+     "name": "플러스동물의료센터",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "51681b25-a0a8-49dd-aaa0-6a0a63ab401a",
+   "name": "노보텔 앰배서더 수원",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "51681b25-a0a8-49dd-aaa0-6a0a63ab401a"
+   ],
+   "names": [
+    "노보텔 앰배서더 수원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "노보텔 앰배서더 수원"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 덕영대로 902 (매산로1가, 노보텔앰배서더수원)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17cb4311-bd7e-4836-a8ba-1688090e27be",
+   "name": "부일파크",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "17cb4311-bd7e-4836-a8ba-1688090e27be"
+   ],
+   "names": [
+    "부일파크"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "부일파크"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 정조로712번길 9 (중동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2e3d2971-9d13-472e-b526-6e4f72334d5f",
+   "name": "브라운도트호텔 수원시청점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2e3d2971-9d13-472e-b526-6e4f72334d5f"
+   ],
+   "names": [
+    "브라운도트호텔 수원시청점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트호텔 수원시청점"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 권선구 권광로123번길 12 (권선동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "574b25ac-6f63-4de8-b527-a78ba07977e8",
+   "name": "수원 인계 아늑호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": null,
+   "name_ids": [
+    "574b25ac-6f63-4de8-b527-a78ba07977e8"
+   ],
+   "names": [
+    "수원 인계 아늑호텔"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "36c707d5-2ced-46f5-8e1d-b6d7f7af2a02",
+   "name": "수원행궁 넘버25",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "36c707d5-2ced-46f5-8e1d-b6d7f7af2a02"
+   ],
+   "names": [
+    "수원행궁 넘버25"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "넘버25수원화성행궁점"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 정조로810번길 20 (남수동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5629c985-0d2c-4d02-b3e4-6bbc8ddb1a4a",
+   "name": "앨리스 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5629c985-0d2c-4d02-b3e4-6bbc8ddb1a4a"
+   ],
+   "names": [
+    "앨리스 호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "앨리스호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 인계로94번길 39-10, 1~5층 (인계동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e632a246-01e4-4cd8-9ee2-63dca60dc541",
+   "name": "호텔인스타 본점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e632a246-01e4-4cd8-9ee2-63dca60dc541",
+    "9bbf5982-df9c-42f6-aea8-28a89e59712c"
+   ],
+   "names": [
+    "호텔인스타 본점",
+    "인스타호텔 본점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 인스타"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 영통구 영통로 94-6, 모텔휴 (망포동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "3d42a841-8eb4-4e89-b2ab-c20b2603e3fb",
+   "name": "멍스테이 애견호텔 애견미용 수원광교점",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이 애견미용 애견호텔 수원광교점",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 광교호수공원로 **, 근린생활시설-*동 ***(일부)호 (원천동, 더샵 광교레이크시티)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.271916,
+    "lon": 127.060424,
+    "nearest_vet": {
+     "name": "광교튼튼 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1c603c1d-4ebd-468b-9cab-4a30f9093f83",
+   "name": "멍스테이 수원광교점",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이 애견미용 애견호텔 수원광교점",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 광교호수공원로 **, 근린생활시설-*동 ***(일부)호 (원천동, 더샵 광교레이크시티)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.271916,
+    "lon": 127.060424,
+    "nearest_vet": {
+     "name": "광교튼튼 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "전용 호텔·유치원 | 멍스테이 수원광교점 | 영통구 원천·광교 | 소수정예, 24시간 상주 케어 | 1박 호텔링 요금, 입질/짖음 기준"
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "개별 식사와 24시간 보안 시스템이 잘 갖추어져 있습니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "개별 객실 10개와 24시간 상주 케어를 안내하고 있어요."
+    }
+   ]
+  },
+  {
+   "id": "e632a246-01e4-4cd8-9ee2-63dca60dc541",
+   "name": "호텔인스타 본점",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 인스타"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 영통구 영통로 94-6, 모텔휴 (망포동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "574b25ac-6f63-4de8-b527-a78ba07977e8",
+   "name": "수원 인계 아늑호텔",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "unlink",
+    "reason": "답의 주소는 인계로94번길 29인데 수원역점 기록에 이어졌다. 사람 숙소라는 분류는 맞다",
+    "date": "2026-12-26"
+   },
+   "quotes": []
+  },
+  {
+   "id": "becca897-fed9-4eda-952b-5ed323c17fa3",
+   "name": "플레이도그",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "플레이도그 광교점",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 광교로 ***, 스페이스 광교 ***~***호 (이의동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.291164,
+    "lon": 127.046472,
+    "nearest_vet": {
+     "name": "오아시스 정형외과 신경외과 동물병원",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "전용 호텔·유치원 | 플레이도그 | 영통구 광교로 | 08:30~20:30, 무료 주차 | 체중별 요금, 24시간 상주 여부"
+    }
+   ]
+  },
+  {
+   "id": "d4fc55ed-efa6-4f95-9bc0-ac8e1fab77ea",
+   "name": "놀러오개 천천점",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 수원 천천점",
+    "match_step": 4,
+    "address": "경기도 수원시 장안구 하률로**번길 **, 대지빌딩 *층 (천천동)",
+    "licensed_on": "2025-07-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.300865,
+    "lon": 126.976926,
+    "nearest_vet": {
+     "name": "소담동물병원",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d0a02691-ac3b-4c50-841a-4f2f47a4a245",
+   "name": "멍그니엘 수원점",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그니엘 애견호텔 수원점",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 월드컵로**번길 **, 지*층 (원천동)",
+    "licensed_on": "2023-05-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.274191,
+    "lon": 127.050565,
+    "nearest_vet": {
+     "name": "공감＋동물의료센터",
+     "distance_m": 259
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a251b950-d94c-4c6d-9afc-54a9fd580728",
+   "name": "오십케이 (50K Dog Life Center) 본점",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오십케이 스타필드수원직영점",
+    "match_step": 1,
+    "address": "경기도 수원시 장안구 수성로 ***, 스타필드수원 *층 ****-*호 (정자동)",
+    "licensed_on": "2026-02-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.287553,
+    "lon": 126.991334,
+    "nearest_vet": {
+     "name": "스타필드 수원 화서점 웰니스 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a441026b-a79b-402a-a118-0455201cdfe7",
+   "name": "멍스테이 애견미용 애견호텔 수원점",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이 애견미용 애견호텔 수원광교점",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 광교호수공원로 **, 근린생활시설-*동 ***(일부)호 (원천동, 더샵 광교레이크시티)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.271916,
+    "lon": 127.060424,
+    "nearest_vet": {
+     "name": "광교튼튼 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b438f479-3893-4f02-8c4f-e0ecbfdcb632",
+   "name": "멍's스테이",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍's 스테이",
+    "match_step": 1,
+    "address": "경기도 수원시 권선구 덕영대로 ****, 미래타운빌딩 ***(일부)호 (권선동)",
+    "licensed_on": "2025-09-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.249258,
+    "lon": 127.022539,
+    "nearest_vet": {
+     "name": "고병기동물병원",
+     "distance_m": 63
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5629c985-0d2c-4d02-b3e4-6bbc8ddb1a4a",
+   "name": "앨리스 호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "앨리스호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 인계로94번길 39-10, 1~5층 (인계동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e6a4863-ed68-463e-b50c-587ea4698f48",
+   "name": "두부랑놀개",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "두부랑놀개",
+    "match_step": 1,
+    "address": "경기도 수원시 장안구 송원로**번길 **, *층 일부호 (송죽동)",
+    "licensed_on": "2026-01-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.29637,
+    "lon": 127.007721,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "88115b66-9417-4131-a48a-69123b0a5489",
+   "name": "멍그니엘 애견호텔 수원점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그니엘 애견호텔 수원점",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 월드컵로**번길 **, 지*층 (원천동)",
+    "licensed_on": "2023-05-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.274191,
+    "lon": 127.050565,
+    "nearest_vet": {
+     "name": "공감＋동물의료센터",
+     "distance_m": 259
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1c7e2778-9f32-4622-b620-5e9f7f16f990",
+   "name": "옐레드애견유치원&애견호텔 수원신동점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 수원신동점",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 권선로***번길 **-**, Acro 서우 *층 (신동)",
+    "licensed_on": "2026-07-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.247592,
+    "lon": 127.044121,
+    "nearest_vet": {
+     "name": "새싹 동물병원",
+     "distance_m": 88
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7da482fc-2c4b-44ac-abd6-30303078d3eb",
+   "name": "털로덮인친구들 애견유치원 & 애견호텔 수원매교점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털로덮인친구들 수원매교점",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 세류로**번길 **, *층 ***호 (세류동)",
+    "licensed_on": "2023-09-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.266321,
+    "lon": 127.011055,
+    "nearest_vet": {
+     "name": "은쌤동물병원",
+     "distance_m": 48
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4d36ce13-e40e-4f33-961b-682b774d8c5d",
+   "name": "놀러오개 금곡점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 수원금곡점",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 서수원로 ***, 성광프라자 *층 ***호 (금곡동)",
+    "licensed_on": "2026-01-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.272451,
+    "lon": 126.959468,
+    "nearest_vet": {
+     "name": "티움동물병원",
+     "distance_m": 239
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8e54d8ec-7e8b-4d8b-b1bf-5fbc8ca1ffa0",
+   "name": "놀러오개 애견유치원 애견호텔 수원세류점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 수원세류점",
+    "match_step": 1,
+    "address": "경기도 수원시 권선구 세류로 **-*, *,*층 (세류동)",
+    "licensed_on": "2025-04-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.262366,
+    "lon": 127.007765,
+    "nearest_vet": {
+     "name": "은쌤동물병원",
+     "distance_m": 530
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "40d55020-ebf0-46b4-a958-3e4fad32e363",
+   "name": "바우스쿨",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "광교 애견유치원 애견호텔 바우스쿨",
+    "match_step": 0,
+    "address": "경기도 수원시 영통구 센트럴파크로***번길 **, *층 (이의동)",
+    "licensed_on": "2022-12-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.295657,
+    "lon": 127.057477,
+    "nearest_vet": {
+     "name": "봄나래 재활 한방 동물병원",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "영통구 이의동에 \"광교 애견유치원 애견호텔 바우스쿨\"이 위탁관리업으로 영업 중이다. 휴업한 미용업 \"바우스쿨\"과 같은 길, 같은 층이고 등록일도 같다. 답은 다른 업체와 묶어 \"인계동·영통 등\"이라고만 적었다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "36c707d5-2ced-46f5-8e1d-b6d7f7af2a02",
+   "name": "수원행궁 넘버25",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "넘버25수원화성행궁점"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 정조로810번길 20 (남수동)"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "동수원사거리점에 이어졌으나 대조해 찾은 기록은 넘버25수원화성행궁점이다",
+    "date": "2026-12-26"
+   },
+   "quotes": []
+  },
+  {
+   "id": "230a6666-5200-495b-8dbc-696a3cb85268",
+   "name": "스위트독 반려견 호텔 (Sweet Dog Pet Hotel)",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스위트독",
+    "match_step": 2,
+    "address": "경기도 수원시 장안구 만석로***번길 **, 경남프라임코아 ***호 (정자동)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.30315,
+    "lon": 126.996804,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 372
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85164970-b54c-411c-b9d5-29bb91c00208",
+   "name": "멍스스쿨애견유치원강아지유치원애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스 스쿨",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 세권로 ***, *층 (권선동)",
+    "licensed_on": "2021-06-25",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312221866",
+    "work_type": null,
+    "lat": 37.255659,
+    "lon": 127.023499,
+    "nearest_vet": {
+     "name": "수원펫 동물병원",
+     "distance_m": 175
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "15348f68-f786-4470-baca-9e982a26c8e4",
+   "name": "스누독",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스누독",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 권광로***번길 **-**, ***호 (인계동)",
+    "licensed_on": "2020-03-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07076400440",
+    "work_type": null,
+    "lat": 37.263466,
+    "lon": 127.035451,
+    "nearest_vet": {
+     "name": "눈이튼튼 동물병원",
+     "distance_m": 302
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3a31aa74-bebf-4b6f-b487-62acdf79826c",
+   "name": "올데이멍스쿨",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올데이멍스쿨",
+    "match_step": 1,
+    "address": "경기도 수원시 장안구 덕영대로***번길 **-**, ***호 (율전동)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.302921,
+    "lon": 126.968572,
+    "nearest_vet": {
+     "name": "소담동물병원",
+     "distance_m": 509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1dccc4ee-7e09-4884-9f42-9c903ba9060b",
+   "name": "웰컴댕댕 애견호텔 애견유치원 강아지유치원",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웰컴댕댕",
+    "match_step": 2,
+    "address": "경기도 수원시 장안구 조원로**번길 *, 유일빌딩 *,*층 (조원동)",
+    "licensed_on": "2025-01-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.298465,
+    "lon": 127.01898,
+    "nearest_vet": {
+     "name": "조원 동물병원",
+     "distance_m": 278
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a0ad655a-323b-4386-b01c-24d6d9885f36",
+   "name": "50K 수원 광교 본점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "50k 반려견 유치원",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 웰빙타운로**번길 **-***, *층 (이의동)",
+    "licensed_on": "2021-04-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.312245,
+    "lon": 127.054433,
+    "nearest_vet": {
+     "name": "아침동물병원",
+     "distance_m": 1036
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c8344686-f789-4b80-9b71-4901a6b22fb8",
+   "name": "널스앤독 애견유치원·애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "널스앤독",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 서수원로 ***, ***호 (금곡동)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.272903,
+    "lon": 126.958693,
+    "nearest_vet": {
+     "name": "티움동물병원",
+     "distance_m": 220
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "51681b25-a0a8-49dd-aaa0-6a0a63ab401a",
+   "name": "노보텔 앰배서더 수원",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "노보텔 앰배서더 수원"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 덕영대로 902 (매산로1가, 노보텔앰배서더수원)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f9f2ea34-cce3-4abc-a25a-6a9be8258efb",
+   "name": "놀러오개 애견유치원 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2e4d89a3-ce8c-4183-8609-24ffb8d91dfb",
+   "name": "댕글댕글유치원 애견유치원 애견호텔 강아지유치원 수원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕글댕글유치원 애견유치원 애견호텔 강아지유치원 수원점",
+    "match_step": 1,
+    "address": "경기도 수원시 권선구 권광로 **, ***호 (권선동)",
+    "licensed_on": "2026-01-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.255407,
+    "lon": 127.029129,
+    "nearest_vet": {
+     "name": "정동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fbd136ec-4972-4855-84dd-ab1af8e15514",
+   "name": "더도그맨션",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더도그맨션",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 중부대로 ***, *층 (우만동)",
+    "licensed_on": "2018-10-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.277342,
+    "lon": 127.036553,
+    "nearest_vet": {
+     "name": "돌봄동물의료센터",
+     "distance_m": 666
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aa2c2a66-f481-4e67-97c8-549eae76ba39",
+   "name": "마이하우스퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마이하우스퍼피 애견호텔유치원",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 정조로 ***-*, 청계 *(일부)층 (세류동)",
+    "licensed_on": "2022-12-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.250438,
+    "lon": 127.011844,
+    "nearest_vet": {
+     "name": "순풍동물병원",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a816a88b-e2f3-4cc2-9d82-c44b5c2b7436",
+   "name": "마이히어로 유치원 미용 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마이히어로",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 영통로 ***, 세호프라자 ***(일부)호 (망포동)",
+    "licensed_on": "2023-05-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.237908,
+    "lon": 127.058828,
+    "nearest_vet": {
+     "name": "신영통동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7012503e-7561-4c60-8f98-7bb142a41d05",
+   "name": "멍그라운드 애견카페·애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그라운드",
+    "match_step": 2,
+    "address": "경기도 수원시 팔달구 경수대로 ***-*, *층 (인계동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.264036,
+    "lon": 127.025977,
+    "nearest_vet": {
+     "name": "정직한동물의료센터",
+     "distance_m": 143
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17cb4311-bd7e-4836-a8ba-1688090e27be",
+   "name": "부일파크",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "부일파크"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 팔달구 정조로712번길 9 (중동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2e3d2971-9d13-472e-b526-6e4f72334d5f",
+   "name": "브라운도트호텔 수원시청점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트호텔 수원시청점"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 권선구 권광로123번길 12 (권선동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2903660a-b1da-4e78-a152-9ee9e3404d71",
+   "name": "브릿지 애견카페·애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "브릿지 애견카페애견호텔",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 경수대로 ***, B*일부,*일부층 (우만동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.286862,
+    "lon": 127.027351,
+    "nearest_vet": {
+     "name": "펫콤동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "069a34f5-d968-4935-8d51-fce46de7f6ed",
+   "name": "수원 행궁아트하우스펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1c7801d9-167d-4e74-99fe-6231cfeb332c",
+   "name": "스누독케어센터",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5957f0b9-3284-4250-b8ef-c67c71843f95",
+   "name": "스타필드 수원점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b70a1a1c-1641-4fd3-af2f-7dae63157cba",
+   "name": "스테이영 애견학교",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스테이영 애견학교",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 매영로**번길 *, 엠메디칼빌딩*** 지*,*,*,*층 *층(일부)호 (매탄동)",
+    "licensed_on": "2024-03-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.269791,
+    "lon": 127.047256,
+    "nearest_vet": {
+     "name": "공감＋동물의료센터",
+     "distance_m": 474
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "47273554-be7f-430b-b18c-3d4cdf547b85",
+   "name": "아리엘언니 애견유치원·호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아리엘언니",
+    "match_step": 2,
+    "address": "경기도 수원시 권선구 곡선로**번길 **, 한양프라자 *층 (곡반정동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.239303,
+    "lon": 127.03035,
+    "nearest_vet": {
+     "name": "sun동물병원",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d63cb58-5911-47e7-9a1b-c54d6df83b29",
+   "name": "오십케이 반려견 센터",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오십케이 스타필드수원직영점",
+    "match_step": 2,
+    "address": "경기도 수원시 장안구 수성로 ***, 스타필드수원 *층 ****-*호 (정자동)",
+    "licensed_on": "2026-02-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.287553,
+    "lon": 126.991334,
+    "nearest_vet": {
+     "name": "스타필드 수원 화서점 웰니스 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e98cdcb9-c4a5-40f5-8beb-f47c9463c6cf",
+   "name": "오십케이 스타필드수원직영점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오십케이 스타필드수원직영점",
+    "match_step": 1,
+    "address": "경기도 수원시 장안구 수성로 ***, 스타필드수원 *층 ****-*호 (정자동)",
+    "licensed_on": "2026-02-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.287553,
+    "lon": 126.991334,
+    "nearest_vet": {
+     "name": "스타필드 수원 화서점 웰니스 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0584dd4b-fc70-4832-9e67-5dcc0c9cb93b",
+   "name": "웅희네 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웅희네 애견호텔",
+    "match_step": 1,
+    "address": "경기도 수원시 팔달구 효원로 ***, 근생***호 (인계동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-02",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.260954,
+    "lon": 127.032235,
+    "nearest_vet": {
+     "name": "파비오동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "9bbf5982-df9c-42f6-aea8-28a89e59712c",
+   "name": "인스타호텔 본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 인스타"
+    ],
+    "matches": 1,
+    "address": "경기도 수원시 영통구 영통로 94-6, 모텔휴 (망포동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de1752d6-a4f0-41d8-867b-727dc480f658",
+   "name": "커멍요 애견카페·애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커멍요",
+    "match_step": 2,
+    "address": "경기도 수원시 팔달구 효원로***번길 **, *(일부),*층 (인계동)",
+    "licensed_on": "2023-10-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.265134,
+    "lon": 127.028668,
+    "nearest_vet": {
+     "name": "애니존동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "caabd253-c00b-48be-8156-969f1cfc73f5",
+   "name": "코코마펫 멀티펫샵 수원영통점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코마펫",
+    "match_step": 0,
+    "address": "경기도 수원시 영통구 반달로 **, *층 (영통동)",
+    "licensed_on": "2019-06-14",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-03-28",
+    "phone": "0312040407",
+    "work_type": null,
+    "lat": 37.252087,
+    "lon": 127.078527,
+    "nearest_vet": {
+     "name": "플러스동물의료센터",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 주소(영통구 반달로 90 2층)와 등록 주소(영통구 반달로, 영통동)가 맞고, 폐업 뒤 같은 길에 답이 함께 적은 휘게 펫케어가 등록했다. 폐업이 맞다",
+    "date": "2026-12-26"
+   },
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "968c9e73-28d8-48a1-a5bd-749c9be61d45",
+   "name": "털로덮인친구들 광교본점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털로 덮인 친구들",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 대학로 **, *(일부)층 (이의동)",
+    "licensed_on": "2018-10-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "18332328",
+    "work_type": null,
+    "lat": 37.297546,
+    "lon": 127.042064,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 광교이마트점",
+     "distance_m": 512
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ffece40f-cd0e-4fec-858b-487e560d9717",
+   "name": "프라독",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프라독 강아지유치원 애견호텔 미용 교육 수원인계본점",
+    "match_step": 4,
+    "address": "경기도 수원시 팔달구 인계로**번길 *, *(일부)층 (인계동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.268726,
+    "lon": 127.02483,
+    "nearest_vet": {
+     "name": "마음반려 동물의료원",
+     "distance_m": 199
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6a9cfdd8-5441-48a7-8325-4d6af47e4e69",
+   "name": "프라독 강아지유치원 애견호텔 수원인계본점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프라독 강아지유치원 애견호텔 미용 교육 수원인계본점",
+    "match_step": 4,
+    "address": "경기도 수원시 팔달구 인계로**번길 *, *(일부)층 (인계동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.268726,
+    "lon": 127.02483,
+    "nearest_vet": {
+     "name": "마음반려 동물의료원",
+     "distance_m": 199
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f4115d16-50aa-4025-841e-5365edec62b1",
+   "name": "프라독 인계본점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프라독 강아지유치원 애견호텔 미용 교육 수원인계본점",
+    "match_step": 4,
+    "address": "경기도 수원시 팔달구 인계로**번길 *, *(일부)층 (인계동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.268726,
+    "lon": 127.02483,
+    "nearest_vet": {
+     "name": "마음반려 동물의료원",
+     "distance_m": 199
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f1736172-a872-4238-843c-684bccca16cc",
+   "name": "헬로우버디 광교점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우버디 애견유치원 애견호텔 수원광교점",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 대학*로 *, 광교 나보나 스퀘어 ***(일부)호 (이의동)",
+    "licensed_on": "2024-06-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299829,
+    "lon": 127.04194,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 광교이마트점",
+     "distance_m": 626
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "전용 호텔·유치원 | 헬로우버디 광교점 | 영통구 대학3로 | 24시간 운영, 교육형 케어 | 호텔링 가능 체중·예방접종 조건"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "- 특징: 24시간 운영 표기, 유치원·호텔·데이케어·미용 연계."
+    }
+   ]
+  },
+  {
+   "id": "d0d74e76-a3c8-472c-8ec0-c631e0b04541",
+   "name": "헬로우버디 애견유치원 애견호텔 수원광교점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우버디 애견유치원 애견호텔 수원광교점",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 대학*로 *, 광교 나보나 스퀘어 ***(일부)호 (이의동)",
+    "licensed_on": "2024-06-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299829,
+    "lon": 127.04194,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 광교이마트점",
+     "distance_m": 626
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c195ff68-91c6-429a-b704-e6c4331f7362",
+   "name": "호다다 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호다다애견유치원",
+    "match_step": 2,
+    "address": "경기도 수원시 영통구 영통로 **, 망포동근생빌딩 *층 (망포동)",
+    "licensed_on": "2024-07-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.23763,
+    "lon": 127.059375,
+    "nearest_vet": {
+     "name": "신영통동물병원",
+     "distance_m": 106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "**10kg 이하**, 하루 **10마리 이하** 소수 케어와 24시간 상주를 안내합니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "처음 맡기는 거라면 **시설을 직접 보고**, 밤에 실제로 사람이 상주하는지, 다른 강아지와 분리해서 쉴 수 있는지, 사진·영상 공유와 응급 시 병원 연계가 가능한지 확인하면 좋아요."
+    }
+   ]
+  },
+  {
+   "id": "8035bf78-57d7-4609-a122-ab968d604999",
+   "name": "휘게펫케어",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "휘게 펫케어",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 반달로 **, *층 일부호 (영통동)",
+    "licensed_on": "2023-06-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.252087,
+    "lon": 127.078527,
+    "nearest_vet": {
+     "name": "플러스동물의료센터",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "52396373-716f-4fab-be9d-e1ed7e10a7e6",
+   "name": "휘게펫케어 수원영통점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "휘게 펫케어",
+    "match_step": 1,
+    "address": "경기도 수원시 영통구 반달로 **, *층 일부호 (영통동)",
+    "licensed_on": "2023-06-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.252087,
+    "lon": 127.078527,
+    "nearest_vet": {
+     "name": "플러스동물의료센터",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

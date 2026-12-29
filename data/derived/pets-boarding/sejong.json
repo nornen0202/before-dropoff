@@ -1,0 +1,1770 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "sejong",
+  "name": "세종특별자치시",
+  "address_prefixes": [
+   "세종특별자치시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--sejong",
+  "text": "세종 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 27,
+  "registered_open": 14,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 9,
+  "ambiguous": 3,
+  "not_in_ledger_detail": {
+   "human_lodging": 5,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 4
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 3,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 3,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 13,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 4,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 2,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 14,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 5,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 3
+ },
+ "places": [
+  {
+   "id": "aeda155a-0dc0-4a6c-870c-a42b1b60ec01",
+   "name": "냥냥스테이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aeda155a-0dc0-4a6c-870c-a42b1b60ec01"
+   ],
+   "names": [
+    "냥냥스테이"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "냥냥스테이",
+    "match_step": 1,
+    "address": "세종특별자치시 갈매로 ***, 에비뉴힐 B동 ****호 (어진동)",
+    "licensed_on": "2024-07-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0449052066",
+    "work_type": null,
+    "lat": 36.495135,
+    "lon": 127.262163,
+    "nearest_vet": {
+     "name": "바론산업동물병원",
+     "distance_m": 620
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e8cb22ce-a559-4376-812b-907b668a7dcf",
+   "name": "댕댕어때",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e8cb22ce-a559-4376-812b-907b668a7dcf"
+   ],
+   "names": [
+    "댕댕어때"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕어때",
+    "match_step": 1,
+    "address": "세종특별자치시 나성로 ***-*, 세종엔에스타워 * ***호 (나성동)",
+    "licensed_on": "2026-08-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.490571,
+    "lon": 127.258173,
+    "nearest_vet": {
+     "name": "바론산업동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6c3527ec-77e1-4700-a1db-e9dcefa2694b",
+   "name": "딩동댕동",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6c3527ec-77e1-4700-a1db-e9dcefa2694b"
+   ],
+   "names": [
+    "딩동댕동"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩동댕동",
+    "match_step": 1,
+    "address": "세종특별자치시 새롬중앙로 **, 크리스마스빌딩 *층 ***-***호 (새롬동)",
+    "licensed_on": "2020-10-14",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.484604,
+    "lon": 127.25252,
+    "nearest_vet": {
+     "name": "티어하임 동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "40c8d9f3-3ffc-4b2c-b9a5-63f25eab63f0",
+   "name": "멍앤미",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "40c8d9f3-3ffc-4b2c-b9a5-63f25eab63f0"
+   ],
+   "names": [
+    "멍앤미"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍앤미",
+    "match_step": 1,
+    "address": "세종특별자치시 한누리대로 ***, 세종마루* ***호 (나성동)",
+    "licensed_on": "2024-03-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.492475,
+    "lon": 127.256797,
+    "nearest_vet": {
+     "name": "바론산업동물병원",
+     "distance_m": 245
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9754cdff-c8f6-4498-8578-13b666cbad5e",
+   "name": "바램애견유치원호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "9754cdff-c8f6-4498-8578-13b666cbad5e"
+   ],
+   "names": [
+    "바램애견유치원호텔"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바램 애견 유치원ㆍ호텔",
+    "match_step": 4,
+    "address": "세종특별자치시 장군면 무넘이길 **",
+    "licensed_on": "2026-01-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.497732,
+    "lon": 127.19998,
+    "nearest_vet": {
+     "name": "세종팜스",
+     "distance_m": 2674
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7edc1d8e-fab6-4a4e-bb56-60b2aaac1b04",
+   "name": "소담하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7edc1d8e-fab6-4a4e-bb56-60b2aaac1b04"
+   ],
+   "names": [
+    "소담하개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소담하개",
+    "match_step": 1,
+    "address": "세종특별자치시 국책연구원*로 **, 상가A동 ***호 (소담동, 새샘마을*단지)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.489839,
+    "lon": 127.300129,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 505
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "999ed440-58e6-45f4-aaab-4df83ac2e3e2",
+   "name": "에브리댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "999ed440-58e6-45f4-aaab-4df83ac2e3e2"
+   ],
+   "names": [
+    "에브리댕"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "IDT, 에브리댕",
+    "match_step": 0,
+    "address": "세종특별자치시 소담*로 **, 지엘플렉스* *층 ***호 (소담동)",
+    "licensed_on": "2022-05-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.485041,
+    "lon": 127.301508,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "087f266b-3834-4520-b20b-d9f92b960d5c",
+   "name": "오늘도미묘 고양이미용&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "087f266b-3834-4520-b20b-d9f92b960d5c"
+   ],
+   "names": [
+    "오늘도미묘 고양이미용&호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오늘도 미묘",
+    "match_step": 2,
+    "address": "세종특별자치시 대평로 **, 해비치빌딩 *층 ***호 (대평동)",
+    "licensed_on": "2024-04-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.473702,
+    "lon": 127.276801,
+    "nearest_vet": {
+     "name": "리버동물의료센터",
+     "distance_m": 78
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e156a08f-5328-4adc-b407-a4ae1b434f46",
+   "name": "울림 반려견 교육센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e156a08f-5328-4adc-b407-a4ae1b434f46"
+   ],
+   "names": [
+    "울림 반려견 교육센터"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "울림 반려견 교육센터",
+    "match_step": 1,
+    "address": "세종특별자치시 대평*길 **, 쁘띠테라스 ***호 (대평동)",
+    "licensed_on": "2023-05-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.473809,
+    "lon": 127.275724,
+    "nearest_vet": {
+     "name": "리버동물의료센터",
+     "distance_m": 131
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6860faac-c96a-4d20-9495-e80562b8c561",
+   "name": "원독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6860faac-c96a-4d20-9495-e80562b8c561",
+    "05a98cc8-d2b2-4dcb-9d55-24ae0a13ee66"
+   ],
+   "names": [
+    "원독",
+    "원독 펫호텔"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "원독",
+    "match_step": 1,
+    "address": "세종특별자치시 마음안로 ***, 나림빌딩 *,*층 (고운동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0448670977",
+    "work_type": null,
+    "lat": 36.515964,
+    "lon": 127.233588,
+    "nearest_vet": {
+     "name": "고운동물병원",
+     "distance_m": 313
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0680e204-d49d-4761-b263-27058230c805",
+   "name": "펫미팅",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0680e204-d49d-4761-b263-27058230c805"
+   ],
+   "names": [
+    "펫미팅"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫미팅",
+    "match_step": 1,
+    "address": "세종특별자치시 시청대로 ***, 세종드림빌딩 ***호 (보람동)",
+    "licensed_on": "2025-02-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.481369,
+    "lon": 127.289977,
+    "nearest_vet": {
+     "name": "유진동물병원",
+     "distance_m": 591
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "9e6ab4b0-d910-4058-80d9-3bdb831503fe",
+   "name": "편하개놀다가냥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9e6ab4b0-d910-4058-80d9-3bdb831503fe"
+   ],
+   "names": [
+    "편하개놀다가냥"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "편하개 놀다가냥",
+    "match_step": 1,
+    "address": "세종특별자치시 장군면 월현윗길 **-*",
+    "licensed_on": "2019-04-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.503261,
+    "lon": 127.224585,
+    "nearest_vet": {
+     "name": "다정한동물메디컬센터",
+     "distance_m": 1112
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c5456625-3288-49f2-9a14-43160788b059",
+   "name": "하이댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c5456625-3288-49f2-9a14-43160788b059"
+   ],
+   "names": [
+    "하이댕댕"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이댕댕",
+    "match_step": 1,
+    "address": "세종특별자치시 만남로 **, *층 (고운동)",
+    "licensed_on": "2023-09-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.500617,
+    "lon": 127.236484,
+    "nearest_vet": {
+     "name": "다정한동물메디컬센터",
+     "distance_m": 184
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a986c5c5-66fa-4683-8aa2-6a958ece6029",
+   "name": "리얼펫",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a986c5c5-66fa-4683-8aa2-6a958ece6029"
+   ],
+   "names": [
+    "리얼펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "리얼펫",
+    "match_step": 1,
+    "address": "세종특별자치시 장군면 장척로 ***",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-06-20",
+    "phone": "0448647579",
+    "work_type": null,
+    "lat": 36.488997,
+    "lon": 127.19569,
+    "nearest_vet": {
+     "name": "세종팜스",
+     "distance_m": 1950
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "3638111d-66f5-44ca-ba8d-6bee96a54915",
+   "name": "라고바움 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "3638111d-66f5-44ca-ba8d-6bee96a54915"
+   ],
+   "names": [
+    "라고바움 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "라고바움 호텔"
+    ],
+    "matches": 2,
+    "address": "세종특별자치시 다솜로 185, 다솜빌딩 1층~4층 (어진동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2a6419e2-f2a5-4e8c-828a-8151f7f15c72",
+   "name": "세종 뜰에별펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "2a6419e2-f2a5-4e8c-828a-8151f7f15c72",
+    "17863e58-f205-446d-8230-6ff418f5caec"
+   ],
+   "names": [
+    "세종 뜰에별펜션",
+    "뜰에별"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "뜰에별스테이",
+     "세종펜션 뜰에별스테이"
+    ],
+    "matches": 2,
+    "address": "세종특별자치시 연서면 안산길 186-33"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "97ac25cd-0927-47d0-9794-8cb93616cd72",
+   "name": "세종 휘게스테이",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "97ac25cd-0927-47d0-9794-8cb93616cd72"
+   ],
+   "names": [
+    "세종 휘게스테이"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "휘게 스테이"
+    ],
+    "matches": 1,
+    "address": "세종특별자치시 장군면 봉안고개길 28"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "183fed0f-27e7-4651-88ee-6e8381e3819c",
+   "name": "아늑 호텔 세종",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "183fed0f-27e7-4651-88ee-6e8381e3819c"
+   ],
+   "names": [
+    "아늑 호텔 세종"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "아늑호텔 세종A",
+     "아늑호텔 세종B"
+    ],
+    "matches": 4,
+    "address": "세종특별자치시 나성로 33-10, 트리플렉스 2층 (나성동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "8863455c-800d-4ac3-bac9-d34763cc0449",
+   "name": "레인바우 (세종본점 / 연서점)",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2021cd09-4cfd-4407-b546-dc803ca176a6",
+   "name": "에브리댕댕 스테이",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0680e204-d49d-4761-b263-27058230c805",
+   "name": "펫미팅",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫미팅",
+    "match_step": 1,
+    "address": "세종특별자치시 시청대로 ***, 세종드림빌딩 ***호 (보람동)",
+    "licensed_on": "2025-02-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.481369,
+    "lon": 127.289977,
+    "nearest_vet": {
+     "name": "유진동물병원",
+     "distance_m": 591
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e6ab4b0-d910-4058-80d9-3bdb831503fe",
+   "name": "편하개놀다가냥",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "편하개 놀다가냥",
+    "match_step": 1,
+    "address": "세종특별자치시 장군면 월현윗길 **-*",
+    "licensed_on": "2019-04-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.503261,
+    "lon": 127.224585,
+    "nearest_vet": {
+     "name": "다정한동물메디컬센터",
+     "distance_m": 1112
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 레인바우(나성북로·연서면 등) 및 편하개놀다가냥·에브리댕·소담하개: 지역 정리 글과 후기에 자주 오르는 후보들이지만, 지점별 운영 변동이나 24시간 상주 여부를 직접 문의해야 합니다."
+    }
+   ]
+  },
+  {
+   "id": "9754cdff-c8f6-4498-8578-13b666cbad5e",
+   "name": "바램애견유치원호텔",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바램 애견 유치원ㆍ호텔",
+    "match_step": 4,
+    "address": "세종특별자치시 장군면 무넘이길 **",
+    "licensed_on": "2026-01-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.497732,
+    "lon": 127.19998,
+    "nearest_vet": {
+     "name": "세종팜스",
+     "distance_m": 2674
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "999ed440-58e6-45f4-aaab-4df83ac2e3e2",
+   "name": "에브리댕",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "IDT, 에브리댕",
+    "match_step": 0,
+    "address": "세종특별자치시 소담*로 **, 지엘플렉스* *층 ***호 (소담동)",
+    "licensed_on": "2022-05-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.485041,
+    "lon": 127.301508,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "소담동의 같은 건물에 위탁관리업 \"IDT, 에브리댕\"이 영업 중이다. 폐업한 미용업 \"에브리댕\"과 같은 날 등록했다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 레인바우(나성북로·연서면 등) 및 편하개놀다가냥·에브리댕·소담하개: 지역 정리 글과 후기에 자주 오르는 후보들이지만, 지점별 운영 변동이나 24시간 상주 여부를 직접 문의해야 합니다."
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 에브리댕댕스테이 | 대형견도 제한 없이 투숙 가능하며 실내 및 야외 공간 보유 | 10kg 미만과 이상에 따라 추가 요금이 다르게 적용됩니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견이나 맹견 동반 시 선택지로 볼 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "40c8d9f3-3ffc-4b2c-b9a5-63f25eab63f0",
+   "name": "멍앤미",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍앤미",
+    "match_step": 1,
+    "address": "세종특별자치시 한누리대로 ***, 세종마루* ***호 (나성동)",
+    "licensed_on": "2024-03-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.492475,
+    "lon": 127.256797,
+    "nearest_vet": {
+     "name": "바론산업동물병원",
+     "distance_m": 245
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c5456625-3288-49f2-9a14-43160788b059",
+   "name": "하이댕댕",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이댕댕",
+    "match_step": 1,
+    "address": "세종특별자치시 만남로 **, *층 (고운동)",
+    "licensed_on": "2023-09-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.500617,
+    "lon": 127.236484,
+    "nearest_vet": {
+     "name": "다정한동물메디컬센터",
+     "distance_m": 184
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c3527ec-77e1-4700-a1db-e9dcefa2694b",
+   "name": "딩동댕동",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩동댕동",
+    "match_step": 1,
+    "address": "세종특별자치시 새롬중앙로 **, 크리스마스빌딩 *층 ***-***호 (새롬동)",
+    "licensed_on": "2020-10-14",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.484604,
+    "lon": 127.25252,
+    "nearest_vet": {
+     "name": "티어하임 동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aeda155a-0dc0-4a6c-870c-a42b1b60ec01",
+   "name": "냥냥스테이",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "냥냥스테이",
+    "match_step": 1,
+    "address": "세종특별자치시 갈매로 ***, 에비뉴힐 B동 ****호 (어진동)",
+    "licensed_on": "2024-07-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0449052066",
+    "work_type": null,
+    "lat": 36.495135,
+    "lon": 127.262163,
+    "nearest_vet": {
+     "name": "바론산업동물병원",
+     "distance_m": 620
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV",
+      "대형견"
+     ],
+     "text": "공개 정보상 소·중·대형견 요금은 문의 방식이고, 야간 상주나 CCTV 등 세부 케어 항목은 확인되지 않아 전화로 직접 물어보는 게 좋습니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "상담할 때 **밤에 사람이 상주하는지, CCTV·사진 공유가 되는지, 체급별 분리 여부, 투약 가능 여부, 응급 시 병원 연계**를 꼭 확인하세요."
+    }
+   ]
+  },
+  {
+   "id": "6860faac-c96a-4d20-9495-e80562b8c561",
+   "name": "원독",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "원독",
+    "match_step": 1,
+    "address": "세종특별자치시 마음안로 ***, 나림빌딩 *,*층 (고운동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0448670977",
+    "work_type": null,
+    "lat": 36.515964,
+    "lon": 127.233588,
+    "nearest_vet": {
+     "name": "고운동물병원",
+     "distance_m": 313
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e8cb22ce-a559-4376-812b-907b668a7dcf",
+   "name": "댕댕어때",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕어때",
+    "match_step": 1,
+    "address": "세종특별자치시 나성로 ***-*, 세종엔에스타워 * ***호 (나성동)",
+    "licensed_on": "2026-08-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.490571,
+    "lon": 127.258173,
+    "nearest_vet": {
+     "name": "바론산업동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2a6419e2-f2a5-4e8c-828a-8151f7f15c72",
+   "name": "세종 뜰에별펜션",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "뜰에별스테이",
+     "세종펜션 뜰에별스테이"
+    ],
+    "matches": 2,
+    "address": "세종특별자치시 연서면 안산길 186-33"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "97ac25cd-0927-47d0-9794-8cb93616cd72",
+   "name": "세종 휘게스테이",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "휘게 스테이"
+    ],
+    "matches": 1,
+    "address": "세종특별자치시 장군면 봉안고개길 28"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17863e58-f205-446d-8230-6ff418f5caec",
+   "name": "뜰에별",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "뜰에별스테이",
+     "세종펜션 뜰에별스테이"
+    ],
+    "matches": 2,
+    "address": "세종특별자치시 연서면 안산길 186-33"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 뜰에별 | 자연 속에서 반려견과 산책 가능한 펜션 형태의 숙소 | 대형견 동반이 가능하며, 방문 전 업체 문의가 필요합니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 소형견인지, 맹견이나 대형견인지에 따라 가능한 곳이 달라지니 견종과 몸무게를 먼저 확인하세요."
+    }
+   ]
+  },
+  {
+   "id": "087f266b-3834-4520-b20b-d9f92b960d5c",
+   "name": "오늘도미묘 고양이미용&호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오늘도 미묘",
+    "match_step": 2,
+    "address": "세종특별자치시 대평로 **, 해비치빌딩 *층 ***호 (대평동)",
+    "licensed_on": "2024-04-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.473702,
+    "lon": 127.276801,
+    "nearest_vet": {
+     "name": "리버동물의료센터",
+     "distance_m": 78
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "05a98cc8-d2b2-4dcb-9d55-24ae0a13ee66",
+   "name": "원독 펫호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "원독",
+    "match_step": 2,
+    "address": "세종특별자치시 마음안로 ***, 나림빌딩 *,*층 (고운동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0448670977",
+    "work_type": null,
+    "lat": 36.515964,
+    "lon": 127.233588,
+    "nearest_vet": {
+     "name": "고운동물병원",
+     "distance_m": 313
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "CCTV"
+     ],
+     "text": "| 원독 펫호텔 | 24시간 CCTV 모니터링 및 성향에 맞는 그룹 관리를 제공 | 11년간 운영된 경력을 바탕으로 전문적인 관리를 합니다."
+    }
+   ]
+  },
+  {
+   "id": "ef209b4d-bbb0-42c6-b322-d98f0eaa72d4",
+   "name": "레인바우 강아지 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "| 레인바우 강아지 호텔링 | 차량 픽업 및 드랍 서비스 제공, 넓은 야외 잔디밭 이용 가능 | 전문 반려견 지도사들의 케어가 이루어집니다."
+    }
+   ]
+  },
+  {
+   "id": "7edc1d8e-fab6-4a4e-bb56-60b2aaac1b04",
+   "name": "소담하개",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소담하개",
+    "match_step": 1,
+    "address": "세종특별자치시 국책연구원*로 **, 상가A동 ***호 (소담동, 새샘마을*단지)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.489839,
+    "lon": 127.300129,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 505
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 레인바우(나성북로·연서면 등) 및 편하개놀다가냥·에브리댕·소담하개: 지역 정리 글과 후기에 자주 오르는 후보들이지만, 지점별 운영 변동이나 24시간 상주 여부를 직접 문의해야 합니다."
+    }
+   ]
+  },
+  {
+   "id": "e156a08f-5328-4adc-b407-a4ae1b434f46",
+   "name": "울림 반려견 교육센터",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "울림 반려견 교육센터",
+    "match_step": 1,
+    "address": "세종특별자치시 대평*길 **, 쁘띠테라스 ***호 (대평동)",
+    "licensed_on": "2023-05-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.473809,
+    "lon": 127.275724,
+    "nearest_vet": {
+     "name": "리버동물의료센터",
+     "distance_m": 131
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3638111d-66f5-44ca-ba8d-6bee96a54915",
+   "name": "라고바움 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "라고바움 호텔"
+    ],
+    "matches": 2,
+    "address": "세종특별자치시 다솜로 185, 다솜빌딩 1층~4층 (어진동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a1af6daf-6c38-47bb-b301-59296f5120dc",
+   "name": "레인바우 세종 나성점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a986c5c5-66fa-4683-8aa2-6a958ece6029",
+   "name": "리얼펫",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "리얼펫",
+    "match_step": 1,
+    "address": "세종특별자치시 장군면 장척로 ***",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-06-20",
+    "phone": "0448647579",
+    "work_type": null,
+    "lat": 36.488997,
+    "lon": 127.19569,
+    "nearest_vet": {
+     "name": "세종팜스",
+     "distance_m": 1950
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "fed8a917-d46c-4cb6-803f-9f8c6a7e7f06",
+   "name": "세종강아지 복합센터",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "183fed0f-27e7-4651-88ee-6e8381e3819c",
+   "name": "아늑 호텔 세종",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "아늑호텔 세종A",
+     "아늑호텔 세종B"
+    ],
+    "matches": 4,
+    "address": "세종특별자치시 나성로 33-10, 트리플렉스 2층 (나성동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "29766b4c-4b97-45f3-a417-b78fa602c1c2",
+   "name": "학림재",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "*   세종 지역에는 애견 미용실과 호텔을 함께 운영하며 픽업 서비스 등을 제공하는 곳도 있습니다.[9]"
+    }
+   ]
+  },
+  {
+   "id": "5ed1ef1a-1d35-41c3-8874-8c01cefe3892",
+   "name": "후추하우스 (애견호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+---
+// 접힌 카드에는 이름, 동, 요약 한 줄, 담기 단추만 둔다. 부분 일치의 등록 이름은 다른 곳일 수 있다는 표시라서 접혀 있어도 보인다.
+import { KINDS, type Kind, type Name, type Place } from '../lib/data.ts';
+import { cardSummary, checklistUrl, cleanQuote, formatDistance, formatPhone, licensed, localityText, mapUrl, placeQuote, sameName, serviceName } from '../lib/view.ts';
+
+interface Props { kind: Kind; place: Place; names: Name[]; region: string; area: string; services: Record<string, string> }
+const { kind, place, names, region, area, services } = Astro.props;
+const r = place.record!;
+const partial = place.match_level === 'partial';
+const quote = placeQuote(place, names);
+const total = Object.keys(services).length;
+const since = licensed(r);
+const also = place.names.slice(1);
+const [when, rest] = cardSummary(place, kind, total);
+---
+<article class="card">
+  <div class="head">
+    <h4>{place.name}</h4>
+    <button class="pick" type="button" aria-pressed="false" data-pick data-name={place.name} data-region={region}>후보에 담기<span class="sr">: {place.name}</span></button>
+  </div>
+  {partial && <p class="partial">이름이 일부만 맞는 등록 기록이에요. 등록 이름: <b>{r.name}</b></p>}
+  <details>
+    <summary>
+      <span><b>{localityText(r.address) || '등록 주소에 동네 이름이 없어요'}<span class="away" data-away></span></b> {when}<span class="rest">{rest}</span></span>
+    </summary>
+    <dl>
+      {partial
+        ? <div><dt>확인할 것</dt><dd>같은 곳인지 등록번호로 확인하세요.</dd></div>
+        : <div><dt>등록 이름</dt><dd>{also.length === 0 && sameName(place.name, r.name) ? '등록 이름도 같아요' : r.name}</dd></div>}
+      {also.length > 0 && <div><dt>다른 이름</dt><dd>AI는 이렇게도 불러요: {also.join(', ')}</dd></div>}
+      {place.also_registered.map((k) => <div><dt>다른 등록</dt><dd>{KINDS[k].also}</dd></div>)}
+      {since && <div><dt>등록한 때</dt><dd>{since}</dd></div>}
+      <div><dt>동물병원</dt><dd>{r.nearest_vet ? <>{r.nearest_vet.name}, {formatDistance(r.nearest_vet.distance_m)}</> : '등록 기록에 좌표가 없어 거리를 재지 못했어요'}</dd></div>
+      <div><dt>부른 AI</dt><dd>{total}곳 중 {place.services.length}곳: {place.services.map((s) => serviceName(s, services)).join(', ')}. 4주 동안 {place.mentions_4w}번</dd></div>
+      {r.phone && <div><dt>전화</dt><dd><a class="tel" href={`tel:${r.phone.replace(/\D/g, '')}`}>{formatPhone(r.phone)}</a></dd></div>}
+    </dl>
+    {quote && (
+      <figure>
+        <blockquote>{cleanQuote(quote.text)}</blockquote>
+        <figcaption>{serviceName(quote.service, services)}의 답에 있던 말이에요. 업체에 확인한 내용은 아니에요.</figcaption>
+      </figure>
+    )}
+    <div class="actions">
+      <a class="button solid" href={checklistUrl(kind, place.name, region)}>물어볼 것 챙기기<span class="sr">: {place.name}</span></a>
+      <a class="button" href={mapUrl(place.name, area)} target="_blank" rel="noopener">지도에서 찾기<span class="sr">: {place.name}, 네이버 지도 새 창</span></a>
+    </div>
+  </details>
+</article>
+
+<style>
+  .card { height: 100%; padding: 2px 16px 6px; background: var(--paper); border-radius: 22px 22px 10px 10px; }
+  .head { display: flex; align-items: flex-start; gap: .6rem; }
+  h4 { flex: 1; padding-top: 10px; font-size: 1.3rem; line-height: 1.2; }
+  /* 이름표 구멍이 곧 담기 단추다 */
+  .pick { flex: none; position: relative; z-index: 1; display: inline-flex; align-items: center; gap: .45em; min-height: 44px; margin-bottom: -8px; padding: 0 0 0 .4em; background: none; border: 0; color: var(--strap); font-size: .88rem; font-weight: 700; cursor: pointer; }
+  .pick::after { content: ''; width: 24px; height: 24px; border: 2.5px solid var(--strap); border-radius: 50%; background: var(--floor) center/16px no-repeat; }
+  .pick:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .pick[aria-pressed='true']::after { background-color: var(--strap); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 13 5 5L19 7'/%3E%3C/svg%3E"); }
+  .card:has(.pick[aria-pressed='true']) { box-shadow: inset 0 0 0 2.5px var(--strap); }
+  @media (scripting: none) { .pick { display: none; } }
+  .partial { margin: .1rem 0 .3rem; padding: .4em .7em; background: var(--tongue-soft); border-radius: 8px; font-size: .9rem; line-height: 1.45; }
+  summary { position: relative; display: grid; min-height: 44px; padding: 0 1.5rem 0 0; align-content: center; cursor: pointer; list-style: none; line-height: 1.4; font-size: .9rem; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ''; position: absolute; right: 7px; top: 50%; width: 10px; height: 10px; margin-top: -8px; border: solid var(--strap); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+  details[open] > summary::after { margin-top: -3px; transform: rotate(-135deg); }
+  summary > span { color: var(--ink-soft); }
+  summary b { color: var(--ink); }
+  .rest { display: block; }
+  .away:not(:empty)::before { content: ', '; }
+  dl { margin-top: .4rem; padding-top: .5rem; border-top: 1px solid var(--line); font-size: .93rem; }
+  dl div { display: grid; grid-template-columns: 5.2em 1fr; gap: .6rem; padding-block: .18rem; line-height: 1.5; }
+  dt { color: var(--ink-soft); }
+  .tel { display: inline-block; padding-block: .3rem; font-weight: 700; }
+  figure { margin-top: .5rem; padding-left: .8rem; border-left: 4px solid var(--slack); font-size: .9rem; line-height: 1.55; }
+  blockquote { margin: 0; }
+  blockquote::before { content: '“'; }
+  blockquote::after { content: '”'; }
+  figcaption { margin-top: .15rem; color: var(--ink-soft); font-size: .86rem; }
+  .actions { display: flex; gap: .5rem; padding-block: .8rem .4rem; }
+  .actions .button { flex: 1 1 0; min-height: 44px; padding: .4em .5em; font-size: .94rem; }
+</style>

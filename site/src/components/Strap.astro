@@ -1,0 +1,38 @@
+---
+// 목줄 막대: AI가 부른 이름 전체를 한 줄로 보고, 칸 길이가 이름 수다. 같은 숫자를 글로도 적는다.
+import type { Counts, PlaceCounts } from '../lib/data.ts';
+import { strapParts } from '../lib/view.ts';
+
+interface Props { counts: Counts; places: PlaceCounts; size?: 'large' | 'small' }
+const { counts, places, size = 'large' } = Astro.props;
+const parts = strapParts(counts, places);
+---
+<div class:list={['strap', size]} aria-hidden="true">
+  {size === 'large' && <span class="buckle"></span>}
+  {parts.filter((p) => p.n > 0).map((p) => <span class:list={['part', p.key]} style={`flex-grow:${p.n}`}></span>)}
+</div>
+
+<style>
+  .strap { display: flex; position: relative; }
+  .part { flex-basis: 0; min-width: 6px; position: relative; }
+  .ok { --c: var(--strap); --thread: #7fc3ad; }
+  .lodging { --c: var(--tongue); --thread: #b9596b; }
+  .rest { --c: var(--slack); --thread: #7d988d; }
+  .part { background: var(--c); }
+
+  .large { height: 46px; }
+  /* 박음질 */
+  .large .part::before, .large .part::after {
+    content: ''; position: absolute; left: 0; right: 0; height: 2px;
+    background: repeating-linear-gradient(90deg, var(--thread) 0 9px, transparent 9px 15px);
+  }
+  .large .part::before { top: 6px; }
+  .large .part::after { bottom: 6px; }
+  .buckle {
+    position: absolute; z-index: 1; top: -8px; bottom: -8px; left: max(var(--edge), calc(50vw - 560px + var(--edge)));
+    width: 40px; border: 6px solid var(--ink); border-radius: 12px;
+  }
+  .buckle::before { content: ''; position: absolute; left: 11px; right: -10px; top: 50%; height: 6px; margin-top: -3px; border-radius: 3px; background: var(--ink); }
+
+  .small { height: 12px; border-radius: 6px; overflow: hidden; }
+</style>

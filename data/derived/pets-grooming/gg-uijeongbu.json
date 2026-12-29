@@ -1,0 +1,3745 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-uijeongbu",
+  "name": "의정부시",
+  "address_prefixes": [
+   "경기도 의정부시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-uijeongbu",
+  "text": "의정부 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 52,
+  "registered_open": 42,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "not_in_ledger": 5,
+  "ambiguous": 3,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 5
+  },
+  "partial": {
+   "registered_open": 5,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 41,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 5,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 42,
+   "registered_not_open": 1,
+   "other_pet_license": 1,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 1,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "a632e66c-14a3-4ade-ac89-4117fb3f4c1f",
+   "name": "SM펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a632e66c-14a3-4ade-ac89-4117fb3f4c1f"
+   ],
+   "names": [
+    "SM펫살롱"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "SM펫살롱",
+    "match_step": 1,
+    "address": "경기도 의정부시 금신로 ***, 금오상가 *층 (금오동)",
+    "licensed_on": "2021-09-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749137,
+    "lon": 127.05372,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 577
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "80e56bd8-de26-4887-a4e7-8f422aefe8ce",
+   "name": "개미남",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "80e56bd8-de26-4887-a4e7-8f422aefe8ce"
+   ],
+   "names": [
+    "개미남"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개미남",
+    "match_step": 1,
+    "address": "경기도 의정부시 용민로***번길 *-**, 더하우스 *층 (낙양동)",
+    "licensed_on": "2018-05-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749638,
+    "lon": 127.097785,
+    "nearest_vet": {
+     "name": "나라동물병원",
+     "distance_m": 472
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f3799804-8c8e-4061-8d7b-81b93408fb9e",
+   "name": "개스타 살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f3799804-8c8e-4061-8d7b-81b93408fb9e"
+   ],
+   "names": [
+    "개스타 살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개스타 살롱",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로 ***, 민락*지구 제일풍경채 센텀-애비뉴모나코 *층 **호 (민락동)",
+    "licensed_on": "2020-05-11",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743698,
+    "lon": 127.098676,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 177
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c2b5561-054a-47fd-af6a-8634ef35afff",
+   "name": "개폼난다",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c2b5561-054a-47fd-af6a-8634ef35afff"
+   ],
+   "names": [
+    "개폼난다"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개폼난다",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로***번길 **, *층 (호원동)",
+    "licensed_on": "2026-11-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318551559",
+    "work_type": null,
+    "lat": 37.707754,
+    "lon": 127.04905,
+    "nearest_vet": {
+     "name": "다빈치동물병원",
+     "distance_m": 305
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "53cd2a6d-518a-4f47-829b-4f4e2805c502",
+   "name": "구름이샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "53cd2a6d-518a-4f47-829b-4f4e2805c502"
+   ],
+   "names": [
+    "구름이샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "구름이 샵",
+    "match_step": 1,
+    "address": "경기도 의정부시 시민로***번길 *, 보광아파트 상가동 *층 (용현동)",
+    "licensed_on": "2024-06-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.735151,
+    "lon": 127.077487,
+    "nearest_vet": {
+     "name": "슬찬동물병원",
+     "distance_m": 809
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8c8f48b4-ded3-4fe2-9267-6ac0d81fe339",
+   "name": "그루멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8c8f48b4-ded3-4fe2-9267-6ac0d81fe339"
+   ],
+   "names": [
+    "그루멍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루멍",
+    "match_step": 1,
+    "address": "경기도 의정부시 신흥로***번길 **, *층 (의정부동)",
+    "licensed_on": "2020-09-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.744656,
+    "lon": 127.042177,
+    "nearest_vet": {
+     "name": "신촌동물병원",
+     "distance_m": 404
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1824dbe8-a53d-4a82-885d-fabe6b77d981",
+   "name": "그루밍쇼",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1824dbe8-a53d-4a82-885d-fabe6b77d981"
+   ],
+   "names": [
+    "그루밍쇼"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍쇼",
+    "match_step": 1,
+    "address": "경기도 의정부시 가능로 **, *층 (가능동)",
+    "licensed_on": "2018-12-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318789981",
+    "work_type": null,
+    "lat": 37.746799,
+    "lon": 127.036942,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 165
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2e99ff39-f2c3-4275-82e2-c711ca0935a4",
+   "name": "깔끔하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2e99ff39-f2c3-4275-82e2-c711ca0935a4"
+   ],
+   "names": [
+    "깔끔하개"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "깔끔하개",
+    "match_step": 1,
+    "address": "경기도 의정부시 경의로***번길 **, 상가동 ***호 (의정부동, 신도아파트)",
+    "licensed_on": "2023-09-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.729528,
+    "lon": 127.049386,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 의정부점",
+     "distance_m": 286
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "132ca842-379b-46fa-845b-cfcd94b57913",
+   "name": "댕글멍글 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "132ca842-379b-46fa-845b-cfcd94b57913"
+   ],
+   "names": [
+    "댕글멍글 애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글멍글",
+    "match_step": 2,
+    "address": "경기도 의정부시 의정로 ***, *층 (가능동)",
+    "licensed_on": "2021-03-04",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.748449,
+    "lon": 127.034609,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5b66de8a-f29c-4456-93aa-f9299855b6f9",
+   "name": "댕디컷",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5b66de8a-f29c-4456-93aa-f9299855b6f9"
+   ],
+   "names": [
+    "댕디컷"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕디컷",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로 ***, 민락주공*단지 상가동 *층 ***호 (민락동)",
+    "licensed_on": "2025-02-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.740208,
+    "lon": 127.096445,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 451
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1817db79-d325-4aae-b681-34af50a4eacb",
+   "name": "댕빨멍빨 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1817db79-d325-4aae-b681-34af50a4eacb"
+   ],
+   "names": [
+    "댕빨멍빨 애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕빨멍빨 애견미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로 ***, *층 (의정부동)",
+    "licensed_on": "2025-06-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.742239,
+    "lon": 127.047155,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 182
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5db799d9-df46-4fce-aded-c2312af52c90",
+   "name": "댕실댕실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5db799d9-df46-4fce-aded-c2312af52c90"
+   ],
+   "names": [
+    "댕실댕실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕실댕실",
+    "match_step": 1,
+    "address": "경기도 의정부시 송현로 **, *층 ***호 (민락동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743983,
+    "lon": 127.09332,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 179
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ee5c76bd-71a4-41ee-a84f-98f50258b9ec",
+   "name": "데일리앤독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ee5c76bd-71a4-41ee-a84f-98f50258b9ec"
+   ],
+   "names": [
+    "데일리앤독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "데일리앤독",
+    "match_step": 1,
+    "address": "경기도 의정부시 문화로 ***, *층 (산곡동)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a4c76ea3-2600-43ab-a5f5-7b909e23aab1",
+   "name": "도그살롱바른핏",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a4c76ea3-2600-43ab-a5f5-7b909e23aab1"
+   ],
+   "names": [
+    "도그살롱바른핏"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그살롱바른핏",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로 ***-*, *층 *호 (의정부동)",
+    "licensed_on": "2024-12-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.741963,
+    "lon": 127.046649,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 235
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0495e781-b398-41f4-b5c8-acf3b8e5bf4f",
+   "name": "멍멍이 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0495e781-b398-41f4-b5c8-acf3b8e5bf4f"
+   ],
+   "names": [
+    "멍멍이 미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 금신로 ***, 지층 ***호 (신곡동)",
+    "licensed_on": "2023-09-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.744508,
+    "lon": 127.063003,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 48
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "036a6380-ab0f-4b39-bf38-143ead1513cd",
+   "name": "멍묭실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "036a6380-ab0f-4b39-bf38-143ead1513cd"
+   ],
+   "names": [
+    "멍묭실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍묭실",
+    "match_step": 1,
+    "address": "경기도 의정부시 승지로 **, 민락e-편한세상 상가동 ***호 (민락동)",
+    "licensed_on": "2023-02-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.73852,
+    "lon": 127.092411,
+    "nearest_vet": {
+     "name": "민락동물병원",
+     "distance_m": 327
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d2c0b637-94f0-45a9-9185-5995197c49aa",
+   "name": "멍빨 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "d2c0b637-94f0-45a9-9185-5995197c49aa"
+   ],
+   "names": [
+    "멍빨 그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍빨 GROOMING",
+    "match_step": 4,
+    "address": "경기도 의정부시 용현로 ***, *층 ***호 (민락동)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.741064,
+    "lon": 127.090116,
+    "nearest_vet": {
+     "name": "민락동물병원",
+     "distance_m": 26
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "64072ea2-76cd-4dd2-94f2-0fbfd719e9b9",
+   "name": "멍실멍실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "64072ea2-76cd-4dd2-94f2-0fbfd719e9b9"
+   ],
+   "names": [
+    "멍실멍실"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍실멍실",
+    "match_step": 1,
+    "address": "경기도 의정부시 호동로 **, *층 ***호 (호원동)",
+    "licensed_on": "2020-12-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730781,
+    "lon": 127.040856,
+    "nearest_vet": {
+     "name": "로얄펫동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f88668fd-919d-4b8d-a9f8-91cd95ef6c99",
+   "name": "멍이사랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f88668fd-919d-4b8d-a9f8-91cd95ef6c99"
+   ],
+   "names": [
+    "멍이사랑"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이사랑",
+    "match_step": 1,
+    "address": "경기도 의정부시 부용로 ***, 명경지수 ***호 (신곡동)",
+    "licensed_on": "2018-06-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.751548,
+    "lon": 127.077846,
+    "nearest_vet": {
+     "name": "하나동물병원",
+     "distance_m": 13
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d6a47d95-679d-4eb7-a0d8-ad5f691d48e9",
+   "name": "몽그리나",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d6a47d95-679d-4eb7-a0d8-ad5f691d48e9"
+   ],
+   "names": [
+    "몽그리나"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽그리나",
+    "match_step": 1,
+    "address": "경기도 의정부시 새롬안길 *, 네이션*** ***호 (민락동)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746601,
+    "lon": 127.107646,
+    "nearest_vet": {
+     "name": "위즈펫동물병원",
+     "distance_m": 603
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "77fe1988-d402-442b-84cd-770a24a77197",
+   "name": "몽몽하나",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "77fe1988-d402-442b-84cd-770a24a77197"
+   ],
+   "names": [
+    "몽몽하나"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽하나",
+    "match_step": 1,
+    "address": "경기도 의정부시 경의로 ***, *층 (의정부동)",
+    "licensed_on": "2025-05-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.733293,
+    "lon": 127.04854,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 의정부점",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "96cf3b38-66c9-4782-b571-fa8fd3e39524",
+   "name": "몽시시 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "96cf3b38-66c9-4782-b571-fa8fd3e39524"
+   ],
+   "names": [
+    "몽시시 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽시시",
+    "match_step": 2,
+    "address": "경기도 의정부시 오목로**번길 **, *층 (용현동)",
+    "licensed_on": "2024-06-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.734964,
+    "lon": 127.085446,
+    "nearest_vet": {
+     "name": "슬찬동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7aa273ca-6e6d-42b6-bd6a-2952fee11f8b",
+   "name": "묭묭 반려견 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7aa273ca-6e6d-42b6-bd6a-2952fee11f8b"
+   ],
+   "names": [
+    "묭묭 반려견 미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "묭묭",
+    "match_step": 2,
+    "address": "경기도 의정부시 서광로 ***, ***동 *층 제비***호 (고산동, 고산 디에트르 에듀파크 아파트)",
+    "licensed_on": "2026-08-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.734984,
+    "lon": 127.113691,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 713
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "810de0bf-93a8-41ce-800a-2d138fdc98de",
+   "name": "부빗부빗",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "810de0bf-93a8-41ce-800a-2d138fdc98de"
+   ],
+   "names": [
+    "부빗부빗"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "부빗부빗",
+    "match_step": 1,
+    "address": "경기도 의정부시 태평로***번길 **, *층 ***호 (의정부동, 상민빌라)",
+    "licensed_on": "2025-11-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.745391,
+    "lon": 127.049313,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e854b9ed-a617-4905-ae79-473888e72872",
+   "name": "비어플독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e854b9ed-a617-4905-ae79-473888e72872"
+   ],
+   "names": [
+    "비어플독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "비어플독(be a flower dog)",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로***번길 **, *층 ***호 (민락동)",
+    "licensed_on": "2024-03-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.747237,
+    "lon": 127.095835,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 248
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "11307e0c-5cef-49ec-8ab3-dc5331579e44",
+   "name": "비쥬펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "11307e0c-5cef-49ec-8ab3-dc5331579e44"
+   ],
+   "names": [
+    "비쥬펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "비쥬펫",
+    "match_step": 1,
+    "address": "경기도 의정부시 녹양로**번길 **, *층 (녹양동)",
+    "licensed_on": "2018-07-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757106,
+    "lon": 127.036534,
+    "nearest_vet": {
+     "name": "녹양돌봄동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f6dc3ada-091a-4445-871c-4e1ae243a756",
+   "name": "쓰다드멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f6dc3ada-091a-4445-871c-4e1ae243a756"
+   ],
+   "names": [
+    "쓰다드멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쓰다드멍",
+    "match_step": 1,
+    "address": "경기도 의정부시 용민로 ***, 엘스퀘어 B존 ***호 (민락동)",
+    "licensed_on": "2023-07-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749992,
+    "lon": 127.118604,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6873e701-601c-4085-be48-36b2401ecd90",
+   "name": "오터 (Otter) 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "6873e701-601c-4085-be48-36b2401ecd90"
+   ],
+   "names": [
+    "오터 (Otter) 미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Otter(오터)",
+    "match_step": 4,
+    "address": "경기도 의정부시 신곡로 **, 현대*차아파트 상가동 ***호 (신곡동)",
+    "licensed_on": "2022-11-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727926,
+    "lon": 127.055469,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 247
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "79c10dcf-7727-4a89-b4b3-f4098053b50d",
+   "name": "올리스24 의정부민락점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "79c10dcf-7727-4a89-b4b3-f4098053b50d"
+   ],
+   "names": [
+    "올리스24 의정부민락점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "올리스24셀프목욕",
+    "match_step": 4,
+    "address": "경기도 의정부시 오목로***번길 ***, 거택프라자 *층 ***호 (민락동)",
+    "licensed_on": "2022-07-26",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.744698,
+    "lon": 127.096918,
+    "nearest_vet": {
+     "name": "나라동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68d170ec-df6b-4ac2-9479-7cecf9fba23b",
+   "name": "우프살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "68d170ec-df6b-4ac2-9479-7cecf9fba23b"
+   ],
+   "names": [
+    "우프살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우프라운지",
+    "match_step": 4,
+    "address": "경기도 의정부시 평화로***번길 *, *층 (호원동)",
+    "licensed_on": "2026-02-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.72742,
+    "lon": 127.04847,
+    "nearest_vet": {
+     "name": "호원종합동물병원",
+     "distance_m": 235
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f300ad0f-c06c-49a2-8cea-51e5ecf2ecf6",
+   "name": "이불속댕댕 애견호텔 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f300ad0f-c06c-49a2-8cea-51e5ecf2ecf6"
+   ],
+   "names": [
+    "이불속댕댕 애견호텔 애견유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이불 속 댕댕이",
+    "match_step": 4,
+    "address": "경기도 의정부시 용민로 ***, ***호 (민락동)",
+    "licensed_on": "2023-04-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.75119,
+    "lon": 127.118087,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 141
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a0a2d12d-b0ef-4b36-bf05-d913eef5be59",
+   "name": "주노펫미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a0a2d12d-b0ef-4b36-bf05-d913eef5be59"
+   ],
+   "names": [
+    "주노펫미용실"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "주노펫미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로***번길 **, 메가타워 *층 ***호 (민락동)",
+    "licensed_on": "2026-03-25",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318278447",
+    "work_type": null,
+    "lat": 37.745845,
+    "lon": 127.095751,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 148
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c61c1eed-b8ee-4154-860c-4c5196096d86",
+   "name": "치카댕댕 (애견미용실)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c61c1eed-b8ee-4154-860c-4c5196096d86"
+   ],
+   "names": [
+    "치카댕댕 (애견미용실)"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "치카댕댕",
+    "match_step": 1,
+    "address": "경기도 의정부시 효자로 **, 송산프라자 *층 ***호 (민락동)",
+    "licensed_on": "2025-10-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743484,
+    "lon": 127.086266,
+    "nearest_vet": {
+     "name": "민락동물병원",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e79d226e-cc44-4b6c-b200-47f3e76b6a21",
+   "name": "쿤짱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e79d226e-cc44-4b6c-b200-47f3e76b6a21"
+   ],
+   "names": [
+    "쿤짱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쿤짱",
+    "match_step": 1,
+    "address": "경기도 의정부시 행복로 **, *층 ***호 (의정부동)",
+    "licensed_on": "2019-01-24",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318251004",
+    "work_type": null,
+    "lat": 37.742404,
+    "lon": 127.050753,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ca5b740c-e8f2-49ed-9633-b726c017dd91",
+   "name": "큐티 댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ca5b740c-e8f2-49ed-9633-b726c017dd91"
+   ],
+   "names": [
+    "큐티 댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "큐티 댕댕(애견미용실,애견공방)",
+    "match_step": 1,
+    "address": "경기도 의정부시 가능로 ***, ***호 (의정부동)",
+    "licensed_on": "2023-02-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.74685,
+    "lon": 127.04752,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 396
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bcdc8e4f-e85d-474a-985f-cbff868d83c2",
+   "name": "트리트멍트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bcdc8e4f-e85d-474a-985f-cbff868d83c2"
+   ],
+   "names": [
+    "트리트멍트"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "트리트멍트",
+    "match_step": 1,
+    "address": "경기도 의정부시 민락로 ***, 중흥S-클래스트와이스 *층 ***호 (민락동)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.742828,
+    "lon": 127.100354,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f9e96398-9b2c-492b-94ac-0ae852e02252",
+   "name": "퍼피컷",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f9e96398-9b2c-492b-94ac-0ae852e02252",
+    "b9eafd02-9f93-49ee-9d0a-d485f4d8eddc"
+   ],
+   "names": [
+    "퍼피컷",
+    "퍼피컷 애견미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피컷 애견미용",
+    "match_step": 2,
+    "address": "경기도 의정부시 오목로 **, 상가동 *층 ***호 (용현동, 현대아파트)",
+    "licensed_on": "2026-02-09",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.732096,
+    "lon": 127.087134,
+    "nearest_vet": {
+     "name": "슬찬동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "86225333-b574-4855-a9a1-d24fae0309cf",
+   "name": "펫인쥬",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "86225333-b574-4855-a9a1-d24fae0309cf"
+   ],
+   "names": [
+    "펫인쥬"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "서정대학교 부설 반려동물센터(펫인쥬카페)",
+    "match_step": 0,
+    "address": "경기도 의정부시 호국로 ****, 탑빌딩 *층 (의정부동)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318605271",
+    "work_type": null,
+    "lat": 37.744056,
+    "lon": 127.052344,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3af93be1-b018-4081-8068-b43ded0465c0",
+   "name": "포그나개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3af93be1-b018-4081-8068-b43ded0465c0"
+   ],
+   "names": [
+    "포그나개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포그나개",
+    "match_step": 1,
+    "address": "경기도 의정부시 서광로 ***, 상가동 ***호 (산곡동, 고산센트레빌엔에이치에프)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730293,
+    "lon": 127.112983,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "37d79b10-9223-4673-b268-8dad3d273b62",
+   "name": "포미포밍 의정부점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "37d79b10-9223-4673-b268-8dad3d273b62"
+   ],
+   "names": [
+    "포미포밍 의정부점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포미포밍",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로 ***, 민락*지구 제일풍경채 센텀-애비뉴모나코 *층 ***호 (민락동)",
+    "licensed_on": "2025-04-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743698,
+    "lon": 127.098676,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 177
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1515dcf9-3e37-4f55-9f84-33e7ffffaa57",
+   "name": "포포럽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1515dcf9-3e37-4f55-9f84-33e7ffffaa57"
+   ],
+   "names": [
+    "포포럽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포포럽",
+    "match_step": 1,
+    "address": "경기도 의정부시 문충로 ***, *층 (고산동)",
+    "licensed_on": "2024-02-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.74073,
+    "lon": 127.113444,
+    "nearest_vet": {
+     "name": "위즈펫동물병원",
+     "distance_m": 1014
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "61993a0d-8ebc-4344-83ab-54c9d3e0bba2",
+   "name": "김미경애견미용실",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "61993a0d-8ebc-4344-83ab-54c9d3e0bba2"
+   ],
+   "names": [
+    "김미경애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "김미경 애견미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 가능로 ** (가능동)",
+    "licensed_on": "2018-08-06",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-22",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746758,
+    "lon": 127.035071,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "77c6d3ca-d484-4acd-a89e-05ca6858176c",
+   "name": "베스트의정부애견미용학원",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "77c6d3ca-d484-4acd-a89e-05ca6858176c"
+   ],
+   "names": [
+    "베스트의정부애견미용학원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "판매업",
+    "name": "베스트 의정부 애견 미용학원",
+    "match_step": 1,
+    "address": "경기도 의정부시 태평로 ** (의정부동)",
+    "licensed_on": "2016-01-18",
+    "years": 10,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318212066",
+    "work_type": null,
+    "lat": 37.735894,
+    "lon": 127.050021,
+    "nearest_vet": {
+     "name": "의정부 24시 IU 동물병원",
+     "distance_m": 190
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "2e99ff39-f2c3-4275-82e2-c711ca0935a4",
+   "name": "깔끔하개",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "깔끔하개",
+    "match_step": 1,
+    "address": "경기도 의정부시 경의로***번길 **, 상가동 ***호 (의정부동, 신도아파트)",
+    "licensed_on": "2023-09-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.729528,
+    "lon": 127.049386,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 의정부점",
+     "distance_m": 286
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "| 깔끔하개 | 1:1 맞춤 케어, 전문적인 피부 케어 | 쾌적한 환경, 숙련된 미용사 집중 케어, 피부 고민 개선 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "*   깔끔하개는 쾌적한 환경에서 1:1 맞춤 케어를 지향하며, 피부 고민을 위한 보습, 머드팩, 스파 등의 전문적인 피부 케어 서비스를 제공합니다.[7]"
+    }
+   ]
+  },
+  {
+   "id": "a632e66c-14a3-4ade-ac89-4117fb3f4c1f",
+   "name": "SM펫살롱",
+   "mentions_4w": 10,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "SM펫살롱",
+    "match_step": 1,
+    "address": "경기도 의정부시 금신로 ***, 금오상가 *층 (금오동)",
+    "licensed_on": "2021-09-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749137,
+    "lon": 127.05372,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 577
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "| SM펫살롱 | 토탈 케어, 노령견 및 특수 케어 | 프리미엄 서비스(아로마 스파 등), 픽업/돌봄 서비스, 노령견 미용 가능 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "*   SM펫살롱은 노령견 미용이 가능하며, 픽업 서비스와 함께 실시간 소통 및 활동일지를 제공하는 안심 서비스를 갖추고 있습니다.[10]"
+    }
+   ]
+  },
+  {
+   "id": "64072ea2-76cd-4dd2-94f2-0fbfd719e9b9",
+   "name": "멍실멍실",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍실멍실",
+    "match_step": 1,
+    "address": "경기도 의정부시 호동로 **, *층 ***호 (호원동)",
+    "licensed_on": "2020-12-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730781,
+    "lon": 127.040856,
+    "nearest_vet": {
+     "name": "로얄펫동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1824dbe8-a53d-4a82-885d-fabe6b77d981",
+   "name": "그루밍쇼",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍쇼",
+    "match_step": 1,
+    "address": "경기도 의정부시 가능로 **, *층 (가능동)",
+    "licensed_on": "2018-12-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318789981",
+    "work_type": null,
+    "lat": 37.746799,
+    "lon": 127.036942,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 165
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "132ca842-379b-46fa-845b-cfcd94b57913",
+   "name": "댕글멍글 애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글멍글",
+    "match_step": 2,
+    "address": "경기도 의정부시 의정로 ***, *층 (가능동)",
+    "licensed_on": "2021-03-04",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.748449,
+    "lon": 127.034609,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a4c76ea3-2600-43ab-a5f5-7b909e23aab1",
+   "name": "도그살롱바른핏",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그살롱바른핏",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로 ***-*, *층 *호 (의정부동)",
+    "licensed_on": "2024-12-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.741963,
+    "lon": 127.046649,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 235
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a0a2d12d-b0ef-4b36-bf05-d913eef5be59",
+   "name": "주노펫미용실",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "주노펫미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로***번길 **, 메가타워 *층 ***호 (민락동)",
+    "licensed_on": "2026-03-25",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318278447",
+    "work_type": null,
+    "lat": 37.745845,
+    "lon": 127.095751,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 148
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 주노펫미용실 | 체계적인 관리, 가격 투명성 | 대형견 미용 가능, 가격표 정리, 깔끔한 관리 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "*   주노펫미용실은 가격표가 정리되어 있어 보호자가 이용하기 편리하며, 대형견 미용도 가능한 곳으로 언급됩니다.[6]"
+    }
+   ]
+  },
+  {
+   "id": "d6a47d95-679d-4eb7-a0d8-ad5f691d48e9",
+   "name": "몽그리나",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽그리나",
+    "match_step": 1,
+    "address": "경기도 의정부시 새롬안길 *, 네이션*** ***호 (민락동)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746601,
+    "lon": 127.107646,
+    "nearest_vet": {
+     "name": "위즈펫동물병원",
+     "distance_m": 603
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f88668fd-919d-4b8d-a9f8-91cd95ef6c99",
+   "name": "멍이사랑",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이사랑",
+    "match_step": 1,
+    "address": "경기도 의정부시 부용로 ***, 명경지수 ***호 (신곡동)",
+    "licensed_on": "2018-06-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.751548,
+    "lon": 127.077846,
+    "nearest_vet": {
+     "name": "하나동물병원",
+     "distance_m": 13
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3fa77c74-0741-4e36-a733-2abf989fdf9e",
+   "name": "에이스애견미용학원 의정부점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "80e56bd8-de26-4887-a4e7-8f422aefe8ce",
+   "name": "개미남",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개미남",
+    "match_step": 1,
+    "address": "경기도 의정부시 용민로***번길 *-**, 더하우스 *층 (낙양동)",
+    "licensed_on": "2018-05-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749638,
+    "lon": 127.097785,
+    "nearest_vet": {
+     "name": "나라동물병원",
+     "distance_m": 472
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0495e781-b398-41f4-b5c8-acf3b8e5bf4f",
+   "name": "멍멍이 미용실",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 금신로 ***, 지층 ***호 (신곡동)",
+    "licensed_on": "2023-09-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.744508,
+    "lon": 127.063003,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 48
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "79c10dcf-7727-4a89-b4b3-f4098053b50d",
+   "name": "올리스24 의정부민락점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "올리스24셀프목욕",
+    "match_step": 4,
+    "address": "경기도 의정부시 오목로***번길 ***, 거택프라자 *층 ***호 (민락동)",
+    "licensed_on": "2022-07-26",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.744698,
+    "lon": 127.096918,
+    "nearest_vet": {
+     "name": "나라동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bcdc8e4f-e85d-474a-985f-cbff868d83c2",
+   "name": "트리트멍트",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "트리트멍트",
+    "match_step": 1,
+    "address": "경기도 의정부시 민락로 ***, 중흥S-클래스트와이스 *층 ***호 (민락동)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.742828,
+    "lon": 127.100354,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "1 : 1 맞춤 100% 예약제로 운영되는 곳이라 다른 손님과 섞이지 않고 차분하게 받을 수 있습니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 강아지를 맡기는 목적이라면 1번 트리트멍트처럼 예약제 샵이나 2번처럼 전문 샵을 먼저 보시고, 3번과 4번은 학원 성격이 강하다는 점을 고려하세요."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 소수 예약제라 미용을 처음 맡기는 소형견이나 예민한 강아지에게 잘 맞을 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "3af93be1-b018-4081-8068-b43ded0465c0",
+   "name": "포그나개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포그나개",
+    "match_step": 1,
+    "address": "경기도 의정부시 서광로 ***, 상가동 ***호 (산곡동, 고산센트레빌엔에이치에프)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730293,
+    "lon": 127.112983,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5db799d9-df46-4fce-aded-c2312af52c90",
+   "name": "댕실댕실",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕실댕실",
+    "match_step": 1,
+    "address": "경기도 의정부시 송현로 **, *층 ***호 (민락동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743983,
+    "lon": 127.09332,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 179
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ee5c76bd-71a4-41ee-a84f-98f50258b9ec",
+   "name": "데일리앤독",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "데일리앤독",
+    "match_step": 1,
+    "address": "경기도 의정부시 문화로 ***, *층 (산곡동)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **고산동 — 데일리앤독**: 업체 안내상 **18년 경력·1:1 케어**, 비숑·푸들 가위컷 및 스타일컷을 내세워요."
+    }
+   ]
+  },
+  {
+   "id": "77fe1988-d402-442b-84cd-770a24a77197",
+   "name": "몽몽하나",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽하나",
+    "match_step": 1,
+    "address": "경기도 의정부시 경의로 ***, *층 (의정부동)",
+    "licensed_on": "2025-05-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.733293,
+    "lon": 127.04854,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 의정부점",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e854b9ed-a617-4905-ae79-473888e72872",
+   "name": "비어플독",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "비어플독(be a flower dog)",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로***번길 **, *층 ***호 (민락동)",
+    "licensed_on": "2024-03-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.747237,
+    "lon": 127.095835,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 248
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c61c1eed-b8ee-4154-860c-4c5196096d86",
+   "name": "치카댕댕 (애견미용실)",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "치카댕댕",
+    "match_step": 1,
+    "address": "경기도 의정부시 효자로 **, 송산프라자 *층 ***호 (민락동)",
+    "licensed_on": "2025-10-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743484,
+    "lon": 127.086266,
+    "nearest_vet": {
+     "name": "민락동물병원",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c8f48b4-ded3-4fe2-9267-6ac0d81fe339",
+   "name": "그루멍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루멍",
+    "match_step": 1,
+    "address": "경기도 의정부시 신흥로***번길 **, *층 (의정부동)",
+    "licensed_on": "2020-09-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.744656,
+    "lon": 127.042177,
+    "nearest_vet": {
+     "name": "신촌동물병원",
+     "distance_m": 404
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1817db79-d325-4aae-b681-34af50a4eacb",
+   "name": "댕빨멍빨 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕빨멍빨 애견미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로 ***, *층 (의정부동)",
+    "licensed_on": "2025-06-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.742239,
+    "lon": 127.047155,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 182
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d2c0b637-94f0-45a9-9185-5995197c49aa",
+   "name": "멍빨 그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍빨 GROOMING",
+    "match_step": 4,
+    "address": "경기도 의정부시 용현로 ***, *층 ***호 (민락동)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.741064,
+    "lon": 127.090116,
+    "nearest_vet": {
+     "name": "민락동물병원",
+     "distance_m": 26
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "77c6d3ca-d484-4acd-a89e-05ca6858176c",
+   "name": "베스트의정부애견미용학원",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "판매업",
+    "name": "베스트 의정부 애견 미용학원",
+    "match_step": 1,
+    "address": "경기도 의정부시 태평로 ** (의정부동)",
+    "licensed_on": "2016-01-18",
+    "years": 10,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318212066",
+    "work_type": null,
+    "lat": 37.735894,
+    "lon": 127.050021,
+    "nearest_vet": {
+     "name": "의정부 24시 IU 동물병원",
+     "distance_m": 190
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "고양이"
+     ],
+     "text": "국비 2급과 3급 과정, 고양이 미용 과정을 운영한다고 소개하고 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "13c2e8e9-9de8-4f1b-8f2e-945b5cecc58f",
+   "name": "올댓독",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "37d79b10-9223-4673-b268-8dad3d273b62",
+   "name": "포미포밍 의정부점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포미포밍",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로 ***, 민락*지구 제일풍경채 센텀-애비뉴모나코 *층 ***호 (민락동)",
+    "licensed_on": "2025-04-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743698,
+    "lon": 127.098676,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 177
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1515dcf9-3e37-4f55-9f84-33e7ffffaa57",
+   "name": "포포럽",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포포럽",
+    "match_step": 1,
+    "address": "경기도 의정부시 문충로 ***, *층 (고산동)",
+    "licensed_on": "2024-02-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.74073,
+    "lon": 127.113444,
+    "nearest_vet": {
+     "name": "위즈펫동물병원",
+     "distance_m": 1014
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f3799804-8c8e-4061-8d7b-81b93408fb9e",
+   "name": "개스타 살롱",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개스타 살롱",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로 ***, 민락*지구 제일풍경채 센텀-애비뉴모나코 *층 **호 (민락동)",
+    "licensed_on": "2020-05-11",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.743698,
+    "lon": 127.098676,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 177
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c2b5561-054a-47fd-af6a-8634ef35afff",
+   "name": "개폼난다",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개폼난다",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로***번길 **, *층 (호원동)",
+    "licensed_on": "2026-11-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318551559",
+    "work_type": null,
+    "lat": 37.707754,
+    "lon": 127.04905,
+    "nearest_vet": {
+     "name": "다빈치동물병원",
+     "distance_m": 305
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "53cd2a6d-518a-4f47-829b-4f4e2805c502",
+   "name": "구름이샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "구름이 샵",
+    "match_step": 1,
+    "address": "경기도 의정부시 시민로***번길 *, 보광아파트 상가동 *층 (용현동)",
+    "licensed_on": "2024-06-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.735151,
+    "lon": 127.077487,
+    "nearest_vet": {
+     "name": "슬찬동물병원",
+     "distance_m": 809
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "61993a0d-8ebc-4344-83ab-54c9d3e0bba2",
+   "name": "김미경애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "김미경 애견미용실",
+    "match_step": 1,
+    "address": "경기도 의정부시 가능로 ** (가능동)",
+    "licensed_on": "2018-08-06",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-22",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746758,
+    "lon": 127.035071,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "5b66de8a-f29c-4456-93aa-f9299855b6f9",
+   "name": "댕디컷",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕디컷",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로 ***, 민락주공*단지 상가동 *층 ***호 (민락동)",
+    "licensed_on": "2025-02-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.740208,
+    "lon": 127.096445,
+    "nearest_vet": {
+     "name": "내곁에동물병원",
+     "distance_m": 451
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "036a6380-ab0f-4b39-bf38-143ead1513cd",
+   "name": "멍묭실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍묭실",
+    "match_step": 1,
+    "address": "경기도 의정부시 승지로 **, 민락e-편한세상 상가동 ***호 (민락동)",
+    "licensed_on": "2023-02-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.73852,
+    "lon": 127.092411,
+    "nearest_vet": {
+     "name": "민락동물병원",
+     "distance_m": 327
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "96cf3b38-66c9-4782-b571-fa8fd3e39524",
+   "name": "몽시시 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽시시",
+    "match_step": 2,
+    "address": "경기도 의정부시 오목로**번길 **, *층 (용현동)",
+    "licensed_on": "2024-06-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.734964,
+    "lon": 127.085446,
+    "nearest_vet": {
+     "name": "슬찬동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7aa273ca-6e6d-42b6-bd6a-2952fee11f8b",
+   "name": "묭묭 반려견 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "묭묭",
+    "match_step": 2,
+    "address": "경기도 의정부시 서광로 ***, ***동 *층 제비***호 (고산동, 고산 디에트르 에듀파크 아파트)",
+    "licensed_on": "2026-08-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.734984,
+    "lon": 127.113691,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 713
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "810de0bf-93a8-41ce-800a-2d138fdc98de",
+   "name": "부빗부빗",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "부빗부빗",
+    "match_step": 1,
+    "address": "경기도 의정부시 태평로***번길 **, *층 ***호 (의정부동, 상민빌라)",
+    "licensed_on": "2025-11-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.745391,
+    "lon": 127.049313,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "11307e0c-5cef-49ec-8ab3-dc5331579e44",
+   "name": "비쥬펫",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "비쥬펫",
+    "match_step": 1,
+    "address": "경기도 의정부시 녹양로**번길 **, *층 (녹양동)",
+    "licensed_on": "2018-07-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757106,
+    "lon": 127.036534,
+    "nearest_vet": {
+     "name": "녹양돌봄동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f6dc3ada-091a-4445-871c-4e1ae243a756",
+   "name": "쓰다드멍",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쓰다드멍",
+    "match_step": 1,
+    "address": "경기도 의정부시 용민로 ***, 엘스퀘어 B존 ***호 (민락동)",
+    "licensed_on": "2023-07-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749992,
+    "lon": 127.118604,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6873e701-601c-4085-be48-36b2401ecd90",
+   "name": "오터 (Otter) 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "Otter(오터)",
+    "match_step": 4,
+    "address": "경기도 의정부시 신곡로 **, 현대*차아파트 상가동 ***호 (신곡동)",
+    "licensed_on": "2022-11-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727926,
+    "lon": 127.055469,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 247
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1b511ec8-6ca4-495e-bf0b-9ee42c64258a",
+   "name": "올댓독 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5ca8c73-d11f-489f-aba7-95bbc5eade18",
+   "name": "올댓독애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68d170ec-df6b-4ac2-9479-7cecf9fba23b",
+   "name": "우프살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "우프라운지",
+    "match_step": 4,
+    "address": "경기도 의정부시 평화로***번길 *, *층 (호원동)",
+    "licensed_on": "2026-02-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.72742,
+    "lon": 127.04847,
+    "nearest_vet": {
+     "name": "호원종합동물병원",
+     "distance_m": 235
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5cf7d0ea-42b2-4d24-9bec-43cb51e7b9c5",
+   "name": "의정부 라쿤&애견카페",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d47306f3-6b18-41c5-a420-2409f3399b01",
+   "name": "의정부애견카페(ccoonzzang_uijeongbu)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f300ad0f-c06c-49a2-8cea-51e5ecf2ecf6",
+   "name": "이불속댕댕 애견호텔 애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "이불 속 댕댕이",
+    "match_step": 4,
+    "address": "경기도 의정부시 용민로 ***, ***호 (민락동)",
+    "licensed_on": "2023-04-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.75119,
+    "lon": 127.118087,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 141
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e79d226e-cc44-4b6c-b200-47f3e76b6a21",
+   "name": "쿤짱",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쿤짱",
+    "match_step": 1,
+    "address": "경기도 의정부시 행복로 **, *층 ***호 (의정부동)",
+    "licensed_on": "2019-01-24",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318251004",
+    "work_type": null,
+    "lat": 37.742404,
+    "lon": 127.050753,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 강아지 가위컷과 대형견 미용을 전문으로 한다고 밝혀 두었습니다."
+    }
+   ]
+  },
+  {
+   "id": "ca5b740c-e8f2-49ed-9633-b726c017dd91",
+   "name": "큐티 댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "큐티 댕댕(애견미용실,애견공방)",
+    "match_step": 1,
+    "address": "경기도 의정부시 가능로 ***, ***호 (의정부동)",
+    "licensed_on": "2023-02-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.74685,
+    "lon": 127.04752,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 396
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f9e96398-9b2c-492b-94ac-0ae852e02252",
+   "name": "퍼피컷",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피컷 애견미용",
+    "match_step": 2,
+    "address": "경기도 의정부시 오목로 **, 상가동 *층 ***호 (용현동, 현대아파트)",
+    "licensed_on": "2026-02-09",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.732096,
+    "lon": 127.087134,
+    "nearest_vet": {
+     "name": "슬찬동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b9eafd02-9f93-49ee-9d0a-d485f4d8eddc",
+   "name": "퍼피컷 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피컷 애견미용",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로 **, 상가동 *층 ***호 (용현동, 현대아파트)",
+    "licensed_on": "2026-02-09",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.732096,
+    "lon": 127.087134,
+    "nearest_vet": {
+     "name": "슬찬동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86225333-b574-4855-a9a1-d24fae0309cf",
+   "name": "펫인쥬",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "서정대학교 부설 반려동물센터(펫인쥬카페)",
+    "match_step": 0,
+    "address": "경기도 의정부시 호국로 ****, 탑빌딩 *층 (의정부동)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318605271",
+    "work_type": null,
+    "lat": 37.744056,
+    "lon": 127.052344,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 의정부동의 미용·용품·카페를 함께 하는 곳이고, 의정부동에 \"서정대학교 부설 반려동물센터(펫인쥬카페)\"가 미용업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "bd8939dc-9895-4468-9658-8da73a06a3ec",
+   "name": "하넬 (의정부역점)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b6770181-7027-472c-8971-fe5d45b52231",
+   "name": "헤이 줄라이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

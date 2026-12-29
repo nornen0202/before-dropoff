@@ -1,0 +1,3975 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-gimpo",
+  "name": "김포시",
+  "address_prefixes": [
+   "경기도 김포시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-gimpo",
+  "text": "김포 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 54,
+  "registered_open": 44,
+  "registered_not_open": 3,
+  "other_pet_license": 0,
+  "not_in_ledger": 6,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 6
+  },
+  "partial": {
+   "registered_open": 8,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 43,
+  "registered_not_open": 3,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 7,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 44,
+   "registered_not_open": 3,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 1,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 2,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "dfd74355-1504-4cbf-80ff-3c2034ed15cd",
+   "name": "The이쁘개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dfd74355-1504-4cbf-80ff-3c2034ed15cd"
+   ],
+   "names": [
+    "The이쁘개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "The 이쁘개",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, 훼밀리 플라자 *층 ***호 (장기동)",
+    "licensed_on": "2026-07-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.648198,
+    "lon": 126.663007,
+    "nearest_vet": {
+     "name": "김포보듬동물의료센터",
+     "distance_m": 174
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "403cb430-0445-42bc-b53b-9da394dddf87",
+   "name": "강블랑도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "403cb430-0445-42bc-b53b-9da394dddf87"
+   ],
+   "names": [
+    "강블랑도그"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강블랑도그",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***-**, ***호 (장기동, 고창마을 한양수자인 리버팰리스)",
+    "licensed_on": "2026-09-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.643593,
+    "lon": 126.65992,
+    "nearest_vet": {
+     "name": "김포보듬동물의료센터",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d28d3e27-1791-43b1-af4d-1c9312a83f07",
+   "name": "개인생뽐나개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d28d3e27-1791-43b1-af4d-1c9312a83f07"
+   ],
+   "names": [
+    "개인생뽐나개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개인생 뽐나개",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 ***, 김포 안강 럭스나인 ***호 (구래동)",
+    "licensed_on": "2025-05-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644419,
+    "lon": 126.621961,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a4c65769-4965-4292-9bb3-ccb70737086c",
+   "name": "까꿍펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a4c65769-4965-4292-9bb3-ccb70737086c"
+   ],
+   "names": [
+    "까꿍펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까꿍펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로 ***-**, 에이스프라자 ***호 (운양동)",
+    "licensed_on": "2019-04-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654832,
+    "lon": 126.684083,
+    "nearest_vet": {
+     "name": "김포씨엘동물의료센터",
+     "distance_m": 148
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "feeac1f8-6b3c-404a-950a-86a75ba17a12",
+   "name": "깜장콩 까꾸까",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "feeac1f8-6b3c-404a-950a-86a75ba17a12"
+   ],
+   "names": [
+    "깜장콩 까꾸까"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까꾸까",
+    "match_step": 4,
+    "address": "경기도 김포시 양촌읍 양곡로 ***-**, 상가동 ***호",
+    "licensed_on": "2021-09-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.656528,
+    "lon": 126.628204,
+    "nearest_vet": {
+     "name": "울디 동물병원",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68dbaf1f-814a-4526-9704-657675ae241c",
+   "name": "달고나펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68dbaf1f-814a-4526-9704-657675ae241c"
+   ],
+   "names": [
+    "달고나펫살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "달고나 펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 양촌읍 양곡*로**번길 **-**, ***호",
+    "licensed_on": "2020-05-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654653,
+    "lon": 126.630249,
+    "nearest_vet": {
+     "name": "울디 동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "28518742-e80a-4adf-b5f6-93451a391550",
+   "name": "댕댕이발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "28518742-e80a-4adf-b5f6-93451a391550"
+   ],
+   "names": [
+    "댕댕이발소"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이발소",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로***번길 **, ***호 (운양동)",
+    "licensed_on": "2021-10-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.646952,
+    "lon": 126.682204,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 538
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bb964499-4df3-4acb-9484-5825d520cfec",
+   "name": "댕데이지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bb964499-4df3-4acb-9484-5825d520cfec"
+   ],
+   "names": [
+    "댕데이지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕데이지",
+    "match_step": 1,
+    "address": "경기도 김포시 솔터로 **, *층 ***호 (구래동, 메트로타워 예미지)",
+    "licensed_on": "2023-02-08",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644917,
+    "lon": 126.630552,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 160
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "49d84ade-9b5f-45ce-997d-c5b007b91050",
+   "name": "댕스베리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "49d84ade-9b5f-45ce-997d-c5b007b91050"
+   ],
+   "names": [
+    "댕스베리"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕스베리",
+    "match_step": 1,
+    "address": "경기도 김포시 초당로**번길 **-*, ***호 (장기동)",
+    "licensed_on": "2025-04-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645139,
+    "lon": 126.673678,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 225
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "06ef2ab8-84af-4d0b-aa98-64687cb4084c",
+   "name": "댕화살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "06ef2ab8-84af-4d0b-aa98-64687cb4084c"
+   ],
+   "names": [
+    "댕화살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕화살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 중봉로**번길 **, 상가동 ***호 (감정동, 쌍용아파트)",
+    "licensed_on": "2025-04-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.624947,
+    "lon": 126.697456,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2b019de3-0101-40f1-87f8-cfe36fcb8645",
+   "name": "도그이엔티",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "2b019de3-0101-40f1-87f8-cfe36fcb8645"
+   ],
+   "names": [
+    "도그이엔티"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "DOG ENT. 도그이엔티",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로 ***, 김포운양헤리움타운 ***호 (운양동)",
+    "licensed_on": "2019-03-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654259,
+    "lon": 126.684862,
+    "nearest_vet": {
+     "name": "김포시 반려동물 공공진료센터",
+     "distance_m": 116
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6cb8903b-6fe7-499f-ab00-a5f01dde1d79",
+   "name": "도도버드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6cb8903b-6fe7-499f-ab00-a5f01dde1d79"
+   ],
+   "names": [
+    "도도버드"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도도버드",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 ***, ***호 (마산동)",
+    "licensed_on": "2021-11-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.633985,
+    "lon": 126.644227,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 533
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "560dc593-cb7b-4bde-9e62-9f8f8eab7593",
+   "name": "또리네 멍멍이 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "560dc593-cb7b-4bde-9e62-9f8f8eab7593"
+   ],
+   "names": [
+    "또리네 멍멍이 미용실"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또리네 멍멍이 미용실",
+    "match_step": 1,
+    "address": "경기도 김포시 솔터로 **, ***호 (구래동, 메트로타워 예미지)",
+    "licensed_on": "2020-08-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644917,
+    "lon": 126.630552,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 160
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e11a2d35-dc07-41ee-8074-e83b4aab8579",
+   "name": "로카드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e11a2d35-dc07-41ee-8074-e83b4aab8579"
+   ],
+   "names": [
+    "로카드"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로카드",
+    "match_step": 1,
+    "address": "경기도 김포시 태장로 ***-**, *층 ***호 (장기동)",
+    "licensed_on": "2021-09-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.638643,
+    "lon": 126.677598,
+    "nearest_vet": {
+     "name": "라움동물병원",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8403cf7d-f321-49de-943f-775d7e63c757",
+   "name": "멍글하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8403cf7d-f321-49de-943f-775d7e63c757"
+   ],
+   "names": [
+    "멍글하우스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍글하우스",
+    "match_step": 1,
+    "address": "경기도 김포시 풍년로 **, ***호, ***호 (사우동, 풍년마을건영아파트)",
+    "licensed_on": "2024-09-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.624506,
+    "lon": 126.726057,
+    "nearest_vet": {
+     "name": "수호 동물병원",
+     "distance_m": 476
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0f4565ba-bfb2-42c1-995f-c16838aaff2e",
+   "name": "멍데이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0f4565ba-bfb2-42c1-995f-c16838aaff2e"
+   ],
+   "names": [
+    "멍데이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍데이(Meongday)",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 **, 근린생활시설*동 *** 좌측호 (장기동, 수정마을 쌍용예가아파트)",
+    "licensed_on": "2025-11-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.642246,
+    "lon": 126.680748,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "87a68404-33c8-4469-8c68-eea16e1a9128",
+   "name": "멍멍스타일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "87a68404-33c8-4469-8c68-eea16e1a9128"
+   ],
+   "names": [
+    "멍멍스타일"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍스타일",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무로 **, 당곡마을현대아파트 상가동 ***호 (풍무동)",
+    "licensed_on": "2020-08-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.598901,
+    "lon": 126.719404,
+    "nearest_vet": {
+     "name": "웰케어 동물병원",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "69bb27ab-9c0d-4ae0-ba64-a7f424997c63",
+   "name": "멍블리샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "69bb27ab-9c0d-4ae0-ba64-a7f424997c63"
+   ],
+   "names": [
+    "멍블리샵"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍블리#",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로***번길 **, *층 ***호 (마산동)",
+    "licensed_on": "2026-10-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63462,
+    "lon": 126.646403,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 490
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f8375925-9130-46db-ab5a-ff388d770604",
+   "name": "멍컷",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f8375925-9130-46db-ab5a-ff388d770604"
+   ],
+   "names": [
+    "멍컷"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍컷",
+    "match_step": 1,
+    "address": "경기도 김포시 감정로 *, 성운코아빌딩 ***호 (감정동)",
+    "licensed_on": "2024-12-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.622914,
+    "lon": 126.699681,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 226
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3959ae18-d01a-48cf-95a6-a1a0f2f94fce",
+   "name": "멍털연구소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3959ae18-d01a-48cf-95a6-a1a0f2f94fce"
+   ],
+   "names": [
+    "멍털연구소"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍털연구소",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 *** (마산동)",
+    "licensed_on": "2023-08-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.633822,
+    "lon": 126.644056,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 552
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8f1f53f8-9f2a-4bce-bd14-c54fe2eb98b0",
+   "name": "메리몽 펫 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8f1f53f8-9f2a-4bce-bd14-c54fe2eb98b0"
+   ],
+   "names": [
+    "메리몽 펫 그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메리몽 펫 그루밍",
+    "match_step": 1,
+    "address": "경기도 김포시 중봉로 *-*, 상가동 ***호 (감정동, 중봉마을 신안실크밸리)",
+    "licensed_on": "2022-08-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.621673,
+    "lon": 126.695836,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 213
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9e7b8767-af10-46a9-831c-b80b2ed220df",
+   "name": "뮤즈펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9e7b8767-af10-46a9-831c-b80b2ed220df"
+   ],
+   "names": [
+    "뮤즈펫살롱"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뮤즈펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로***번길 **, ***호 (운양동)",
+    "licensed_on": "2026-08-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647673,
+    "lon": 126.683592,
+    "nearest_vet": {
+     "name": "라비동물병원",
+     "distance_m": 576
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0b06ee6c-b184-4aa9-821c-aa59f2ccb2ae",
+   "name": "바나숑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0b06ee6c-b184-4aa9-821c-aa59f2ccb2ae"
+   ],
+   "names": [
+    "바나숑"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "바나숑",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, ****호 (구래동, 한강신도시 반도유보라 *차)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.64631,
+    "lon": 126.630098,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6cc631a2-e42d-4f35-bb29-24bdea7e26c4",
+   "name": "버블멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6cc631a2-e42d-4f35-bb29-24bdea7e26c4"
+   ],
+   "names": [
+    "버블멍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블멍",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 신곡로**번길 **, ***호 (G하임)",
+    "licensed_on": "2024-03-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.606145,
+    "lon": 126.772389,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 354
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "75cb9eb4-e4a6-4f4f-b383-801bef894ecb",
+   "name": "봉이네 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "75cb9eb4-e4a6-4f4f-b383-801bef894ecb"
+   ],
+   "names": [
+    "봉이네 애견미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "봉이네 애견미용",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 김포대로***번길 **, *층",
+    "licensed_on": "2020-12-17",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.600053,
+    "lon": 126.768439,
+    "nearest_vet": {
+     "name": "고촌동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b9a339e1-fd2d-4fa0-9227-b6c82b37df79",
+   "name": "뷰티멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b9a339e1-fd2d-4fa0-9227-b6c82b37df79"
+   ],
+   "names": [
+    "뷰티멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티멍",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 **-*, ***호 (구래동)",
+    "licensed_on": "2025-09-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.64092,
+    "lon": 126.627574,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 357
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8cfc39f7-a093-4aee-83da-126de23917cd",
+   "name": "뷰티인독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8cfc39f7-a093-4aee-83da-126de23917cd"
+   ],
+   "names": [
+    "뷰티인독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티인독",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무로 ***, ***-*호 (풍무동)",
+    "licensed_on": "2025-03-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.607011,
+    "lon": 126.723425,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 326
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b81ab1cf-c23f-4f40-8a92-5f74352ed894",
+   "name": "빛날시간",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b81ab1cf-c23f-4f40-8a92-5f74352ed894"
+   ],
+   "names": [
+    "빛날시간"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "빛날시간",
+    "match_step": 1,
+    "address": "경기도 김포시 사우중로**번길 *, 펠리스 *층 (사우동)",
+    "licensed_on": "2023-08-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.621213,
+    "lon": 126.721143,
+    "nearest_vet": {
+     "name": "수호 동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "054f8af6-1f7b-42f1-965d-4c5a95b8aea9",
+   "name": "살롱드도만",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "054f8af6-1f7b-42f1-965d-4c5a95b8aea9"
+   ],
+   "names": [
+    "살롱드도만"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드도만",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로 ***, 전원마을월드*단지아파트 *층 ***호 (운양동)",
+    "licensed_on": "2024-04-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647326,
+    "lon": 126.679553,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 574
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "70900f09-0f15-4af5-87ab-2dbe30e87471",
+   "name": "쇼독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "70900f09-0f15-4af5-87ab-2dbe30e87471"
+   ],
+   "names": [
+    "쇼독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "The 쇼독",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로**번길 **-** (장기동)",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647455,
+    "lon": 126.672835,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8e6d0a18-8757-4403-a6a4-119018eb4739",
+   "name": "아틀리에 독독독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8e6d0a18-8757-4403-a6a4-119018eb4739"
+   ],
+   "names": [
+    "아틀리에 독독독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아틀리에 독독독",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, ***호 (운양동)",
+    "licensed_on": "2026-01-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.653161,
+    "lon": 126.685865,
+    "nearest_vet": {
+     "name": "아델동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "93df941c-1661-4889-8660-384781c9d270",
+   "name": "애몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "93df941c-1661-4889-8660-384781c9d270"
+   ],
+   "names": [
+    "애몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애몽",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, 골든타임 *층 ***호 (운양동)",
+    "licensed_on": "2021-07-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.65332,
+    "lon": 126.684944,
+    "nearest_vet": {
+     "name": "김포시 반려동물 공공진료센터",
+     "distance_m": 58
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1b33a3b6-1a3c-4c33-921d-b7c8c5c5701c",
+   "name": "야옹아멍멍해봐 김포운양점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1b33a3b6-1a3c-4c33-921d-b7c8c5c5701c"
+   ],
+   "names": [
+    "야옹아멍멍해봐 김포운양점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "야옹아멍멍해봐 김포운양점",
+    "match_step": 1,
+    "address": "경기도 김포시 김포대로 ****, *층 (운양동)",
+    "licensed_on": "2022-11-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07088614286",
+    "work_type": null,
+    "lat": 37.654619,
+    "lon": 126.670367,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 950
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b07d5640-2f2a-4d72-b03e-035fc016b67a",
+   "name": "위풍댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b07d5640-2f2a-4d72-b03e-035fc016b67a"
+   ],
+   "names": [
+    "위풍댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "위풍댕댕",
+    "match_step": 1,
+    "address": "경기도 김포시 통진읍 마송*로**번길 **, ***호",
+    "licensed_on": "2025-07-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.688708,
+    "lon": 126.598821,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 261
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7027e0ef-78ce-4a7f-8300-8acdc3de85fb",
+   "name": "코이펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7027e0ef-78ce-4a7f-8300-8acdc3de85fb"
+   ],
+   "names": [
+    "코이펫"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "코이펫",
+    "match_step": 1,
+    "address": "경기도 김포시 통진읍 마송*로**번길 **, 라온파크빌 *층 ***호",
+    "licensed_on": "2022-03-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.689047,
+    "lon": 126.597636,
+    "nearest_vet": {
+     "name": "천풍동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "89fef510-5e3d-492d-958e-dafa13ac8bac",
+   "name": "키스더도그 애견미용/유치원/호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "89fef510-5e3d-492d-958e-dafa13ac8bac",
+    "21bdf045-c203-44f9-a86e-9808f73b85ea"
+   ],
+   "names": [
+    "키스더도그 애견미용/유치원/호텔",
+    "키스더도그"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "키스더도그/아르테미스",
+    "match_step": 4,
+    "address": "경기도 김포시 걸포*로 *, 오스타파라곤타워 *층 (걸포동)",
+    "licensed_on": "2018-10-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.632196,
+    "lon": 126.706536,
+    "nearest_vet": {
+     "name": "김포나루동물병원",
+     "distance_m": 149
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3746104f-4c73-48f7-995b-9d6128acc49b",
+   "name": "페로스 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3746104f-4c73-48f7-995b-9d6128acc49b"
+   ],
+   "names": [
+    "페로스 애견미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "페로스 애견미용",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 **, ***호 (마산동)",
+    "licensed_on": "2026-11-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.635123,
+    "lon": 126.645699,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4a59bc63-13f8-41df-b53d-6b03b3b44e51",
+   "name": "펫소울메이트 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "4a59bc63-13f8-41df-b53d-6b03b3b44e51"
+   ],
+   "names": [
+    "펫소울메이트 애견미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 소울 메이트",
+    "match_step": 0,
+    "address": "경기도 김포시 김포한강*로**번길 **, 라베니체마치에비뉴Ⅰ ***호 (장기동)",
+    "licensed_on": "2019-11-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319820889",
+    "work_type": null,
+    "lat": 37.642058,
+    "lon": 126.678567,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "209509dc-37e4-4985-9159-92b572877bc7",
+   "name": "펫아지트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "209509dc-37e4-4985-9159-92b572877bc7"
+   ],
+   "names": [
+    "펫아지트"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 아지트",
+    "match_step": 4,
+    "address": "경기도 김포시 풍무로 **, *층 (풍무동)",
+    "licensed_on": "2024-08-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.600503,
+    "lon": 126.720783,
+    "nearest_vet": {
+     "name": "홈종합동물병원",
+     "distance_m": 311
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d2b697ef-10c8-41ca-980e-dcfa5fbf5835",
+   "name": "프리티 멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d2b697ef-10c8-41ca-980e-dcfa5fbf5835"
+   ],
+   "names": [
+    "프리티 멍"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "프리티멍",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 **, *층 ***호 (구래동)",
+    "licensed_on": "2022-11-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.650562,
+    "lon": 126.632708,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 525
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b1aff775-7d14-4700-aa31-aa3dc9d4e8b2",
+   "name": "하몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1aff775-7d14-4700-aa31-aa3dc9d4e8b2"
+   ],
+   "names": [
+    "하몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하몽",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무*로 **, ***호 (풍무동)",
+    "licensed_on": "2026-10-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.609614,
+    "lon": 126.725491,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "69d272f0-7c05-4bd5-b6de-e22f538d771f",
+   "name": "하이베베 꼬똥미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "69d272f0-7c05-4bd5-b6de-e22f538d771f"
+   ],
+   "names": [
+    "하이베베 꼬똥미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이베베",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로**번길 **, 라베니체마치에비뉴Ⅰ 제비***호 (장기동)",
+    "licensed_on": "2021-09-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.642058,
+    "lon": 126.678567,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "825291ca-e6c5-4a0d-8fca-1147f39df133",
+   "name": "헬로퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "825291ca-e6c5-4a0d-8fca-1147f39df133"
+   ],
+   "names": [
+    "헬로퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "헬로퍼피",
+    "match_step": 1,
+    "address": "경기도 김포시 양도로**번길 **, ***호 (풍무동)",
+    "licensed_on": "2026-05-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.608049,
+    "lon": 126.724737,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a316d2f7-ec6a-459f-8fbb-d90ec4288831",
+   "name": "더 해피 도그",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a316d2f7-ec6a-459f-8fbb-d90ec4288831"
+   ],
+   "names": [
+    "더 해피 도그"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더해피도그",
+    "match_step": 1,
+    "address": "경기도 김포시 사우중로**번길 *, 펠리스 ***호 (사우동)",
+    "licensed_on": "2022-01-10",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-07-28",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.621213,
+    "lon": 126.721143,
+    "nearest_vet": {
+     "name": "수호 동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "d2aeda0a-5218-4d28-a54b-e7e210748ac5",
+   "name": "미유펫",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d2aeda0a-5218-4d28-a54b-e7e210748ac5"
+   ],
+   "names": [
+    "미유펫"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미유펫 강아지애견미용",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강*로**번길 **, 나래월드프라자 *층 ***호 (구래동)",
+    "licensed_on": "2022-04-21",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-03-17",
+    "phone": "0319861848",
+    "work_type": null,
+    "lat": 37.643572,
+    "lon": 126.622914,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "83f8d972-939c-4ba1-bcb5-339548b507bc",
+   "name": "부부펫살롱",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "83f8d972-939c-4ba1-bcb5-339548b507bc"
+   ],
+   "names": [
+    "부부펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "부부펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무로 ***, *층 ***호 (풍무동)",
+    "licensed_on": "2023-06-21",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-05-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.609711,
+    "lon": 126.725222,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 138
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  }
+ ],
+ "names": [
+  {
+   "id": "d2b697ef-10c8-41ca-980e-dcfa5fbf5835",
+   "name": "프리티 멍",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "프리티멍",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 **, *층 ***호 (구래동)",
+    "licensed_on": "2022-11-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.650562,
+    "lon": 126.632708,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 525
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "984b20b1-31f4-4b48-8fcb-1e579847fdb3",
+   "name": "더쇼독",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "1:1 맞춤 케어와 비숑·포메·푸들 가위컷을 표방합니다."
+    }
+   ]
+  },
+  {
+   "id": "89fef510-5e3d-492d-958e-dafa13ac8bac",
+   "name": "키스더도그 애견미용/유치원/호텔",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "키스더도그/아르테미스",
+    "match_step": 4,
+    "address": "경기도 김포시 걸포*로 *, 오스타파라곤타워 *층 (걸포동)",
+    "licensed_on": "2018-10-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.632196,
+    "lon": 126.706536,
+    "nearest_vet": {
+     "name": "김포나루동물병원",
+     "distance_m": 149
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "054f8af6-1f7b-42f1-965d-4c5a95b8aea9",
+   "name": "살롱드도만",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드도만",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로 ***, 전원마을월드*단지아파트 *층 ***호 (운양동)",
+    "licensed_on": "2024-04-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647326,
+    "lon": 126.679553,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 574
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1b33a3b6-1a3c-4c33-921d-b7c8c5c5701c",
+   "name": "야옹아멍멍해봐 김포운양점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "야옹아멍멍해봐 김포운양점",
+    "match_step": 1,
+    "address": "경기도 김포시 김포대로 ****, *층 (운양동)",
+    "licensed_on": "2022-11-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07088614286",
+    "work_type": null,
+    "lat": 37.654619,
+    "lon": 126.670367,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 950
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "560dc593-cb7b-4bde-9e62-9f8f8eab7593",
+   "name": "또리네 멍멍이 미용실",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또리네 멍멍이 미용실",
+    "match_step": 1,
+    "address": "경기도 김포시 솔터로 **, ***호 (구래동, 메트로타워 예미지)",
+    "licensed_on": "2020-08-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644917,
+    "lon": 126.630552,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 160
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견",
+      "고양이"
+     ],
+     "text": "애견미용과 함께 대형견 미용, 가위컷, 고양이 무마취 미용을 안내합니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "미용샵 | 뮤즈 펫 살롱 | 운양동 | 1:1 맞춤·가위컷, 수요일 휴무"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견",
+      "고양이"
+     ],
+     "text": "미용샵 | 프리티멍 | 한강신도시 | 대형견·가위컷·고양이 무마취 안내"
+    }
+   ]
+  },
+  {
+   "id": "3959ae18-d01a-48cf-95a6-a1a0f2f94fce",
+   "name": "멍털연구소",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍털연구소",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 *** (마산동)",
+    "licensed_on": "2023-08-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.633822,
+    "lon": 126.644056,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 552
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e7b8767-af10-46a9-831c-b80b2ed220df",
+   "name": "뮤즈펫살롱",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뮤즈펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로***번길 **, ***호 (운양동)",
+    "licensed_on": "2026-08-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647673,
+    "lon": 126.683592,
+    "nearest_vet": {
+     "name": "라비동물병원",
+     "distance_m": 576
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2b019de3-0101-40f1-87f8-cfe36fcb8645",
+   "name": "도그이엔티",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "DOG ENT. 도그이엔티",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로 ***, 김포운양헤리움타운 ***호 (운양동)",
+    "licensed_on": "2019-03-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654259,
+    "lon": 126.684862,
+    "nearest_vet": {
+     "name": "김포시 반려동물 공공진료센터",
+     "distance_m": 116
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "87a68404-33c8-4469-8c68-eea16e1a9128",
+   "name": "멍멍스타일",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍스타일",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무로 **, 당곡마을현대아파트 상가동 ***호 (풍무동)",
+    "licensed_on": "2020-08-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.598901,
+    "lon": 126.719404,
+    "nearest_vet": {
+     "name": "웰케어 동물병원",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "예약 전에는 **견종·몸무게·원하는 컷 사진을 보내서 가격과 소요 시간**, 그리고 미용 중 보호자 참관이나 CCTV 여부를 확인해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "7027e0ef-78ce-4a7f-8300-8acdc3de85fb",
+   "name": "코이펫",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "코이펫",
+    "match_step": 1,
+    "address": "경기도 김포시 통진읍 마송*로**번길 **, 라온파크빌 *층 ***호",
+    "licensed_on": "2022-03-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.689047,
+    "lon": 126.597636,
+    "nearest_vet": {
+     "name": "천풍동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "06ef2ab8-84af-4d0b-aa98-64687cb4084c",
+   "name": "댕화살롱",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕화살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 중봉로**번길 **, 상가동 ***호 (감정동, 쌍용아파트)",
+    "licensed_on": "2025-04-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.624947,
+    "lon": 126.697456,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6cc631a2-e42d-4f35-bb29-24bdea7e26c4",
+   "name": "버블멍",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블멍",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 신곡로**번길 **, ***호 (G하임)",
+    "licensed_on": "2024-03-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.606145,
+    "lon": 126.772389,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 354
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8cfc39f7-a093-4aee-83da-126de23917cd",
+   "name": "뷰티인독",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티인독",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무로 ***, ***-*호 (풍무동)",
+    "licensed_on": "2025-03-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.607011,
+    "lon": 126.723425,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 326
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63a84cf0-c8dd-4470-9e80-61356e6d016f",
+   "name": "키스더도그 사우점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4a59bc63-13f8-41df-b53d-6b03b3b44e51",
+   "name": "펫소울메이트 애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 소울 메이트",
+    "match_step": 0,
+    "address": "경기도 김포시 김포한강*로**번길 **, 라베니체마치에비뉴Ⅰ ***호 (장기동)",
+    "licensed_on": "2019-11-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319820889",
+    "work_type": null,
+    "lat": 37.642058,
+    "lon": 126.678567,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "전화와 건물 이름이 같은 \"펫 소울 메이트\" 미용업이 영업 중이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "28518742-e80a-4adf-b5f6-93451a391550",
+   "name": "댕댕이발소",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이발소",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로***번길 **, ***호 (운양동)",
+    "licensed_on": "2021-10-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.646952,
+    "lon": 126.682204,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 538
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "- 피부가 민감하거나 스트레스에 약한 아이라면 CCTV 공개나 1인 소규모 미용실(댕댕이발소 등)이 맞을 수 있습니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 대형견이나 털 엉킴이 심하면 추가요금이 붙을 수 있으니 예약 시 견종과 상태를 미리 알려 주세요."
+    }
+   ]
+  },
+  {
+   "id": "8403cf7d-f321-49de-943f-775d7e63c757",
+   "name": "멍글하우스",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍글하우스",
+    "match_step": 1,
+    "address": "경기도 김포시 풍년로 **, ***호, ***호 (사우동, 풍년마을건영아파트)",
+    "licensed_on": "2024-09-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.624506,
+    "lon": 126.726057,
+    "nearest_vet": {
+     "name": "수호 동물병원",
+     "distance_m": 476
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "93df941c-1661-4889-8660-384781c9d270",
+   "name": "애몽",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애몽",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, 골든타임 *층 ***호 (운양동)",
+    "licensed_on": "2021-07-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.65332,
+    "lon": 126.684944,
+    "nearest_vet": {
+     "name": "김포시 반려동물 공공진료센터",
+     "distance_m": 58
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "21bdf045-c203-44f9-a86e-9808f73b85ea",
+   "name": "키스더도그",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "키스더도그/아르테미스",
+    "match_step": 4,
+    "address": "경기도 김포시 걸포*로 *, 오스타파라곤타워 *층 (걸포동)",
+    "licensed_on": "2018-10-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.632196,
+    "lon": 126.706536,
+    "nearest_vet": {
+     "name": "김포나루동물병원",
+     "distance_m": 149
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "- **키스더도그 (걸포동)**: 애완동물학과 전공 원장이 직접 운영하며, CCTV로 미용 진행 과정을 확인할 수 있어 안심할 수 있다는 점이 소개되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "75cb9eb4-e4a6-4f4f-b383-801bef894ecb",
+   "name": "봉이네 애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "봉이네 애견미용",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 김포대로***번길 **, *층",
+    "licensed_on": "2020-12-17",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.600053,
+    "lon": 126.768439,
+    "nearest_vet": {
+     "name": "고촌동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **봉이네 애견미용 (고촌읍)**: 가위컷, 스파, 목욕, 유치원, 대형견 서비스를 제공하며, 영업시간은 10:00~20:00으로 소개되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "403cb430-0445-42bc-b53b-9da394dddf87",
+   "name": "강블랑도그",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강블랑도그",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***-**, ***호 (장기동, 고창마을 한양수자인 리버팰리스)",
+    "licensed_on": "2026-09-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.643593,
+    "lon": 126.65992,
+    "nearest_vet": {
+     "name": "김포보듬동물의료센터",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68dbaf1f-814a-4526-9704-657675ae241c",
+   "name": "달고나펫살롱",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "달고나 펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 양촌읍 양곡*로**번길 **-**, ***호",
+    "licensed_on": "2020-05-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654653,
+    "lon": 126.630249,
+    "nearest_vet": {
+     "name": "울디 동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69bb27ab-9c0d-4ae0-ba64-a7f424997c63",
+   "name": "멍블리샵",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍블리#",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로***번길 **, *층 ***호 (마산동)",
+    "licensed_on": "2026-10-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63462,
+    "lon": 126.646403,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 490
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "209509dc-37e4-4985-9159-92b572877bc7",
+   "name": "펫아지트",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 아지트",
+    "match_step": 4,
+    "address": "경기도 김포시 풍무로 **, *층 (풍무동)",
+    "licensed_on": "2024-08-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.600503,
+    "lon": 126.720783,
+    "nearest_vet": {
+     "name": "홈종합동물병원",
+     "distance_m": 311
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6cb8903b-6fe7-499f-ab00-a5f01dde1d79",
+   "name": "도도버드",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도도버드",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 ***, ***호 (마산동)",
+    "licensed_on": "2021-11-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.633985,
+    "lon": 126.644227,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 533
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f8375925-9130-46db-ab5a-ff388d770604",
+   "name": "멍컷",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍컷",
+    "match_step": 1,
+    "address": "경기도 김포시 감정로 *, 성운코아빌딩 ***호 (감정동)",
+    "licensed_on": "2024-12-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.622914,
+    "lon": 126.699681,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 226
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 견종과 몸무게 (대형견·특수모 여부 확인)"
+    }
+   ]
+  },
+  {
+   "id": "d2aeda0a-5218-4d28-a54b-e7e210748ac5",
+   "name": "미유펫",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미유펫 강아지애견미용",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강*로**번길 **, 나래월드프라자 *층 ***호 (구래동)",
+    "licensed_on": "2022-04-21",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-03-17",
+    "phone": "0319861848",
+    "work_type": null,
+    "lat": 37.643572,
+    "lon": 126.622914,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "0b06ee6c-b184-4aa9-821c-aa59f2ccb2ae",
+   "name": "바나숑",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "바나숑",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, ****호 (구래동, 한강신도시 반도유보라 *차)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.64631,
+    "lon": 126.630098,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70900f09-0f15-4af5-87ab-2dbe30e87471",
+   "name": "쇼독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "The 쇼독",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로**번길 **-** (장기동)",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647455,
+    "lon": 126.672835,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "1:1 맞춤 케어와 비숑·포메·푸들 가위컷을 표방합니다."
+    }
+   ]
+  },
+  {
+   "id": "3746104f-4c73-48f7-995b-9d6128acc49b",
+   "name": "페로스 애견미용",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "페로스 애견미용",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로***번길 **, ***호 (마산동)",
+    "licensed_on": "2026-11-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.635123,
+    "lon": 126.645699,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "34b44567-4eee-4a71-8fcb-66541155a401",
+   "name": "홀리독",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "cut",
+    "reason": "답은 풍무동인데 장기동의 폐업 기록에 이어졌다. 풍무동의 등록은 찾지 못했다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "dfd74355-1504-4cbf-80ff-3c2034ed15cd",
+   "name": "The이쁘개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "The 이쁘개",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, 훼밀리 플라자 *층 ***호 (장기동)",
+    "licensed_on": "2026-07-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.648198,
+    "lon": 126.663007,
+    "nearest_vet": {
+     "name": "김포보듬동물의료센터",
+     "distance_m": 174
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d28d3e27-1791-43b1-af4d-1c9312a83f07",
+   "name": "개인생뽐나개",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개인생 뽐나개",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 ***, 김포 안강 럭스나인 ***호 (구래동)",
+    "licensed_on": "2025-05-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644419,
+    "lon": 126.621961,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a4c65769-4965-4292-9bb3-ccb70737086c",
+   "name": "까꿍펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까꿍펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로 ***-**, 에이스프라자 ***호 (운양동)",
+    "licensed_on": "2019-04-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654832,
+    "lon": 126.684083,
+    "nearest_vet": {
+     "name": "김포씨엘동물의료센터",
+     "distance_m": 148
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "feeac1f8-6b3c-404a-950a-86a75ba17a12",
+   "name": "깜장콩 까꾸까",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "까꾸까",
+    "match_step": 4,
+    "address": "경기도 김포시 양촌읍 양곡로 ***-**, 상가동 ***호",
+    "licensed_on": "2021-09-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.656528,
+    "lon": 126.628204,
+    "nearest_vet": {
+     "name": "울디 동물병원",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bb964499-4df3-4acb-9484-5825d520cfec",
+   "name": "댕데이지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕데이지",
+    "match_step": 1,
+    "address": "경기도 김포시 솔터로 **, *층 ***호 (구래동, 메트로타워 예미지)",
+    "licensed_on": "2023-02-08",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644917,
+    "lon": 126.630552,
+    "nearest_vet": {
+     "name": "클리어동물의료센터",
+     "distance_m": 160
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "49d84ade-9b5f-45ce-997d-c5b007b91050",
+   "name": "댕스베리",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕스베리",
+    "match_step": 1,
+    "address": "경기도 김포시 초당로**번길 **-*, ***호 (장기동)",
+    "licensed_on": "2025-04-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645139,
+    "lon": 126.673678,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 225
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a316d2f7-ec6a-459f-8fbb-d90ec4288831",
+   "name": "더 해피 도그",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더해피도그",
+    "match_step": 1,
+    "address": "경기도 김포시 사우중로**번길 *, 펠리스 ***호 (사우동)",
+    "licensed_on": "2022-01-10",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-07-28",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.621213,
+    "lon": 126.721143,
+    "nearest_vet": {
+     "name": "수호 동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "e11a2d35-dc07-41ee-8074-e83b4aab8579",
+   "name": "로카드",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로카드",
+    "match_step": 1,
+    "address": "경기도 김포시 태장로 ***-**, *층 ***호 (장기동)",
+    "licensed_on": "2021-09-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.638643,
+    "lon": 126.677598,
+    "nearest_vet": {
+     "name": "라움동물병원",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5ed4b543-322b-4228-8802-e9960f40a326",
+   "name": "머스캣 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f4565ba-bfb2-42c1-995f-c16838aaff2e",
+   "name": "멍데이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍데이(Meongday)",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 **, 근린생활시설*동 *** 좌측호 (장기동, 수정마을 쌍용예가아파트)",
+    "licensed_on": "2025-11-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.642246,
+    "lon": 126.680748,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8f1f53f8-9f2a-4bce-bd14-c54fe2eb98b0",
+   "name": "메리몽 펫 그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리몽 펫 그루밍",
+    "match_step": 1,
+    "address": "경기도 김포시 중봉로 *-*, 상가동 ***호 (감정동, 중봉마을 신안실크밸리)",
+    "licensed_on": "2022-08-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.621673,
+    "lon": 126.695836,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 213
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "83f8d972-939c-4ba1-bcb5-339548b507bc",
+   "name": "부부펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "부부펫살롱",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무로 ***, *층 ***호 (풍무동)",
+    "licensed_on": "2023-06-21",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-05-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.609711,
+    "lon": 126.725222,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 138
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "b9a339e1-fd2d-4fa0-9227-b6c82b37df79",
+   "name": "뷰티멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티멍",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 **-*, ***호 (구래동)",
+    "licensed_on": "2025-09-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.64092,
+    "lon": 126.627574,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 357
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b81ab1cf-c23f-4f40-8a92-5f74352ed894",
+   "name": "빛날시간",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "빛날시간",
+    "match_step": 1,
+    "address": "경기도 김포시 사우중로**번길 *, 펠리스 *층 (사우동)",
+    "licensed_on": "2023-08-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.621213,
+    "lon": 126.721143,
+    "nearest_vet": {
+     "name": "수호 동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bdbdaee8-ca45-4152-b202-15d17c9f9214",
+   "name": "뽀송앤빅독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8e6d0a18-8757-4403-a6a4-119018eb4739",
+   "name": "아틀리에 독독독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아틀리에 독독독",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, ***호 (운양동)",
+    "licensed_on": "2026-01-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.653161,
+    "lon": 126.685865,
+    "nearest_vet": {
+     "name": "아델동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b07d5640-2f2a-4d72-b03e-035fc016b67a",
+   "name": "위풍댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "위풍댕댕",
+    "match_step": 1,
+    "address": "경기도 김포시 통진읍 마송*로**번길 **, ***호",
+    "licensed_on": "2025-07-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.688708,
+    "lon": 126.598821,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 261
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e364a069-9097-43a1-b987-00c27abe0289",
+   "name": "펫해럿 애견미용실 김포양곡점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "exact",
+   "record": null,
+   "candidates": [
+    {
+     "name": "펫해럿 미용실",
+     "address": "경기도 김포시 양촌읍 양곡*로 **",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2024-06-27"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "459419e1-6a09-4335-9346-3be709558a1a",
+   "name": "폴링인더독",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b1aff775-7d14-4700-aa31-aa3dc9d4e8b2",
+   "name": "하몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하몽",
+    "match_step": 1,
+    "address": "경기도 김포시 풍무*로 **, ***호 (풍무동)",
+    "licensed_on": "2026-10-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.609614,
+    "lon": 126.725491,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69d272f0-7c05-4bd5-b6de-e22f538d771f",
+   "name": "하이베베 꼬똥미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이베베",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로**번길 **, 라베니체마치에비뉴Ⅰ 제비***호 (장기동)",
+    "licensed_on": "2021-09-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.642058,
+    "lon": 126.678567,
+    "nearest_vet": {
+     "name": "김포24시힐동물의료센터",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "825291ca-e6c5-4a0d-8fca-1147f39df133",
+   "name": "헬로퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "헬로퍼피",
+    "match_step": 1,
+    "address": "경기도 김포시 양도로**번길 **, ***호 (풍무동)",
+    "licensed_on": "2026-05-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.608049,
+    "lon": 126.724737,
+    "nearest_vet": {
+     "name": "도그플러스",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

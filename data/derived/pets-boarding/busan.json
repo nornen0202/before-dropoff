@@ -1,0 +1,3282 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "busan",
+  "name": "부산광역시",
+  "address_prefixes": [
+   "부산광역시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--busan",
+  "text": "부산 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 53,
+  "registered_open": 30,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 22,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 16,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 6
+  },
+  "partial": {
+   "registered_open": 9,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 2,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 2,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 23,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 15,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 7,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 30,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 16,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 0
+ },
+ "places": [
+  {
+   "id": "e0da39eb-1576-4d94-a849-57a94beb5a5b",
+   "name": "더블유펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e0da39eb-1576-4d94-a849-57a94beb5a5b"
+   ],
+   "names": [
+    "더블유펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더블유 펫",
+    "match_step": 1,
+    "address": "부산광역시 금정구 금강로 ***, *층 (구서동)",
+    "licensed_on": "2021-04-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0515189979",
+    "work_type": null,
+    "lat": 35.243782,
+    "lon": 129.087693,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 48
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6e096020-ab12-4bc4-8953-01684a6f35bb",
+   "name": "돌봄 개린이집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "6e096020-ab12-4bc4-8953-01684a6f35bb"
+   ],
+   "names": [
+    "돌봄 개린이집"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봄",
+    "match_step": 4,
+    "address": "부산광역시 남구 수영로***번길 **, *층 (대연동)",
+    "licensed_on": "2018-11-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.131928,
+    "lon": 129.087474,
+    "nearest_vet": {
+     "name": "부산 24시 올바른동물의료센터",
+     "distance_m": 465
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "50cfdec9-4c16-4258-b92a-b174edd48794",
+   "name": "라메르시오",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "50cfdec9-4c16-4258-b92a-b174edd48794"
+   ],
+   "names": [
+    "라메르시오"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라메르시오(씨위드)",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 송정구덕포길 ***, *층 (송정동)",
+    "licensed_on": "2025-11-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07041183094",
+    "work_type": null,
+    "lat": 35.170221,
+    "lon": 129.197244,
+    "nearest_vet": {
+     "name": "해밀동물병원",
+     "distance_m": 1020
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4d329cb7-df8a-47c4-8495-19ae2c4e91e9",
+   "name": "맘바이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4d329cb7-df8a-47c4-8495-19ae2c4e91e9",
+    "90b077c3-9338-489c-9c05-06bebc45f6f1",
+    "f49f6e70-0323-44f1-a1e3-b48979e14ad4",
+    "b4aab216-454d-499b-82ee-503b40013371",
+    "df816fab-9e83-4700-9b0f-5df28271ca76"
+   ],
+   "names": [
+    "맘바이",
+    "맘바이 강아지 애견호텔",
+    "맘바이 서면본점",
+    "맘바이 강아지 애견호텔 애견유치원 애견미용 부산본점",
+    "맘바이 부산본점"
+   ],
+   "mentions_4w": 16,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 서면본점",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "959761e8-3118-400c-950b-74e0422fd905",
+   "name": "맘바이 동래점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "959761e8-3118-400c-950b-74e0422fd905"
+   ],
+   "names": [
+    "맘바이 동래점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 루프탑 테라스 강아지 애견호텔 애견유치원",
+    "match_step": 4,
+    "address": "부산광역시 동래구 금정마을로 ***-*, *층 (온천동)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.211872,
+    "lon": 129.066841,
+    "nearest_vet": {
+     "name": "큰별동물의료원",
+     "distance_m": 484
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "13793ff6-bff0-4e90-8449-80a34fe6f4ea",
+   "name": "맘바이 부산북구점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "13793ff6-bff0-4e90-8449-80a34fe6f4ea"
+   ],
+   "names": [
+    "맘바이 부산북구점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "부산애견호텔 애견유치원 맘바이 부산북구점",
+    "match_step": 4,
+    "address": "부산광역시 북구 금곡대로 ***, *층 (덕천동)",
+    "licensed_on": "2024-05-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.219777,
+    "lon": 129.007671,
+    "nearest_vet": {
+     "name": "부산 24시 동행동물의료센터",
+     "distance_m": 56
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8aea01e3-0e89-4e9d-863a-e74596427035",
+   "name": "맘바이 부산수영구점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8aea01e3-0e89-4e9d-863a-e74596427035"
+   ],
+   "names": [
+    "맘바이 부산수영구점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "부산애견호텔 강아지유치원 맘바이 수영구점",
+    "match_step": 4,
+    "address": "부산광역시 수영구 수영로***번길 **, 유원빌딩 *층 ***호 (광안동)",
+    "licensed_on": "2024-03-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.154529,
+    "lon": 129.110974,
+    "nearest_vet": {
+     "name": "차이 동물병원",
+     "distance_m": 200
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b14ba4c3-ffab-4587-bc12-8040ecc88cc9",
+   "name": "멍개집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b14ba4c3-ffab-4587-bc12-8040ecc88cc9"
+   ],
+   "names": [
+    "멍개집"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍개집",
+    "match_step": 1,
+    "address": "부산광역시 연제구 거제천로 ***, 상가동 ***호 (거제동, 우성아파트)",
+    "licensed_on": "2026-06-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192393,
+    "lon": 129.085251,
+    "nearest_vet": {
+     "name": "피정현 동물병원",
+     "distance_m": 92
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ecd53c9e-8f84-4759-bb93-56354c84b855",
+   "name": "멍블랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ecd53c9e-8f84-4759-bb93-56354c84b855",
+    "330d9aca-4af8-4588-80f0-6c2d90ad03e4"
+   ],
+   "names": [
+    "멍블랑",
+    "멍블랑 유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블랑 유치원",
+    "match_step": 2,
+    "address": "부산광역시 해운대구 세실로**번길 **, 대승코아 ***호 (좌동)",
+    "licensed_on": "2024-09-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.167948,
+    "lon": 129.178415,
+    "nearest_vet": {
+     "name": "해운대동물메디컬센터",
+     "distance_m": 98
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ca97f4ee-9320-45da-9f4a-c220b1645b3e",
+   "name": "멍플 애견 유치원 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ca97f4ee-9320-45da-9f4a-c220b1645b3e"
+   ],
+   "names": [
+    "멍플 애견 유치원 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍플",
+    "match_step": 2,
+    "address": "부산광역시 동래구 아시아드대로 ***-*, *층 (온천동)",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.202773,
+    "lon": 129.065846,
+    "nearest_vet": {
+     "name": "온천동물병원",
+     "distance_m": 9
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "edfb53e1-9507-43e1-9235-3077691e9e61",
+   "name": "모노모노몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "edfb53e1-9507-43e1-9235-3077691e9e61"
+   ],
+   "names": [
+    "모노모노몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "모노모노몽",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 좌동순환로***번길 **, *층 (중동)",
+    "licensed_on": "2023-06-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517470509",
+    "work_type": null,
+    "lat": 35.161096,
+    "lon": 129.175953,
+    "nearest_vet": {
+     "name": "닥터주 동물병원",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "887337a6-f867-478d-8b95-c1f8416379f5",
+   "name": "몽슈아퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "887337a6-f867-478d-8b95-c1f8416379f5"
+   ],
+   "names": [
+    "몽슈아퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽슈아퍼피",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 구남로*번길 **, *층 (우동)",
+    "licensed_on": "2026-01-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517468259",
+    "work_type": null,
+    "lat": 35.161705,
+    "lon": 129.156452,
+    "nearest_vet": {
+     "name": "해운대 케이 동물병원",
+     "distance_m": 135
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dafca91f-45dd-47a3-9aa6-51c68a1c1f27",
+   "name": "부산애견호텔 유치원 미용 여기댕댕 명지 본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "dafca91f-45dd-47a3-9aa6-51c68a1c1f27"
+   ],
+   "names": [
+    "부산애견호텔 유치원 미용 여기댕댕 명지 본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "여기 댕댕",
+    "match_step": 4,
+    "address": "부산광역시 강서구 명지오션시티*로 **, 파빌리온 빌딩 *층 (명지동)",
+    "licensed_on": "2026-11-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.083505,
+    "lon": 128.903267,
+    "nearest_vet": {
+     "name": "명지오션시티동물병원",
+     "distance_m": 61
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "77e68e5c-6805-437b-9609-53ccdf30d346",
+   "name": "빅포클럽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "77e68e5c-6805-437b-9609-53ccdf30d346"
+   ],
+   "names": [
+    "빅포클럽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "빅포클럽",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 부전로 ***, *층 (부전동)",
+    "licensed_on": "2024-05-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0519569560",
+    "work_type": null,
+    "lat": 35.161747,
+    "lon": 129.056568,
+    "nearest_vet": {
+     "name": "서면동물병원",
+     "distance_m": 455
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6e4179f2-b683-4ce4-8a27-aafc67ec6f4b",
+   "name": "에브리멍 부산본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6e4179f2-b683-4ce4-8a27-aafc67ec6f4b"
+   ],
+   "names": [
+    "에브리멍 부산본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "에브리멍 부산본점",
+    "match_step": 1,
+    "address": "부산광역시 동구 중앙대로 ***, 동부 메디칼센터 **층 (수정동)",
+    "licensed_on": "2026-09-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.129557,
+    "lon": 129.049059,
+    "nearest_vet": {
+     "name": "하나동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9486332b-5904-42db-8100-23ea97afe05f",
+   "name": "영무파라드호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9486332b-5904-42db-8100-23ea97afe05f",
+    "f15fe854-2529-4f83-9276-7439fce791cb",
+    "0fedb5fd-2122-4e01-b931-e96715db3806"
+   ],
+   "names": [
+    "영무파라드호텔",
+    "부산 영무파라드 호텔 해운대 비치",
+    "영무파라드 호텔 3층 ‘몽아띠’"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영무 파라드 호텔",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 해운대해변로***번길 **, 영무 파라드 호텔 (중동)",
+    "licensed_on": "2020-12-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.160941,
+    "lon": 129.166542,
+    "nearest_vet": {
+     "name": "리안 동물병원",
+     "distance_m": 414
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f0271b68-fe2f-4625-b4c5-81e19e5acfa0",
+   "name": "옐레드 애견유치원&애견호텔 부산용호점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f0271b68-fe2f-4625-b4c5-81e19e5acfa0"
+   ],
+   "names": [
+    "옐레드 애견유치원&애견호텔 부산용호점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 부산용호점",
+    "match_step": 1,
+    "address": "부산광역시 남구 분포로 **, 빌리브센트로 A동 ***호 (용호동)",
+    "licensed_on": "2024-04-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.131382,
+    "lon": 129.11232,
+    "nearest_vet": {
+     "name": "메트로동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d091d4c0-1d46-4b37-bb1a-a94804849889",
+   "name": "우다다 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d091d4c0-1d46-4b37-bb1a-a94804849889"
+   ],
+   "names": [
+    "우다다 애견유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우다다",
+    "match_step": 2,
+    "address": "부산광역시 금정구 금정로**번길 *, *층 (장전동)",
+    "licensed_on": "2026-08-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.229334,
+    "lon": 129.086594,
+    "nearest_vet": {
+     "name": "금빛동물수술센터",
+     "distance_m": 519
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e2aaf26b-ac4e-47f6-af3b-371c85c47bc1",
+   "name": "위드왈왈 동래캠퍼스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "e2aaf26b-ac4e-47f6-af3b-371c85c47bc1"
+   ],
+   "names": [
+    "위드왈왈 동래캠퍼스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "위드왈왈",
+    "match_step": 4,
+    "address": "부산광역시 동래구 중앙대로****번길 **-**, *층 (온천동)",
+    "licensed_on": "2025-06-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.210305,
+    "lon": 129.076587,
+    "nearest_vet": {
+     "name": "린동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "291556f7-f476-4b9a-81c6-d8f4661d1b6b",
+   "name": "해이당 반려견 유치원 & 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "291556f7-f476-4b9a-81c6-d8f4661d1b6b"
+   ],
+   "names": [
+    "해이당 반려견 유치원 & 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해이당 부산애견호텔 강아지유치원 반려견미용 목욕 교육 훈련",
+    "match_step": 4,
+    "address": "부산광역시 금정구 중앙대로 ****-*, /****-* (노포동)",
+    "licensed_on": "2024-07-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.283898,
+    "lon": 129.093827,
+    "nearest_vet": {
+     "name": "남산동물병원",
+     "distance_m": 1576
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0495610e-097f-4995-875d-e75843d5c269",
+   "name": "해피니스독 스쿨&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0495610e-097f-4995-875d-e75843d5c269"
+   ],
+   "names": [
+    "해피니스독 스쿨&호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해피니스독 스쿨&호텔",
+    "match_step": 1,
+    "address": "부산광역시 남구 용호로 **, *층 (용호동)",
+    "licensed_on": "2026-06-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "01adc363-dae6-4a98-bdcb-b277f7cb79bb",
+   "name": "호텔스컴도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "01adc363-dae6-4a98-bdcb-b277f7cb79bb"
+   ],
+   "names": [
+    "호텔스컴도그"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호텔스 컴도그",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 해운대로 ***, 도현빌딩 *층 (재송동)",
+    "licensed_on": "2018-06-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517845525",
+    "work_type": null,
+    "lat": 35.177836,
+    "lon": 129.127535,
+    "nearest_vet": {
+     "name": "신비한 동물병원 인센텀",
+     "distance_m": 462
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e721c584-0fba-44d2-b067-5e16622456aa",
+   "name": "힐스독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e721c584-0fba-44d2-b067-5e16622456aa"
+   ],
+   "names": [
+    "힐스독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "힐스독",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 좌동순환로***번길 **-*, 해운대힐스테이트위브상가 ***호 (중동)",
+    "licensed_on": "2020-12-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.162522,
+    "lon": 129.179879,
+    "nearest_vet": {
+     "name": "힐 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "255d51f1-74af-4e71-9954-6ed8bcc8dc57",
+   "name": "감동호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "255d51f1-74af-4e71-9954-6ed8bcc8dc57"
+   ],
+   "names": [
+    "감동호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "감동호텔"
+    ],
+    "matches": 1,
+    "address": "부산광역시 해운대구 송정중앙로39번길 7 (송정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a664d653-e2fa-409c-8893-8d4d9ccf9ea1",
+   "name": "광안리 위더스 오션 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a664d653-e2fa-409c-8893-8d4d9ccf9ea1"
+   ],
+   "names": [
+    "광안리 위더스 오션 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "위더스오션"
+    ],
+    "matches": 1,
+    "address": "부산광역시 수영구 광남로94번길 16, 광안 오션뷰 더테라스 3~20층 301호 등 50객실호 (광안동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "896b70a3-ffe8-4c76-8367-f14a17416fbe",
+   "name": "그랩 디 오션 송도",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "896b70a3-ffe8-4c76-8367-f14a17416fbe"
+   ],
+   "names": [
+    "그랩 디 오션 송도"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "그랩 디 오션 송도"
+    ],
+    "matches": 2,
+    "address": "부산광역시 서구 송도해변로 97 (암남동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "70b1896d-d667-48f1-91e9-e050ee2f2023",
+   "name": "래디언트 남포 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "70b1896d-d667-48f1-91e9-e050ee2f2023"
+   ],
+   "names": [
+    "래디언트 남포 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "래디언트 남포"
+    ],
+    "matches": 1,
+    "address": "부산광역시 중구 중구로5번길 14 (남포동6가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "471d46c7-9f1f-42d2-84af-c12fbd9f0df6",
+   "name": "보다스테이 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "471d46c7-9f1f-42d2-84af-c12fbd9f0df6"
+   ],
+   "names": [
+    "보다스테이 호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "보다스테이 호텔 해운대점",
+     "보다스테이호텔 광안점"
+    ],
+    "matches": 3,
+    "address": "부산광역시 해운대구 중동1로 44-2 (중동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2541ad87-f802-40ed-b72b-b72c47c5030c",
+   "name": "부산 송정 호텔 가인",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2541ad87-f802-40ed-b72b-b72c47c5030c"
+   ],
+   "names": [
+    "부산 송정 호텔 가인"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 가인"
+    ],
+    "matches": 1,
+    "address": "부산광역시 해운대구 송정중앙로 43 (송정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a03c34d2-5640-48b3-bd84-d0fbd284125a",
+   "name": "빌리 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a03c34d2-5640-48b3-bd84-d0fbd284125a"
+   ],
+   "names": [
+    "빌리 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "빌리호텔"
+    ],
+    "matches": 2,
+    "address": "부산광역시 중구 흑교로87번길 11-5, 1~3층 (보수동2가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "59734438-1fa7-47be-b7c7-3599577b873a",
+   "name": "선셋 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "59734438-1fa7-47be-b7c7-3599577b873a"
+   ],
+   "names": [
+    "선셋 호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "선셋호텔(Sunset Hotel)"
+    ],
+    "matches": 1,
+    "address": "부산광역시 해운대구 구남로 46, 웨이브타운 6~15층 15층 일부호 (중동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "88c85b70-b10e-4774-ac37-3eea7ed58125",
+   "name": "시그니엘 부산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "88c85b70-b10e-4774-ac37-3eea7ed58125"
+   ],
+   "names": [
+    "시그니엘 부산"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔롯데 시그니엘 부산"
+    ],
+    "matches": 2,
+    "address": "부산광역시 해운대구 달맞이길 30 (중동, 엘시티)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cac413a7-cc4e-4665-b0ed-9e1501abe472",
+   "name": "아난티 앳 부산 코브",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "cac413a7-cc4e-4665-b0ed-9e1501abe472"
+   ],
+   "names": [
+    "아난티 앳 부산 코브"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "아난티 앳 부산 코브"
+    ],
+    "matches": 1,
+    "address": "부산광역시 기장군 기장읍 기장해안로 268-32"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cd48400b-ca29-49f1-b01a-181558e673fd",
+   "name": "아라 호텔 - 부산 해운대",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "cd48400b-ca29-49f1-b01a-181558e673fd"
+   ],
+   "names": [
+    "아라 호텔 - 부산 해운대"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아라모텔",
+     "호텔아라"
+    ],
+    "matches": 2,
+    "address": "부산광역시 해운대구 해운대해변로209번나길 30 (우동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "62d14cbb-5a1b-4a62-bc68-a579d462cb52",
+   "name": "오션 더 포인트 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "62d14cbb-5a1b-4a62-bc68-a579d462cb52"
+   ],
+   "names": [
+    "오션 더 포인트 호텔"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "오션 더 포인트호텔",
+     "오션더포인트호텔"
+    ],
+    "matches": 2,
+    "address": "부산광역시 수영구 광안해변로278번길 42, A동 7~10층 A701,A801,A901,A1001호 (민락동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ca6880f6-451d-423f-92f2-f5e6b2a3b893",
+   "name": "와바 클래식 광안리",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ca6880f6-451d-423f-92f2-f5e6b2a3b893"
+   ],
+   "names": [
+    "와바 클래식 광안리"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "와바클래식"
+    ],
+    "matches": 1,
+    "address": "부산광역시 수영구 광안해변로279번길 30 (민락동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "764ab9ee-910e-44eb-9350-c2b02644e58e",
+   "name": "커넥트오션 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "764ab9ee-910e-44eb-9350-c2b02644e58e",
+    "5d999f8f-facd-4a94-80f7-e2eb5b2d3be3"
+   ],
+   "names": [
+    "커넥트오션 호텔",
+    "페텔 남포 커넥트오션부산"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "커넥트오션"
+    ],
+    "matches": 1,
+    "address": "부산광역시 중구 대교로 115-1 (중앙동6가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4df7b3a0-db0c-4d6b-af31-9c825b2becba",
+   "name": "코브스테이 해운대",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4df7b3a0-db0c-4d6b-af31-9c825b2becba"
+   ],
+   "names": [
+    "코브스테이 해운대"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "코브스테이 해운대"
+    ],
+    "matches": 2,
+    "address": "부산광역시 해운대구 해운대해변로 277, 다옴빌딩 6층 (중동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "ea66f2fb-df7a-4ddb-9ca2-3a27c90b8974",
+   "name": "더 펫텔",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9486332b-5904-42db-8100-23ea97afe05f",
+   "name": "영무파라드호텔",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영무 파라드 호텔",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 해운대해변로***번길 **, 영무 파라드 호텔 (중동)",
+    "licensed_on": "2020-12-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.160941,
+    "lon": 129.166542,
+    "nearest_vet": {
+     "name": "리안 동물병원",
+     "distance_m": 414
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "62d14cbb-5a1b-4a62-bc68-a579d462cb52",
+   "name": "오션 더 포인트 호텔",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "오션 더 포인트호텔",
+     "오션더포인트호텔"
+    ],
+    "matches": 2,
+    "address": "부산광역시 수영구 광안해변로278번길 42, A동 7~10층 A701,A801,A901,A1001호 (민락동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4d329cb7-df8a-47c4-8495-19ae2c4e91e9",
+   "name": "맘바이",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 서면본점",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "59734438-1fa7-47be-b7c7-3599577b873a",
+   "name": "선셋 호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "선셋호텔(Sunset Hotel)"
+    ],
+    "matches": 1,
+    "address": "부산광역시 해운대구 구남로 46, 웨이브타운 6~15층 15층 일부호 (중동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f15fe854-2529-4f83-9276-7439fce791cb",
+   "name": "부산 영무파라드 호텔 해운대 비치",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영무 파라드 호텔",
+    "match_step": 4,
+    "address": "부산광역시 해운대구 해운대해변로***번길 **, 영무 파라드 호텔 (중동)",
+    "licensed_on": "2020-12-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.160941,
+    "lon": 129.166542,
+    "nearest_vet": {
+     "name": "리안 동물병원",
+     "distance_m": 414
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "88c85b70-b10e-4774-ac37-3eea7ed58125",
+   "name": "시그니엘 부산",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔롯데 시그니엘 부산"
+    ],
+    "matches": 2,
+    "address": "부산광역시 해운대구 달맞이길 30 (중동, 엘시티)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "90b077c3-9338-489c-9c05-06bebc45f6f1",
+   "name": "맘바이 강아지 애견호텔",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 서면본점",
+    "match_step": 2,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0495610e-097f-4995-875d-e75843d5c269",
+   "name": "해피니스독 스쿨&호텔",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해피니스독 스쿨&호텔",
+    "match_step": 1,
+    "address": "부산광역시 남구 용호로 **, *층 (용호동)",
+    "licensed_on": "2026-06-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "세 곳 모두 네이버 예약을 지원하며, 해피니스독은 24시간 운영하지만 낮 12시부터 오후 1시까지는 휴게시간입니다."
+    }
+   ]
+  },
+  {
+   "id": "764ab9ee-910e-44eb-9350-c2b02644e58e",
+   "name": "커넥트오션 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "커넥트오션"
+    ],
+    "matches": 1,
+    "address": "부산광역시 중구 대교로 115-1 (중앙동6가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "291556f7-f476-4b9a-81c6-d8f4661d1b6b",
+   "name": "해이당 반려견 유치원 & 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해이당 부산애견호텔 강아지유치원 반려견미용 목욕 교육 훈련",
+    "match_step": 4,
+    "address": "부산광역시 금정구 중앙대로 ****-*, /****-* (노포동)",
+    "licensed_on": "2024-07-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.283898,
+    "lon": 129.093827,
+    "nearest_vet": {
+     "name": "남산동물병원",
+     "distance_m": 1576
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "71be4b53-4981-402e-9751-a5f6c4eaa8f2",
+   "name": "댕컨하우스",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "부산애견호텔 강아지유치원 댕컨하우스",
+     "address": "부산광역시 수영구 광안해변로***번길 **-**, 나경크리스탈 타워 *층 (민락동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-02-20"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f0271b68-fe2f-4625-b4c5-81e19e5acfa0",
+   "name": "옐레드 애견유치원&애견호텔 부산용호점",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 부산용호점",
+    "match_step": 1,
+    "address": "부산광역시 남구 분포로 **, 빌리브센트로 A동 ***호 (용호동)",
+    "licensed_on": "2024-04-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.131382,
+    "lon": 129.11232,
+    "nearest_vet": {
+     "name": "메트로동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "50cfdec9-4c16-4258-b92a-b174edd48794",
+   "name": "라메르시오",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라메르시오(씨위드)",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 송정구덕포길 ***, *층 (송정동)",
+    "licensed_on": "2025-11-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07041183094",
+    "work_type": null,
+    "lat": 35.170221,
+    "lon": 129.197244,
+    "nearest_vet": {
+     "name": "해밀동물병원",
+     "distance_m": 1020
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f49f6e70-0323-44f1-a1e3-b48979e14ad4",
+   "name": "맘바이 서면본점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 서면본점",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "471d46c7-9f1f-42d2-84af-c12fbd9f0df6",
+   "name": "보다스테이 호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "보다스테이 호텔 해운대점",
+     "보다스테이호텔 광안점"
+    ],
+    "matches": 3,
+    "address": "부산광역시 해운대구 중동1로 44-2 (중동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b5876ca8-76be-4c8a-95ae-c73a3895e15a",
+   "name": "빌라쥬 드 아난티",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4df7b3a0-db0c-4d6b-af31-9c825b2becba",
+   "name": "코브스테이 해운대",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "코브스테이 해운대"
+    ],
+    "matches": 2,
+    "address": "부산광역시 해운대구 해운대해변로 277, 다옴빌딩 6층 (중동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a664d653-e2fa-409c-8893-8d4d9ccf9ea1",
+   "name": "광안리 위더스 오션 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "위더스오션"
+    ],
+    "matches": 1,
+    "address": "부산광역시 수영구 광남로94번길 16, 광안 오션뷰 더테라스 3~20층 301호 등 50객실호 (광안동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70b1896d-d667-48f1-91e9-e050ee2f2023",
+   "name": "래디언트 남포 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "래디언트 남포"
+    ],
+    "matches": 1,
+    "address": "부산광역시 중구 중구로5번길 14 (남포동6가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03bed693-ea8e-4c1e-a86e-dc96096d2919",
+   "name": "사상 ND1226 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "255d51f1-74af-4e71-9954-6ed8bcc8dc57",
+   "name": "감동호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "감동호텔"
+    ],
+    "matches": 1,
+    "address": "부산광역시 해운대구 송정중앙로39번길 7 (송정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "959761e8-3118-400c-950b-74e0422fd905",
+   "name": "맘바이 동래점",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 루프탑 테라스 강아지 애견호텔 애견유치원",
+    "match_step": 4,
+    "address": "부산광역시 동래구 금정마을로 ***-*, *층 (온천동)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.211872,
+    "lon": 129.066841,
+    "nearest_vet": {
+     "name": "큰별동물의료원",
+     "distance_m": 484
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13793ff6-bff0-4e90-8449-80a34fe6f4ea",
+   "name": "맘바이 부산북구점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "부산애견호텔 애견유치원 맘바이 부산북구점",
+    "match_step": 4,
+    "address": "부산광역시 북구 금곡대로 ***, *층 (덕천동)",
+    "licensed_on": "2024-05-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.219777,
+    "lon": 129.007671,
+    "nearest_vet": {
+     "name": "부산 24시 동행동물의료센터",
+     "distance_m": 56
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8aea01e3-0e89-4e9d-863a-e74596427035",
+   "name": "맘바이 부산수영구점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "부산애견호텔 강아지유치원 맘바이 수영구점",
+    "match_step": 4,
+    "address": "부산광역시 수영구 수영로***번길 **, 유원빌딩 *층 ***호 (광안동)",
+    "licensed_on": "2024-03-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.154529,
+    "lon": 129.110974,
+    "nearest_vet": {
+     "name": "차이 동물병원",
+     "distance_m": 200
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ecd53c9e-8f84-4759-bb93-56354c84b855",
+   "name": "멍블랑",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블랑 유치원",
+    "match_step": 2,
+    "address": "부산광역시 해운대구 세실로**번길 **, 대승코아 ***호 (좌동)",
+    "licensed_on": "2024-09-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.167948,
+    "lon": 129.178415,
+    "nearest_vet": {
+     "name": "해운대동물메디컬센터",
+     "distance_m": 98
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 남구 용호로 W동물의료센터 3층에 위치한 호텔·유치원·운동장 연계 시설로, 24시간 상주 케어와 루프탑 운동장을 내세웁니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "위탁형 | 해운대 멍블랑 | 해운대구 | 중·대형견 위주 안내"
+    }
+   ]
+  },
+  {
+   "id": "ca6880f6-451d-423f-92f2-f5e6b2a3b893",
+   "name": "와바 클래식 광안리",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "와바클래식"
+    ],
+    "matches": 1,
+    "address": "부산광역시 수영구 광안해변로279번길 30 (민락동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eed1a1d2-6d18-497f-9845-eafd132d4581",
+   "name": "하운드호텔 부산역",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "896b70a3-ffe8-4c76-8367-f14a17416fbe",
+   "name": "그랩 디 오션 송도",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "그랩 디 오션 송도"
+    ],
+    "matches": 2,
+    "address": "부산광역시 서구 송도해변로 97 (암남동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0da39eb-1576-4d94-a849-57a94beb5a5b",
+   "name": "더블유펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더블유 펫",
+    "match_step": 1,
+    "address": "부산광역시 금정구 금강로 ***, *층 (구서동)",
+    "licensed_on": "2021-04-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0515189979",
+    "work_type": null,
+    "lat": 35.243782,
+    "lon": 129.087693,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 48
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6e096020-ab12-4bc4-8953-01684a6f35bb",
+   "name": "돌봄 개린이집",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봄",
+    "match_step": 4,
+    "address": "부산광역시 남구 수영로***번길 **, *층 (대연동)",
+    "licensed_on": "2018-11-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.131928,
+    "lon": 129.087474,
+    "nearest_vet": {
+     "name": "부산 24시 올바른동물의료센터",
+     "distance_m": 465
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b4aab216-454d-499b-82ee-503b40013371",
+   "name": "맘바이 강아지 애견호텔 애견유치원 애견미용 부산본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 서면본점",
+    "match_step": 0,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "폐업한 미용업 기록에 이어졌다. 답은 부산진구 범천동의 호텔·유치원·미용을 함께 하는 곳이고, 같은 주소에 같은 날 등록된 위탁관리업 \"맘바이 서면본점\"이 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "df816fab-9e83-4700-9b0f-5df28271ca76",
+   "name": "맘바이 부산본점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 서면본점",
+    "match_step": 0,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-08-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 부산진구 범천동이다. 범천동 자유평화로의 위탁관리업 \"맘바이 서면본점\"이 영업 중이고, 같은 주소에 같은 날 등록된 미용업의 이름이 \"맘바이 … 부산본점\"이었다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "b14ba4c3-ffab-4587-bc12-8040ecc88cc9",
+   "name": "멍개집",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍개집",
+    "match_step": 1,
+    "address": "부산광역시 연제구 거제천로 ***, 상가동 ***호 (거제동, 우성아파트)",
+    "licensed_on": "2026-06-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192393,
+    "lon": 129.085251,
+    "nearest_vet": {
+     "name": "피정현 동물병원",
+     "distance_m": 92
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "330d9aca-4af8-4588-80f0-6c2d90ad03e4",
+   "name": "멍블랑 유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블랑 유치원",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 세실로**번길 **, 대승코아 ***호 (좌동)",
+    "licensed_on": "2024-09-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.167948,
+    "lon": 129.178415,
+    "nearest_vet": {
+     "name": "해운대동물메디컬센터",
+     "distance_m": 98
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ca97f4ee-9320-45da-9f4a-c220b1645b3e",
+   "name": "멍플 애견 유치원 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍플",
+    "match_step": 2,
+    "address": "부산광역시 동래구 아시아드대로 ***-*, *층 (온천동)",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.202773,
+    "lon": 129.065846,
+    "nearest_vet": {
+     "name": "온천동물병원",
+     "distance_m": 9
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "edfb53e1-9507-43e1-9235-3077691e9e61",
+   "name": "모노모노몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "모노모노몽",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 좌동순환로***번길 **, *층 (중동)",
+    "licensed_on": "2023-06-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517470509",
+    "work_type": null,
+    "lat": 35.161096,
+    "lon": 129.175953,
+    "nearest_vet": {
+     "name": "닥터주 동물병원",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "887337a6-f867-478d-8b95-c1f8416379f5",
+   "name": "몽슈아퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽슈아퍼피",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 구남로*번길 **, *층 (우동)",
+    "licensed_on": "2026-01-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517468259",
+    "work_type": null,
+    "lat": 35.161705,
+    "lon": 129.156452,
+    "nearest_vet": {
+     "name": "해운대 케이 동물병원",
+     "distance_m": 135
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2541ad87-f802-40ed-b72b-b72c47c5030c",
+   "name": "부산 송정 호텔 가인",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 가인"
+    ],
+    "matches": 1,
+    "address": "부산광역시 해운대구 송정중앙로 43 (송정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dafca91f-45dd-47a3-9aa6-51c68a1c1f27",
+   "name": "부산애견호텔 유치원 미용 여기댕댕 명지 본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "여기 댕댕",
+    "match_step": 4,
+    "address": "부산광역시 강서구 명지오션시티*로 **, 파빌리온 빌딩 *층 (명지동)",
+    "licensed_on": "2026-11-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.083505,
+    "lon": 128.903267,
+    "nearest_vet": {
+     "name": "명지오션시티동물병원",
+     "distance_m": 61
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "77e68e5c-6805-437b-9609-53ccdf30d346",
+   "name": "빅포클럽",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "빅포클럽",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 부전로 ***, *층 (부전동)",
+    "licensed_on": "2024-05-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0519569560",
+    "work_type": null,
+    "lat": 35.161747,
+    "lon": 129.056568,
+    "nearest_vet": {
+     "name": "서면동물병원",
+     "distance_m": 455
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "다만 **1박 호텔링 가능 여부와 대형견 수용 조건은 먼저 확인**하는 게 좋습니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "가격·예약 가능 여부는 변동될 수 있으니 연락할 때 **야간 상주 여부, 혼자 쉬는 공간, 사진 공유, 접종·체중 조건**도 같이 확인해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "a03c34d2-5640-48b3-bd84-d0fbd284125a",
+   "name": "빌리 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "빌리호텔"
+    ],
+    "matches": 2,
+    "address": "부산광역시 중구 흑교로87번길 11-5, 1~3층 (보수동2가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cac413a7-cc4e-4665-b0ed-9e1501abe472",
+   "name": "아난티 앳 부산 코브",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "아난티 앳 부산 코브"
+    ],
+    "matches": 1,
+    "address": "부산광역시 기장군 기장읍 기장해안로 268-32"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cd48400b-ca29-49f1-b01a-181558e673fd",
+   "name": "아라 호텔 - 부산 해운대",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아라모텔",
+     "호텔아라"
+    ],
+    "matches": 2,
+    "address": "부산광역시 해운대구 해운대해변로209번나길 30 (우동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6e4179f2-b683-4ce4-8a27-aafc67ec6f4b",
+   "name": "에브리멍 부산본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "에브리멍 부산본점",
+    "match_step": 1,
+    "address": "부산광역시 동구 중앙대로 ***, 동부 메디칼센터 **층 (수정동)",
+    "licensed_on": "2026-09-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.129557,
+    "lon": 129.049059,
+    "nearest_vet": {
+     "name": "하나동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "554b9a0f-7946-4b9b-9609-47422eb00c25",
+   "name": "엘본쓰",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0fedb5fd-2122-4e01-b931-e96715db3806",
+   "name": "영무파라드 호텔 3층 ‘몽아띠’",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영무 파라드 호텔",
+    "match_step": 4,
+    "address": "부산광역시 해운대구 해운대해변로***번길 **, 영무 파라드 호텔 (중동)",
+    "licensed_on": "2020-12-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.160941,
+    "lon": 129.166542,
+    "nearest_vet": {
+     "name": "리안 동물병원",
+     "distance_m": 414
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d091d4c0-1d46-4b37-bb1a-a94804849889",
+   "name": "우다다 애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우다다",
+    "match_step": 2,
+    "address": "부산광역시 금정구 금정로**번길 *, *층 (장전동)",
+    "licensed_on": "2026-08-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.229334,
+    "lon": 129.086594,
+    "nearest_vet": {
+     "name": "금빛동물수술센터",
+     "distance_m": 519
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e2aaf26b-ac4e-47f6-af3b-371c85c47bc1",
+   "name": "위드왈왈 동래캠퍼스",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "위드왈왈",
+    "match_step": 4,
+    "address": "부산광역시 동래구 중앙대로****번길 **-**, *층 (온천동)",
+    "licensed_on": "2025-06-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.210305,
+    "lon": 129.076587,
+    "nearest_vet": {
+     "name": "린동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2f227641-f885-4205-97c0-7a174943a820",
+   "name": "파트라슈반려견학교",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "* **추천 이유:** 24시간 전문 훈련사와 관리사가 상주하며, 하루에 수차례 넓은 운동장에서 뛰어놀 수 있게 케어해 줍니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견과 소형견 공간이 완전히 분리되어 있어 덩치가 큰 아이들도 안전하게 지낼 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "5d999f8f-facd-4a94-80f7-e2eb5b2d3be3",
+   "name": "페텔 남포 커넥트오션부산",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "커넥트오션"
+    ],
+    "matches": 1,
+    "address": "부산광역시 중구 대교로 115-1 (중앙동6가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "01adc363-dae6-4a98-bdcb-b277f7cb79bb",
+   "name": "호텔스컴도그",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호텔스 컴도그",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 해운대로 ***, 도현빌딩 *층 (재송동)",
+    "licensed_on": "2018-06-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517845525",
+    "work_type": null,
+    "lat": 35.177836,
+    "lon": 129.127535,
+    "nearest_vet": {
+     "name": "신비한 동물병원 인센텀",
+     "distance_m": 462
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e721c584-0fba-44d2-b067-5e16622456aa",
+   "name": "힐스독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "힐스독",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 좌동순환로***번길 **-*, 해운대힐스테이트위브상가 ***호 (중동)",
+    "licensed_on": "2020-12-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.162522,
+    "lon": 129.179879,
+    "nearest_vet": {
+     "name": "힐 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

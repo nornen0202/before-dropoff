@@ -1,0 +1,3539 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "changwon",
+  "name": "창원시",
+  "address_prefixes": [
+   "경상남도 창원시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--changwon",
+  "text": "창원 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 55,
+  "registered_open": 39,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 14,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 2,
+   "unverified": 12
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 38,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 39,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 1,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "80cc6dd9-bfde-41f0-be4c-ceb0211ed21e",
+   "name": "개등바디샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "80cc6dd9-bfde-41f0-be4c-ceb0211ed21e"
+   ],
+   "names": [
+    "개등바디샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개등바디샵",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 태복산로**번길 **, *층 ***호 (도계동, 황제빌라*차)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.255712,
+    "lon": 128.640237,
+    "nearest_vet": {
+     "name": "상아 동물메디컬",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a2d08ab5-2a9c-49a7-9a28-fa919e6cc886",
+   "name": "개르띠에",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a2d08ab5-2a9c-49a7-9a28-fa919e6cc886"
+   ],
+   "names": [
+    "개르띠에"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개르띠에",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 신항*로 **-**, 센트럴타워 ***호 (용원동)",
+    "licensed_on": "2022-02-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.087192,
+    "lon": 128.815882,
+    "nearest_vet": {
+     "name": "신항동물병원",
+     "distance_m": 60
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8dda2734-b92a-4032-970e-300db858be3a",
+   "name": "개스트살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8dda2734-b92a-4032-970e-300db858be3a"
+   ],
+   "names": [
+    "개스트살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개스트살롱",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 비음로 ***, ***호 (사파정동, 성산 반도유보라 아이비파크)",
+    "licensed_on": "2024-09-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.219136,
+    "lon": 128.709268,
+    "nearest_vet": {
+     "name": "서울동물병원",
+     "distance_m": 1011
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e910da82-8031-4438-bdcd-7244734a9ae4",
+   "name": "까까주까",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e910da82-8031-4438-bdcd-7244734a9ae4"
+   ],
+   "names": [
+    "까까주까"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까까주까",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 문화동**길 **, 상가*동 ***호 (창포동*가, 경남창포아파트)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.183462,
+    "lon": 128.562066,
+    "nearest_vet": {
+     "name": "아이파크 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1224d601-f596-419b-b532-e0ee70b75103",
+   "name": "깐돌이네 애견미용호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1224d601-f596-419b-b532-e0ee70b75103"
+   ],
+   "names": [
+    "깐돌이네 애견미용호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "깐돌이네 애견미용호텔",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 석전동*길 **, *층 ***호 (석전동, 서광빌라)",
+    "licensed_on": "2018-11-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.229448,
+    "lon": 128.574771,
+    "nearest_vet": {
+     "name": "창생동물병원",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b1107ae3-20eb-44f7-b349-8da20f9d1878",
+   "name": "꽃내음나개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1107ae3-20eb-44f7-b349-8da20f9d1878"
+   ],
+   "names": [
+    "꽃내음나개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃내음나개",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 진해대로***번길 *, *층 (석동)",
+    "licensed_on": "2025-10-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.158202,
+    "lon": 128.701535,
+    "nearest_vet": {
+     "name": "쿨펫동물병원",
+     "distance_m": 254
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bdc44089-553e-4015-8af3-cf952965abd3",
+   "name": "댕구르르 애견 미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bdc44089-553e-4015-8af3-cf952965abd3"
+   ],
+   "names": [
+    "댕구르르 애견 미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕구르르",
+    "match_step": 2,
+    "address": "경상남도 창원시 마산회원구 북성로 ***, ***호 (회원동, 천지리치빌)",
+    "licensed_on": "2023-09-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.219453,
+    "lon": 128.571126,
+    "nearest_vet": {
+     "name": "회원동물메디컬센터",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "740362ea-f0ab-4b72-b4a9-3fbfbf433abb",
+   "name": "댕이브",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "740362ea-f0ab-4b72-b4a9-3fbfbf433abb"
+   ],
+   "names": [
+    "댕이브"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕이브",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 양덕동*길 **-** (양덕동)",
+    "licensed_on": "2023-07-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.225579,
+    "lon": 128.588393,
+    "nearest_vet": {
+     "name": "메트로동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "71efb0ee-c103-478f-aa9d-fdbdd74f2e23",
+   "name": "도그 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "71efb0ee-c103-478f-aa9d-fdbdd74f2e23"
+   ],
+   "names": [
+    "도그 애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 정동로***번길 **, 한양상가 *층 *-*, *-*호 (남산동)",
+    "licensed_on": "2023-11-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.202058,
+    "lon": 128.696821,
+    "nearest_vet": {
+     "name": "남창원동물병원",
+     "distance_m": 615
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "097b4a6e-7075-4665-8d8d-71c3a23475ac",
+   "name": "동글동글애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "097b4a6e-7075-4665-8d8d-71c3a23475ac"
+   ],
+   "names": [
+    "동글동글애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "동글동글 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 문화남*길 *, *층 (홍문동)",
+    "licensed_on": "2022-06-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.182535,
+    "lon": 128.558744,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 332
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d4a036e4-1ee4-4843-b984-0780a817b151",
+   "name": "디반식스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d4a036e4-1ee4-4843-b984-0780a817b151"
+   ],
+   "names": [
+    "디반식스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디반식스",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 상남로***번길 *, *층 (신월동)",
+    "licensed_on": "2019-01-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.2331,
+    "lon": 128.691247,
+    "nearest_vet": {
+     "name": "탑 동물병원",
+     "distance_m": 1053
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f207901d-43c6-402d-b36c-7eb31ad85507",
+   "name": "디어그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f207901d-43c6-402d-b36c-7eb31ad85507"
+   ],
+   "names": [
+    "디어그루밍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디어 그루밍",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 창이대로***번길 *, 대동디지털황토아파트 ***동 ***호 (대방동)",
+    "licensed_on": "2026-01-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.206617,
+    "lon": 128.708746,
+    "nearest_vet": {
+     "name": "신대방동물메디컬",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "435e7bf5-0b87-45e6-815e-9737df1d5a28",
+   "name": "디어뚜뚜애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "435e7bf5-0b87-45e6-815e-9737df1d5a28"
+   ],
+   "names": [
+    "디어뚜뚜애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디어뚜뚜",
+    "match_step": 2,
+    "address": "경상남도 창원시 의창구 북면 동전로 **, ***호",
+    "licensed_on": "2021-09-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.298043,
+    "lon": 128.594401,
+    "nearest_vet": {
+     "name": "감계동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e3edf529-bd5e-44bf-b95e-bb1adfd97c59",
+   "name": "말랑포포",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e3edf529-bd5e-44bf-b95e-bb1adfd97c59"
+   ],
+   "names": [
+    "말랑포포"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "말랑포포",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 원이대로***번길 *, ***동 ***호 (가음동, 창원 가음 한화 꿈에그린)",
+    "licensed_on": "2025-12-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.2083,
+    "lon": 128.69276,
+    "nearest_vet": {
+     "name": "하늘동물병원",
+     "distance_m": 542
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8a04a957-0a54-47c3-9e9b-0d73fe836317",
+   "name": "맘바이 창원점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8a04a957-0a54-47c3-9e9b-0d73fe836317"
+   ],
+   "names": [
+    "맘바이 창원점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "창원애견호텔 강아지유치원 애견미용 맘바이 창원점",
+    "match_step": 4,
+    "address": "경상남도 창원시 성산구 마디미로*번길 *, ***호 (상남동)",
+    "licensed_on": "2024-06-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.223912,
+    "lon": 128.685049,
+    "nearest_vet": {
+     "name": "경상동물병원",
+     "distance_m": 37
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ccbb1ed3-ef69-4d2d-bb59-4a07a1a31ec4",
+   "name": "멍그라미이발소 창원애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "ccbb1ed3-ef69-4d2d-bb59-4a07a1a31ec4"
+   ],
+   "names": [
+    "멍그라미이발소 창원애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍그라미 이발소",
+    "match_step": 4,
+    "address": "경상남도 창원시 의창구 팔용로 ***, 삼진빌딩 *층 (팔용동)",
+    "licensed_on": "2023-05-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.260013,
+    "lon": 128.617015,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "47cf8a5f-e7b0-41fb-93d7-12b343377bc8",
+   "name": "멍뭉미",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "47cf8a5f-e7b0-41fb-93d7-12b343377bc8"
+   ],
+   "names": [
+    "멍뭉미"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉미",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 합성옛길 ** (양덕동)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.235257,
+    "lon": 128.582045,
+    "nearest_vet": {
+     "name": "한일동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "91315db5-916b-4478-9dda-f35e58c29bec",
+   "name": "모넬롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "91315db5-916b-4478-9dda-f35e58c29bec"
+   ],
+   "names": [
+    "모넬롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모넬롱",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 도계로*번길 **, *층 (도계동)",
+    "licensed_on": "2024-03-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.256835,
+    "lon": 128.635468,
+    "nearest_vet": {
+     "name": "상아 동물메디컬",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1ecf0dcc-d7d8-45e9-8bca-9f23de3bb0cd",
+   "name": "몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ecf0dcc-d7d8-45e9-8bca-9f23de3bb0cd"
+   ],
+   "names": [
+    "몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 장장군로 ** (장군동*가)",
+    "licensed_on": "2020-12-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.196878,
+    "lon": 128.564063,
+    "nearest_vet": {
+     "name": "데파트 동물병원",
+     "distance_m": 534
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3ed16d83-dfb5-4858-aba4-8d8343759762",
+   "name": "몽니드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3ed16d83-dfb5-4858-aba4-8d8343759762",
+    "3c5dfc7c-16b3-40b8-9b06-15039941dae5"
+   ],
+   "names": [
+    "몽니드",
+    "몽니드 창원본점"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽니드",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 용지로***번길 *, 한성빌딩 ***호 (용호동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.230304,
+    "lon": 128.681309,
+    "nearest_vet": {
+     "name": "참좋은 동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a95af27b-15e5-42d4-b242-cf364bee1df4",
+   "name": "미호미소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a95af27b-15e5-42d4-b242-cf364bee1df4"
+   ],
+   "names": [
+    "미호미소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미호미소",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 도계로**번길 *, *층 ***호 (도계동, 대영상가빌라)",
+    "licensed_on": "2025-07-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.259799,
+    "lon": 128.634156,
+    "nearest_vet": {
+     "name": "유니온동물의료센터",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f9af27da-fa7c-4b11-acb2-667f657ada48",
+   "name": "벨르시앙 창원점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "f9af27da-fa7c-4b11-acb2-667f657ada48"
+   ],
+   "names": [
+    "벨르시앙 창원점"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "벨르시앙",
+    "match_step": 0,
+    "address": "경상남도 창원시 의창구 용동로 **, ***호 (사림동)",
+    "licensed_on": "2022-02-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.238466,
+    "lon": 128.70078,
+    "nearest_vet": {
+     "name": "탑 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "023efe77-4a9c-4c5e-b806-edd03b553dce",
+   "name": "뽀도독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "023efe77-4a9c-4c5e-b806-edd03b553dce"
+   ],
+   "names": [
+    "뽀도독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독(for the dog)",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 안민안길 **, ***호 (안민동, 동양상가빌라)",
+    "licensed_on": "2024-12-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187034,
+    "lon": 128.692248,
+    "nearest_vet": {
+     "name": "남창원동물병원",
+     "distance_m": 2131
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "751ab6d9-86bc-44fb-9f9a-dd27187f6822",
+   "name": "살롱꼬미S",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "751ab6d9-86bc-44fb-9f9a-dd27187f6822"
+   ],
+   "names": [
+    "살롱꼬미S"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱 꼬미'S",
+    "match_step": 4,
+    "address": "경상남도 창원시 마산합포구 북성로 **, ***호 (상남동)",
+    "licensed_on": "2024-07-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.212531,
+    "lon": 128.571781,
+    "nearest_vet": {
+     "name": "새마산동물병원",
+     "distance_m": 319
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fb185330-90c6-45a7-a29c-87a866051554",
+   "name": "쌀롱드빼로",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "fb185330-90c6-45a7-a29c-87a866051554"
+   ],
+   "names": [
+    "쌀롱드빼로"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쌀롱 드 빼로",
+    "match_step": 4,
+    "address": "경상남도 창원시 의창구 원이대로**번길 **-*, ***호 (도계동, 성산빌라)",
+    "licensed_on": "2025-04-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.25762,
+    "lon": 128.635671,
+    "nearest_vet": {
+     "name": "상아 동물메디컬",
+     "distance_m": 278
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9e341b0e-55b4-4941-9dc1-394fc63057cf",
+   "name": "에브리멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9e341b0e-55b4-4941-9dc1-394fc63057cf"
+   ],
+   "names": [
+    "에브리멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "에브리멍",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 삼호로 *** (석전동)",
+    "licensed_on": "2026-06-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a8882e54-7ed8-4a70-bfa7-8ca505a83b9b",
+   "name": "올리스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a8882e54-7ed8-4a70-bfa7-8ca505a83b9b"
+   ],
+   "names": [
+    "올리스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "올리스",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 용지로 **, 하이페르 ***호 (중앙동)",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.224119,
+    "lon": 128.67807,
+    "nearest_vet": {
+     "name": "대방동물병원",
+     "distance_m": 66
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b238efd3-73c2-46a8-b5a2-70b5477d7f11",
+   "name": "지금처럼 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b238efd3-73c2-46a8-b5a2-70b5477d7f11"
+   ],
+   "names": [
+    "지금처럼 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "지금처럼",
+    "match_step": 2,
+    "address": "경상남도 창원시 성산구 반지로 **, *층 (반지동)",
+    "licensed_on": "2024-07-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.241622,
+    "lon": 128.66111,
+    "nearest_vet": {
+     "name": "창원동물병원",
+     "distance_m": 973
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5906791a-c64a-4ca0-a7d7-2d8d4cbd10e1",
+   "name": "카페또또",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5906791a-c64a-4ca0-a7d7-2d8d4cbd10e1"
+   ],
+   "names": [
+    "카페또또"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "카페또또",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 마디미로**번길 *, 진성빌딩 *층 (상남동)",
+    "licensed_on": "2022-03-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.223053,
+    "lon": 128.684298,
+    "nearest_vet": {
+     "name": "정 메디컬 동물병원",
+     "distance_m": 129
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ab00d9ab-c6c3-4b04-8911-01dcece065df",
+   "name": "코지002",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "ab00d9ab-c6c3-4b04-8911-01dcece065df"
+   ],
+   "names": [
+    "코지002"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "cozy002",
+    "match_step": 0,
+    "address": "경상남도 창원시 성산구 마디미로**번길 *, 청해프라자 **층 ****호 (상남동)",
+    "licensed_on": "2020-09-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.220367,
+    "lon": 128.683603,
+    "nearest_vet": {
+     "name": "창원메디컬동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a82e3b7f-80c1-4119-b4f9-e5a49e1a0268",
+   "name": "토닥토닥 강아지미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a82e3b7f-80c1-4119-b4f9-e5a49e1a0268"
+   ],
+   "names": [
+    "토닥토닥 강아지미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "토닥토닥",
+    "match_step": 2,
+    "address": "경상남도 창원시 성산구 원이대로 ***, 성원아파트 *단지목욕탕상가동 *층 ***호 (상남동)",
+    "licensed_on": "2023-12-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.216676,
+    "lon": 128.692064,
+    "nearest_vet": {
+     "name": "웰빙동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "643f0be0-71d3-4ad9-a28f-130d8e5d46d9",
+   "name": "포포펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "643f0be0-71d3-4ad9-a28f-130d8e5d46d9"
+   ],
+   "names": [
+    "포포펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포포펫살롱",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 원이대로 ***, 더시티세븐 *층 E-***호 (대원동)",
+    "licensed_on": "2023-11-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.240044,
+    "lon": 128.652888,
+    "nearest_vet": {
+     "name": "창원동물병원",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8c99e98c-9846-4270-a2e4-cfd557abee59",
+   "name": "하몽하몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8c99e98c-9846-4270-a2e4-cfd557abee59"
+   ],
+   "names": [
+    "하몽하몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하몽하몽",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 *·**대로 ***, *층 (서성동)",
+    "licensed_on": "2025-05-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.202604,
+    "lon": 128.571602,
+    "nearest_vet": {
+     "name": "펫츠올 동물의료원",
+     "distance_m": 414
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4e68453a-cad0-4874-ae93-a8a85806d8a8",
+   "name": "하이 댕 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4e68453a-cad0-4874-ae93-a8a85806d8a8"
+   ],
+   "names": [
+    "하이 댕 그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이 댕 그루밍",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 석동로**번길 **-* (석동)",
+    "licensed_on": "2026-03-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.152949,
+    "lon": 128.701736,
+    "nearest_vet": {
+     "name": "한솔동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "119c462c-0ecc-4eff-9b6b-624ea7a4227b",
+   "name": "하이몽애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "119c462c-0ecc-4eff-9b6b-624ea7a4227b"
+   ],
+   "names": [
+    "하이몽애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이몽 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 월영남로 **-*, *층 (해운동)",
+    "licensed_on": "2023-07-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177595,
+    "lon": 128.558646,
+    "nearest_vet": {
+     "name": "한강동물병원",
+     "distance_m": 61
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "033a7f2f-cd35-48bc-b3c9-c50335da00b3",
+   "name": "한일애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "033a7f2f-cd35-48bc-b3c9-c50335da00b3"
+   ],
+   "names": [
+    "한일애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "한일 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 양덕로 ***, 한일동물병원 *층 (양덕동)",
+    "licensed_on": "2026-08-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.233223,
+    "lon": 128.582251,
+    "nearest_vet": {
+     "name": "한일동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1b8b8aab-b08e-4e7c-b695-e21e22b3ec1c",
+   "name": "핫도그몽실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1b8b8aab-b08e-4e7c-b695-e21e22b3ec1c"
+   ],
+   "names": [
+    "핫도그몽실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "핫도그몽실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 가포로 **, *층 (월영동)",
+    "licensed_on": "2024-08-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177861,
+    "lon": 128.560271,
+    "nearest_vet": {
+     "name": "한강동물병원",
+     "distance_m": 138
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "81cc0054-5943-4e3f-9212-de8563789a39",
+   "name": "화려하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "81cc0054-5943-4e3f-9212-de8563789a39"
+   ],
+   "names": [
+    "화려하개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "화려하개",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 덕산로**번길 **, ***호 (자은동)",
+    "licensed_on": "2024-04-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.147122,
+    "lon": 128.706206,
+    "nearest_vet": {
+     "name": "진해동물의료센터",
+     "distance_m": 62
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "45690f6e-4ba9-45f7-b01e-daae6541d9c0",
+   "name": "샤르멍",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "45690f6e-4ba9-45f7-b01e-daae6541d9c0"
+   ],
+   "names": [
+    "샤르멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샤르멍",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 남산로 **, *층 (서상동)",
+    "licensed_on": "2025-03-06",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-10-08",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.254975,
+    "lon": 128.61913,
+    "nearest_vet": {
+     "name": "24시 팔용feel동물병원",
+     "distance_m": 323
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  }
+ ],
+ "names": [
+  {
+   "id": "3ed16d83-dfb5-4858-aba4-8d8343759762",
+   "name": "몽니드",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽니드",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 용지로***번길 *, 한성빌딩 ***호 (용호동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.230304,
+    "lon": 128.681309,
+    "nearest_vet": {
+     "name": "참좋은 동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "공개된 이용 후기와 가격표가 비교적 잘 보이고 중·대형견 미용도 안내돼 있어, **처음 맡기거나 미용실을 꼼꼼히 비교하고 싶을 때** 우선 추천해요."
+    }
+   ]
+  },
+  {
+   "id": "f9af27da-fa7c-4b11-acb2-667f657ada48",
+   "name": "벨르시앙 창원점",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "벨르시앙",
+    "match_step": 0,
+    "address": "경상남도 창원시 의창구 용동로 **, ***호 (사림동)",
+    "licensed_on": "2022-02-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.238466,
+    "lon": 128.70078,
+    "nearest_vet": {
+     "name": "탑 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "폐업 이튿날(2022-02-23) 같은 용동로·사림동에 \"벨르시앙\"으로 다시 등록해 영업 중이다",
+    "date": "2026-12-27"
+   },
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 벨르시앙 창원점 | 토탈 케어(유치원, 호텔, 데이케어) 제공, 100% 예약제 | 의창구 사림동 |"
+    }
+   ]
+  },
+  {
+   "id": "1cd0f32f-50e8-4b0a-ab63-e6bda063c5c6",
+   "name": "더아트펫 애견미용학원 창원점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8dda2734-b92a-4032-970e-300db858be3a",
+   "name": "개스트살롱",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개스트살롱",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 비음로 ***, ***호 (사파정동, 성산 반도유보라 아이비파크)",
+    "licensed_on": "2024-09-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.219136,
+    "lon": 128.709268,
+    "nearest_vet": {
+     "name": "서울동물병원",
+     "distance_m": 1011
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a2d08ab5-2a9c-49a7-9a28-fa919e6cc886",
+   "name": "개르띠에",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개르띠에",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 신항*로 **-**, 센트럴타워 ***호 (용원동)",
+    "licensed_on": "2022-02-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.087192,
+    "lon": 128.815882,
+    "nearest_vet": {
+     "name": "신항동물병원",
+     "distance_m": 60
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 개르띠에 | 비숑 및 대형견 미용 전문, 스파 서비스 제공 | 진해구 용원동 |"
+    }
+   ]
+  },
+  {
+   "id": "a82e3b7f-80c1-4119-b4f9-e5a49e1a0268",
+   "name": "토닥토닥 강아지미용실",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "토닥토닥",
+    "match_step": 2,
+    "address": "경상남도 창원시 성산구 원이대로 ***, 성원아파트 *단지목욕탕상가동 *층 ***호 (상남동)",
+    "licensed_on": "2023-12-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.216676,
+    "lon": 128.692064,
+    "nearest_vet": {
+     "name": "웰빙동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 특징: 목욕, 미용, 가위컷 중심의 1인샵·예약제 안내가 확인되며, 토닥토닥 강아지미용실 인스타그램에서 스타일 사례와 문의 방법을 볼 수 있습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "토닥토닥 강아지미용실 | 성산구 일대 | 1인샵·예약제 안내 | 정확한 도로명 주소, 휴무일, 가위컷 추가금"
+    }
+   ]
+  },
+  {
+   "id": "097b4a6e-7075-4665-8d8d-71c3a23475ac",
+   "name": "동글동글애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "동글동글 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 문화남*길 *, *층 (홍문동)",
+    "licensed_on": "2022-06-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.182535,
+    "lon": 128.558744,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 332
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f207901d-43c6-402d-b36c-7eb31ad85507",
+   "name": "디어그루밍",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어 그루밍",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 창이대로***번길 *, 대동디지털황토아파트 ***동 ***호 (대방동)",
+    "licensed_on": "2026-01-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.206617,
+    "lon": 128.708746,
+    "nearest_vet": {
+     "name": "신대방동물메디컬",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e3edf529-bd5e-44bf-b95e-bb1adfd97c59",
+   "name": "말랑포포",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "말랑포포",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 원이대로***번길 *, ***동 ***호 (가음동, 창원 가음 한화 꿈에그린)",
+    "licensed_on": "2025-12-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.2083,
+    "lon": 128.69276,
+    "nearest_vet": {
+     "name": "하늘동물병원",
+     "distance_m": 542
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "751ab6d9-86bc-44fb-9f9a-dd27187f6822",
+   "name": "살롱꼬미S",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱 꼬미'S",
+    "match_step": 4,
+    "address": "경상남도 창원시 마산합포구 북성로 **, ***호 (상남동)",
+    "licensed_on": "2024-07-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.212531,
+    "lon": 128.571781,
+    "nearest_vet": {
+     "name": "새마산동물병원",
+     "distance_m": 319
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **마산합포구 홍문동 — 동글동글 애견미용실**: 하루 소수만 1:1로 케어한다고 안내하고, 당근 후기에서 예약·상담 경험을 확인할 수 있어요."
+    }
+   ]
+  },
+  {
+   "id": "e910da82-8031-4438-bdcd-7244734a9ae4",
+   "name": "까까주까",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까까주까",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 문화동**길 **, 상가*동 ***호 (창포동*가, 경남창포아파트)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.183462,
+    "lon": 128.562066,
+    "nearest_vet": {
+     "name": "아이파크 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "668a8e0d-b9dd-48a1-82db-5a90ebe78ba5",
+   "name": "마산애견미용 뭉샵",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ccbb1ed3-ef69-4d2d-bb59-4a07a1a31ec4",
+   "name": "멍그라미이발소 창원애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍그라미 이발소",
+    "match_step": 4,
+    "address": "경상남도 창원시 의창구 팔용로 ***, 삼진빌딩 *층 (팔용동)",
+    "licensed_on": "2023-05-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.260013,
+    "lon": 128.617015,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f0140256-5c00-472d-8634-aa378246051d",
+   "name": "이바우펫 창원점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bdc44089-553e-4015-8af3-cf952965abd3",
+   "name": "댕구르르 애견 미용",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕구르르",
+    "match_step": 2,
+    "address": "경상남도 창원시 마산회원구 북성로 ***, ***호 (회원동, 천지리치빌)",
+    "licensed_on": "2023-09-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.219453,
+    "lon": 128.571126,
+    "nearest_vet": {
+     "name": "회원동물메디컬센터",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "71efb0ee-c103-478f-aa9d-fdbdd74f2e23",
+   "name": "도그 애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 정동로***번길 **, 한양상가 *층 *-*, *-*호 (남산동)",
+    "licensed_on": "2023-11-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.202058,
+    "lon": 128.696821,
+    "nearest_vet": {
+     "name": "남창원동물병원",
+     "distance_m": 615
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 도그 애견미용실 | 대형견 및 특수견 미용, 가위컷, 연중무휴 운영 | 성산구 정동로 |"
+    }
+   ]
+  },
+  {
+   "id": "8a04a957-0a54-47c3-9e9b-0d73fe836317",
+   "name": "맘바이 창원점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "창원애견호텔 강아지유치원 애견미용 맘바이 창원점",
+    "match_step": 4,
+    "address": "경상남도 창원시 성산구 마디미로*번길 *, ***호 (상남동)",
+    "licensed_on": "2024-06-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.223912,
+    "lon": 128.685049,
+    "nearest_vet": {
+     "name": "경상동물병원",
+     "distance_m": 37
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "91315db5-916b-4478-9dda-f35e58c29bec",
+   "name": "모넬롱",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "모넬롱",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 도계로*번길 **, *층 (도계동)",
+    "licensed_on": "2024-03-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.256835,
+    "lon": 128.635468,
+    "nearest_vet": {
+     "name": "상아 동물메디컬",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5906791a-c64a-4ca0-a7d7-2d8d4cbd10e1",
+   "name": "카페또또",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "카페또또",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 마디미로**번길 *, 진성빌딩 *층 (상남동)",
+    "licensed_on": "2022-03-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.223053,
+    "lon": 128.684298,
+    "nearest_vet": {
+     "name": "정 메디컬 동물병원",
+     "distance_m": 129
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ab00d9ab-c6c3-4b04-8911-01dcece065df",
+   "name": "코지002",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "cozy002",
+    "match_step": 0,
+    "address": "경상남도 창원시 성산구 마디미로**번길 *, 청해프라자 **층 ****호 (상남동)",
+    "licensed_on": "2020-09-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.220367,
+    "lon": 128.683603,
+    "nearest_vet": {
+     "name": "창원메디컬동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 마디미로43번길 4 10층과 도로·건물 층이 맞는 \"cozy002\"가 영업 중이다. 영문과 한글 표기만 다르다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "2550f907-1673-4b15-a743-8581a10fc670",
+   "name": "날멍애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1b8b8aab-b08e-4e7c-b695-e21e22b3ec1c",
+   "name": "핫도그몽실",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "핫도그몽실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 가포로 **, *층 (월영동)",
+    "licensed_on": "2024-08-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177861,
+    "lon": 128.560271,
+    "nearest_vet": {
+     "name": "한강동물병원",
+     "distance_m": 138
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "740362ea-f0ab-4b72-b4a9-3fbfbf433abb",
+   "name": "댕이브",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕이브",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 양덕동*길 **-** (양덕동)",
+    "licensed_on": "2023-07-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.225579,
+    "lon": 128.588393,
+    "nearest_vet": {
+     "name": "메트로동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2a5ce581-b538-4770-b52c-454f70ca4149",
+   "name": "모아 (애견미용샵)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1ecf0dcc-d7d8-45e9-8bca-9f23de3bb0cd",
+   "name": "몽",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 장장군로 ** (장군동*가)",
+    "licensed_on": "2020-12-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.196878,
+    "lon": 128.564063,
+    "nearest_vet": {
+     "name": "데파트 동물병원",
+     "distance_m": 534
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a8882e54-7ed8-4a70-bfa7-8ca505a83b9b",
+   "name": "올리스",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "올리스",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 용지로 **, 하이페르 ***호 (중앙동)",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.224119,
+    "lon": 128.67807,
+    "nearest_vet": {
+     "name": "대방동물병원",
+     "distance_m": 66
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c99e98c-9846-4270-a2e4-cfd557abee59",
+   "name": "하몽하몽",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하몽하몽",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 *·**대로 ***, *층 (서성동)",
+    "licensed_on": "2025-05-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.202604,
+    "lon": 128.571602,
+    "nearest_vet": {
+     "name": "펫츠올 동물의료원",
+     "distance_m": 414
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4e68453a-cad0-4874-ae93-a8a85806d8a8",
+   "name": "하이 댕 그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이 댕 그루밍",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 석동로**번길 **-* (석동)",
+    "licensed_on": "2026-03-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.152949,
+    "lon": 128.701736,
+    "nearest_vet": {
+     "name": "한솔동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "033a7f2f-cd35-48bc-b3c9-c50335da00b3",
+   "name": "한일애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "한일 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 양덕로 ***, 한일동물병원 *층 (양덕동)",
+    "licensed_on": "2026-08-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.233223,
+    "lon": 128.582251,
+    "nearest_vet": {
+     "name": "한일동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "80cc6dd9-bfde-41f0-be4c-ceb0211ed21e",
+   "name": "개등바디샵",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개등바디샵",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 태복산로**번길 **, *층 ***호 (도계동, 황제빌라*차)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.255712,
+    "lon": 128.640237,
+    "nearest_vet": {
+     "name": "상아 동물메디컬",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1224d601-f596-419b-b532-e0ee70b75103",
+   "name": "깐돌이네 애견미용호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "깐돌이네 애견미용호텔",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 석전동*길 **, *층 ***호 (석전동, 서광빌라)",
+    "licensed_on": "2018-11-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.229448,
+    "lon": 128.574771,
+    "nearest_vet": {
+     "name": "창생동물병원",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b1107ae3-20eb-44f7-b349-8da20f9d1878",
+   "name": "꽃내음나개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃내음나개",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 진해대로***번길 *, *층 (석동)",
+    "licensed_on": "2025-10-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.158202,
+    "lon": 128.701535,
+    "nearest_vet": {
+     "name": "쿨펫동물병원",
+     "distance_m": 254
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3ab25163-9303-4e6d-b10b-8a1f296dcb33",
+   "name": "네이버 지도",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e283fd41-7d84-408b-a176-94e0838085a0",
+   "name": "더아트펫애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d4a036e4-1ee4-4843-b984-0780a817b151",
+   "name": "디반식스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디반식스",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 상남로***번길 *, *층 (신월동)",
+    "licensed_on": "2019-01-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.2331,
+    "lon": 128.691247,
+    "nearest_vet": {
+     "name": "탑 동물병원",
+     "distance_m": 1053
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "435e7bf5-0b87-45e6-815e-9737df1d5a28",
+   "name": "디어뚜뚜애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어뚜뚜",
+    "match_step": 2,
+    "address": "경상남도 창원시 의창구 북면 동전로 **, ***호",
+    "licensed_on": "2021-09-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.298043,
+    "lon": 128.594401,
+    "nearest_vet": {
+     "name": "감계동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "47cf8a5f-e7b0-41fb-93d7-12b343377bc8",
+   "name": "멍뭉미",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉미",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 합성옛길 ** (양덕동)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.235257,
+    "lon": 128.582045,
+    "nearest_vet": {
+     "name": "한일동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c5dfc7c-16b3-40b8-9b06-15039941dae5",
+   "name": "몽니드 창원본점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽니드",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 용지로***번길 *, 한성빌딩 ***호 (용호동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.230304,
+    "lon": 128.681309,
+    "nearest_vet": {
+     "name": "참좋은 동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "92c8cfa4-ddcf-40ff-90af-9f79ff667a40",
+   "name": "뭉샵",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a95af27b-15e5-42d4-b242-cf364bee1df4",
+   "name": "미호미소",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미호미소",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 도계로**번길 *, *층 ***호 (도계동, 대영상가빌라)",
+    "licensed_on": "2025-07-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.259799,
+    "lon": 128.634156,
+    "nearest_vet": {
+     "name": "유니온동물의료센터",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a380ff9e-b90b-4a97-9cbd-72e0e102aa30",
+   "name": "벨라루시 애견미용학원 창원마산점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6027705f-aa85-4c0c-a01d-8bbda9efb36c",
+   "name": "벨르시앙 창원 사림점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "023efe77-4a9c-4c5e-b806-edd03b553dce",
+   "name": "뽀도독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독(for the dog)",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 안민안길 **, ***호 (안민동, 동양상가빌라)",
+    "licensed_on": "2024-12-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187034,
+    "lon": 128.692248,
+    "nearest_vet": {
+     "name": "남창원동물병원",
+     "distance_m": 2131
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "45690f6e-4ba9-45f7-b01e-daae6541d9c0",
+   "name": "샤르멍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샤르멍",
+    "match_step": 1,
+    "address": "경상남도 창원시 의창구 남산로 **, *층 (서상동)",
+    "licensed_on": "2025-03-06",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-10-08",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.254975,
+    "lon": 128.61913,
+    "nearest_vet": {
+     "name": "24시 팔용feel동물병원",
+     "distance_m": 323
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "fb185330-90c6-45a7-a29c-87a866051554",
+   "name": "쌀롱드빼로",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "쌀롱 드 빼로",
+    "match_step": 4,
+    "address": "경상남도 창원시 의창구 원이대로**번길 **-*, ***호 (도계동, 성산빌라)",
+    "licensed_on": "2025-04-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.25762,
+    "lon": 128.635671,
+    "nearest_vet": {
+     "name": "상아 동물메디컬",
+     "distance_m": 278
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e341b0e-55b4-4941-9dc1-394fc63057cf",
+   "name": "에브리멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "에브리멍",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산회원구 삼호로 *** (석전동)",
+    "licensed_on": "2026-06-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cf80c58f-9402-4521-9923-e1b949074e37",
+   "name": "이바우펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "946b05d2-95e6-48b7-84ab-86458a5a55a4",
+   "name": "이바우펫 사이버스쿨",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bc9bda04-3ded-4b22-aa53-297d3f9c1e11",
+   "name": "인스타그램",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "**소형견 vs 대형견 전문 여부:** 대형견이나 특수견(푸들, 말티푸 등 가위컷이 중요한 견종)의 경우 해당 견종 미용 경험이 많은 곳인지 포트폴리오(인스타그램 등)를 미리 확인하시는 것이 실패 확률을 줄이는 방법입니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 특징: 목욕, 미용, 가위컷 중심의 1인샵·예약제 안내가 확인되며, 토닥토닥 강아지미용실 인스타그램에서 스타일 사례와 문의 방법을 볼 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "b238efd3-73c2-46a8-b5a2-70b5477d7f11",
+   "name": "지금처럼 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "지금처럼",
+    "match_step": 2,
+    "address": "경상남도 창원시 성산구 반지로 **, *층 (반지동)",
+    "licensed_on": "2024-07-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.241622,
+    "lon": 128.66111,
+    "nearest_vet": {
+     "name": "창원동물병원",
+     "distance_m": 973
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "54993283-c7a7-421f-8362-da59d3ad8ff8",
+   "name": "창원코리아애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e7afa09d-57f3-464b-b96d-69540d94f09e",
+   "name": "창원하츠애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "643f0be0-71d3-4ad9-a28f-130d8e5d46d9",
+   "name": "포포펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포포펫살롱",
+    "match_step": 1,
+    "address": "경상남도 창원시 성산구 원이대로 ***, 더시티세븐 *층 E-***호 (대원동)",
+    "licensed_on": "2023-11-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.240044,
+    "lon": 128.652888,
+    "nearest_vet": {
+     "name": "창원동물병원",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "119c462c-0ecc-4eff-9b6b-624ea7a4227b",
+   "name": "하이몽애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이몽 애견미용실",
+    "match_step": 1,
+    "address": "경상남도 창원시 마산합포구 월영남로 **-*, *층 (해운동)",
+    "licensed_on": "2023-07-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177595,
+    "lon": 128.558646,
+    "nearest_vet": {
+     "name": "한강동물병원",
+     "distance_m": 61
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "81cc0054-5943-4e3f-9212-de8563789a39",
+   "name": "화려하개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "화려하개",
+    "match_step": 1,
+    "address": "경상남도 창원시 진해구 덕산로**번길 **, ***호 (자은동)",
+    "licensed_on": "2024-04-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.147122,
+    "lon": 128.706206,
+    "nearest_vet": {
+     "name": "진해동물의료센터",
+     "distance_m": 62
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

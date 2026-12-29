@@ -1,0 +1,3120 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-guri",
+  "name": "구리시",
+  "address_prefixes": [
+   "경기도 구리시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-guri",
+  "text": "구리 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 47,
+  "registered_open": 32,
+  "registered_not_open": 2,
+  "other_pet_license": 2,
+  "not_in_ledger": 11,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 1,
+   "not_business": 0,
+   "unverified": 10
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 30,
+  "registered_not_open": 2,
+  "other_pet_license": 2,
+  "human_lodging": 0,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 32,
+   "registered_not_open": 2,
+   "other_pet_license": 2,
+   "human_lodging": 0,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "f143fcee-d229-487b-9723-26ee8dde8905",
+   "name": "101애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f143fcee-d229-487b-9723-26ee8dde8905"
+   ],
+   "names": [
+    "101애견미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "101 애견미용",
+    "match_step": 1,
+    "address": "경기도 구리시 원수택로**번길 **, *층 (수택동)",
+    "licensed_on": "2020-04-14",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.595793,
+    "lon": 127.142723,
+    "nearest_vet": {
+     "name": "구리동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1e0c3546-e728-4699-8a43-8b5c3a32c1fb",
+   "name": "갈매 다드멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "1e0c3546-e728-4699-8a43-8b5c3a32c1fb"
+   ],
+   "names": [
+    "갈매 다드멍"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다드멍",
+    "match_step": 4,
+    "address": "경기도 구리시 갈매중앙로 ***, 상가 *층 ***호 (갈매동, 한라비발디)",
+    "licensed_on": "2024-01-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63634,
+    "lon": 127.119492,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 675
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7a3c5244-5979-4caf-b69d-c148795ad933",
+   "name": "갈매동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7a3c5244-5979-4caf-b69d-c148795ad933"
+   ],
+   "names": [
+    "갈매동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "갈매동물병원",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매중앙로 **, 이룸넘버원리치안 ***호 (갈매동)",
+    "licensed_on": "2018-10-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315295088",
+    "work_type": null,
+    "lat": 37.630319,
+    "lon": 127.117061,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "337e9cd6-6f9f-4953-accf-e35b131ea396",
+   "name": "난이꾸꾸 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "337e9cd6-6f9f-4953-accf-e35b131ea396"
+   ],
+   "names": [
+    "난이꾸꾸 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "난이꾸꾸 애견미용실",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘북로 ***, C동 ***호 (갈매동, 갈매역아이파크)",
+    "licensed_on": "2020-12-23",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634485,
+    "lon": 127.117174,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 418
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "61398c0d-d754-40f5-8bc6-a0bb24698b9f",
+   "name": "내강아지애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "61398c0d-d754-40f5-8bc6-a0bb24698b9f",
+    "79931bcd-dca2-48f2-ba2d-44a14ce91a07"
+   ],
+   "names": [
+    "내강아지애견미용",
+    "내강아지"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "내강아지",
+    "match_step": 2,
+    "address": "경기도 구리시 갈매순환로***번길 **-*, ***호 (갈매동)",
+    "licensed_on": "2021-04-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315296881",
+    "work_type": null,
+    "lat": 37.63774,
+    "lon": 127.122785,
+    "nearest_vet": {
+     "name": "본바른 동물의료센터",
+     "distance_m": 909
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "98001ae3-0afa-48f7-8367-db99fe9b3d99",
+   "name": "달봉이펫샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "98001ae3-0afa-48f7-8367-db99fe9b3d99"
+   ],
+   "names": [
+    "달봉이펫샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "달봉이펫샵",
+    "match_step": 1,
+    "address": "경기도 구리시 검배로**번길 ** (수택동)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315557337",
+    "work_type": null,
+    "lat": 37.593968,
+    "lon": 127.146446,
+    "nearest_vet": {
+     "name": "안심동물 치과센터",
+     "distance_m": 319
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "82d337c0-48be-46ae-ad3b-550988c5cd4e",
+   "name": "대방 Puppy Grooming",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "82d337c0-48be-46ae-ad3b-550988c5cd4e"
+   ],
+   "names": [
+    "대방 Puppy Grooming"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "대방 Puppy Grooming",
+    "match_step": 1,
+    "address": "경기도 구리시 산마루로 *, 대방디엠시티 ***호 (갈매동)",
+    "licensed_on": "2020-03-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315750923",
+    "work_type": null,
+    "lat": 37.632306,
+    "lon": 127.115503,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "00dfa90a-a09a-43a7-86d0-d1b58d584e9c",
+   "name": "댕댕그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "00dfa90a-a09a-43a7-86d0-d1b58d584e9c"
+   ],
+   "names": [
+    "댕댕그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕그루밍",
+    "match_step": 1,
+    "address": "경기도 구리시 이문안로**번길 **-* (수택동)",
+    "licensed_on": "2020-09-08",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.592437,
+    "lon": 127.142673,
+    "nearest_vet": {
+     "name": "내친구동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7d5d28f7-8815-42ba-8183-9dcb10939df0",
+   "name": "댕댕러브펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7d5d28f7-8815-42ba-8183-9dcb10939df0"
+   ],
+   "names": [
+    "댕댕러브펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕러브펫",
+    "match_step": 1,
+    "address": "경기도 구리시 장자대로**번길 **, 새롬프라자**차 ***호 (수택동)",
+    "licensed_on": "2018-10-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315576767",
+    "work_type": null,
+    "lat": 37.586658,
+    "lon": 127.139053,
+    "nearest_vet": {
+     "name": "프라임동물병원",
+     "distance_m": 75
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "5cc4f10b-bd7a-4fc7-b13a-5e18a107ec23",
+   "name": "라앤도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "5cc4f10b-bd7a-4fc7-b13a-5e18a107ec23"
+   ],
+   "names": [
+    "라앤도그"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "RANDOG(라앤도그)",
+    "match_step": 4,
+    "address": "경기도 구리시 장자대로**번길 **, *층 ***호 (교문동)",
+    "licensed_on": "2023-04-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315663888",
+    "work_type": null,
+    "lat": 37.589393,
+    "lon": 127.132238,
+    "nearest_vet": {
+     "name": "시티종합동물병원",
+     "distance_m": 308
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "56938a51-f5a7-48f2-a7c9-f97abdcf082e",
+   "name": "레몬이네그루밍샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "56938a51-f5a7-48f2-a7c9-f97abdcf082e"
+   ],
+   "names": [
+    "레몬이네그루밍샵"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "레몬이네 그루밍샵",
+    "match_step": 1,
+    "address": "경기도 구리시 건원대로**번길 **, 천상재 ***호 (인창동)",
+    "licensed_on": "2019-01-17",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.607122,
+    "lon": 127.138512,
+    "nearest_vet": {
+     "name": "가람동물병원",
+     "distance_m": 284
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c0f0314f-5d3e-4c3f-96a8-591bbf0ee95b",
+   "name": "루나 펫 살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c0f0314f-5d3e-4c3f-96a8-591bbf0ee95b"
+   ],
+   "names": [
+    "루나 펫 살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루나 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 구리시 동구릉로 ***, ***-*, *호 (인창동, 건영아파트상가동)",
+    "licensed_on": "2026-07-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.612417,
+    "lon": 127.136713,
+    "nearest_vet": {
+     "name": "래플즈 동물병원",
+     "distance_m": 288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "924bc0bd-b122-449f-8308-18289eef8a9b",
+   "name": "루미살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "924bc0bd-b122-449f-8308-18289eef8a9b"
+   ],
+   "names": [
+    "루미살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루미살롱",
+    "match_step": 1,
+    "address": "경기도 구리시 체육관로 ***-*, 구리오피스텔 ***-*호 (교문동)",
+    "licensed_on": "2020-04-09",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.596902,
+    "lon": 127.136341,
+    "nearest_vet": {
+     "name": "하일동물병원",
+     "distance_m": 390
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f5d0a174-0843-4e0b-834c-b8ee85fe3671",
+   "name": "마담펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f5d0a174-0843-4e0b-834c-b8ee85fe3671"
+   ],
+   "names": [
+    "마담펫"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마담펫",
+    "match_step": 1,
+    "address": "경기도 구리시 장자대로*번길 *-*, *층 (교문동)",
+    "licensed_on": "2019-07-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315539908",
+    "work_type": null,
+    "lat": 37.587993,
+    "lon": 127.130985,
+    "nearest_vet": {
+     "name": "시티종합동물병원",
+     "distance_m": 490
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "21faab17-1660-40c2-8736-636434c658a2",
+   "name": "모락 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "21faab17-1660-40c2-8736-636434c658a2"
+   ],
+   "names": [
+    "모락 애견미용실"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모락 애견미용실",
+    "match_step": 1,
+    "address": "경기도 구리시 장자호수길 **, 금호아파트 상가동 ***호 (수택동)",
+    "licensed_on": "2025-06-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.585493,
+    "lon": 127.139069,
+    "nearest_vet": {
+     "name": "프라임동물병원",
+     "distance_m": 201
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3c6690e8-f8de-4321-bdfc-95c6b4fef5e6",
+   "name": "부티나개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3c6690e8-f8de-4321-bdfc-95c6b4fef5e6"
+   ],
+   "names": [
+    "부티나개"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "부티나개",
+    "match_step": 1,
+    "address": "경기도 구리시 원수택로**번길 *, *층 (수택동)",
+    "licensed_on": "2018-06-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.594527,
+    "lon": 127.139071,
+    "nearest_vet": {
+     "name": "내친구동물병원",
+     "distance_m": 474
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "74d9a2e1-d590-4ec9-8343-d3af2b729c8d",
+   "name": "블링블링",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "74d9a2e1-d590-4ec9-8343-d3af2b729c8d"
+   ],
+   "names": [
+    "블링블링"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "블링 블링",
+    "match_step": 1,
+    "address": "경기도 구리시 동구릉로 ***-*, 현대아파트 상가동 *층 ***호 (인창동)",
+    "licensed_on": "2022-04-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315510251",
+    "work_type": null,
+    "lat": 37.609177,
+    "lon": 127.137136,
+    "nearest_vet": {
+     "name": "래플즈 동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c967407b-2ff2-48aa-91c7-c4450c4313e7",
+   "name": "뽀몽뽀몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c967407b-2ff2-48aa-91c7-c4450c4313e7"
+   ],
+   "names": [
+    "뽀몽뽀몽"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀몽뽀몽",
+    "match_step": 1,
+    "address": "경기도 구리시 체육관로 **, 상가동 *층 *** 일부호 (교문동, 하나아파트)",
+    "licensed_on": "2025-06-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.591078,
+    "lon": 127.137064,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 355
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b1b09f1e-c281-4717-b06b-8f7de0fc8884",
+   "name": "살롱드멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1b09f1e-c281-4717-b06b-8f7de0fc8884"
+   ],
+   "names": [
+    "살롱드멍"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드멍",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로 ***, 힐스테이트 갈매역 스칸센 *층 ***호 (갈매동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.635561,
+    "lon": 127.122717,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 767
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "63646cd1-9d58-4dc9-afb5-7c1da7af112a",
+   "name": "아나봄펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "63646cd1-9d58-4dc9-afb5-7c1da7af112a"
+   ],
+   "names": [
+    "아나봄펫살롱"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아나봄 펫살롱",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘북로 ***, 갈매역아이파크 에비뉴상가 A동 ***호 (갈매동, 갈매역아이파크)",
+    "licensed_on": "2023-11-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634485,
+    "lon": 127.117174,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 418
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c988afa2-ae77-4ead-9f31-1d7e9ca606ba",
+   "name": "아르멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c988afa2-ae77-4ead-9f31-1d7e9ca606ba"
+   ],
+   "names": [
+    "아르멍"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아르멍",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘북로 ***, D동 *층 **호 (갈매동, 갈매역아이파크)",
+    "licensed_on": "2022-07-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634485,
+    "lon": 127.117174,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 418
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a5750eba-d412-46ed-aae3-a094e707ce7f",
+   "name": "아마존애견미용학원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a5750eba-d412-46ed-aae3-a094e707ce7f"
+   ],
+   "names": [
+    "아마존애견미용학원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아마존",
+    "match_step": 2,
+    "address": "경기도 구리시 경춘로 *** (교문동)",
+    "licensed_on": "2018-05-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315640075",
+    "work_type": null,
+    "lat": 37.600621,
+    "lon": 127.12957,
+    "nearest_vet": {
+     "name": "아마존동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aff947cd-33cb-4ba9-bf68-bf037aae804a",
+   "name": "아트멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aff947cd-33cb-4ba9-bf68-bf037aae804a"
+   ],
+   "names": [
+    "아트멍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아트멍 이문안점",
+    "match_step": 1,
+    "address": "경기도 구리시 안골로*번길 **, *층 (교문동)",
+    "licensed_on": "2022-03-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.594591,
+    "lon": 127.132914,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "61b51e4c-d23b-4210-8d98-8efabdcd0459",
+   "name": "언니네애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "61b51e4c-d23b-4210-8d98-8efabdcd0459"
+   ],
+   "names": [
+    "언니네애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "언니네 애견미용실",
+    "match_step": 1,
+    "address": "경기도 구리시 벌말로***번길 **, 메인프라자 *층 ***호 (토평동)",
+    "licensed_on": "2018-10-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315161602",
+    "work_type": null,
+    "lat": 37.590664,
+    "lon": 127.144801,
+    "nearest_vet": {
+     "name": "오블리 동물병원",
+     "distance_m": 166
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "85b327f8-4e53-44d0-8782-2386ce5fa1f5",
+   "name": "이뻐진개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "85b327f8-4e53-44d0-8782-2386ce5fa1f5"
+   ],
+   "names": [
+    "이뻐진개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이뻐진개",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로 *, 마들타워 ***호 (갈매동)",
+    "licensed_on": "2021-12-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.626197,
+    "lon": 127.111199,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 687
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "52ea2c1d-8a92-4620-a47e-f2d2047af6e5",
+   "name": "이쁘당개 강아지미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "52ea2c1d-8a92-4620-a47e-f2d2047af6e5",
+    "133d5faf-307a-4bf2-8ced-66a84909eaf1"
+   ],
+   "names": [
+    "이쁘당개 강아지미용실",
+    "이쁘당개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘당개 애견샵",
+    "match_step": 2,
+    "address": "경기도 구리시 갈매중앙로 **, 이룸넘버원리치안 ***호 (갈매동)",
+    "licensed_on": "2018-10-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315733256",
+    "work_type": null,
+    "lat": 37.630319,
+    "lon": 127.117061,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7e3322bc-1701-4294-bab9-77bdff31dfea",
+   "name": "파트라슈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7e3322bc-1701-4294-bab9-77bdff31dfea"
+   ],
+   "names": [
+    "파트라슈"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "파트라슈",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로***번길 **-**, ***호 (갈매동)",
+    "licensed_on": "2022-09-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.638037,
+    "lon": 127.121974,
+    "nearest_vet": {
+     "name": "본바른 동물의료센터",
+     "distance_m": 905
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "c4e8c0b2-553f-4cd9-8003-fbd3797f65dc",
+   "name": "포엘몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c4e8c0b2-553f-4cd9-8003-fbd3797f65dc"
+   ],
+   "names": [
+    "포엘몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포엘몽",
+    "match_step": 1,
+    "address": "경기도 구리시 검배로**번길 **-*, 경기부동산 *층 우측호 (수택동)",
+    "licensed_on": "2022-09-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.596064,
+    "lon": 127.144843,
+    "nearest_vet": {
+     "name": "안심동물 치과센터",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "fc6545e4-1c0a-49e8-8275-d3a7d05af208",
+   "name": "해피트리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "fc6545e4-1c0a-49e8-8275-d3a7d05af208"
+   ],
+   "names": [
+    "해피트리"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "HAPPY TREE(해피트리)",
+    "match_step": 4,
+    "address": "경기도 구리시 이문안로 **, *층 *호 (교문동, 한성아파트)",
+    "licensed_on": "2018-10-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315145757",
+    "work_type": null,
+    "lat": 37.593477,
+    "lon": 127.136833,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9ec2e4b0-1147-4f4d-b1dc-326e41e95043",
+   "name": "호텔댕루나",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9ec2e4b0-1147-4f4d-b1dc-326e41e95043"
+   ],
+   "names": [
+    "호텔댕루나"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "호텔댕루나",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로***번길 *, *층 (갈매동)",
+    "licensed_on": "2022-05-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.630433,
+    "lon": 127.121198,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f4f63226-1945-47b9-98e6-5460dec6738e",
+   "name": "말자네애견미용",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f4f63226-1945-47b9-98e6-5460dec6738e"
+   ],
+   "names": [
+    "말자네애견미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "말자네애견미용",
+    "match_step": 1,
+    "address": "경기도 구리시 이문안로***번길 ** (수택동)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2021-10-18",
+    "phone": "0315650345",
+    "work_type": null,
+    "lat": 37.593077,
+    "lon": 127.145739,
+    "nearest_vet": {
+     "name": "오블리 동물병원",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "5e39221e-f275-437d-b746-54cec78aa646",
+   "name": "해피멍멍",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5e39221e-f275-437d-b746-54cec78aa646"
+   ],
+   "names": [
+    "해피멍멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "해피멍멍",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매중앙로 ***, 상가*동 ***호 (갈매동, 한라비발디)",
+    "licensed_on": "2018-11-26",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-01-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63634,
+    "lon": 127.119492,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 675
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "09253821-08de-47e6-b5ed-b93c1bb54dbd",
+   "name": "24시 더케어 동물의료센터",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "09253821-08de-47e6-b5ed-b93c1bb54dbd"
+   ],
+   "names": [
+    "24시 더케어 동물의료센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "동물병원",
+    "name": "24시 더케어 동물의료센터",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘로 294, 1층-3층 (수택동)",
+    "licensed_on": "2017-05-08",
+    "years": 9,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315168585",
+    "work_type": null,
+    "lat": 37.603281,
+    "lon": 127.147349,
+    "nearest_vet": {
+     "name": "24시 더케어 동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a872e585-c823-4032-977e-ba1720330e89",
+   "name": "아르밤펫",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a872e585-c823-4032-977e-ba1720330e89"
+   ],
+   "names": [
+    "아르밤펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아르밤 펫",
+    "match_step": 1,
+    "address": "경기도 구리시 응달말로 **, b동 *층 ***호 (인창동, 테라팰리스 Ⅱ)",
+    "licensed_on": "2022-03-11",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-06-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.603575,
+    "lon": 127.135067,
+    "nearest_vet": {
+     "name": "하일동물병원",
+     "distance_m": 424
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aaa53211-6721-4b62-b4e9-773c228e3499",
+   "name": "허숙희네",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "aaa53211-6721-4b62-b4e9-773c228e3499"
+   ],
+   "names": [
+    "허숙희네"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "남양주시",
+    "name": "허숙희네",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 남양주시 경춘로 ***, 힐스테이트 지금디포레 *층 ****호 (다산동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "21faab17-1660-40c2-8736-636434c658a2",
+   "name": "모락 애견미용실",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "모락 애견미용실",
+    "match_step": 1,
+    "address": "경기도 구리시 장자호수길 **, 금호아파트 상가동 ***호 (수택동)",
+    "licensed_on": "2025-06-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.585493,
+    "lon": 127.139069,
+    "nearest_vet": {
+     "name": "프라임동물병원",
+     "distance_m": 201
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1e0c3546-e728-4699-8a43-8b5c3a32c1fb",
+   "name": "갈매 다드멍",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "다드멍",
+    "match_step": 4,
+    "address": "경기도 구리시 갈매중앙로 ***, 상가 *층 ***호 (갈매동, 한라비발디)",
+    "licensed_on": "2024-01-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63634,
+    "lon": 127.119492,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 675
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c6690e8-f8de-4321-bdfc-95c6b4fef5e6",
+   "name": "부티나개",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "부티나개",
+    "match_step": 1,
+    "address": "경기도 구리시 원수택로**번길 *, *층 (수택동)",
+    "licensed_on": "2018-06-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.594527,
+    "lon": 127.139071,
+    "nearest_vet": {
+     "name": "내친구동물병원",
+     "distance_m": 474
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5cc4f10b-bd7a-4fc7-b13a-5e18a107ec23",
+   "name": "라앤도그",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "RANDOG(라앤도그)",
+    "match_step": 4,
+    "address": "경기도 구리시 장자대로**번길 **, *층 ***호 (교문동)",
+    "licensed_on": "2023-04-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315663888",
+    "work_type": null,
+    "lat": 37.589393,
+    "lon": 127.132238,
+    "nearest_vet": {
+     "name": "시티종합동물병원",
+     "distance_m": 308
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c988afa2-ae77-4ead-9f31-1d7e9ca606ba",
+   "name": "아르멍",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아르멍",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘북로 ***, D동 *층 **호 (갈매동, 갈매역아이파크)",
+    "licensed_on": "2022-07-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634485,
+    "lon": 127.117174,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 418
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "56938a51-f5a7-48f2-a7c9-f97abdcf082e",
+   "name": "레몬이네그루밍샵",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "레몬이네 그루밍샵",
+    "match_step": 1,
+    "address": "경기도 구리시 건원대로**번길 **, 천상재 ***호 (인창동)",
+    "licensed_on": "2019-01-17",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.607122,
+    "lon": 127.138512,
+    "nearest_vet": {
+     "name": "가람동물병원",
+     "distance_m": 284
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "강아지 스파와 팩도 가능하고, 소형견부터 대형견까지 미용할 수 있다고 합니다."
+    }
+   ]
+  },
+  {
+   "id": "63646cd1-9d58-4dc9-afb5-7c1da7af112a",
+   "name": "아나봄펫살롱",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아나봄 펫살롱",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘북로 ***, 갈매역아이파크 에비뉴상가 A동 ***호 (갈매동, 갈매역아이파크)",
+    "licensed_on": "2023-11-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634485,
+    "lon": 127.117174,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 418
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc6545e4-1c0a-49e8-8275-d3a7d05af208",
+   "name": "해피트리",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "HAPPY TREE(해피트리)",
+    "match_step": 4,
+    "address": "경기도 구리시 이문안로 **, *층 *호 (교문동, 한성아파트)",
+    "licensed_on": "2018-10-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315145757",
+    "work_type": null,
+    "lat": 37.593477,
+    "lon": 127.136833,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "**예약제·오픈형 미용실**이고, 아이가 미용을 많이 거부하면 무리하게 진행하지 않는다고 안내하고 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "1:1 맞춤 케어를 내세우고, 공개된 가격은 소형견 미용 **25,000원부터**예요."
+    }
+   ]
+  },
+  {
+   "id": "f143fcee-d229-487b-9723-26ee8dde8905",
+   "name": "101애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "101 애견미용",
+    "match_step": 1,
+    "address": "경기도 구리시 원수택로**번길 **, *층 (수택동)",
+    "licensed_on": "2020-04-14",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.595793,
+    "lon": 127.142723,
+    "nearest_vet": {
+     "name": "구리동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "924bc0bd-b122-449f-8308-18289eef8a9b",
+   "name": "루미살롱",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루미살롱",
+    "match_step": 1,
+    "address": "경기도 구리시 체육관로 ***-*, 구리오피스텔 ***-*호 (교문동)",
+    "licensed_on": "2020-04-09",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.596902,
+    "lon": 127.136341,
+    "nearest_vet": {
+     "name": "하일동물병원",
+     "distance_m": 390
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c4e8c0b2-553f-4cd9-8003-fbd3797f65dc",
+   "name": "포엘몽",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포엘몽",
+    "match_step": 1,
+    "address": "경기도 구리시 검배로**번길 **-*, 경기부동산 *층 우측호 (수택동)",
+    "licensed_on": "2022-09-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.596064,
+    "lon": 127.144843,
+    "nearest_vet": {
+     "name": "안심동물 치과센터",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "92f39405-d2ff-4e1c-b8ef-da6e0003d02e",
+   "name": "이쁜이애견미용",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b1b09f1e-c281-4717-b06b-8f7de0fc8884",
+   "name": "살롱드멍",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드멍",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로 ***, 힐스테이트 갈매역 스칸센 *층 ***호 (갈매동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.635561,
+    "lon": 127.122717,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 767
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d5d28f7-8815-42ba-8183-9dcb10939df0",
+   "name": "댕댕러브펫",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕러브펫",
+    "match_step": 1,
+    "address": "경기도 구리시 장자대로**번길 **, 새롬프라자**차 ***호 (수택동)",
+    "licensed_on": "2018-10-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315576767",
+    "work_type": null,
+    "lat": 37.586658,
+    "lon": 127.139053,
+    "nearest_vet": {
+     "name": "프라임동물병원",
+     "distance_m": 75
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "61b51e4c-d23b-4210-8d98-8efabdcd0459",
+   "name": "언니네애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "언니네 애견미용실",
+    "match_step": 1,
+    "address": "경기도 구리시 벌말로***번길 **, 메인프라자 *층 ***호 (토평동)",
+    "licensed_on": "2018-10-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315161602",
+    "work_type": null,
+    "lat": 37.590664,
+    "lon": 127.144801,
+    "nearest_vet": {
+     "name": "오블리 동물병원",
+     "distance_m": 166
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "74d9a2e1-d590-4ec9-8343-d3af2b729c8d",
+   "name": "블링블링",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "블링 블링",
+    "match_step": 1,
+    "address": "경기도 구리시 동구릉로 ***-*, 현대아파트 상가동 *층 ***호 (인창동)",
+    "licensed_on": "2022-04-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315510251",
+    "work_type": null,
+    "lat": 37.609177,
+    "lon": 127.137136,
+    "nearest_vet": {
+     "name": "래플즈 동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "355b8680-3777-4c29-9df6-4c57c04ab9c2",
+   "name": "그루밍독",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c967407b-2ff2-48aa-91c7-c4450c4313e7",
+   "name": "뽀몽뽀몽",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀몽뽀몽",
+    "match_step": 1,
+    "address": "경기도 구리시 체육관로 **, 상가동 *층 *** 일부호 (교문동, 하나아파트)",
+    "licensed_on": "2025-06-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.591078,
+    "lon": 127.137064,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 355
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "52ea2c1d-8a92-4620-a47e-f2d2047af6e5",
+   "name": "이쁘당개 강아지미용실",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘당개 애견샵",
+    "match_step": 2,
+    "address": "경기도 구리시 갈매중앙로 **, 이룸넘버원리치안 ***호 (갈매동)",
+    "licensed_on": "2018-10-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315733256",
+    "work_type": null,
+    "lat": 37.630319,
+    "lon": 127.117061,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7e3322bc-1701-4294-bab9-77bdff31dfea",
+   "name": "파트라슈",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "파트라슈",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로***번길 **-**, ***호 (갈매동)",
+    "licensed_on": "2022-09-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.638037,
+    "lon": 127.121974,
+    "nearest_vet": {
+     "name": "본바른 동물의료센터",
+     "distance_m": 905
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "61398c0d-d754-40f5-8bc6-a0bb24698b9f",
+   "name": "내강아지애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "내강아지",
+    "match_step": 2,
+    "address": "경기도 구리시 갈매순환로***번길 **-*, ***호 (갈매동)",
+    "licensed_on": "2021-04-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315296881",
+    "work_type": null,
+    "lat": 37.63774,
+    "lon": 127.122785,
+    "nearest_vet": {
+     "name": "본바른 동물의료센터",
+     "distance_m": 909
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f4f63226-1945-47b9-98e6-5460dec6738e",
+   "name": "말자네애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "말자네애견미용",
+    "match_step": 1,
+    "address": "경기도 구리시 이문안로***번길 ** (수택동)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2021-10-18",
+    "phone": "0315650345",
+    "work_type": null,
+    "lat": 37.593077,
+    "lon": 127.145739,
+    "nearest_vet": {
+     "name": "오블리 동물병원",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "9ec2e4b0-1147-4f4d-b1dc-326e41e95043",
+   "name": "호텔댕루나",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "호텔댕루나",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로***번길 *, *층 (갈매동)",
+    "licensed_on": "2022-05-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.630433,
+    "lon": 127.121198,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "98001ae3-0afa-48f7-8367-db99fe9b3d99",
+   "name": "달봉이펫샵",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "달봉이펫샵",
+    "match_step": 1,
+    "address": "경기도 구리시 검배로**번길 ** (수택동)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315557337",
+    "work_type": null,
+    "lat": 37.593968,
+    "lon": 127.146446,
+    "nearest_vet": {
+     "name": "안심동물 치과센터",
+     "distance_m": 319
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0b4bfb74-2de8-4201-971e-ebc357cdd6b2",
+   "name": "댕그레",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f5d0a174-0843-4e0b-834c-b8ee85fe3671",
+   "name": "마담펫",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마담펫",
+    "match_step": 1,
+    "address": "경기도 구리시 장자대로*번길 *-*, *층 (교문동)",
+    "licensed_on": "2019-07-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315539908",
+    "work_type": null,
+    "lat": 37.587993,
+    "lon": 127.130985,
+    "nearest_vet": {
+     "name": "시티종합동물병원",
+     "distance_m": 490
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aff947cd-33cb-4ba9-bf68-bf037aae804a",
+   "name": "아트멍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아트멍 이문안점",
+    "match_step": 1,
+    "address": "경기도 구리시 안골로*번길 **, *층 (교문동)",
+    "licensed_on": "2022-03-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.594591,
+    "lon": 127.132914,
+    "nearest_vet": {
+     "name": "건국동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ebaec578-431c-4b1b-809d-080673d91bb1",
+   "name": "프로펫애견미용학원 구리점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "09253821-08de-47e6-b5ed-b93c1bb54dbd",
+   "name": "24시 더케어 동물의료센터",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "동물병원",
+    "name": "24시 더케어 동물의료센터",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘로 294, 1층-3층 (수택동)",
+    "licensed_on": "2017-05-08",
+    "years": 9,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315168585",
+    "work_type": null,
+    "lat": 37.603281,
+    "lon": 127.147349,
+    "nearest_vet": {
+     "name": "24시 더케어 동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a3c5244-5979-4caf-b69d-c148795ad933",
+   "name": "갈매동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "갈매동물병원",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매중앙로 **, 이룸넘버원리치안 ***호 (갈매동)",
+    "licensed_on": "2018-10-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315295088",
+    "work_type": null,
+    "lat": 37.630319,
+    "lon": 127.117061,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e5443f26-d2a6-41c0-9562-b6c50f74b2ce",
+   "name": "구리애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bec8a54c-97d1-4a38-a488-d885dc7be200",
+   "name": "구리에이스애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "337e9cd6-6f9f-4953-accf-e35b131ea396",
+   "name": "난이꾸꾸 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "난이꾸꾸 애견미용실",
+    "match_step": 1,
+    "address": "경기도 구리시 경춘북로 ***, C동 ***호 (갈매동, 갈매역아이파크)",
+    "licensed_on": "2020-12-23",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634485,
+    "lon": 127.117174,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 418
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "79931bcd-dca2-48f2-ba2d-44a14ce91a07",
+   "name": "내강아지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "내강아지",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로***번길 **-*, ***호 (갈매동)",
+    "licensed_on": "2021-04-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315296881",
+    "work_type": null,
+    "lat": 37.63774,
+    "lon": 127.122785,
+    "nearest_vet": {
+     "name": "본바른 동물의료센터",
+     "distance_m": 909
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "82d337c0-48be-46ae-ad3b-550988c5cd4e",
+   "name": "대방 Puppy Grooming",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "대방 Puppy Grooming",
+    "match_step": 1,
+    "address": "경기도 구리시 산마루로 *, 대방디엠시티 ***호 (갈매동)",
+    "licensed_on": "2020-03-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315750923",
+    "work_type": null,
+    "lat": 37.632306,
+    "lon": 127.115503,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "00dfa90a-a09a-43a7-86d0-d1b58d584e9c",
+   "name": "댕댕그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕그루밍",
+    "match_step": 1,
+    "address": "경기도 구리시 이문안로**번길 **-* (수택동)",
+    "licensed_on": "2020-09-08",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.592437,
+    "lon": 127.142673,
+    "nearest_vet": {
+     "name": "내친구동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c0f0314f-5d3e-4c3f-96a8-591bbf0ee95b",
+   "name": "루나 펫 살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루나 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 구리시 동구릉로 ***, ***-*, *호 (인창동, 건영아파트상가동)",
+    "licensed_on": "2026-07-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.612417,
+    "lon": 127.136713,
+    "nearest_vet": {
+     "name": "래플즈 동물병원",
+     "distance_m": 288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "32644bef-2717-43da-a00e-9dc680edfa21",
+   "name": "미쓰멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "566c5569-aabb-4a03-9797-bff5900b4d88",
+   "name": "뽀송뽀송 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a872e585-c823-4032-977e-ba1720330e89",
+   "name": "아르밤펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아르밤 펫",
+    "match_step": 1,
+    "address": "경기도 구리시 응달말로 **, b동 *층 ***호 (인창동, 테라팰리스 Ⅱ)",
+    "licensed_on": "2022-03-11",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-06-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.603575,
+    "lon": 127.135067,
+    "nearest_vet": {
+     "name": "하일동물병원",
+     "distance_m": 424
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5750eba-d412-46ed-aae3-a094e707ce7f",
+   "name": "아마존애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아마존",
+    "match_step": 2,
+    "address": "경기도 구리시 경춘로 *** (교문동)",
+    "licensed_on": "2018-05-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315640075",
+    "work_type": null,
+    "lat": 37.600621,
+    "lon": 127.12957,
+    "nearest_vet": {
+     "name": "아마존동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "393c6b2c-d939-4a46-b24a-168dd85bfb8a",
+   "name": "이바우펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85b327f8-4e53-44d0-8782-2386ce5fa1f5",
+   "name": "이뻐진개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이뻐진개",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매순환로 *, 마들타워 ***호 (갈매동)",
+    "licensed_on": "2021-12-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.626197,
+    "lon": 127.111199,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 687
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a6ac82f6-aaca-4444-9b0d-2e48d4e24ab8",
+   "name": "이뻐질개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "133d5faf-307a-4bf2-8ced-66a84909eaf1",
+   "name": "이쁘당개",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘당개 애견샵",
+    "match_step": 2,
+    "address": "경기도 구리시 갈매중앙로 **, 이룸넘버원리치안 ***호 (갈매동)",
+    "licensed_on": "2018-10-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315733256",
+    "work_type": null,
+    "lat": 37.630319,
+    "lon": 127.117061,
+    "nearest_vet": {
+     "name": "갈매동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5e39221e-f275-437d-b746-54cec78aa646",
+   "name": "해피멍멍",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "해피멍멍",
+    "match_step": 1,
+    "address": "경기도 구리시 갈매중앙로 ***, 상가*동 ***호 (갈매동, 한라비발디)",
+    "licensed_on": "2018-11-26",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-01-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63634,
+    "lon": 127.119492,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 675
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "aaa53211-6721-4b62-b4e9-773c228e3499",
+   "name": "허숙희네",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "남양주시",
+    "name": "허숙희네",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 남양주시 경춘로 ***, 힐스테이트 지금디포레 *층 ****호 (다산동)"
+   },
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

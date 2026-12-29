@@ -1,0 +1,3572 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gangneung",
+  "name": "강릉시",
+  "address_prefixes": [
+   "강원특별자치도 강릉시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gangneung",
+  "text": "강릉 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 50,
+  "registered_open": 40,
+  "registered_not_open": 1,
+  "other_pet_license": 2,
+  "not_in_ledger": 6,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 6
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 36,
+  "registered_not_open": 1,
+  "other_pet_license": 2,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 40,
+   "registered_not_open": 1,
+   "other_pet_license": 2,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 2
+ },
+ "places": [
+  {
+   "id": "fb5c8ceb-3be6-4f7f-a1c8-40ae4d8b62de",
+   "name": "HOT DOG",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fb5c8ceb-3be6-4f7f-a1c8-40ae4d8b62de",
+    "6b96cbb0-78c6-4b19-8914-7c4ec78d3fd7"
+   ],
+   "names": [
+    "HOT DOG",
+    "핫도그(HOTDOG)"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "HOT DOG",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 강변로 *** (내곡동)",
+    "licensed_on": "2026-02-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746753,
+    "lon": 128.888699,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 554
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "823fc50c-5630-44c3-9961-b120e2f8c2e2",
+   "name": "강릉애견하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "823fc50c-5630-44c3-9961-b120e2f8c2e2"
+   ],
+   "names": [
+    "강릉애견하우스"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강릉애견하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 솔올로*번길 ** (교동)",
+    "licensed_on": "2018-10-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.763925,
+    "lon": 128.87496,
+    "nearest_vet": {
+     "name": "강원양돈축산업협동조합동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f8e4308a-ef06-4b92-908e-838f7bf591b6",
+   "name": "강아지꿈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f8e4308a-ef06-4b92-908e-838f7bf591b6"
+   ],
+   "names": [
+    "강아지꿈"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지꿈",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **, ***호 (입암동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.759779,
+    "lon": 128.919573,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 558
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d29f34fa-18d5-43d7-9610-4901e34362fc",
+   "name": "강아지언니",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d29f34fa-18d5-43d7-9610-4901e34362fc"
+   ],
+   "names": [
+    "강아지언니"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지언니",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 주문로 **",
+    "licensed_on": "2018-07-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.889816,
+    "lon": 128.825983,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 1100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3b1c0cb2-2b62-45d2-b00e-1d16edbc3a90",
+   "name": "그루머댄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3b1c0cb2-2b62-45d2-b00e-1d16edbc3a90"
+   ],
+   "names": [
+    "그루머댄"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루머 댄",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 회산로***번길 **, *층 ***호 (회산동)",
+    "licensed_on": "2023-12-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.739352,
+    "lon": 128.863828,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 576
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d0bd4894-4854-412b-9b63-840c0700624a",
+   "name": "꼬리샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d0bd4894-4854-412b-9b63-840c0700624a"
+   ],
+   "names": [
+    "꼬리샵"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬리샵",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 화부산로**번길 **, 상가동 ***호 (교동, 강릉 교동 풍림아이원 아파트)",
+    "licensed_on": "2026-11-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.761184,
+    "lon": 128.889818,
+    "nearest_vet": {
+     "name": "도그빌동물병원",
+     "distance_m": 549
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3731b33f-68e8-4732-9db9-9fbd42bf11f3",
+   "name": "꼬순내",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3731b33f-68e8-4732-9db9-9fbd42bf11f3"
+   ],
+   "names": [
+    "꼬순내"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순내",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 원대로 ***, *층 (교동)",
+    "licensed_on": "2026-05-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.770569,
+    "lon": 128.881908,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 729
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "572897f8-9fa7-46fc-855f-411067759db4",
+   "name": "날개 강아지미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "572897f8-9fa7-46fc-855f-411067759db4",
+    "14f13158-5cbc-4a66-a67a-3f445ce8ad21"
+   ],
+   "names": [
+    "날개 강아지미용실",
+    "날개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "날개",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 선수촌로 ***, *층 ***호 (유천동, 엘에이치선수촌*단지)",
+    "licensed_on": "2021-06-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.761725,
+    "lon": 128.868543,
+    "nearest_vet": {
+     "name": "하슬라동물병원",
+     "distance_m": 420
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9d222451-0be9-42a2-b581-e25ffa8f19ce",
+   "name": "댕구르르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9d222451-0be9-42a2-b581-e25ffa8f19ce",
+    "101246ed-98ef-49fa-9548-719e009a2e81"
+   ],
+   "names": [
+    "댕구르르",
+    "댕구르르 강아지미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕구르르",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로***번길 * (포남동)",
+    "licensed_on": "2020-05-18",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.768129,
+    "lon": 128.910192,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 405
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4b9273b5-f719-4a7f-8f36-0aa2424dff39",
+   "name": "댕그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4b9273b5-f719-4a7f-8f36-0aa2424dff39"
+   ],
+   "names": [
+    "댕그루밍"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루밍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 경강로 **** (옥천동)",
+    "licensed_on": "2023-10-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757962,
+    "lon": 128.901106,
+    "nearest_vet": {
+     "name": "행복한종합동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f9139ebb-f3bd-46b5-9ab1-04dfb3c9b585",
+   "name": "댕살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f9139ebb-f3bd-46b5-9ab1-04dfb3c9b585"
+   ],
+   "names": [
+    "댕살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 산양길**번길 **, *층 (포남동)",
+    "licensed_on": "2023-07-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.779673,
+    "lon": 128.915429,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 1715
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bed4171b-3cf7-4f2e-9d33-5eb570069b53",
+   "name": "디어몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bed4171b-3cf7-4f2e-9d33-5eb570069b53"
+   ],
+   "names": [
+    "디어몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디어몽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 동해대로 ****, ***호 (내곡동, 강릉자이 파인베뉴)",
+    "licensed_on": "2026-03-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4b97f2fe-945f-490a-81a9-b43c74bc448e",
+   "name": "또왕또왕 Dog Salon",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4b97f2fe-945f-490a-81a9-b43c74bc448e"
+   ],
+   "names": [
+    "또왕또왕 Dog Salon"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또왕또왕 Dog Salon",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 입암로***번길 **, 입암동*번지상가 *층 ***호 (입암동)",
+    "licensed_on": "2021-10-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.754129,
+    "lon": 128.916883,
+    "nearest_vet": {
+     "name": "강릉축협동물병원",
+     "distance_m": 343
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2683f165-2f6b-457f-a4f9-20360d4c5f5c",
+   "name": "로다샵 (강릉)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2683f165-2f6b-457f-a4f9-20360d4c5f5c"
+   ],
+   "names": [
+    "로다샵 (강릉)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로다샵",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 하평*길 **, ***호 (포남동)",
+    "licensed_on": "2020-11-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.771505,
+    "lon": 128.917302,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 972
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8174b888-20d4-4e98-bb0b-dafc8aa4083f",
+   "name": "로젯펫살롱 교동본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8174b888-20d4-4e98-bb0b-dafc8aa4083f"
+   ],
+   "names": [
+    "로젯펫살롱 교동본점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
+    "licensed_on": "2019-11-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.756998,
+    "lon": 128.884495,
+    "nearest_vet": {
+     "name": "24시보듬동물병원",
+     "distance_m": 941
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8db2dea1-cac3-47de-8f57-c58c32dd0916",
+   "name": "루루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8db2dea1-cac3-47de-8f57-c58c32dd0916"
+   ],
+   "names": [
+    "루루밍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루루밍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 신리천로 **, **동 ***호",
+    "licensed_on": "2026-05-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.886257,
+    "lon": 128.828656,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 722
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cb9e163e-602b-4825-b1b7-6c03c54e65a9",
+   "name": "룰루랄라애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cb9e163e-602b-4825-b1b7-6c03c54e65a9"
+   ],
+   "names": [
+    "룰루랄라애견미용실"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "룰루랄라 애견미용실",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 옥가로*번길 *-*, *층 (옥천동)",
+    "licensed_on": "2024-11-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757605,
+    "lon": 128.89853,
+    "nearest_vet": {
+     "name": "강릉동물병원",
+     "distance_m": 86
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8a3f88a9-39f1-4209-96ac-4d82938f40b1",
+   "name": "멍하트 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8a3f88a9-39f1-4209-96ac-4d82938f40b1"
+   ],
+   "names": [
+    "멍하트 애견미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍하트 애견미용실",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 홍제로 ** (홍제동)",
+    "licensed_on": "2025-10-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.753482,
+    "lon": 128.885415,
+    "nearest_vet": {
+     "name": "24시보듬동물병원",
+     "distance_m": 761
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4f28f62d-5e97-4353-b750-a05330b9fc30",
+   "name": "메모리펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4f28f62d-5e97-4353-b750-a05330b9fc30"
+   ],
+   "names": [
+    "메모리펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메모리펫살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 교동광장로 ***, ***호 (교동)",
+    "licensed_on": "2021-04-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.764709,
+    "lon": 128.878592,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f5b4441b-01ab-4562-9855-1cf498589047",
+   "name": "바버독 본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f5b4441b-01ab-4562-9855-1cf498589047"
+   ],
+   "names": [
+    "바버독 본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "바버독 본점",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 *** (포남동)",
+    "licensed_on": "2018-08-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.766833,
+    "lon": 128.909984,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 322
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f1e8f642-eada-456c-adc5-f0539d6715ec",
+   "name": "반려견호텔 로젯펫살롱 세인트존스호텔점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "f1e8f642-eada-456c-adc5-f0539d6715ec",
+    "0f26e961-e616-4c94-af95-865520a9d7d4"
+   ],
+   "names": [
+    "반려견호텔 로젯펫살롱 세인트존스호텔점",
+    "세인트존스호텔점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
+    "match_step": 0,
+    "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.791307,
+    "lon": 128.921048,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 3094
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "abba6e30-96bf-407c-ace4-b688b507e342",
+   "name": "버블dog",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "abba6e30-96bf-407c-ace4-b688b507e342"
+   ],
+   "names": [
+    "버블dog"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블dog",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **, ***호 (입암동)",
+    "licensed_on": "2026-03-25",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.761432,
+    "lon": 128.917614,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 310
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "20a1565b-f5c1-49c2-8c7d-418a10a1a095",
+   "name": "블루밍 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "20a1565b-f5c1-49c2-8c7d-418a10a1a095"
+   ],
+   "names": [
+    "블루밍 그루밍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "블루밍 그루밍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 범일로***번길 **-*, *층 (내곡동, 강릉블루밍더베스트아파트)",
+    "licensed_on": "2024-03-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736969,
+    "lon": 128.878932,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 881
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8d581e16-49a9-43ea-ac27-c6bd6ff5e3c8",
+   "name": "쁘띠꼬숑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8d581e16-49a9-43ea-ac27-c6bd6ff5e3c8"
+   ],
+   "names": [
+    "쁘띠꼬숑"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠꼬숑",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 강릉대로 ***-*, 동도센트리움 상가 ***동 ***호 (포남동)",
+    "licensed_on": "2023-10-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.766064,
+    "lon": 128.903561,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6cb3f099-0652-4731-a89c-ce2b2e230b67",
+   "name": "순정이네반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6cb3f099-0652-4731-a89c-ce2b2e230b67"
+   ],
+   "names": [
+    "순정이네반려견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "순정이네 반려견 미용실",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 율곡로****번길 *, *층 (교동)",
+    "licensed_on": "2025-10-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.760482,
+    "lon": 128.895894,
+    "nearest_vet": {
+     "name": "도그빌동물병원",
+     "distance_m": 182
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d0de176f-5cea-4ae5-b455-f637ccdda86a",
+   "name": "스타일독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d0de176f-5cea-4ae5-b455-f637ccdda86a"
+   ],
+   "names": [
+    "스타일독"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "스타일독",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 경강로 ****-* (옥천동)",
+    "licensed_on": "2018-11-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0336470780",
+    "work_type": null,
+    "lat": 37.758343,
+    "lon": 128.901674,
+    "nearest_vet": {
+     "name": "행복한종합동물병원",
+     "distance_m": 168
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a64a8b13-ea48-4eef-ac42-224b2fa46d36",
+   "name": "안녕,댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a64a8b13-ea48-4eef-ac42-224b2fa46d36"
+   ],
+   "names": [
+    "안녕,댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "안녕,댕댕",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **-*, ***호 (입암동)",
+    "licensed_on": "2026-11-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757165,
+    "lon": 128.92123,
+    "nearest_vet": {
+     "name": "강릉축협동물병원",
+     "distance_m": 812
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a126ca20-2b52-4fc5-b81c-a18427d2f015",
+   "name": "엘사theDog",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a126ca20-2b52-4fc5-b81c-a18427d2f015"
+   ],
+   "names": [
+    "엘사theDog"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "엘사theDog",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 옥가로 **, *층 *호 (옥천동)",
+    "licensed_on": "2020-03-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.75735,
+    "lon": 128.898785,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 55
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "65ee6dcf-1a45-4bcb-8213-780833771d1b",
+   "name": "오쿠숑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "65ee6dcf-1a45-4bcb-8213-780833771d1b"
+   ],
+   "names": [
+    "오쿠숑"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오쿠숑",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 강변로 ***, *동 *호 (내곡동)",
+    "licensed_on": "2021-09-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746119,
+    "lon": 128.885892,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 316
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a00c15e2-5f35-4935-889e-9434c46c811c",
+   "name": "젤리멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a00c15e2-5f35-4935-889e-9434c46c811c"
+   ],
+   "names": [
+    "젤리멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "젤리멍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 가작로***번길 ** (포남동)",
+    "licensed_on": "2025-04-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.769336,
+    "lon": 128.904424,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 371
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2c87e424-471b-4911-8978-7cb384fb6005",
+   "name": "중앙애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2c87e424-471b-4911-8978-7cb384fb6005"
+   ],
+   "names": [
+    "중앙애견"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "중앙애견",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 연주로 ***-*",
+    "licensed_on": "2020-01-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.879931,
+    "lon": 128.826775,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d37b6311-2dff-4ca3-8242-41042a432299",
+   "name": "청 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d37b6311-2dff-4ca3-8242-41042a432299"
+   ],
+   "names": [
+    "청 애견미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "청 애견미용",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 연주로 ***",
+    "licensed_on": "2018-08-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.879264,
+    "lon": 128.827105,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6d8d5097-968c-4e41-9aac-a9dcea8d54e9",
+   "name": "코코앤몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6d8d5097-968c-4e41-9aac-a9dcea8d54e9"
+   ],
+   "names": [
+    "코코앤몽"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "코코앤몽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 원대로 ***, 부영아파트 상가 ***호 (교동)",
+    "licensed_on": "2019-10-21",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.763924,
+    "lon": 128.882928,
+    "nearest_vet": {
+     "name": "강원양돈축산업협동조합동물병원",
+     "distance_m": 502
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "df8db30e-1eac-4b81-ba79-d602338e63a6",
+   "name": "토토리 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "df8db30e-1eac-4b81-ba79-d602338e63a6"
+   ],
+   "names": [
+    "토토리 미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "토토리",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 주문진읍 주문로 **",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.8853,
+    "lon": 128.825433,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 608
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b48cbedb-73d0-4689-9748-eda330bfcebc",
+   "name": "트리밍스튜디오제제",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b48cbedb-73d0-4689-9748-eda330bfcebc"
+   ],
+   "names": [
+    "트리밍스튜디오제제"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "트리밍스튜디오제제",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 선수촌로 **-**, ***호 (홍제동)",
+    "licensed_on": "2018-11-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757822,
+    "lon": 128.871316,
+    "nearest_vet": {
+     "name": "위드동물병원",
+     "distance_m": 275
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "00f6c466-a7d0-4958-9219-d5169e95a81d",
+   "name": "푸메하나",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "00f6c466-a7d0-4958-9219-d5169e95a81d"
+   ],
+   "names": [
+    "푸메하나"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "푸메하나",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 연주로 ***",
+    "licensed_on": "2020-01-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0336616668",
+    "work_type": null,
+    "lat": 37.880899,
+    "lon": 128.82636,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "dc73e82c-c1d6-4ece-8b92-8cbb85c67ced",
+   "name": "춘복살롱",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dc73e82c-c1d6-4ece-8b92-8cbb85c67ced"
+   ],
+   "names": [
+    "춘복살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "춘복살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **-*, *층 *호 (입암동)",
+    "licensed_on": "2024-06-27",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-10-27",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757165,
+    "lon": 128.92123,
+    "nearest_vet": {
+     "name": "강릉축협동물병원",
+     "distance_m": 812
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "3d9741f1-39fc-44ea-b055-d0464e9c6dfa",
+   "name": "개들의왕국",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d9741f1-39fc-44ea-b055-d0464e9c6dfa"
+   ],
+   "names": [
+    "개들의왕국"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개들의왕국",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 오독떼기길 **",
+    "licensed_on": "2018-10-23",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-11-30",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.704894,
+    "lon": 128.889499,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 4055
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "847cced5-8f03-413e-9f82-d66dd696822d",
+   "name": "댕댕클럽",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "847cced5-8f03-413e-9f82-d66dd696822d"
+   ],
+   "names": [
+    "댕댕클럽"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕클럽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사임당로 ***, *층 (홍제동)",
+    "licensed_on": "2018-12-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757275,
+    "lon": 128.865154,
+    "nearest_vet": {
+     "name": "위드동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "4b97f2fe-945f-490a-81a9-b43c74bc448e",
+   "name": "또왕또왕 Dog Salon",
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또왕또왕 Dog Salon",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 입암로***번길 **, 입암동*번지상가 *층 ***호 (입암동)",
+    "licensed_on": "2021-10-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.754129,
+    "lon": 128.916883,
+    "nearest_vet": {
+     "name": "강릉축협동물병원",
+     "distance_m": 343
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "아이의 털 상태와 스타일에 맞추어 1:1 맞춤 상담이 원활하다는 평이 있습니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "네이버 리뷰가 172개로 표시돼 있고, 강아지 미용은 예약제로 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "4b9273b5-f719-4a7f-8f36-0aa2424dff39",
+   "name": "댕그루밍",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루밍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 경강로 **** (옥천동)",
+    "licensed_on": "2023-10-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757962,
+    "lon": 128.901106,
+    "nearest_vet": {
+     "name": "행복한종합동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견",
+      "고양이"
+     ],
+     "text": "- 댕그루밍: 1인 운영 가위컷·목욕 중심 샵으로 안내되며, 대형견·고양이 미용도 언급돼요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "강릉에서 예약제·케어 중심으로 살펴볼 수 있는 애견미용샵은 댕그루밍, 댕구르르 등이 있으며, 미용 교육이 목적이라면 날다펫 애견미용학원 강릉점도 참고할 수 있어요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "주소는 강릉시 경강로 2152 1층, 운영은 보통 09:00~19:00(화요일 휴무·우선 예약제)로 표기돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "cb9e163e-602b-4825-b1b7-6c03c54e65a9",
+   "name": "룰루랄라애견미용실",
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "룰루랄라 애견미용실",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 옥가로*번길 *-*, *층 (옥천동)",
+    "licensed_on": "2024-11-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757605,
+    "lon": 128.89853,
+    "nearest_vet": {
+     "name": "강릉동물병원",
+     "distance_m": 86
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3b1c0cb2-2b62-45d2-b00e-1d16edbc3a90",
+   "name": "그루머댄",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루머 댄",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 회산로***번길 **, *층 ***호 (회산동)",
+    "licensed_on": "2023-12-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.739352,
+    "lon": 128.863828,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 576
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "847cced5-8f03-413e-9f82-d66dd696822d",
+   "name": "댕댕클럽",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕클럽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사임당로 ***, *층 (홍제동)",
+    "licensed_on": "2018-12-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757275,
+    "lon": 128.865154,
+    "nearest_vet": {
+     "name": "위드동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- **댕댕클럽 (홍제동)**: 예전 순위 사이트 정보인데, 애견미용을 예약제로 운영한다고 나와 있어요."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "(애견미용(예약제) 연락처 : 033-647-7000)"
+    }
+   ]
+  },
+  {
+   "id": "8d581e16-49a9-43ea-ac27-c6bd6ff5e3c8",
+   "name": "쁘띠꼬숑",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠꼬숑",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 강릉대로 ***-*, 동도센트리움 상가 ***동 ***호 (포남동)",
+    "licensed_on": "2023-10-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.766064,
+    "lon": 128.903561,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 그루머 댄 | 꼼꼼한 케어와 실력, 분리불안/시크한 성향 강아지 케어 가능 | 더휴 아파트 후문 위치, 예약제 운영 |"
+    }
+   ]
+  },
+  {
+   "id": "823fc50c-5630-44c3-9961-b120e2f8c2e2",
+   "name": "강릉애견하우스",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강릉애견하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 솔올로*번길 ** (교동)",
+    "licensed_on": "2018-10-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.763925,
+    "lon": 128.87496,
+    "nearest_vet": {
+     "name": "강원양돈축산업협동조합동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a3f88a9-39f1-4209-96ac-4d82938f40b1",
+   "name": "멍하트 애견미용실",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍하트 애견미용실",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 홍제로 ** (홍제동)",
+    "licensed_on": "2025-10-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.753482,
+    "lon": 128.885415,
+    "nearest_vet": {
+     "name": "24시보듬동물병원",
+     "distance_m": 761
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6d8d5097-968c-4e41-9aac-a9dcea8d54e9",
+   "name": "코코앤몽",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "코코앤몽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 원대로 ***, 부영아파트 상가 ***호 (교동)",
+    "licensed_on": "2019-10-21",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.763924,
+    "lon": 128.882928,
+    "nearest_vet": {
+     "name": "강원양돈축산업협동조합동물병원",
+     "distance_m": 502
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "df8db30e-1eac-4b81-ba79-d602338e63a6",
+   "name": "토토리 미용실",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "토토리",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 주문진읍 주문로 **",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.8853,
+    "lon": 128.825433,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 608
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d29f34fa-18d5-43d7-9610-4901e34362fc",
+   "name": "강아지언니",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지언니",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 주문로 **",
+    "licensed_on": "2018-07-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.889816,
+    "lon": 128.825983,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 1100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb5c8ceb-3be6-4f7f-a1c8-40ae4d8b62de",
+   "name": "HOT DOG",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "HOT DOG",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 강변로 *** (내곡동)",
+    "licensed_on": "2026-02-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746753,
+    "lon": 128.888699,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 554
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d0bd4894-4854-412b-9b63-840c0700624a",
+   "name": "꼬리샵",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬리샵",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 화부산로**번길 **, 상가동 ***호 (교동, 강릉 교동 풍림아이원 아파트)",
+    "licensed_on": "2026-11-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.761184,
+    "lon": 128.889818,
+    "nearest_vet": {
+     "name": "도그빌동물병원",
+     "distance_m": 549
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "572897f8-9fa7-46fc-855f-411067759db4",
+   "name": "날개 강아지미용실",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "날개",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 선수촌로 ***, *층 ***호 (유천동, 엘에이치선수촌*단지)",
+    "licensed_on": "2021-06-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.761725,
+    "lon": 128.868543,
+    "nearest_vet": {
+     "name": "하슬라동물병원",
+     "distance_m": 420
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce6b2555-5b26-4918-8e3a-1a7e722920fb",
+   "name": "날다펫 애견미용학원 강릉점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "강릉에서 예약제·케어 중심으로 살펴볼 수 있는 애견미용샵은 댕그루밍, 댕구르르 등이 있으며, 미용 교육이 목적이라면 날다펫 애견미용학원 강릉점도 참고할 수 있어요."
+    }
+   ]
+  },
+  {
+   "id": "470209a6-519d-43b5-8a6b-536b0f9cfd2c",
+   "name": "강릉애견미용아카데미",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8174b888-20d4-4e98-bb0b-dafc8aa4083f",
+   "name": "로젯펫살롱 교동본점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
+    "licensed_on": "2019-11-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.756998,
+    "lon": 128.884495,
+    "nearest_vet": {
+     "name": "24시보듬동물병원",
+     "distance_m": 941
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f8e4308a-ef06-4b92-908e-838f7bf591b6",
+   "name": "강아지꿈",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지꿈",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **, ***호 (입암동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.759779,
+    "lon": 128.919573,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 558
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "20a1565b-f5c1-49c2-8c7d-418a10a1a095",
+   "name": "블루밍 그루밍",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "블루밍 그루밍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 범일로***번길 **-*, *층 (내곡동, 강릉블루밍더베스트아파트)",
+    "licensed_on": "2024-03-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736969,
+    "lon": 128.878932,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 881
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6cb3f099-0652-4731-a89c-ce2b2e230b67",
+   "name": "순정이네반려견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "순정이네 반려견 미용실",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 율곡로****번길 *, *층 (교동)",
+    "licensed_on": "2025-10-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.760482,
+    "lon": 128.895894,
+    "nearest_vet": {
+     "name": "도그빌동물병원",
+     "distance_m": 182
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d0de176f-5cea-4ae5-b455-f637ccdda86a",
+   "name": "스타일독",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "스타일독",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 경강로 ****-* (옥천동)",
+    "licensed_on": "2018-11-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0336470780",
+    "work_type": null,
+    "lat": 37.758343,
+    "lon": 128.901674,
+    "nearest_vet": {
+     "name": "행복한종합동물병원",
+     "distance_m": 168
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2c87e424-471b-4911-8978-7cb384fb6005",
+   "name": "중앙애견",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "중앙애견",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 연주로 ***-*",
+    "licensed_on": "2020-01-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.879931,
+    "lon": 128.826775,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b48cbedb-73d0-4689-9748-eda330bfcebc",
+   "name": "트리밍스튜디오제제",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "트리밍스튜디오제제",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 선수촌로 **-**, ***호 (홍제동)",
+    "licensed_on": "2018-11-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757822,
+    "lon": 128.871316,
+    "nearest_vet": {
+     "name": "위드동물병원",
+     "distance_m": 275
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "00f6c466-a7d0-4958-9219-d5169e95a81d",
+   "name": "푸메하나",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "푸메하나",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 연주로 ***",
+    "licensed_on": "2020-01-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0336616668",
+    "work_type": null,
+    "lat": 37.880899,
+    "lon": 128.82636,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3d9741f1-39fc-44ea-b055-d0464e9c6dfa",
+   "name": "개들의왕국",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개들의왕국",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 오독떼기길 **",
+    "licensed_on": "2018-10-23",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-11-30",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.704894,
+    "lon": 128.889499,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 4055
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bed4171b-3cf7-4f2e-9d33-5eb570069b53",
+   "name": "디어몽",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어몽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 동해대로 ****, ***호 (내곡동, 강릉자이 파인베뉴)",
+    "licensed_on": "2026-03-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8db2dea1-cac3-47de-8f57-c58c32dd0916",
+   "name": "루루밍",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루루밍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 신리천로 **, **동 ***호",
+    "licensed_on": "2026-05-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.886257,
+    "lon": 128.828656,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 722
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b5ccf296-4cc8-4cdf-99d0-da6295f8c71a",
+   "name": "엘사더독",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "가위컷·대형견 미용을 안내하고 있어, 해당 미용이 필요하면 문의해 볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "65ee6dcf-1a45-4bcb-8213-780833771d1b",
+   "name": "오쿠숑",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오쿠숑",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 강변로 ***, *동 *호 (내곡동)",
+    "licensed_on": "2021-09-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746119,
+    "lon": 128.885892,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 316
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d37b6311-2dff-4ca3-8242-41042a432299",
+   "name": "청 애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "청 애견미용",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 주문진읍 연주로 ***",
+    "licensed_on": "2018-08-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.879264,
+    "lon": 128.827105,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "945039d4-21b3-4480-9143-c377d9121170",
+   "name": "댕댕 CLUB소/중/대형견미용",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f9139ebb-f3bd-46b5-9ab1-04dfb3c9b585",
+   "name": "댕살롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 산양길**번길 **, *층 (포남동)",
+    "licensed_on": "2023-07-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.779673,
+    "lon": 128.915429,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 1715
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2683f165-2f6b-457f-a4f9-20360d4c5f5c",
+   "name": "로다샵 (강릉)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로다샵",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 하평*길 **, ***호 (포남동)",
+    "licensed_on": "2020-11-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.771505,
+    "lon": 128.917302,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 972
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fdbce10b-42f9-41ca-8287-a3fd1a5baf37",
+   "name": "로젯펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
+     "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "로젯펫 트레이닝 센터",
+     "address": "강원특별자치도 강릉시 성덕포남로***번길 ** (포남동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4f28f62d-5e97-4353-b750-a05330b9fc30",
+   "name": "메모리펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메모리펫살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 교동광장로 ***, ***호 (교동)",
+    "licensed_on": "2021-04-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.764709,
+    "lon": 128.878592,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e06271bc-1bfe-4c6a-a396-a1fe70806d7b",
+   "name": "물방개",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b9677ab8-80c0-45aa-9c7a-b93c911a0f64",
+   "name": "핫도그 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b96cbb0-78c6-4b19-8914-7c4ec78d3fd7",
+   "name": "핫도그(HOTDOG)",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "HOT DOG",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 강변로 *** (내곡동)",
+    "licensed_on": "2026-02-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746753,
+    "lon": 128.888699,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 554
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3731b33f-68e8-4732-9db9-9fbd42bf11f3",
+   "name": "꼬순내",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순내",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 원대로 ***, *층 (교동)",
+    "licensed_on": "2026-05-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.770569,
+    "lon": 128.881908,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 729
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14f13158-5cbc-4a66-a67a-3f445ce8ad21",
+   "name": "날개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "날개",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 선수촌로 ***, *층 ***호 (유천동, 엘에이치선수촌*단지)",
+    "licensed_on": "2021-06-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.761725,
+    "lon": 128.868543,
+    "nearest_vet": {
+     "name": "하슬라동물병원",
+     "distance_m": 420
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d222451-0be9-42a2-b581-e25ffa8f19ce",
+   "name": "댕구르르",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕구르르",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로***번길 * (포남동)",
+    "licensed_on": "2020-05-18",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.768129,
+    "lon": 128.910192,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 405
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "강릉에서 예약제·케어 중심으로 살펴볼 수 있는 애견미용샵은 댕그루밍, 댕구르르 등이 있으며, 미용 교육이 목적이라면 날다펫 애견미용학원 강릉점도 참고할 수 있어요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 댕구르르: 100% 예약제 애견미용 계정으로, 기존 안내(10:00~18:00, 일·공휴일 휴무)와 별도로 단축 운영(10:00~16:00) 공지가 올라온 적이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "101246ed-98ef-49fa-9548-719e009a2e81",
+   "name": "댕구르르 강아지미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕구르르",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 성덕포남로***번길 * (포남동)",
+    "licensed_on": "2020-05-18",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.768129,
+    "lon": 128.910192,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 405
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f5b4441b-01ab-4562-9855-1cf498589047",
+   "name": "바버독 본점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "바버독 본점",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 *** (포남동)",
+    "licensed_on": "2018-08-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.766833,
+    "lon": 128.909984,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 322
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f1e8f642-eada-456c-adc5-f0539d6715ec",
+   "name": "반려견호텔 로젯펫살롱 세인트존스호텔점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
+    "match_step": 0,
+    "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.791307,
+    "lon": 128.921048,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 3094
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "이름에 든 상호 로젯펫살롱과 지점 세인트존스호텔점이 등록 이름에 그대로 있고, 강릉의 미용업 등록에 이 지점은 하나뿐이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "abba6e30-96bf-407c-ace4-b688b507e342",
+   "name": "버블dog",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블dog",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **, ***호 (입암동)",
+    "licensed_on": "2026-03-25",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.761432,
+    "lon": 128.917614,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 310
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f26e961-e616-4c94-af95-865520a9d7d4",
+   "name": "세인트존스호텔점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
+    "match_step": 0,
+    "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.791307,
+    "lon": 128.921048,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 3094
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "이름에 든 세인트존스 호텔이 등록 주소(강문동 세인트존스 호텔)와 같고, 강릉의 미용업 등록에 이 지점 이름은 \"강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점\" 하나뿐이며 영업 중이다. 이번 주 답 원문에 이름이 없어 답으로는 견주지 못했다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "a64a8b13-ea48-4eef-ac42-224b2fa46d36",
+   "name": "안녕,댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "안녕,댕댕",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **-*, ***호 (입암동)",
+    "licensed_on": "2026-11-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757165,
+    "lon": 128.92123,
+    "nearest_vet": {
+     "name": "강릉축협동물병원",
+     "distance_m": 812
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a126ca20-2b52-4fc5-b81c-a18427d2f015",
+   "name": "엘사theDog",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "엘사theDog",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 옥가로 **, *층 *호 (옥천동)",
+    "licensed_on": "2020-03-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.75735,
+    "lon": 128.898785,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 55
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a00c15e2-5f35-4935-889e-9434c46c811c",
+   "name": "젤리멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "젤리멍",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 가작로***번길 ** (포남동)",
+    "licensed_on": "2025-04-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.769336,
+    "lon": 128.904424,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 371
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dc73e82c-c1d6-4ece-8b92-8cbb85c67ced",
+   "name": "춘복살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "춘복살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 성덕포남로 **-*, *층 *호 (입암동)",
+    "licensed_on": "2024-06-27",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-10-27",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757165,
+    "lon": 128.92123,
+    "nearest_vet": {
+     "name": "강릉축협동물병원",
+     "distance_m": 812
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  }
+ ]
+}

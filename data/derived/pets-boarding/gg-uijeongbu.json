@@ -1,0 +1,2291 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gg-uijeongbu",
+  "name": "의정부시",
+  "address_prefixes": [
+   "경기도 의정부시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gg-uijeongbu",
+  "text": "의정부 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 34,
+  "registered_open": 23,
+  "registered_not_open": 3,
+  "other_pet_license": 0,
+  "not_in_ledger": 7,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 1,
+   "not_business": 2,
+   "unverified": 4
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 18,
+  "registered_not_open": 3,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 23,
+   "registered_not_open": 3,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 7,
+  "cut": 0,
+  "link": 6,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 2,
+  "계약서": 0,
+  "CCTV": 1
+ },
+ "places": [
+  {
+   "id": "85a427dd-4de4-4cb0-a459-7c46a3c7c1db",
+   "name": "개린느",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "85a427dd-4de4-4cb0-a459-7c46a3c7c1db"
+   ],
+   "names": [
+    "개린느"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린느",
+    "match_step": 1,
+    "address": "경기도 의정부시 충의로**번길 **, *층 (용현동)",
+    "licensed_on": "2026-08-25",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736212,
+    "lon": 127.085636,
+    "nearest_vet": {
+     "name": "현대동물의료센터",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "986734d3-afd5-48b4-bac7-a4270435414f",
+   "name": "놀러오개 의정부점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "986734d3-afd5-48b4-bac7-a4270435414f",
+    "ee4ab30f-1b52-4457-8c00-c074f6a34178"
+   ],
+   "names": [
+    "놀러오개 의정부점",
+    "놀러오개 애견유치원·애견호텔"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 의정부점",
+    "match_step": 2,
+    "address": "경기도 의정부시 동일로 ***, *층 (녹양동)",
+    "licensed_on": "2025-05-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.754925,
+    "lon": 127.046622,
+    "nearest_vet": {
+     "name": "신촌동물병원",
+     "distance_m": 822
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e231efe1-db2f-45f4-aea6-020858606999",
+   "name": "놀멍뛰멍 애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e231efe1-db2f-45f4-aea6-020858606999"
+   ],
+   "names": [
+    "놀멍뛰멍 애견유치원 애견호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀멍뛰멍",
+    "match_step": 2,
+    "address": "경기도 의정부시 민락로 ***, *층 ***호 (낙양동)",
+    "licensed_on": "2024-10-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.755845,
+    "lon": 127.113574,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 787
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cf3b4609-48d3-4797-bb57-9537b84b3dea",
+   "name": "도그앤데이 애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "cf3b4609-48d3-4797-bb57-9537b84b3dea"
+   ],
+   "names": [
+    "도그앤데이 애견유치원 애견호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "DOG&DAY(도그앤데이)",
+    "match_step": 4,
+    "address": "경기도 의정부시 평화로 ***, *층 ***호 (호원동)",
+    "licensed_on": "2026-03-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.711284,
+    "lon": 127.04808,
+    "nearest_vet": {
+     "name": "다빈치동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4e01fd62-52c2-46d2-b293-45f6f4f85b48",
+   "name": "두리멍쉴 반려견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "4e01fd62-52c2-46d2-b293-45f6f4f85b48"
+   ],
+   "names": [
+    "두리멍쉴 반려견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "두멍(두리멍쉴)",
+    "match_step": 0,
+    "address": "경기도 의정부시 고산로**번길 **, *층 (고산동)",
+    "licensed_on": "2025-07-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.731889,
+    "lon": 127.102646,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 799
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "217ae7c5-2fe2-4a50-9a61-58b273ce6480",
+   "name": "러브몽몽 애견유치원애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "217ae7c5-2fe2-4a50-9a61-58b273ce6480"
+   ],
+   "names": [
+    "러브몽몽 애견유치원애견호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "러브몽몽",
+    "match_step": 2,
+    "address": "경기도 의정부시 문충로 ***, 백봉프라자 *층 ***호 (고산동)",
+    "licensed_on": "2026-02-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730203,
+    "lon": 127.10661,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 404
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b6724ff5-ca33-4fb3-8a4f-416eb4aebedf",
+   "name": "멍더가든",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b6724ff5-ca33-4fb3-8a4f-416eb4aebedf"
+   ],
+   "names": [
+    "멍더가든"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더가든",
+    "match_step": 1,
+    "address": "경기도 의정부시 신흥로***번길 **, *층 ***호 (호원동)",
+    "licensed_on": "2025-05-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727117,
+    "lon": 127.040483,
+    "nearest_vet": {
+     "name": "하트만 동물병원",
+     "distance_m": 526
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "94026163-b4ec-4024-afcb-445149affc04",
+   "name": "몽벨로 펫케어센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "94026163-b4ec-4024-afcb-445149affc04",
+    "2799489c-bdd8-4ad6-a4de-50ef9bb968b0"
+   ],
+   "names": [
+    "몽벨로 펫케어센터",
+    "몽벨로 애견유치원/애견호텔/애견미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽벨로 펫 케어센터",
+    "match_step": 1,
+    "address": "경기도 의정부시 시민로***번길 * (신곡동)",
+    "licensed_on": "2024-11-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736348,
+    "lon": 127.056881,
+    "nearest_vet": {
+     "name": "의정부종합동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8db3c3c7-9f95-445d-8603-afc76c1b5735",
+   "name": "애견돌봄호텔미용 벽지뜯는강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "8db3c3c7-9f95-445d-8603-afc76c1b5735"
+   ],
+   "names": [
+    "애견돌봄호텔미용 벽지뜯는강아지"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "벽지 뜯는 강아지&가람",
+    "match_step": 0,
+    "address": "경기도 의정부시 청사로 **, 금강프라자 제*층 ***호 (금오동)",
+    "licensed_on": "2022-03-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.752663,
+    "lon": 127.069434,
+    "nearest_vet": {
+     "name": "금오동물병원",
+     "distance_m": 133
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8463273e-a339-4154-b79c-6be4a7049dd1",
+   "name": "영심이살롱곰곰이호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8463273e-a339-4154-b79c-6be4a7049dd1"
+   ],
+   "names": [
+    "영심이살롱곰곰이호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영심이살롱곰곰이호텔",
+    "match_step": 1,
+    "address": "경기도 의정부시 충의로 ** (용현동)",
+    "licensed_on": "2018-10-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318520401",
+    "work_type": null,
+    "lat": 37.736646,
+    "lon": 127.087835,
+    "nearest_vet": {
+     "name": "현대동물의료센터",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7a2cba6f-2946-4ef0-820f-a7f88428561a",
+   "name": "의정부애견호텔SM펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7a2cba6f-2946-4ef0-820f-a7f88428561a"
+   ],
+   "names": [
+    "의정부애견호텔SM펫살롱"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "의정부 애견호텔 SM펫살롱",
+    "match_step": 1,
+    "address": "경기도 의정부시 금신로 ***, 금오상가 *층 (금오동)",
+    "licensed_on": "2023-07-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749137,
+    "lon": 127.05372,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 577
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f300ad0f-c06c-49a2-8cea-51e5ecf2ecf6",
+   "name": "이불속댕댕 애견호텔 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f300ad0f-c06c-49a2-8cea-51e5ecf2ecf6"
+   ],
+   "names": [
+    "이불속댕댕 애견호텔 애견유치원"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "이불 속 댕댕이",
+    "match_step": 4,
+    "address": "경기도 의정부시 용민로 ***, ***호 (민락동)",
+    "licensed_on": "2023-04-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.75119,
+    "lon": 127.118087,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 141
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "13dfa03e-885a-47f7-8a0b-daeacb27bda2",
+   "name": "지지밍고",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "13dfa03e-885a-47f7-8a0b-daeacb27bda2"
+   ],
+   "names": [
+    "지지밍고"
+   ],
+   "mentions_4w": 20,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "지지밍고",
+    "match_step": 1,
+    "address": "경기도 의정부시 진등로 **, *층 (녹양동)",
+    "licensed_on": "2018-04-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.760272,
+    "lon": 127.032307,
+    "nearest_vet": {
+     "name": "녹양동물병원",
+     "distance_m": 393
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "be233b77-4d13-465d-9e4c-669a94c3ec5c",
+   "name": "킹독 애견호텔&유치원&카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "be233b77-4d13-465d-9e4c-669a94c3ec5c"
+   ],
+   "names": [
+    "킹독 애견호텔&유치원&카페"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹독",
+    "match_step": 2,
+    "address": "경기도 의정부시 호국로****번길 **, *,*층 (의정부동)",
+    "licensed_on": "2023-03-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.741712,
+    "lon": 127.049538,
+    "nearest_vet": {
+     "name": "에이스동물메디컬센터",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6fc5a818-9c80-4af3-85d6-a2830828a721",
+   "name": "펫인쥬 애견유치원&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "6fc5a818-9c80-4af3-85d6-a2830828a721",
+    "86225333-b574-4855-a9a1-d24fae0309cf",
+    "a32101a6-e1b1-4676-b5d9-eec46160bfec"
+   ],
+   "names": [
+    "펫인쥬 애견유치원&애견호텔",
+    "펫인쥬",
+    "서정대학교부설 반려동물센터"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "서정대학교부설 반려동물센터(펫인쥬 애견유치원호텔24)",
+    "match_step": 0,
+    "address": "경기도 의정부시 호국로 ****, 탑빌딩 *층 (의정부동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318605271",
+    "work_type": null,
+    "lat": 37.744056,
+    "lon": 127.052344,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "2914f99f-6bb6-4b1d-8067-12235b083eaa",
+   "name": "하이 포포",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2914f99f-6bb6-4b1d-8067-12235b083eaa"
+   ],
+   "names": [
+    "하이 포포"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이,포포",
+    "match_step": 1,
+    "address": "경기도 의정부시 새말로 *, 한남프라자 *층 (신곡동)",
+    "licensed_on": "2022-06-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.747712,
+    "lon": 127.064754,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8ef91c8a-9636-4728-859b-8b9527d83dc6",
+   "name": "할리우독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8ef91c8a-9636-4728-859b-8b9527d83dc6",
+    "4b403dfe-4821-443c-a82c-a2ccb8be9e0a"
+   ],
+   "names": [
+    "할리우독",
+    "애견유치원 애견호텔 할리우독"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "할리우독",
+    "match_step": 1,
+    "address": "경기도 의정부시 호국로 *** (가능동)",
+    "licensed_on": "2018-11-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736554,
+    "lon": 127.009466,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 2525
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "903cdd3f-0ffb-4b42-a9ee-865a713f2038",
+   "name": "행복한요나네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "903cdd3f-0ffb-4b42-a9ee-865a713f2038"
+   ],
+   "names": [
+    "행복한요나네"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "행복한요나네",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로 ***-*, *층 (가능동)",
+    "licensed_on": "2019-02-12",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318367814",
+    "work_type": null,
+    "lat": 37.752936,
+    "lon": 127.043661,
+    "nearest_vet": {
+     "name": "신촌동물병원",
+     "distance_m": 526
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f7c2c54e-4e83-4bcc-a745-47dfb7361972",
+   "name": "개츠비유치원&호텔",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f7c2c54e-4e83-4bcc-a745-47dfb7361972"
+   ],
+   "names": [
+    "개츠비유치원&호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개츠비유치원&호텔",
+    "match_step": 1,
+    "address": "경기도 의정부시 진등로 **, *층 (녹양동)",
+    "licensed_on": "2021-11-08",
+    "years": 5,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2026-05-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.760144,
+    "lon": 127.032835,
+    "nearest_vet": {
+     "name": "녹양동물병원",
+     "distance_m": 371
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "02d5430c-e807-406b-a561-71f6681f61cf",
+   "name": "뉴욕도그랜드",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "02d5430c-e807-406b-a561-71f6681f61cf"
+   ],
+   "names": [
+    "뉴욕도그랜드"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뉴욕도그랜드",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로***번길 ***, ***호 (민락동)",
+    "licensed_on": "2019-03-26",
+    "years": 7,
+    "open": false,
+    "status": "휴업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746278,
+    "lon": 127.094917,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "179e45c8-32d9-4cb8-a639-724aa88b0e8a",
+   "name": "도니바니",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "179e45c8-32d9-4cb8-a639-724aa88b0e8a"
+   ],
+   "names": [
+    "도니바니"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도니바니 애견유치원",
+    "match_step": 2,
+    "address": "경기도 의정부시 오목로***번길 ***, ***호 (민락동)",
+    "licensed_on": "2021-08-23",
+    "years": 5,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2026-05-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.745618,
+    "lon": 127.095165,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 91
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "96576fab-5285-47d5-b42a-bbc699daca06",
+   "name": "애견호텔 애견돌봄원",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "manual",
+   "name_ids": [
+    "96576fab-5285-47d5-b42a-bbc699daca06"
+   ],
+   "names": [
+    "애견호텔 애견돌봄원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "남양주시",
+    "name": "애견 돌봄원",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 남양주시 진건읍 진건오남로105번길 6, 세아아파트 상가동 305호"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "13dfa03e-885a-47f7-8a0b-daeacb27bda2",
+   "name": "지지밍고",
+   "mentions_4w": 20,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "지지밍고",
+    "match_step": 1,
+    "address": "경기도 의정부시 진등로 **, *층 (녹양동)",
+    "licensed_on": "2018-04-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.760272,
+    "lon": 127.032307,
+    "nearest_vet": {
+     "name": "녹양동물병원",
+     "distance_m": 393
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "의정부에서 호텔링·돌봄을 비교할 만한 곳으로는 할리우독(가능동), 지지밍고(진등로), 도그앤데이 애견유치원 애견호텔(호원동) 이 있으며, 근교 대형견·CCTV 수요까지 넓히면 애견호텔 애견돌봄원(남양주시 진건읍)이 후보가 됩니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 반려견 크기가 중요하면 지지밍고처럼 소형견 전용인지, 킹독처럼 대형견 공간이 따로 있는지 먼저 확인하세요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "의정부에서 공개된 운영 정보를 기준으로 보면, **소형견은 지지밍고**, **대형견이나 넓은 놀이공간을 찾으면 킹독**을 먼저 살펴보세요."
+    }
+   ]
+  },
+  {
+   "id": "986734d3-afd5-48b4-bac7-a4270435414f",
+   "name": "놀러오개 의정부점",
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 의정부점",
+    "match_step": 2,
+    "address": "경기도 의정부시 동일로 ***, *층 (녹양동)",
+    "licensed_on": "2025-05-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.754925,
+    "lon": 127.046622,
+    "nearest_vet": {
+     "name": "신촌동물병원",
+     "distance_m": 822
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "903cdd3f-0ffb-4b42-a9ee-865a713f2038",
+   "name": "행복한요나네",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "행복한요나네",
+    "match_step": 1,
+    "address": "경기도 의정부시 평화로 ***-*, *층 (가능동)",
+    "licensed_on": "2019-02-12",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318367814",
+    "work_type": null,
+    "lat": 37.752936,
+    "lon": 127.043661,
+    "nearest_vet": {
+     "name": "신촌동물병원",
+     "distance_m": 526
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a2cba6f-2946-4ef0-820f-a7f88428561a",
+   "name": "의정부애견호텔SM펫살롱",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "의정부 애견호텔 SM펫살롱",
+    "match_step": 1,
+    "address": "경기도 의정부시 금신로 ***, 금오상가 *층 (금오동)",
+    "licensed_on": "2023-07-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.749137,
+    "lon": 127.05372,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 577
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be233b77-4d13-465d-9e4c-669a94c3ec5c",
+   "name": "킹독 애견호텔&유치원&카페",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹독",
+    "match_step": 2,
+    "address": "경기도 의정부시 호국로****번길 **, *,*층 (의정부동)",
+    "licensed_on": "2023-03-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.741712,
+    "lon": 127.049538,
+    "nearest_vet": {
+     "name": "에이스동물메디컬센터",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 소형견.대형견 전용 공간을 나눠 관리한다고 하니, 대형견과 함께 가신다면 참고할 만합니다."
+    }
+   ]
+  },
+  {
+   "id": "8ef91c8a-9636-4728-859b-8b9527d83dc6",
+   "name": "할리우독",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "할리우독",
+    "match_step": 1,
+    "address": "경기도 의정부시 호국로 *** (가능동)",
+    "licensed_on": "2018-11-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736554,
+    "lon": 127.009466,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 2525
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "의정부에서 호텔링·돌봄을 비교할 만한 곳으로는 할리우독(가능동), 지지밍고(진등로), 도그앤데이 애견유치원 애견호텔(호원동) 이 있으며, 근교 대형견·CCTV 수요까지 넓히면 애견호텔 애견돌봄원(남양주시 진건읍)이 후보가 됩니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- 할리우독 — 가성비·연박 및 픽업 편의 우선"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- 운영시간: 매일 10:00~20:00 (입·퇴실 시간대 및 평일 픽업 여부는 예약 시 확인 필요)"
+    }
+   ]
+  },
+  {
+   "id": "cf3b4609-48d3-4797-bb57-9537b84b3dea",
+   "name": "도그앤데이 애견유치원 애견호텔",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "DOG&DAY(도그앤데이)",
+    "match_step": 4,
+    "address": "경기도 의정부시 평화로 ***, *층 ***호 (호원동)",
+    "licensed_on": "2026-03-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.711284,
+    "lon": 127.04808,
+    "nearest_vet": {
+     "name": "다빈치동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "의정부에서 호텔링·돌봄을 비교할 만한 곳으로는 할리우독(가능동), 지지밍고(진등로), 도그앤데이 애견유치원 애견호텔(호원동) 이 있으며, 근교 대형견·CCTV 수요까지 넓히면 애견호텔 애견돌봄원(남양주시 진건읍)이 후보가 됩니다."
+    }
+   ]
+  },
+  {
+   "id": "8463273e-a339-4154-b79c-6be4a7049dd1",
+   "name": "영심이살롱곰곰이호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "영심이살롱곰곰이호텔",
+    "match_step": 1,
+    "address": "경기도 의정부시 충의로 ** (용현동)",
+    "licensed_on": "2018-10-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318520401",
+    "work_type": null,
+    "lat": 37.736646,
+    "lon": 127.087835,
+    "nearest_vet": {
+     "name": "현대동물의료센터",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6fc5a818-9c80-4af3-85d6-a2830828a721",
+   "name": "펫인쥬 애견유치원&애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "서정대학교부설 반려동물센터(펫인쥬 애견유치원호텔24)",
+    "match_step": 0,
+    "address": "경기도 의정부시 호국로 ****, 탑빌딩 *층 (의정부동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318605271",
+    "work_type": null,
+    "lat": 37.744056,
+    "lon": 127.052344,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "의정부동에 \"서정대학교부설 반려동물센터(펫인쥬 애견유치원호텔24)\"가 위탁관리업으로 영업 중이다. 괄호 안의 이름이 같다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "b2745232-9bcb-4038-b7ad-e81a5f120300",
+   "name": "호텔헤드원",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85a427dd-4de4-4cb0-a459-7c46a3c7c1db",
+   "name": "개린느",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린느",
+    "match_step": 1,
+    "address": "경기도 의정부시 충의로**번길 **, *층 (용현동)",
+    "licensed_on": "2026-08-25",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736212,
+    "lon": 127.085636,
+    "nearest_vet": {
+     "name": "현대동물의료센터",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e231efe1-db2f-45f4-aea6-020858606999",
+   "name": "놀멍뛰멍 애견유치원 애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀멍뛰멍",
+    "match_step": 2,
+    "address": "경기도 의정부시 민락로 ***, *층 ***호 (낙양동)",
+    "licensed_on": "2024-10-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.755845,
+    "lon": 127.113574,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 787
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "217ae7c5-2fe2-4a50-9a61-58b273ce6480",
+   "name": "러브몽몽 애견유치원애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "러브몽몽",
+    "match_step": 2,
+    "address": "경기도 의정부시 문충로 ***, 백봉프라자 *층 ***호 (고산동)",
+    "licensed_on": "2026-02-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.730203,
+    "lon": 127.10661,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 404
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b6724ff5-ca33-4fb3-8a4f-416eb4aebedf",
+   "name": "멍더가든",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더가든",
+    "match_step": 1,
+    "address": "경기도 의정부시 신흥로***번길 **, *층 ***호 (호원동)",
+    "licensed_on": "2025-05-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.727117,
+    "lon": 127.040483,
+    "nearest_vet": {
+     "name": "하트만 동물병원",
+     "distance_m": 526
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8db3c3c7-9f95-445d-8603-afc76c1b5735",
+   "name": "애견돌봄호텔미용 벽지뜯는강아지",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "벽지 뜯는 강아지&가람",
+    "match_step": 0,
+    "address": "경기도 의정부시 청사로 **, 금강프라자 제*층 ***호 (금오동)",
+    "licensed_on": "2022-03-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.752663,
+    "lon": 127.069434,
+    "nearest_vet": {
+     "name": "금오동물병원",
+     "distance_m": 133
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 금오동이고, 금오동에 \"벽지 뜯는 강아지&가람\"이 위탁관리업으로 영업 중이다. 상호가 같은 신곡동 2호점은 2023년에 폐업했다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "f300ad0f-c06c-49a2-8cea-51e5ecf2ecf6",
+   "name": "이불속댕댕 애견호텔 애견유치원",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "이불 속 댕댕이",
+    "match_step": 4,
+    "address": "경기도 의정부시 용민로 ***, ***호 (민락동)",
+    "licensed_on": "2023-04-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.75119,
+    "lon": 127.118087,
+    "nearest_vet": {
+     "name": "채플린동물병원",
+     "distance_m": 141
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f7c2c54e-4e83-4bcc-a745-47dfb7361972",
+   "name": "개츠비유치원&호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개츠비유치원&호텔",
+    "match_step": 1,
+    "address": "경기도 의정부시 진등로 **, *층 (녹양동)",
+    "licensed_on": "2021-11-08",
+    "years": 5,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2026-05-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.760144,
+    "lon": 127.032835,
+    "nearest_vet": {
+     "name": "녹양동물병원",
+     "distance_m": 371
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "ee4ab30f-1b52-4457-8c00-c074f6a34178",
+   "name": "놀러오개 애견유치원·애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 의정부점",
+    "match_step": 1,
+    "address": "경기도 의정부시 동일로 ***, *층 (녹양동)",
+    "licensed_on": "2025-05-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.754925,
+    "lon": 127.046622,
+    "nearest_vet": {
+     "name": "신촌동물병원",
+     "distance_m": 822
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "179e45c8-32d9-4cb8-a639-724aa88b0e8a",
+   "name": "도니바니",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도니바니 애견유치원",
+    "match_step": 2,
+    "address": "경기도 의정부시 오목로***번길 ***, ***호 (민락동)",
+    "licensed_on": "2021-08-23",
+    "years": 5,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2026-05-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.745618,
+    "lon": 127.095165,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 91
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "2914f99f-6bb6-4b1d-8067-12235b083eaa",
+   "name": "하이 포포",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이,포포",
+    "match_step": 1,
+    "address": "경기도 의정부시 새말로 *, 한남프라자 *층 (신곡동)",
+    "licensed_on": "2022-06-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.747712,
+    "lon": 127.064754,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2799489c-bdd8-4ad6-a4de-50ef9bb968b0",
+   "name": "몽벨로 애견유치원/애견호텔/애견미용",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽벨로 펫 케어센터",
+    "match_step": 4,
+    "address": "경기도 의정부시 시민로***번길 * (신곡동)",
+    "licensed_on": "2024-11-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736348,
+    "lon": 127.056881,
+    "nearest_vet": {
+     "name": "의정부종합동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86225333-b574-4855-a9a1-d24fae0309cf",
+   "name": "펫인쥬",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "서정대학교부설 반려동물센터(펫인쥬 애견유치원호텔24)",
+    "match_step": 0,
+    "address": "경기도 의정부시 호국로 ****, 탑빌딩 *층 (의정부동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318605271",
+    "work_type": null,
+    "lat": 37.744056,
+    "lon": 127.052344,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 서정대학교 부설 반려동물센터 펫인쥬이고 의정부동에서 유치원과 24시 돌봄을 한다고 적었다. 의정부동의 \"서정대학교부설 반려동물센터(펫인쥬 애견유치원호텔24)\"가 위탁관리업으로 영업 중이다. 의정부동에는 위탁관리업 \"서정대학교 부설 반려동물센터(펫인쥬)\"(382000004820180101)도 영업 중이지만, 답의 유치원과 24시가 이름에 든 쪽을 골랐다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "* **특징:** 대학 부설 시설인 만큼 체계적인 시스템과 전문 인력을 바탕으로 반려동물 유치원 및 24시 관련 케어 서비스를 제공하는 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "f6370cdf-08f3-4edc-9b21-4620cb5e8e2b",
+   "name": "하이피치 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be795eec-95f8-4c5f-b8bc-a58557fa8953",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1abf8fdc-c70f-4dc2-9644-7d885611e67d",
+   "name": "네이버 플레이스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "02d5430c-e807-406b-a561-71f6681f61cf",
+   "name": "뉴욕도그랜드",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뉴욕도그랜드",
+    "match_step": 1,
+    "address": "경기도 의정부시 오목로***번길 ***, ***호 (민락동)",
+    "licensed_on": "2019-03-26",
+    "years": 7,
+    "open": false,
+    "status": "휴업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746278,
+    "lon": 127.094917,
+    "nearest_vet": {
+     "name": "24시 해든동물의료센터 민락점",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "4e01fd62-52c2-46d2-b293-45f6f4f85b48",
+   "name": "두리멍쉴 반려견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "두멍(두리멍쉴)",
+    "match_step": 0,
+    "address": "경기도 의정부시 고산로**번길 **, *층 (고산동)",
+    "licensed_on": "2025-07-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.731889,
+    "lon": 127.102646,
+    "nearest_vet": {
+     "name": "뉴하트동물병원",
+     "distance_m": 799
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "폐업 11일 뒤 같은 고산로에 \"두멍(두리멍쉴)\"으로 다시 등록해 영업 중이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "94026163-b4ec-4024-afcb-445149affc04",
+   "name": "몽벨로 펫케어센터",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽벨로 펫 케어센터",
+    "match_step": 1,
+    "address": "경기도 의정부시 시민로***번길 * (신곡동)",
+    "licensed_on": "2024-11-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736348,
+    "lon": 127.056881,
+    "nearest_vet": {
+     "name": "의정부종합동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a32101a6-e1b1-4676-b5d9-eec46160bfec",
+   "name": "서정대학교부설 반려동물센터",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "서정대학교부설 반려동물센터(펫인쥬 애견유치원호텔24)",
+    "match_step": 0,
+    "address": "경기도 의정부시 호국로 ****, 탑빌딩 *층 (의정부동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318605271",
+    "work_type": null,
+    "lat": 37.744056,
+    "lon": 127.052344,
+    "nearest_vet": {
+     "name": "펫인쥬동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "의정부동에 서정대학교 부설 반려동물센터의 위탁관리업이 둘 있다. 답은 유치원과 24시 돌봄을 한다고 적었고 \"서정대학교부설 반려동물센터(펫인쥬 애견유치원호텔24)\"의 이름과 맞는다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "bbfc812f-24d3-441d-9c4a-2fe024203d90",
+   "name": "스타몽 프리미엄 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "* **특징:** 규모감 있고 쾌적한 프리미엄 개별 룸과 24시간 공조 시스템을 갖춘 곳입니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "1일 1회 야외 산책 서비스와 반려견 훈련사 자격 보유 전문가들의 상주 케어, 실시간 알림 서비스 등이 잘 되어 있어 인기가 높습니다."
+    }
+   ]
+  },
+  {
+   "id": "cb2b0e15-0bd4-47d2-9a0e-861b4ad91f73",
+   "name": "아이몽 애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "아이몽 애견 유치원",
+     "address": "경기도 의정부시 호국로****번길 **, *층 (의정부동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "아이몽 애견 유치원",
+     "address": "경기도 의정부시 신흥로 ***, *층 (의정부동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "의정부동에 같은 이름의 위탁관리업이 호국로와 신흥로에 하나씩 영업 중이다. 답에는 위치가 없어 어느 곳인지 정할 수 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "4b403dfe-4821-443c-a82c-a2ccb8be9e0a",
+   "name": "애견유치원 애견호텔 할리우독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "할리우독",
+    "match_step": 1,
+    "address": "경기도 의정부시 호국로 *** (가능동)",
+    "licensed_on": "2018-11-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.736554,
+    "lon": 127.009466,
+    "nearest_vet": {
+     "name": "가능동물병원",
+     "distance_m": 2525
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "96576fab-5285-47d5-b42a-bbc699daca06",
+   "name": "애견호텔 애견돌봄원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "남양주시",
+    "name": "애견 돌봄원",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 남양주시 진건읍 진건오남로105번길 6, 세아아파트 상가동 305호"
+   },
+   "override": {
+    "action": "link",
+    "reason": "답은 남양주 진건읍이고, 진건읍에 \"애견 돌봄원\"이 위탁관리업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "의정부에서 호텔링·돌봄을 비교할 만한 곳으로는 할리우독(가능동), 지지밍고(진등로), 도그앤데이 애견유치원 애견호텔(호원동) 이 있으며, 근교 대형견·CCTV 수요까지 넓히면 애견호텔 애견돌봄원(남양주시 진건읍)이 후보가 됩니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "- 애견호텔 애견돌봄원 — 대형견 분리·CCTV 확인 우선(근교)"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "- 특징·트레이드오프: 의정부 외곽 이동이 필요하지만 크기별 분리와 CCTV 확인 후기가 비교적 축적돼 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "3b1a0a98-1af1-4fe0-8815-c7b12134035b",
+   "name": "헤드원 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

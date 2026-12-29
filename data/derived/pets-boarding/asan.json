@@ -1,0 +1,2502 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "asan",
+  "name": "아산시",
+  "address_prefixes": [
+   "충청남도 아산시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--asan",
+  "text": "아산 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 39,
+  "registered_open": 22,
+  "registered_not_open": 1,
+  "other_pet_license": 4,
+  "not_in_ledger": 12,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 3,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 9
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 18,
+  "registered_not_open": 1,
+  "other_pet_license": 4,
+  "human_lodging": 3,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 22,
+   "registered_not_open": 1,
+   "other_pet_license": 4,
+   "human_lodging": 3,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 3,
+  "cut": 0,
+  "link": 3,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 0
+ },
+ "places": [
+  {
+   "id": "4ae10e98-3f12-4cd5-8828-609690208ef7",
+   "name": "달려라멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4ae10e98-3f12-4cd5-8828-609690208ef7"
+   ],
+   "names": [
+    "달려라멍멍"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "달려라멍멍",
+    "match_step": 1,
+    "address": "충청남도 아산시 탕정면 선문로 ***",
+    "licensed_on": "2018-08-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.805695,
+    "lon": 127.083099,
+    "nearest_vet": {
+     "name": "성심동물병원(출장진료전문)",
+     "distance_m": 691
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "134ab7a8-00c9-4816-9009-2aff12b761c7",
+   "name": "도그홀릭",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "134ab7a8-00c9-4816-9009-2aff12b761c7",
+    "3e075ecf-2d95-4838-98ce-a769628ddbf0"
+   ],
+   "names": [
+    "도그홀릭",
+    "도그홀릭 (애견미용실)"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그홀릭",
+    "match_step": 1,
+    "address": "충청남도 아산시 배방읍 북수로 **-*, 거명빌딩 *층",
+    "licensed_on": "2019-11-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.773573,
+    "lon": 127.071583,
+    "nearest_vet": {
+     "name": "하나동물의료센터",
+     "distance_m": 498
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4286132a-471c-4a34-9334-1c7eb632fa60",
+   "name": "리온 애견유치원애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4286132a-471c-4a34-9334-1c7eb632fa60",
+    "aa8f6a21-63d0-41e5-938e-2ebadc891e2b"
+   ],
+   "names": [
+    "리온 애견유치원애견호텔",
+    "리온 (RE:ON)"
+   ],
+   "mentions_4w": 14,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "리온",
+    "match_step": 2,
+    "address": "충청남도 아산시 배방읍 신흥길 ***",
+    "licensed_on": "2023-05-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.754063,
+    "lon": 127.040163,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 2658
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d9f4e4c6-5f37-4f49-a616-ffc9cb5e2fd8",
+   "name": "멜로우퍼피 애견미용실 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d9f4e4c6-5f37-4f49-a616-ffc9cb5e2fd8"
+   ],
+   "names": [
+    "멜로우퍼피 애견미용실 호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멜로우퍼피",
+    "match_step": 2,
+    "address": "충청남도 아산시 탕정면 매곡한들*길 **, ***호",
+    "licensed_on": "2024-10-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.781504,
+    "lon": 127.083217,
+    "nearest_vet": {
+     "name": "늘곁에동물병원",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "c8c2ae30-6d8a-455f-9019-995ff381f514",
+   "name": "모모펫살롱 (아산 풍기동)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c8c2ae30-6d8a-455f-9019-995ff381f514"
+   ],
+   "names": [
+    "모모펫살롱 (아산 풍기동)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "모모",
+    "match_step": 3,
+    "address": "충청남도 아산시 탕정면 탕정로**번길 *-*",
+    "licensed_on": "2025-06-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.798889,
+    "lon": 127.047448,
+    "nearest_vet": {
+     "name": "해듬동물병원",
+     "distance_m": 1151
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a866b50e-e016-46f3-b990-ae96508f7289",
+   "name": "바크팰리스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a866b50e-e016-46f3-b990-ae96508f7289"
+   ],
+   "names": [
+    "바크팰리스"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바크팰리스",
+    "match_step": 1,
+    "address": "충청남도 아산시 탕정면 한들물빛*로 **, J동 ***호 (한들물빛도시지웰시티센트럴푸르지오*단지)",
+    "licensed_on": "2024-09-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.786824,
+    "lon": 127.087622,
+    "nearest_vet": {
+     "name": "24시 리엔동물의료센터",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "21721760-b764-40cd-8f69-56dbef8d51fe",
+   "name": "발리애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "21721760-b764-40cd-8f69-56dbef8d51fe"
+   ],
+   "names": [
+    "발리애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "발리애견호텔",
+    "match_step": 1,
+    "address": "충청남도 아산시 배방읍 월천*길 **, *층",
+    "licensed_on": "2023-01-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.770999,
+    "lon": 127.078681,
+    "nearest_vet": {
+     "name": "하나동물의료센터",
+     "distance_m": 241
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "beee3bc2-05f9-4a7a-8388-0903b1705652",
+   "name": "아산 반려견 교육센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "beee3bc2-05f9-4a7a-8388-0903b1705652"
+   ],
+   "names": [
+    "아산 반려견 교육센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아산 반려견 교육센터",
+    "match_step": 4,
+    "address": "충청남도 아산시 아산로***번길 *-**, *층 (실옥동)",
+    "licensed_on": "2019-05-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415471104",
+    "work_type": null,
+    "lat": 36.791062,
+    "lon": 126.994738,
+    "nearest_vet": {
+     "name": "충무가축병원",
+     "distance_m": 247
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d10cc1cf-0ae7-4b05-9c5b-46d2a005388b",
+   "name": "아산아이윌24시동물메디컬센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d10cc1cf-0ae7-4b05-9c5b-46d2a005388b"
+   ],
+   "names": [
+    "아산아이윌24시동물메디컬센터"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아산아이윌24시동물메디컬센터",
+    "match_step": 1,
+    "address": "충청남도 아산시 온천대로 ****, *층 (풍기동)",
+    "licensed_on": "2021-01-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415323372",
+    "work_type": null,
+    "lat": 36.776483,
+    "lon": 127.023026,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "eea64039-3200-45c7-b15c-03d7e2241278",
+   "name": "에덴애견훈련소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eea64039-3200-45c7-b15c-03d7e2241278"
+   ],
+   "names": [
+    "에덴애견훈련소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "에덴애견훈련소",
+    "match_step": 1,
+    "address": "충청남도 아산시 도고면 온천대로 ***-**",
+    "licensed_on": "2018-06-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415448750",
+    "work_type": null,
+    "lat": 36.763593,
+    "lon": 126.919222,
+    "nearest_vet": {
+     "name": "아산시 동물복지지원센터 부속 동물병원",
+     "distance_m": 6636
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "99a3ece6-926f-44d1-af3f-44f4f9981749",
+   "name": "엘독유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "99a3ece6-926f-44d1-af3f-44f4f9981749"
+   ],
+   "names": [
+    "엘독유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아이디티센터 & 엘독유치원",
+    "match_step": 4,
+    "address": "충청남도 아산시 배방읍 휴대길 ***",
+    "licensed_on": "2026-10-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.770598,
+    "lon": 127.118286,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 1288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e9a88aaf-0101-41b2-827e-4689ba69b5a2",
+   "name": "오늘하루독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "e9a88aaf-0101-41b2-827e-4689ba69b5a2",
+    "f01e4691-dd60-40c5-95d8-c358d90bd396"
+   ],
+   "names": [
+    "오늘하루독",
+    "오늘하루독아산애견유치원"
+   ],
+   "mentions_4w": 14,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오늘하루독 아산애견유치원 아산애견호텔",
+    "match_step": 4,
+    "address": "충청남도 아산시 온천대로 ****-** (풍기동)",
+    "licensed_on": "2024-06-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.777607,
+    "lon": 127.018545,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2123565c-7ed7-418c-93b9-598dfe1067b7",
+   "name": "위드뚜뚜",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2123565c-7ed7-418c-93b9-598dfe1067b7"
+   ],
+   "names": [
+    "위드뚜뚜"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "위드뚜뚜",
+    "match_step": 1,
+    "address": "충청남도 아산시 법곡길 *, *층 ***호 (법곡동, 코아루더파크)",
+    "licensed_on": "2020-01-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.765203,
+    "lon": 127.011321,
+    "nearest_vet": {
+     "name": "아산동물의료센터",
+     "distance_m": 1019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "c2aced67-7717-4d96-9d89-4bd4322befa4",
+   "name": "이츠펫 온양점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c2aced67-7717-4d96-9d89-4bd4322befa4"
+   ],
+   "names": [
+    "이츠펫 온양점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "이츠펫 온양점",
+    "match_step": 1,
+    "address": "충청남도 아산시 온천대로 ****-* (방축동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.783704,
+    "lon": 126.993239,
+    "nearest_vet": {
+     "name": "명동물병원",
+     "distance_m": 697
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d5ec0fe1-4a21-46e7-9498-155ae12ab7b2",
+   "name": "콩자반",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d5ec0fe1-4a21-46e7-9498-155ae12ab7b2"
+   ],
+   "names": [
+    "콩자반"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "콩자반애견유치원",
+    "match_step": 2,
+    "address": "충청남도 아산시 신정로 ***-* (기산동)",
+    "licensed_on": "2021-06-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.759108,
+    "lon": 126.975707,
+    "nearest_vet": {
+     "name": "주앤동물병원",
+     "distance_m": 3030
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "14c6097f-4703-44da-a282-93e68432f1d8",
+   "name": "프로방스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "14c6097f-4703-44da-a282-93e68432f1d8",
+    "a4490894-c643-4ef5-8e87-c4f189672526"
+   ],
+   "names": [
+    "프로방스",
+    "프로방스 애견호텔유치원"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프로방스 애견카페 유치원 호텔",
+    "match_step": 2,
+    "address": "충청남도 아산시 신창면 창암황산길 ***-*",
+    "licensed_on": "2025-05-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.758978,
+    "lon": 126.952125,
+    "nearest_vet": {
+     "name": "주앤동물병원",
+     "distance_m": 4871
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "11c75333-fb44-4396-ad2f-622bd7b8e989",
+   "name": "하울리우드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "11c75333-fb44-4396-ad2f-622bd7b8e989"
+   ],
+   "names": [
+    "하울리우드"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하울리우드 애견유치원",
+    "match_step": 2,
+    "address": "충청남도 아산시 시민로***번길 *-* (용화동)",
+    "licensed_on": "2025-02-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.768479,
+    "lon": 126.9951,
+    "nearest_vet": {
+     "name": "주앤동물병원",
+     "distance_m": 1054
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a0cc1690-c7e7-4aea-a61a-ccd2bdb1796a",
+   "name": "학교종이댕댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a0cc1690-c7e7-4aea-a61a-ccd2bdb1796a"
+   ],
+   "names": [
+    "학교종이댕댕댕"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "학교종이 댕댕댕",
+    "match_step": 1,
+    "address": "충청남도 아산시 법곡길 *, 상가동 *층 (법곡동)",
+    "licensed_on": "2020-09-09",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.764733,
+    "lon": 127.012337,
+    "nearest_vet": {
+     "name": "아산동물의료센터",
+     "distance_m": 1073
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9041a65b-7546-4514-9c41-1650f3d1081d",
+   "name": "워킹펫",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9041a65b-7546-4514-9c41-1650f3d1081d"
+   ],
+   "names": [
+    "워킹펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "워킹펫",
+    "match_step": 1,
+    "address": "충청남도 아산시 온천대로 ****, *층 (풍기동)",
+    "licensed_on": "2018-08-06",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-12-31",
+    "phone": "0415310043",
+    "work_type": null,
+    "lat": 36.774454,
+    "lon": 127.030802,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 730
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "354ab819-c4a4-403a-8b0c-bbb92c69cc87",
+   "name": "까까독",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "354ab819-c4a4-403a-8b0c-bbb92c69cc87"
+   ],
+   "names": [
+    "까까독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까까독(아산애견미용실아산애견호텔)",
+    "match_step": 0,
+    "address": "충청남도 아산시 온천대로 ****-** (풍기동)",
+    "licensed_on": "2025-01-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.777607,
+    "lon": 127.018545,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7c8873a2-0bed-461d-9520-fb7d765ba9c9",
+   "name": "멍냥멍냥 (기관·단체)",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "7c8873a2-0bed-461d-9520-fb7d765ba9c9"
+   ],
+   "names": [
+    "멍냥멍냥 (기관·단체)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍냥멍냥",
+    "match_step": 0,
+    "address": "충청남도 아산시 번영로 ***-* (권곡동)",
+    "licensed_on": "2024-06-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.785157,
+    "lon": 127.009329,
+    "nearest_vet": {
+     "name": "김광수동물병원",
+     "distance_m": 339
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "91840255-ee2d-4b73-9dad-1ead0c1da55a",
+   "name": "몽그르르",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "91840255-ee2d-4b73-9dad-1ead0c1da55a"
+   ],
+   "names": [
+    "몽그르르"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽그르르",
+    "match_step": 1,
+    "address": "충청남도 아산시 탕정면 한들물빛도시로 **, A동 *층 ***호 (한들물빛도시지웰시티센트럴푸르지오*단지)",
+    "licensed_on": "2024-07-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.785052,
+    "lon": 127.08286,
+    "nearest_vet": {
+     "name": "늘곁에동물병원",
+     "distance_m": 213
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "507a4630-6376-436a-bbe8-414de968db44",
+   "name": "에덴도그파크",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "507a4630-6376-436a-bbe8-414de968db44"
+   ],
+   "names": [
+    "에덴도그파크"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "판매업",
+    "name": "농업회사법인 에덴도그파크주식회사",
+    "match_step": 0,
+    "address": "충청남도 아산시 도고면 온천대로 ***-**",
+    "licensed_on": "2020-03-03",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.764533,
+    "lon": 126.919295,
+    "nearest_vet": {
+     "name": "아산시 동물복지지원센터 부속 동물병원",
+     "distance_m": 6566
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "67359297-5121-4b55-8ddb-1ee31046c9c5",
+   "name": "더위트도고",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "67359297-5121-4b55-8ddb-1ee31046c9c5"
+   ],
+   "names": [
+    "더위트도고"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "(주)더위트"
+    ],
+    "matches": 1,
+    "address": "충청남도 아산시 도고면 기곡로62번길 6-8, 1층(일부),2층~15층,16층(일부),17층"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "efe82b38-13dc-4416-8053-c1cfd4037278",
+   "name": "도고 토비스콘도 미니엄",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "efe82b38-13dc-4416-8053-c1cfd4037278"
+   ],
+   "names": [
+    "도고 토비스콘도 미니엄"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "도고토비스콘도미니엄",
+     "토비스콘도미니엄"
+    ],
+    "matches": 2,
+    "address": "충청남도 아산시 도고면 기곡로77번길 39"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7cceac11-609d-406b-8b42-b0536330cc32",
+   "name": "황토사랑 나무야 펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "7cceac11-609d-406b-8b42-b0536330cc32"
+   ],
+   "names": [
+    "황토사랑 나무야 펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "황토사랑 나무야"
+    ],
+    "matches": 1,
+    "address": "충청남도 아산시 송악면 강당로119번길 29"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "4286132a-471c-4a34-9334-1c7eb632fa60",
+   "name": "리온 애견유치원애견호텔",
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "리온",
+    "match_step": 2,
+    "address": "충청남도 아산시 배방읍 신흥길 ***",
+    "licensed_on": "2023-05-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.754063,
+    "lon": 127.040163,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 2658
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e9a88aaf-0101-41b2-827e-4689ba69b5a2",
+   "name": "오늘하루독",
+   "mentions_4w": 12,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오늘하루독 아산애견유치원 아산애견호텔",
+    "match_step": 4,
+    "address": "충청남도 아산시 온천대로 ****-** (풍기동)",
+    "licensed_on": "2024-06-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.777607,
+    "lon": 127.018545,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "| 오늘하루독 아산애견유치원 | 애견호텔 및 유치원 운영, 24시간 상주 원장 | 충남 아산시 온천대로 1630-12 |"
+    }
+   ]
+  },
+  {
+   "id": "a0cc1690-c7e7-4aea-a61a-ccd2bdb1796a",
+   "name": "학교종이댕댕댕",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "학교종이 댕댕댕",
+    "match_step": 1,
+    "address": "충청남도 아산시 법곡길 *, 상가동 *층 (법곡동)",
+    "licensed_on": "2020-09-09",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.764733,
+    "lon": 127.012337,
+    "nearest_vet": {
+     "name": "아산동물의료센터",
+     "distance_m": 1073
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "이름에 24시간 호텔이 들어가지만, 조회된 운영 시간은 오전 8시부터 오후 7시까지예요."
+    }
+   ]
+  },
+  {
+   "id": "134ab7a8-00c9-4816-9009-2aff12b761c7",
+   "name": "도그홀릭",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그홀릭",
+    "match_step": 1,
+    "address": "충청남도 아산시 배방읍 북수로 **-*, 거명빌딩 *층",
+    "licensed_on": "2019-11-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.773573,
+    "lon": 127.071583,
+    "nearest_vet": {
+     "name": "하나동물의료센터",
+     "distance_m": 498
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "배방읍 중심가에 위치해 있어 아산 신도시나 천안 인접 지역에서 방문하기 편리하며, 아침부터 밤늦게까지 운영해 픽업 및 위탁 시간 조율이 비교적 여유롭습니다."
+    }
+   ]
+  },
+  {
+   "id": "a866b50e-e016-46f3-b990-ae96508f7289",
+   "name": "바크팰리스",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바크팰리스",
+    "match_step": 1,
+    "address": "충청남도 아산시 탕정면 한들물빛*로 **, J동 ***호 (한들물빛도시지웰시티센트럴푸르지오*단지)",
+    "licensed_on": "2024-09-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.786824,
+    "lon": 127.087622,
+    "nearest_vet": {
+     "name": "24시 리엔동물의료센터",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4ae10e98-3f12-4cd5-8828-609690208ef7",
+   "name": "달려라멍멍",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "달려라멍멍",
+    "match_step": 1,
+    "address": "충청남도 아산시 탕정면 선문로 ***",
+    "licensed_on": "2018-08-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.805695,
+    "lon": 127.083099,
+    "nearest_vet": {
+     "name": "성심동물병원(출장진료전문)",
+     "distance_m": 691
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "507a4630-6376-436a-bbe8-414de968db44",
+   "name": "에덴도그파크",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "판매업",
+    "name": "농업회사법인 에덴도그파크주식회사",
+    "match_step": 0,
+    "address": "충청남도 아산시 도고면 온천대로 ***-**",
+    "licensed_on": "2020-03-03",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.764533,
+    "lon": 126.919295,
+    "nearest_vet": {
+     "name": "아산시 동물복지지원센터 부속 동물병원",
+     "distance_m": 6566
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 도고면 온천대로의 훈련사 상주 애견호텔이고, 도고면 온천대로에 \"농업회사법인 에덴도그파크주식회사\"가 동물판매업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "* **위치:** 충남 아산·천안 인근 (전문 훈련사가 상주하는 복합 반려견 문화공간)"
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "* 소·중·대형견이 안전하게 분리된 천연 잔디 운동장과 부대시설을 갖추고 있어, 호텔링을 하는 동안 답답함을 줄이고 스트레스를 해소하기 좋습니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "* 오랜 전통과 경력을 가진 전문 훈련사들이 상주하며 안전하게 호텔링 서비스를 제공합니다."
+    }
+   ]
+  },
+  {
+   "id": "3e075ecf-2d95-4838-98ce-a769628ddbf0",
+   "name": "도그홀릭 (애견미용실)",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그홀릭",
+    "match_step": 1,
+    "address": "충청남도 아산시 배방읍 북수로 **-*, 거명빌딩 *층",
+    "licensed_on": "2019-11-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.773573,
+    "lon": 127.071583,
+    "nearest_vet": {
+     "name": "하나동물의료센터",
+     "distance_m": 498
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d9f4e4c6-5f37-4f49-a616-ffc9cb5e2fd8",
+   "name": "멜로우퍼피 애견미용실 호텔",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멜로우퍼피",
+    "match_step": 2,
+    "address": "충청남도 아산시 탕정면 매곡한들*길 **, ***호",
+    "licensed_on": "2024-10-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.781504,
+    "lon": 127.083217,
+    "nearest_vet": {
+     "name": "늘곁에동물병원",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c9301b4-49dc-42df-b296-8c069b8b7a49",
+   "name": "퍼스트스테이",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d10cc1cf-0ae7-4b05-9c5b-46d2a005388b",
+   "name": "아산아이윌24시동물메디컬센터",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아산아이윌24시동물메디컬센터",
+    "match_step": 1,
+    "address": "충청남도 아산시 온천대로 ****, *층 (풍기동)",
+    "licensed_on": "2021-01-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415323372",
+    "work_type": null,
+    "lat": 36.776483,
+    "lon": 127.023026,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c035206f-10d3-4b91-81b6-ed8859f6419a",
+   "name": "굿독플러스",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f01e4691-dd60-40c5-95d8-c358d90bd396",
+   "name": "오늘하루독아산애견유치원",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오늘하루독 아산애견유치원 아산애견호텔",
+    "match_step": 4,
+    "address": "충청남도 아산시 온천대로 ****-** (풍기동)",
+    "licensed_on": "2024-06-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.777607,
+    "lon": 127.018545,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "efe82b38-13dc-4416-8053-c1cfd4037278",
+   "name": "도고 토비스콘도 미니엄",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "도고토비스콘도미니엄",
+     "토비스콘도미니엄"
+    ],
+    "matches": 2,
+    "address": "충청남도 아산시 도고면 기곡로77번길 39"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "af4081eb-a37f-4cad-ae7a-56ad61c311fc",
+   "name": "아산 스파뷰 호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "57499e24-fb8c-4146-95de-466aae9dd615",
+   "name": "아산지중해펜션",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14c6097f-4703-44da-a282-93e68432f1d8",
+   "name": "프로방스",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프로방스 애견카페 유치원 호텔",
+    "match_step": 2,
+    "address": "충청남도 아산시 신창면 창암황산길 ***-*",
+    "licensed_on": "2025-05-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.758978,
+    "lon": 126.952125,
+    "nearest_vet": {
+     "name": "주앤동물병원",
+     "distance_m": 4871
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "735f4618-f38f-456e-ac29-ae9c9d4396e7",
+   "name": "아산 평택호그랜드 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "35e36e18-1274-4856-9d6e-369426d68532",
+   "name": "MI호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "354ab819-c4a4-403a-8b0c-bbb92c69cc87",
+   "name": "까까독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "까까독(아산애견미용실아산애견호텔)",
+    "match_step": 0,
+    "address": "충청남도 아산시 온천대로 ****-** (풍기동)",
+    "licensed_on": "2025-01-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.777607,
+    "lon": 127.018545,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "같은 이름을 적은 미용 답의 온천대로와 등록 도로(온천대로, 풍기동)가 맞고, 등록 이름이 \"까까독(아산애견미용실아산애견호텔)\"이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "c2aced67-7717-4d96-9d89-4bd4322befa4",
+   "name": "이츠펫 온양점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "이츠펫 온양점",
+    "match_step": 1,
+    "address": "충청남도 아산시 온천대로 ****-* (방축동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.783704,
+    "lon": 126.993239,
+    "nearest_vet": {
+     "name": "명동물병원",
+     "distance_m": 697
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 이츠펫 온양점 | 대형견 동반 가능 반려동물 전용 숙소 | 충청남도 아산시 방축동 123-6 |"
+    }
+   ]
+  },
+  {
+   "id": "7eb82a7e-e467-439e-807b-2e829cde7da2",
+   "name": "한국동물보육원 아산지부",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e04cec13-26da-44ef-86a5-591b9ff9c7c2",
+   "name": "한옥펜션 사계절",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "67359297-5121-4b55-8ddb-1ee31046c9c5",
+   "name": "더위트도고",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "(주)더위트"
+    ],
+    "matches": 1,
+    "address": "충청남도 아산시 도고면 기곡로62번길 6-8, 1층(일부),2층~15층,16층(일부),17층"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aa8f6a21-63d0-41e5-938e-2ebadc891e2b",
+   "name": "리온 (RE:ON)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "리온",
+    "match_step": 1,
+    "address": "충청남도 아산시 배방읍 신흥길 ***",
+    "licensed_on": "2023-05-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.754063,
+    "lon": 127.040163,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 2658
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c8873a2-0bed-461d-9520-fb7d765ba9c9",
+   "name": "멍냥멍냥 (기관·단체)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍냥멍냥",
+    "match_step": 0,
+    "address": "충청남도 아산시 번영로 ***-* (권곡동)",
+    "licensed_on": "2024-06-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.785157,
+    "lon": 127.009329,
+    "nearest_vet": {
+     "name": "김광수동물병원",
+     "distance_m": 339
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "같은 이름을 적은 미용 답의 권곡동과 등록 주소(권곡동)가 맞다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "c8c2ae30-6d8a-455f-9019-995ff381f514",
+   "name": "모모펫살롱 (아산 풍기동)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "모모",
+    "match_step": 3,
+    "address": "충청남도 아산시 탕정면 탕정로**번길 *-*",
+    "licensed_on": "2025-06-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.798889,
+    "lon": 127.047448,
+    "nearest_vet": {
+     "name": "해듬동물병원",
+     "distance_m": 1151
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "91840255-ee2d-4b73-9dad-1ead0c1da55a",
+   "name": "몽그르르",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽그르르",
+    "match_step": 1,
+    "address": "충청남도 아산시 탕정면 한들물빛도시로 **, A동 *층 ***호 (한들물빛도시지웰시티센트럴푸르지오*단지)",
+    "licensed_on": "2024-07-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.785052,
+    "lon": 127.08286,
+    "nearest_vet": {
+     "name": "늘곁에동물병원",
+     "distance_m": 213
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "21721760-b764-40cd-8f69-56dbef8d51fe",
+   "name": "발리애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "발리애견호텔",
+    "match_step": 1,
+    "address": "충청남도 아산시 배방읍 월천*길 **, *층",
+    "licensed_on": "2023-01-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.770999,
+    "lon": 127.078681,
+    "nearest_vet": {
+     "name": "하나동물의료센터",
+     "distance_m": 241
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "beee3bc2-05f9-4a7a-8388-0903b1705652",
+   "name": "아산 반려견 교육센터",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아산 반려견 교육센터",
+    "match_step": 4,
+    "address": "충청남도 아산시 아산로***번길 *-**, *층 (실옥동)",
+    "licensed_on": "2019-05-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415471104",
+    "work_type": null,
+    "lat": 36.791062,
+    "lon": 126.994738,
+    "nearest_vet": {
+     "name": "충무가축병원",
+     "distance_m": 247
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eea64039-3200-45c7-b15c-03d7e2241278",
+   "name": "에덴애견훈련소",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "에덴애견훈련소",
+    "match_step": 1,
+    "address": "충청남도 아산시 도고면 온천대로 ***-**",
+    "licensed_on": "2018-06-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415448750",
+    "work_type": null,
+    "lat": 36.763593,
+    "lon": 126.919222,
+    "nearest_vet": {
+     "name": "아산시 동물복지지원센터 부속 동물병원",
+     "distance_m": 6636
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "99a3ece6-926f-44d1-af3f-44f4f9981749",
+   "name": "엘독유치원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아이디티센터 & 엘독유치원",
+    "match_step": 4,
+    "address": "충청남도 아산시 배방읍 휴대길 ***",
+    "licensed_on": "2026-10-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.770598,
+    "lon": 127.118286,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 1288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9041a65b-7546-4514-9c41-1650f3d1081d",
+   "name": "워킹펫",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "워킹펫",
+    "match_step": 1,
+    "address": "충청남도 아산시 온천대로 ****, *층 (풍기동)",
+    "licensed_on": "2018-08-06",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-12-31",
+    "phone": "0415310043",
+    "work_type": null,
+    "lat": 36.774454,
+    "lon": 127.030802,
+    "nearest_vet": {
+     "name": "아산아이윌24시동물메디컬센터",
+     "distance_m": 730
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "2123565c-7ed7-418c-93b9-598dfe1067b7",
+   "name": "위드뚜뚜",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "위드뚜뚜",
+    "match_step": 1,
+    "address": "충청남도 아산시 법곡길 *, *층 ***호 (법곡동, 코아루더파크)",
+    "licensed_on": "2020-01-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.765203,
+    "lon": 127.011321,
+    "nearest_vet": {
+     "name": "아산동물의료센터",
+     "distance_m": 1019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "595c8328-c3c1-433c-9d06-3e6c1cec5a52",
+   "name": "청양 콩밭매는 댕댕이 애견펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견 동반이 가능하다고 소개되지만, 입질없고 사회화 훈련이 잘 되어있는 대형견에 한하여 동반이 허용된다는 조건이 붙어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "d5ec0fe1-4a21-46e7-9498-155ae12ab7b2",
+   "name": "콩자반",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "콩자반애견유치원",
+    "match_step": 2,
+    "address": "충청남도 아산시 신정로 ***-* (기산동)",
+    "licensed_on": "2021-06-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.759108,
+    "lon": 126.975707,
+    "nearest_vet": {
+     "name": "주앤동물병원",
+     "distance_m": 3030
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a4490894-c643-4ef5-8e87-c4f189672526",
+   "name": "프로방스 애견호텔유치원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프로방스 애견카페 유치원 호텔",
+    "match_step": 2,
+    "address": "충청남도 아산시 신창면 창암황산길 ***-*",
+    "licensed_on": "2025-05-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.758978,
+    "lon": 126.952125,
+    "nearest_vet": {
+     "name": "주앤동물병원",
+     "distance_m": 4871
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "11c75333-fb44-4396-ad2f-622bd7b8e989",
+   "name": "하울리우드",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하울리우드 애견유치원",
+    "match_step": 2,
+    "address": "충청남도 아산시 시민로***번길 *-* (용화동)",
+    "licensed_on": "2025-02-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.768479,
+    "lon": 126.9951,
+    "nearest_vet": {
+     "name": "주앤동물병원",
+     "distance_m": 1054
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "체중 8kg 및 체고 45cm 이하의 소형견 전용으로 운영되며 미끄럼 방지 시설 등을 갖추고 있어, 대형견과의 합사가 부담스러운 소형견 보호자에게 적합합니다."
+    }
+   ]
+  },
+  {
+   "id": "7cceac11-609d-406b-8b42-b0536330cc32",
+   "name": "황토사랑 나무야 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "황토사랑 나무야"
+    ],
+    "matches": 1,
+    "address": "충청남도 아산시 송악면 강당로119번길 29"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

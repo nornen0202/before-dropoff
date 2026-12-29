@@ -1,0 +1,4025 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "incheon-bupyeong",
+  "name": "부평구",
+  "address_prefixes": [
+   "인천광역시 부평구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--incheon-bupyeong",
+  "text": "부평 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 57,
+  "registered_open": 46,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "not_in_ledger": 7,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 6
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 42,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 46,
+   "registered_not_open": 4,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "CCTV": 1,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "7064632e-3069-41bf-9507-3856fe04322d",
+   "name": "DOG사랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7064632e-3069-41bf-9507-3856fe04322d"
+   ],
+   "names": [
+    "DOG사랑"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "DOG사랑",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경인로****번길 **, *층 (부평동)",
+    "licensed_on": "2018-09-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.485255,
+    "lon": 126.73179,
+    "nearest_vet": {
+     "name": "주주종합동물병원",
+     "distance_m": 657
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c0ee8c4e-0a2c-4d06-a9eb-550898b6ac03",
+   "name": "개화 애견 미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c0ee8c4e-0a2c-4d06-a9eb-550898b6ac03",
+    "be7a8918-9dfa-4ca8-8644-605f61fb389b"
+   ],
+   "names": [
+    "개화 애견 미용",
+    "개화"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개화",
+    "match_step": 2,
+    "address": "인천광역시 부평구 주부토로***번길 **, ***호 (갈산동)",
+    "licensed_on": "2020-04-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507937,
+    "lon": 126.726896,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 200
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2c00c46f-044a-494c-a461-c21edfc5214e",
+   "name": "그루밍사랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "2c00c46f-044a-494c-a461-c21edfc5214e"
+   ],
+   "names": [
+    "그루밍사랑"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 사랑",
+    "match_step": 4,
+    "address": "인천광역시 부평구 동수로 ***, 제비동 ***호 (부평동)",
+    "licensed_on": "2023-12-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.485441,
+    "lon": 126.730079,
+    "nearest_vet": {
+     "name": "부평프라임동물병원",
+     "distance_m": 600
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2481fa5c-6fee-4db3-a65b-dd5c586666a2",
+   "name": "까까몽 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2481fa5c-6fee-4db3-a65b-dd5c586666a2"
+   ],
+   "names": [
+    "까까몽 애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까까몽 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부개로 **-*, 신성프라자 ***호 (부개동)",
+    "licensed_on": "2018-04-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0325057900",
+    "work_type": null,
+    "lat": 37.503273,
+    "lon": 126.739591,
+    "nearest_vet": {
+     "name": "반디동물병원",
+     "distance_m": 612
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "43eefa4a-4987-467a-8f60-5512638c2b1a",
+   "name": "꽃보다 Dog",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "43eefa4a-4987-467a-8f60-5512638c2b1a"
+   ],
+   "names": [
+    "꽃보다 Dog"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃보다 Dog",
+    "match_step": 1,
+    "address": "인천광역시 부평구 길주남로 **, *층 ***호 (부평동)",
+    "licensed_on": "2024-05-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504397,
+    "lon": 126.726909,
+    "nearest_vet": {
+     "name": "부평종합동물의료센터",
+     "distance_m": 439
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "70109ad5-b947-46a7-976e-9c56b65367bd",
+   "name": "꽃보라개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "70109ad5-b947-46a7-976e-9c56b65367bd"
+   ],
+   "names": [
+    "꽃보라개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃보라개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 동수천로 ***, 근린생활시설동 B**호 (부개동, 부평코오롱하늘채)",
+    "licensed_on": "2025-01-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.495968,
+    "lon": 126.736231,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3a64186f-ef59-4ee3-827f-367467d7bbb8",
+   "name": "뉴데이 반려견 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3a64186f-ef59-4ee3-827f-367467d7bbb8"
+   ],
+   "names": [
+    "뉴데이 반려견 미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뉴데이 반려견 미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 충선로 ***, 상가동 *층 *호 (부개동, 뉴서울아파트)",
+    "licensed_on": "2022-05-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.506106,
+    "lon": 126.735957,
+    "nearest_vet": {
+     "name": "반디동물병원",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7abac312-f21a-4de3-bac9-8d023fab4e52",
+   "name": "댕블랑 (애견미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7abac312-f21a-4de3-bac9-8d023fab4e52",
+    "6652d4db-04c3-4cea-9e83-aa819a5f51ce",
+    "4c768cf2-fb60-4532-addf-f2c1f756b48f"
+   ],
+   "names": [
+    "댕블랑 (애견미용샵)",
+    "댕블랑 반려동물미용",
+    "댕블랑 애견미용 & 애견호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕블랑",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경원대로****번길 *, *층 ***호 (부평동)",
+    "licensed_on": "2025-04-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.491659,
+    "lon": 126.718957,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "09763e22-b9f8-4d69-8f8c-87541480af3a",
+   "name": "댕블리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "09763e22-b9f8-4d69-8f8c-87541480af3a"
+   ],
+   "names": [
+    "댕블리"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕블리",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경원대로****번길 *, *층 (십정동)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479902,
+    "lon": 126.697651,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 500
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68efabc1-be60-4739-8bb0-09eaddb3b06e",
+   "name": "더귀엽개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68efabc1-be60-4739-8bb0-09eaddb3b06e"
+   ],
+   "names": [
+    "더귀엽개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더 귀엽개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로**번길 **, 상가동 ***호 (부평동)",
+    "licensed_on": "2022-09-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.502762,
+    "lon": 126.722618,
+    "nearest_vet": {
+     "name": "백마동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b5d0c47d-0afe-4ccc-ae3f-3376bd4647e5",
+   "name": "또앤코",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b5d0c47d-0afe-4ccc-ae3f-3376bd4647e5"
+   ],
+   "names": [
+    "또앤코"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또앤코",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로 ***, 인천테크노밸리 U*센터 A동 ***호 (갈산동)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515322,
+    "lon": 126.727311,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "92c009bc-71c9-4506-b237-2679db5043dd",
+   "name": "똥꾸멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "92c009bc-71c9-4506-b237-2679db5043dd"
+   ],
+   "names": [
+    "똥꾸멍멍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "똥꾸멍멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 안남로 **, *층 (부평동)",
+    "licensed_on": "2023-06-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.489449,
+    "lon": 126.712006,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 108
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "943cdc75-03a7-4d44-9ce7-156cdbfdb9b4",
+   "name": "러브썸그루밍샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "943cdc75-03a7-4d44-9ce7-156cdbfdb9b4"
+   ],
+   "names": [
+    "러브썸그루밍샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러브썸그루밍샵",
+    "match_step": 1,
+    "address": "인천광역시 부평구 이규보로 **, *층 *호 (십정동)",
+    "licensed_on": "2023-08-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.47649,
+    "lon": 126.700989,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 303
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "541a7d3d-1a71-4443-817b-7e9b113999e2",
+   "name": "로즈멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "541a7d3d-1a71-4443-817b-7e9b113999e2"
+   ],
+   "names": [
+    "로즈멍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로즈멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로***번길 **, *층 ***호 (갈산동)",
+    "licensed_on": "2022-02-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510125,
+    "lon": 126.728402,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0169c27b-6152-4d29-8e0e-5d431034857e",
+   "name": "릴리네애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0169c27b-6152-4d29-8e0e-5d431034857e"
+   ],
+   "names": [
+    "릴리네애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "릴리네 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경인로****번길 **-**, *층 (일신동)",
+    "licensed_on": "2018-04-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.483966,
+    "lon": 126.742737,
+    "nearest_vet": {
+     "name": "주주종합동물병원",
+     "distance_m": 465
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a3783028-c451-4cb4-9c3f-2c118f07c2cb",
+   "name": "마몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a3783028-c451-4cb4-9c3f-2c118f07c2cb"
+   ],
+   "names": [
+    "마몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마몽",
+    "match_step": 1,
+    "address": "인천광역시 부평구 장제로 ***, 팬더아파트 상가 *층 (갈산동)",
+    "licensed_on": "2019-08-21",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510831,
+    "lon": 126.730211,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 292
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "16525422-4cb8-4a8b-9d4c-bc04a02c5612",
+   "name": "모모이 펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "16525422-4cb8-4a8b-9d4c-bc04a02c5612"
+   ],
+   "names": [
+    "모모이 펫"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모모이 펫 (momoi pet)",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평대로 ***, *층 (부평동)",
+    "licensed_on": "2023-02-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.502132,
+    "lon": 126.722163,
+    "nearest_vet": {
+     "name": "백마동물병원",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fa72143a-de6c-4941-a5c5-a3789dbebbcf",
+   "name": "몽개구름십정점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fa72143a-de6c-4941-a5c5-a3789dbebbcf"
+   ],
+   "names": [
+    "몽개구름십정점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽개구름십정점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 하정로 *, ***호 (십정동)",
+    "licensed_on": "2025-09-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.474176,
+    "lon": 126.700449,
+    "nearest_vet": {
+     "name": "도그플러스 동물병원",
+     "distance_m": 260
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17256b36-636a-413b-9116-6e48441d53d0",
+   "name": "몽글몽글",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17256b36-636a-413b-9116-6e48441d53d0"
+   ],
+   "names": [
+    "몽글몽글"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글몽글",
+    "match_step": 1,
+    "address": "인천광역시 부평구 갈월서로 **, 상가동 ***호 (갈산동, 동남아파트)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510647,
+    "lon": 126.722507,
+    "nearest_vet": {
+     "name": "서울종합동물병원",
+     "distance_m": 307
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "730f923c-7c42-49a7-b741-555354103430",
+   "name": "몽발관",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "730f923c-7c42-49a7-b741-555354103430"
+   ],
+   "names": [
+    "몽발관"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽발관",
+    "match_step": 1,
+    "address": "인천광역시 부평구 길주로***번길 *-**, *층 (갈산동)",
+    "licensed_on": "2023-05-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507738,
+    "lon": 126.728106,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4a08f96d-bc84-4936-ba7b-45f167a69e35",
+   "name": "베베멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4a08f96d-bc84-4936-ba7b-45f167a69e35"
+   ],
+   "names": [
+    "베베멍"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "베베멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부흥북로***번길 *, *층 (부평동)",
+    "licensed_on": "2025-01-06",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501071,
+    "lon": 126.73397,
+    "nearest_vet": {
+     "name": "쥬라기동물종합병원",
+     "distance_m": 331
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "99c5304a-618b-454a-8b31-76ed2d7f71ef",
+   "name": "복탄산수",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "99c5304a-618b-454a-8b31-76ed2d7f71ef"
+   ],
+   "names": [
+    "복탄산수"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "복탄산수",
+    "match_step": 1,
+    "address": "인천광역시 부평구 수변로**번길 *, 새한빌딩 ***호 (부개동)",
+    "licensed_on": "2022-02-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.488222,
+    "lon": 126.739365,
+    "nearest_vet": {
+     "name": "주주종합동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e19a56ff-2f01-4509-a7a6-9566f5157b82",
+   "name": "부평애견사",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "e19a56ff-2f01-4509-a7a6-9566f5157b82"
+   ],
+   "names": [
+    "부평애견사"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "산곡 애견사랑",
+    "match_step": 4,
+    "address": "인천광역시 부평구 부흥로***번길 ** (산곡동)",
+    "licensed_on": "2018-05-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0322280202",
+    "work_type": null,
+    "lat": 37.499707,
+    "lon": 126.705568,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "eb3e20a9-8d75-4319-812d-5bb7d9a6e265",
+   "name": "뷰티나개예쁜냥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eb3e20a9-8d75-4319-812d-5bb7d9a6e265"
+   ],
+   "names": [
+    "뷰티나개예쁜냥"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티나개 예쁜냥",
+    "match_step": 1,
+    "address": "인천광역시 부평구 동수천로 **-*, 그랑데시티 ***호 (부평동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.489515,
+    "lon": 126.731842,
+    "nearest_vet": {
+     "name": "부평프라임동물병원",
+     "distance_m": 286
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d6986ce1-35e5-4284-a646-87edc4546a41",
+   "name": "새하얗개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d6986ce1-35e5-4284-a646-87edc4546a41"
+   ],
+   "names": [
+    "새하얗개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "새하얗개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 마장로***번길 **, *층 (산곡동, 무지개아파트)",
+    "licensed_on": "2020-10-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501024,
+    "lon": 126.703608,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c48b4d7-a893-4070-82f0-11bd6acfff6a",
+   "name": "아따멍멍 미용앤호텔 인천동암점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c48b4d7-a893-4070-82f0-11bd6acfff6a",
+    "654660d6-e6e2-452d-855a-a89f5bdab7e5"
+   ],
+   "names": [
+    "아따멍멍 미용앤호텔 인천동암점",
+    "아따멍멍 동암점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아따멍멍 미용앤호텔 인천동암점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 열우물로 **, *층 (십정동)",
+    "licensed_on": "2026-09-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.473914,
+    "lon": 126.698542,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 176
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "456694cf-bc58-4bb5-86d5-b957e378d0c0",
+   "name": "아콩하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "456694cf-bc58-4bb5-86d5-b957e378d0c0"
+   ],
+   "names": [
+    "아콩하우스"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아콩하우스",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평문화로 **, ***호 (부평동)",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.494157,
+    "lon": 126.721258,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2b9e7333-6047-4a22-8d4f-ae2e5e0fb3b7",
+   "name": "어독스 (부평 애견호텔)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "2b9e7333-6047-4a22-8d4f-ae2e5e0fb3b7"
+   ],
+   "names": [
+    "어독스 (부평 애견호텔)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "A dog's (어독스)",
+    "match_step": 4,
+    "address": "인천광역시 부평구 부평대로 ***, ***호 (부평동, 부평타워큐아파트)",
+    "licensed_on": "2022-03-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501762,
+    "lon": 126.722181,
+    "nearest_vet": {
+     "name": "백마동물병원",
+     "distance_m": 165
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "12f4e201-ccf6-4a65-bddd-3e8c03b736c3",
+   "name": "오늘더예쁘게",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "12f4e201-ccf6-4a65-bddd-3e8c03b736c3"
+   ],
+   "names": [
+    "오늘더예쁘게"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘, 더 예쁘게",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평문화로***번길 *, *층 ***호 (부개동)",
+    "licensed_on": "2022-02-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493981,
+    "lon": 126.734598,
+    "nearest_vet": {
+     "name": "동물병원 왓슨",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "98b4e889-9bae-48ea-a497-9a4adb87361c",
+   "name": "오늘도, 멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "98b4e889-9bae-48ea-a497-9a4adb87361c"
+   ],
+   "names": [
+    "오늘도, 멍멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도, 멍멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평북로 ***, 명문프라자 *층 ***호 (삼산동)",
+    "licensed_on": "2023-02-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0325226095",
+    "work_type": null,
+    "lat": 37.522188,
+    "lon": 126.743817,
+    "nearest_vet": {
+     "name": "리치동물병원",
+     "distance_m": 90
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6c16f0c6-76d7-4d0d-82cd-a30b235f3f41",
+   "name": "우주를줄개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6c16f0c6-76d7-4d0d-82cd-a30b235f3f41"
+   ],
+   "names": [
+    "우주를줄개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우주를 줄개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부흥북로 *** (부개동)",
+    "licensed_on": "2018-07-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.500937,
+    "lon": 126.734382,
+    "nearest_vet": {
+     "name": "쥬라기동물종합병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "490ff08b-59d4-4416-ae06-47aaec18c8d0",
+   "name": "원반려동물미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "490ff08b-59d4-4416-ae06-47aaec18c8d0"
+   ],
+   "names": [
+    "원반려동물미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "원반려동물미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 굴포로 **, 동아아파트 상가 ***호 (갈산동)",
+    "licensed_on": "2025-08-06",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510831,
+    "lon": 126.730211,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 292
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f25738fe-396e-4e11-b6ee-562449d3dbc3",
+   "name": "조앤리펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f25738fe-396e-4e11-b6ee-562449d3dbc3"
+   ],
+   "names": [
+    "조앤리펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "조앤리 펫살롱",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평대로***번길 **, 상가동 *층 (부평동, 미도아파트)",
+    "licensed_on": "2026-11-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504844,
+    "lon": 126.718616,
+    "nearest_vet": {
+     "name": "부평종합동물의료센터",
+     "distance_m": 322
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "31e953fe-0941-4a26-bf2b-2daf34a0b457",
+   "name": "착한개조아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "31e953fe-0941-4a26-bf2b-2daf34a0b457"
+   ],
+   "names": [
+    "착한개조아"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "착한개조아",
+    "match_step": 1,
+    "address": "인천광역시 부평구 장제로 **, *층 (부평동)",
+    "licensed_on": "2024-01-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.487576,
+    "lon": 126.729827,
+    "nearest_vet": {
+     "name": "부평프라임동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a9877248-37be-4e47-a0e4-f0db4bef77a3",
+   "name": "컴투펫 인천점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a9877248-37be-4e47-a0e4-f0db4bef77a3"
+   ],
+   "names": [
+    "컴투펫 인천점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "컴투펫 강아지고양이 미용 인천점",
+    "match_step": 2,
+    "address": "인천광역시 부평구 평천로 ***, *층 (갈산동)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.517426,
+    "lon": 126.732032,
+    "nearest_vet": {
+     "name": "아프리카 동물의료센터",
+     "distance_m": 149
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "90206fe3-5f7e-4234-97e9-8c8b45465260",
+   "name": "쿵이네컷",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "90206fe3-5f7e-4234-97e9-8c8b45465260"
+   ],
+   "names": [
+    "쿵이네컷"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쿵이네컷",
+    "match_step": 1,
+    "address": "인천광역시 부평구 동수로 **, 상가*동 ***호 (부평동, 부평역해링턴플레이스)",
+    "licensed_on": "2026-04-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.48371,
+    "lon": 126.72273,
+    "nearest_vet": {
+     "name": "동수사랑동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6b922ffe-c068-4345-a140-1fd1ad270874",
+   "name": "폴짝그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b922ffe-c068-4345-a140-1fd1ad270874"
+   ],
+   "names": [
+    "폴짝그루밍"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "폴짝그루밍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 굴포로 **-*, 갈산사원임대아파트 상가동 *층층 ***호 (갈산동)",
+    "licensed_on": "2024-09-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512007,
+    "lon": 126.730404,
+    "nearest_vet": {
+     "name": "서울종합동물병원",
+     "distance_m": 413
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7a17949a-a032-4a9d-a6cd-06625db999d1",
+   "name": "하니 멍’s (부평 애견호텔)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7a17949a-a032-4a9d-a6cd-06625db999d1"
+   ],
+   "names": [
+    "하니 멍’s (부평 애견호텔)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하니멍's(하니멍쓰)",
+    "match_step": 1,
+    "address": "인천광역시 부평구 마장로***번길 **, *층 (산곡동)",
+    "licensed_on": "2024-04-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.49774,
+    "lon": 126.705486,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 379
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5cebf99f-1e96-40f2-a23d-b124167949fe",
+   "name": "해피댕댕이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5cebf99f-1e96-40f2-a23d-b124167949fe"
+   ],
+   "names": [
+    "해피댕댕이"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "해피댕댕이",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평문화로 **, 모다백화점 *층 (부평동)",
+    "licensed_on": "2019-11-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493387,
+    "lon": 126.719448,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 222
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3d7d5676-961f-453d-8461-657586cb7c64",
+   "name": "해피테일 (부평 애견미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d7d5676-961f-453d-8461-657586cb7c64"
+   ],
+   "names": [
+    "해피테일 (부평 애견미용샵)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "해피테일",
+    "match_step": 1,
+    "address": "인천광역시 부평구 마장로***번길 **, 상가동 ***호 (산곡동, 경남*차아파트)",
+    "licensed_on": "2025-04-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.500722,
+    "lon": 126.706122,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 256
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7ec2a4fb-7728-48f6-b1d4-f27b1e88510b",
+   "name": "헤이독 인천본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7ec2a4fb-7728-48f6-b1d4-f27b1e88510b"
+   ],
+   "names": [
+    "헤이독 인천본점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "헤이독 인천본점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 후정로 *, ***호 (삼산동)",
+    "licensed_on": "2026-08-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.52027,
+    "lon": 126.733086,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 422
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "157ab48c-f5e3-4ff1-8549-52763ffd54f6",
+   "name": "황언니펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "157ab48c-f5e3-4ff1-8549-52763ffd54f6"
+   ],
+   "names": [
+    "황언니펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "황언니 펫살롱",
+    "match_step": 1,
+    "address": "인천광역시 부평구 원적로 ***, *층 (산곡동)",
+    "licensed_on": "2020-09-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.503923,
+    "lon": 126.713053,
+    "nearest_vet": {
+     "name": "조재진동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9e167a56-2f0b-4748-b082-74e48b331684",
+   "name": "러비더비",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9e167a56-2f0b-4748-b082-74e48b331684"
+   ],
+   "names": [
+    "러비더비"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러비더비",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로 ***, 인천테크노밸리 U*센터 A동 ***호 (갈산동)",
+    "licensed_on": "2023-01-20",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-16",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515322,
+    "lon": 126.727311,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "a9d75aab-4193-40a1-bbbf-f0179a7bbe84",
+   "name": "로또애견미용실",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a9d75aab-4193-40a1-bbbf-f0179a7bbe84"
+   ],
+   "names": [
+    "로또애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로또애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경원대로 **** (부평동)",
+    "licensed_on": "2019-07-18",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-04-11",
+    "phone": "0325057898",
+    "work_type": null,
+    "lat": 37.49066,
+    "lon": 126.712169,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "75060215-e226-4f21-ab60-24be3106bd2e",
+   "name": "빛나라퍼피",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "75060215-e226-4f21-ab60-24be3106bd2e"
+   ],
+   "names": [
+    "빛나라퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "빛나라 퍼피",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로***번길 *, *층 (갈산동)",
+    "licensed_on": "2018-06-07",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-01-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.518517,
+    "lon": 126.727365,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "a234ad60-b98c-404b-91f6-862b20e872dd",
+   "name": "펫패밀리",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a234ad60-b98c-404b-91f6-862b20e872dd"
+   ],
+   "names": [
+    "펫패밀리"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫패밀리",
+    "match_step": 1,
+    "address": "인천광역시 부평구 충선로***번길 **, SM프라자 *층 ***호 (삼산동)",
+    "licensed_on": "2020-02-05",
+    "years": 6,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2024-09-03",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507883,
+    "lon": 126.735422,
+    "nearest_vet": {
+     "name": "삼산종합동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  }
+ ],
+ "names": [
+  {
+   "id": "2c00c46f-044a-494c-a461-c21edfc5214e",
+   "name": "그루밍사랑",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 사랑",
+    "match_step": 4,
+    "address": "인천광역시 부평구 동수로 ***, 제비동 ***호 (부평동)",
+    "licensed_on": "2023-12-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.485441,
+    "lon": 126.730079,
+    "nearest_vet": {
+     "name": "부평프라임동물병원",
+     "distance_m": 600
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4a08f96d-bc84-4936-ba7b-45f167a69e35",
+   "name": "베베멍",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "베베멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부흥북로***번길 *, *층 (부평동)",
+    "licensed_on": "2025-01-06",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501071,
+    "lon": 126.73397,
+    "nearest_vet": {
+     "name": "쥬라기동물종합병원",
+     "distance_m": 331
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "인천 부평구에서 스트레스 완화, 노견 케어, 1:1 예약제 위주로 살펴볼 수 있는 애견미용샵은 모모이 펫, 베베멍, 까까몽 애견미용실 등이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "6b922ffe-c068-4345-a140-1fd1ad270874",
+   "name": "폴짝그루밍",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "폴짝그루밍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 굴포로 **-*, 갈산사원임대아파트 상가동 *층층 ***호 (갈산동)",
+    "licensed_on": "2024-09-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512007,
+    "lon": 126.730404,
+    "nearest_vet": {
+     "name": "서울종합동물병원",
+     "distance_m": 413
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c16f0c6-76d7-4d0d-82cd-a30b235f3f41",
+   "name": "우주를줄개",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "우주를 줄개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부흥북로 *** (부개동)",
+    "licensed_on": "2018-07-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.500937,
+    "lon": 126.734382,
+    "nearest_vet": {
+     "name": "쥬라기동물종합병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2481fa5c-6fee-4db3-a65b-dd5c586666a2",
+   "name": "까까몽 애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까까몽 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부개로 **-*, 신성프라자 ***호 (부개동)",
+    "licensed_on": "2018-04-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0325057900",
+    "work_type": null,
+    "lat": 37.503273,
+    "lon": 126.739591,
+    "nearest_vet": {
+     "name": "반디동물병원",
+     "distance_m": 612
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "인천 부평구에서 스트레스 완화, 노견 케어, 1:1 예약제 위주로 살펴볼 수 있는 애견미용샵은 모모이 펫, 베베멍, 까까몽 애견미용실 등이 있어요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "- 까까몽 애견미용실 — 부개동 일대에서 1:1 예약제로 운영되는 곳으로 언급되며, 외부에서 미용 과정을 볼 수 있는 구조라는 후기가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "12f4e201-ccf6-4a65-bddd-3e8c03b736c3",
+   "name": "오늘더예쁘게",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘, 더 예쁘게",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평문화로***번길 *, *층 ***호 (부개동)",
+    "licensed_on": "2022-02-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493981,
+    "lon": 126.734598,
+    "nearest_vet": {
+     "name": "동물병원 왓슨",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7abac312-f21a-4de3-bac9-8d023fab4e52",
+   "name": "댕블랑 (애견미용샵)",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕블랑",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경원대로****번길 *, *층 ***호 (부평동)",
+    "licensed_on": "2025-04-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.491659,
+    "lon": 126.718957,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3783028-c451-4cb4-9c3f-2c118f07c2cb",
+   "name": "마몽",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마몽",
+    "match_step": 1,
+    "address": "인천광역시 부평구 장제로 ***, 팬더아파트 상가 *층 (갈산동)",
+    "licensed_on": "2019-08-21",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510831,
+    "lon": 126.730211,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 292
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "456694cf-bc58-4bb5-86d5-b957e378d0c0",
+   "name": "아콩하우스",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아콩하우스",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평문화로 **, ***호 (부평동)",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.494157,
+    "lon": 126.721258,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "99c5304a-618b-454a-8b31-76ed2d7f71ef",
+   "name": "복탄산수",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "복탄산수",
+    "match_step": 1,
+    "address": "인천광역시 부평구 수변로**번길 *, 새한빌딩 ***호 (부개동)",
+    "licensed_on": "2022-02-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.488222,
+    "lon": 126.739365,
+    "nearest_vet": {
+     "name": "주주종합동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bc2a72f9-bc17-4755-a357-479dd9d6ddf0",
+   "name": "코리아펫아카데미 인천점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "43eefa4a-4987-467a-8f60-5512638c2b1a",
+   "name": "꽃보다 Dog",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃보다 Dog",
+    "match_step": 1,
+    "address": "인천광역시 부평구 길주남로 **, *층 ***호 (부평동)",
+    "licensed_on": "2024-05-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504397,
+    "lon": 126.726909,
+    "nearest_vet": {
+     "name": "부평종합동물의료센터",
+     "distance_m": 439
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "92c009bc-71c9-4506-b237-2679db5043dd",
+   "name": "똥꾸멍멍",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "똥꾸멍멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 안남로 **, *층 (부평동)",
+    "licensed_on": "2023-06-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.489449,
+    "lon": 126.712006,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 108
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e8cea95e-dd57-4e82-a70e-b7e136c0140e",
+   "name": "쁘띠멍",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "31e953fe-0941-4a26-bf2b-2daf34a0b457",
+   "name": "착한개조아",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "착한개조아",
+    "match_step": 1,
+    "address": "인천광역시 부평구 장제로 **, *층 (부평동)",
+    "licensed_on": "2024-01-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.487576,
+    "lon": 126.729827,
+    "nearest_vet": {
+     "name": "부평프라임동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b4bd3e67-216c-465b-96c1-faa46d4fae46",
+   "name": "하니멍스",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 하니멍스 | 미용 및 호텔, 돌봄 케어 제공 | 예약제 운영하며, 피부 상태 확인 등 꼼꼼한 관리가 장점입니다."
+    }
+   ]
+  },
+  {
+   "id": "5cebf99f-1e96-40f2-a23d-b124167949fe",
+   "name": "해피댕댕이",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "해피댕댕이",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평문화로 **, 모다백화점 *층 (부평동)",
+    "licensed_on": "2019-11-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493387,
+    "lon": 126.719448,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 222
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7ec2a4fb-7728-48f6-b1d4-f27b1e88510b",
+   "name": "헤이독 인천본점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "헤이독 인천본점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 후정로 *, ***호 (삼산동)",
+    "licensed_on": "2026-08-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.52027,
+    "lon": 126.733086,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 422
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c0ee8c4e-0a2c-4d06-a9eb-550898b6ac03",
+   "name": "개화 애견 미용",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개화",
+    "match_step": 2,
+    "address": "인천광역시 부평구 주부토로***번길 **, ***호 (갈산동)",
+    "licensed_on": "2020-04-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507937,
+    "lon": 126.726896,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 200
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 댕블랑 | 호텔링 및 대형견 미용/목욕 가능 | 강아지가 스트레스 받지 않도록 배려하며, 미용 후 사진을 카카오톡으로 전송해 줍니다."
+    }
+   ]
+  },
+  {
+   "id": "09763e22-b9f8-4d69-8f8c-87541480af3a",
+   "name": "댕블리",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕블리",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경원대로****번길 *, *층 (십정동)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479902,
+    "lon": 126.697651,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 500
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be7a8918-9dfa-4ca8-8644-605f61fb389b",
+   "name": "개화",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개화",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로***번길 **, ***호 (갈산동)",
+    "licensed_on": "2020-04-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507937,
+    "lon": 126.726896,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 200
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c6e43d28-e2d6-4646-9275-1a56a67fa0a9",
+   "name": "그루밍살롱 강아지미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70109ad5-b947-46a7-976e-9c56b65367bd",
+   "name": "꽃보라개",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃보라개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 동수천로 ***, 근린생활시설동 B**호 (부개동, 부평코오롱하늘채)",
+    "licensed_on": "2025-01-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.495968,
+    "lon": 126.736231,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- **꽃보라개 — 부개동**: 오픈형 매장, 100% 예약제이고 가위컷·배냇미용 등을 안내하고 있어요."
+    }
+   ]
+  },
+  {
+   "id": "3a64186f-ef59-4ee3-827f-367467d7bbb8",
+   "name": "뉴데이 반려견 미용실",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뉴데이 반려견 미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 충선로 ***, 상가동 *층 *호 (부개동, 뉴서울아파트)",
+    "licensed_on": "2022-05-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.506106,
+    "lon": 126.735957,
+    "nearest_vet": {
+     "name": "반디동물병원",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b5d0c47d-0afe-4ccc-ae3f-3376bd4647e5",
+   "name": "또앤코",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또앤코",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로 ***, 인천테크노밸리 U*센터 A동 ***호 (갈산동)",
+    "licensed_on": "2023-09-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515322,
+    "lon": 126.727311,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e167a56-2f0b-4748-b082-74e48b331684",
+   "name": "러비더비",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러비더비",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로 ***, 인천테크노밸리 U*센터 A동 ***호 (갈산동)",
+    "licensed_on": "2023-01-20",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-16",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515322,
+    "lon": 126.727311,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "541a7d3d-1a71-4443-817b-7e9b113999e2",
+   "name": "로즈멍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로즈멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로***번길 **, *층 ***호 (갈산동)",
+    "licensed_on": "2022-02-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510125,
+    "lon": 126.728402,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "16525422-4cb8-4a8b-9d4c-bc04a02c5612",
+   "name": "모모이 펫",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "모모이 펫 (momoi pet)",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평대로 ***, *층 (부평동)",
+    "licensed_on": "2023-02-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.502132,
+    "lon": 126.722163,
+    "nearest_vet": {
+     "name": "백마동물병원",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "인천 부평구에서 스트레스 완화, 노견 케어, 1:1 예약제 위주로 살펴볼 수 있는 애견미용샵은 모모이 펫, 베베멍, 까까몽 애견미용실 등이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "17256b36-636a-413b-9116-6e48441d53d0",
+   "name": "몽글몽글",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글몽글",
+    "match_step": 1,
+    "address": "인천광역시 부평구 갈월서로 **, 상가동 ***호 (갈산동, 동남아파트)",
+    "licensed_on": "2026-05-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510647,
+    "lon": 126.722507,
+    "nearest_vet": {
+     "name": "서울종합동물병원",
+     "distance_m": 307
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "730f923c-7c42-49a7-b741-555354103430",
+   "name": "몽발관",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽발관",
+    "match_step": 1,
+    "address": "인천광역시 부평구 길주로***번길 *-**, *층 (갈산동)",
+    "licensed_on": "2023-05-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507738,
+    "lon": 126.728106,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "490ff08b-59d4-4416-ae06-47aaec18c8d0",
+   "name": "원반려동물미용실",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "원반려동물미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 굴포로 **, 동아아파트 상가 ***호 (갈산동)",
+    "licensed_on": "2025-08-06",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510831,
+    "lon": 126.730211,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 292
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a9877248-37be-4e47-a0e4-f0db4bef77a3",
+   "name": "컴투펫 인천점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "컴투펫 강아지고양이 미용 인천점",
+    "match_step": 2,
+    "address": "인천광역시 부평구 평천로 ***, *층 (갈산동)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.517426,
+    "lon": 126.732032,
+    "nearest_vet": {
+     "name": "아프리카 동물의료센터",
+     "distance_m": 149
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a17949a-a032-4a9d-a6cd-06625db999d1",
+   "name": "하니 멍’s (부평 애견호텔)",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하니멍's(하니멍쓰)",
+    "match_step": 1,
+    "address": "인천광역시 부평구 마장로***번길 **, *층 (산곡동)",
+    "licensed_on": "2024-04-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.49774,
+    "lon": 126.705486,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 379
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7064632e-3069-41bf-9507-3856fe04322d",
+   "name": "DOG사랑",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "DOG사랑",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경인로****번길 **, *층 (부평동)",
+    "licensed_on": "2018-09-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.485255,
+    "lon": 126.73179,
+    "nearest_vet": {
+     "name": "주주종합동물병원",
+     "distance_m": 657
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c0359e23-c2bb-474d-8c44-b82cebdf6426",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6652d4db-04c3-4cea-9e83-aa819a5f51ce",
+   "name": "댕블랑 반려동물미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕블랑",
+    "match_step": 2,
+    "address": "인천광역시 부평구 경원대로****번길 *, *층 ***호 (부평동)",
+    "licensed_on": "2025-04-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.491659,
+    "lon": 126.718957,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c768cf2-fb60-4532-addf-f2c1f756b48f",
+   "name": "댕블랑 애견미용 & 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕블랑",
+    "match_step": 2,
+    "address": "인천광역시 부평구 경원대로****번길 *, *층 ***호 (부평동)",
+    "licensed_on": "2025-04-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.491659,
+    "lon": 126.718957,
+    "nearest_vet": {
+     "name": "도그앤캣동물병원",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68efabc1-be60-4739-8bb0-09eaddb3b06e",
+   "name": "더귀엽개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더 귀엽개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로**번길 **, 상가동 ***호 (부평동)",
+    "licensed_on": "2022-09-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.502762,
+    "lon": 126.722618,
+    "nearest_vet": {
+     "name": "백마동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "943cdc75-03a7-4d44-9ce7-156cdbfdb9b4",
+   "name": "러브썸그루밍샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러브썸그루밍샵",
+    "match_step": 1,
+    "address": "인천광역시 부평구 이규보로 **, *층 *호 (십정동)",
+    "licensed_on": "2023-08-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.47649,
+    "lon": 126.700989,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 303
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a9d75aab-4193-40a1-bbbf-f0179a7bbe84",
+   "name": "로또애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로또애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경원대로 **** (부평동)",
+    "licensed_on": "2019-07-18",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-04-11",
+    "phone": "0325057898",
+    "work_type": null,
+    "lat": 37.49066,
+    "lon": 126.712169,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "0169c27b-6152-4d29-8e0e-5d431034857e",
+   "name": "릴리네애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "릴리네 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 부평구 경인로****번길 **-**, *층 (일신동)",
+    "licensed_on": "2018-04-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.483966,
+    "lon": 126.742737,
+    "nearest_vet": {
+     "name": "주주종합동물병원",
+     "distance_m": 465
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fa72143a-de6c-4941-a5c5-a3789dbebbcf",
+   "name": "몽개구름십정점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽개구름십정점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 하정로 *, ***호 (십정동)",
+    "licensed_on": "2025-09-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.474176,
+    "lon": 126.700449,
+    "nearest_vet": {
+     "name": "도그플러스 동물병원",
+     "distance_m": 260
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e19a56ff-2f01-4509-a7a6-9566f5157b82",
+   "name": "부평애견사",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "산곡 애견사랑",
+    "match_step": 4,
+    "address": "인천광역시 부평구 부흥로***번길 ** (산곡동)",
+    "licensed_on": "2018-05-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0322280202",
+    "work_type": null,
+    "lat": 37.499707,
+    "lon": 126.705568,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eb3e20a9-8d75-4319-812d-5bb7d9a6e265",
+   "name": "뷰티나개예쁜냥",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티나개 예쁜냥",
+    "match_step": 1,
+    "address": "인천광역시 부평구 동수천로 **-*, 그랑데시티 ***호 (부평동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.489515,
+    "lon": 126.731842,
+    "nearest_vet": {
+     "name": "부평프라임동물병원",
+     "distance_m": 286
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "75060215-e226-4f21-ab60-24be3106bd2e",
+   "name": "빛나라퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "빛나라 퍼피",
+    "match_step": 1,
+    "address": "인천광역시 부평구 주부토로***번길 *, *층 (갈산동)",
+    "licensed_on": "2018-06-07",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-01-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.518517,
+    "lon": 126.727365,
+    "nearest_vet": {
+     "name": "짱구네동물병원",
+     "distance_m": 230
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "d6986ce1-35e5-4284-a646-87edc4546a41",
+   "name": "새하얗개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "새하얗개",
+    "match_step": 1,
+    "address": "인천광역시 부평구 마장로***번길 **, *층 (산곡동, 무지개아파트)",
+    "licensed_on": "2020-10-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501024,
+    "lon": 126.703608,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "654660d6-e6e2-452d-855a-a89f5bdab7e5",
+   "name": "아따멍멍 동암점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "아따멍멍 미용앤호텔 인천동암점",
+    "match_step": 4,
+    "address": "인천광역시 부평구 열우물로 **, *층 (십정동)",
+    "licensed_on": "2026-09-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.473914,
+    "lon": 126.698542,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 176
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c48b4d7-a893-4070-82f0-11bd6acfff6a",
+   "name": "아따멍멍 미용앤호텔 인천동암점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아따멍멍 미용앤호텔 인천동암점",
+    "match_step": 1,
+    "address": "인천광역시 부평구 열우물로 **, *층 (십정동)",
+    "licensed_on": "2026-09-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.473914,
+    "lon": 126.698542,
+    "nearest_vet": {
+     "name": "온리동물병원",
+     "distance_m": 176
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2b9e7333-6047-4a22-8d4f-ae2e5e0fb3b7",
+   "name": "어독스 (부평 애견호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "A dog's (어독스)",
+    "match_step": 4,
+    "address": "인천광역시 부평구 부평대로 ***, ***호 (부평동, 부평타워큐아파트)",
+    "licensed_on": "2022-03-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501762,
+    "lon": 126.722181,
+    "nearest_vet": {
+     "name": "백마동물병원",
+     "distance_m": 165
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "98b4e889-9bae-48ea-a497-9a4adb87361c",
+   "name": "오늘도, 멍멍",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도, 멍멍",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평북로 ***, 명문프라자 *층 ***호 (삼산동)",
+    "licensed_on": "2023-02-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0325226095",
+    "work_type": null,
+    "lat": 37.522188,
+    "lon": 126.743817,
+    "nearest_vet": {
+     "name": "리치동물병원",
+     "distance_m": 90
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f25738fe-396e-4e11-b6ee-562449d3dbc3",
+   "name": "조앤리펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "조앤리 펫살롱",
+    "match_step": 1,
+    "address": "인천광역시 부평구 부평대로***번길 **, 상가동 *층 (부평동, 미도아파트)",
+    "licensed_on": "2026-11-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504844,
+    "lon": 126.718616,
+    "nearest_vet": {
+     "name": "부평종합동물의료센터",
+     "distance_m": 322
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63fc956a-03d7-4753-80f6-be51abb407f4",
+   "name": "추건우애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8bbbcf79-e7d4-4464-99e0-b32347b6c359",
+   "name": "코코멍 깜순양",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "90206fe3-5f7e-4234-97e9-8c8b45465260",
+   "name": "쿵이네컷",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쿵이네컷",
+    "match_step": 1,
+    "address": "인천광역시 부평구 동수로 **, 상가*동 ***호 (부평동, 부평역해링턴플레이스)",
+    "licensed_on": "2026-04-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.48371,
+    "lon": 126.72273,
+    "nearest_vet": {
+     "name": "동수사랑동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a234ad60-b98c-404b-91f6-862b20e872dd",
+   "name": "펫패밀리",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫패밀리",
+    "match_step": 1,
+    "address": "인천광역시 부평구 충선로***번길 **, SM프라자 *층 ***호 (삼산동)",
+    "licensed_on": "2020-02-05",
+    "years": 6,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2024-09-03",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507883,
+    "lon": 126.735422,
+    "nearest_vet": {
+     "name": "삼산종합동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "3d7d5676-961f-453d-8461-657586cb7c64",
+   "name": "해피테일 (부평 애견미용샵)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "해피테일",
+    "match_step": 1,
+    "address": "인천광역시 부평구 마장로***번길 **, 상가동 ***호 (산곡동, 경남*차아파트)",
+    "licensed_on": "2025-04-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.500722,
+    "lon": 126.706122,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 256
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "157ab48c-f5e3-4ff1-8549-52763ffd54f6",
+   "name": "황언니펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "황언니 펫살롱",
+    "match_step": 1,
+    "address": "인천광역시 부평구 원적로 ***, *층 (산곡동)",
+    "licensed_on": "2020-09-24",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.503923,
+    "lon": 126.713053,
+    "nearest_vet": {
+     "name": "조재진동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

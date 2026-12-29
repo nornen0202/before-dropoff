@@ -1,0 +1,2483 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gangneung",
+  "name": "강릉시",
+  "address_prefixes": [
+   "강원특별자치도 강릉시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gangneung",
+  "text": "강릉 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 49,
+  "registered_open": 15,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "not_in_ledger": 31,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 12,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 18
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 2,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 2,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 13,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "human_lodging": 12,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 2,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 15,
+   "registered_not_open": 2,
+   "other_pet_license": 0,
+   "human_lodging": 12,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 0
+ },
+ "places": [
+  {
+   "id": "4fa56b9f-4d15-4163-a4dd-cb3d0c28db96",
+   "name": "The 돌봄 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "4fa56b9f-4d15-4163-a4dd-cb3d0c28db96"
+   ],
+   "names": [
+    "The 돌봄 애견호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봄",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 사천면 이설당*길 **-**",
+    "licensed_on": "2026-10-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.838027,
+    "lon": 128.859441,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 5089
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "823fc50c-5630-44c3-9961-b120e2f8c2e2",
+   "name": "강릉애견하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "823fc50c-5630-44c3-9961-b120e2f8c2e2"
+   ],
+   "names": [
+    "강릉애견하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강릉애견하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 솔올로*번길 ** (교동)",
+    "licensed_on": "2018-10-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.763925,
+    "lon": 128.87496,
+    "nearest_vet": {
+     "name": "강원양돈축산업협동조합동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3731b33f-68e8-4732-9db9-9fbd42bf11f3",
+   "name": "꼬순내",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3731b33f-68e8-4732-9db9-9fbd42bf11f3"
+   ],
+   "names": [
+    "꼬순내"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꼬순내",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 원대로 ***, *층 (교동)",
+    "licensed_on": "2026-05-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.770569,
+    "lon": 128.881908,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 729
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "847cced5-8f03-413e-9f82-d66dd696822d",
+   "name": "댕댕클럽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "847cced5-8f03-413e-9f82-d66dd696822d",
+    "b47e22ca-1b4c-4f03-a26e-1c4fdd2de690"
+   ],
+   "names": [
+    "댕댕클럽",
+    "댕댕클럽애견호텔미용유치원카페"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕클럽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사임당로 ***, *층 (홍제동)",
+    "licensed_on": "2018-12-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757275,
+    "lon": 128.865154,
+    "nearest_vet": {
+     "name": "위드동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8174b888-20d4-4e98-bb0b-dafc8aa4083f",
+   "name": "로젯펫살롱 교동본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8174b888-20d4-4e98-bb0b-dafc8aa4083f"
+   ],
+   "names": [
+    "로젯펫살롱 교동본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.756998,
+    "lon": 128.884495,
+    "nearest_vet": {
+     "name": "24시보듬동물병원",
+     "distance_m": 941
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f1e8f642-eada-456c-adc5-f0539d6715ec",
+   "name": "반려견호텔 로젯펫살롱 세인트존스호텔점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f1e8f642-eada-456c-adc5-f0539d6715ec"
+   ],
+   "names": [
+    "반려견호텔 로젯펫살롱 세인트존스호텔점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.791307,
+    "lon": 128.921048,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 3094
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b3913c05-10f2-44eb-af08-f04ae51dc6ed",
+   "name": "사천견생",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b3913c05-10f2-44eb-af08-f04ae51dc6ed"
+   ],
+   "names": [
+    "사천견생"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사천견생",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사천면 이설당*길 **-**",
+    "licensed_on": "2023-05-08",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.838027,
+    "lon": 128.859441,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 5089
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f505e641-c2e8-4bb7-a095-8ac4e1a20cbb",
+   "name": "위드랜드 멤버스하우스 강릉",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f505e641-c2e8-4bb7-a095-8ac4e1a20cbb"
+   ],
+   "names": [
+    "위드랜드 멤버스하우스 강릉"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "(주)위드랜드 멤버스하우스 강릉",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 공항길***번길 **(남항진동)",
+    "licensed_on": "2022-08-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0336522271",
+    "work_type": null,
+    "lat": 37.765595,
+    "lon": 128.950977,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 3211
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d093aaa6-98c8-42d0-b455-a9e117808e15",
+   "name": "젠틀퍼리클럽 카페&호텔데이케어",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d093aaa6-98c8-42d0-b455-a9e117808e15",
+    "5b2596bd-48ef-4c74-865d-94efc221c42a"
+   ],
+   "names": [
+    "젠틀퍼리클럽 카페&호텔데이케어",
+    "젠틀퍼리클럽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "젠틀퍼리클럽",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 연곡면 남평길 **",
+    "licensed_on": "2026-06-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0338230001",
+    "work_type": null,
+    "lat": 37.856226,
+    "lon": 128.844669,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 2691
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "275d8a6b-eae8-43da-85d4-485b7e9d5c4e",
+   "name": "커밍퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "275d8a6b-eae8-43da-85d4-485b7e9d5c4e"
+   ],
+   "names": [
+    "커밍퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커밍퍼피",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 구정옥봉길 ***",
+    "licensed_on": "2024-09-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.699344,
+    "lon": 128.893069,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 4739
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c367d9e-1f18-44f2-b50e-48306de973a3",
+   "name": "콩이네하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c367d9e-1f18-44f2-b50e-48306de973a3"
+   ],
+   "names": [
+    "콩이네하우스"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "콩이네하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 옥봉안길 *",
+    "licensed_on": "2020-02-26",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.705254,
+    "lon": 128.902922,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 4641
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "96317d6e-2bb4-420c-b7d4-73179b044952",
+   "name": "파인독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "96317d6e-2bb4-420c-b7d4-73179b044952"
+   ],
+   "names": [
+    "파인독"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "파인독(pine dog)",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사천면 송암골길 ***",
+    "licensed_on": "2021-06-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.794613,
+    "lon": 128.832512,
+    "nearest_vet": {
+     "name": "하슬라동물병원",
+     "distance_m": 5119
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f8d567b4-7aca-4415-a5e1-93157171b26c",
+   "name": "푸른바다독스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f8d567b4-7aca-4415-a5e1-93157171b26c"
+   ],
+   "names": [
+    "푸른바다독스쿨"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "푸른바다독스쿨",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사천면 구라미길 ***, 가동",
+    "licensed_on": "2024-03-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.832303,
+    "lon": 128.812285,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 4933
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3c1478a5-b385-4c9b-aa7a-3ca8c0fb9675",
+   "name": "개버랜드",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3c1478a5-b385-4c9b-aa7a-3ca8c0fb9675"
+   ],
+   "names": [
+    "개버랜드"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개버랜드",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 구정중앙로 ***-*",
+    "licensed_on": "2018-10-06",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-03-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.714242,
+    "lon": 128.873762,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 2449
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "0c13e33e-54b6-43e3-8d50-13c2f629398e",
+   "name": "애견클럽",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0c13e33e-54b6-43e3-8d50-13c2f629398e"
+   ],
+   "names": [
+    "애견클럽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견클럽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 율곡로 **** (옥천동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-09-29",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.755863,
+    "lon": 128.899744,
+    "nearest_vet": {
+     "name": "애견종합동물병원",
+     "distance_m": 81
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "ff025259-99cc-4bc6-a792-1f250a82ce33",
+   "name": "강릉 Sea멍's 애견펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "ff025259-99cc-4bc6-a792-1f250a82ce33"
+   ],
+   "names": [
+    "강릉 Sea멍's 애견펜션"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "sea멍쓰펜션(씨멍쓰펜션)"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 해안로 1072"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "82a01ad4-714a-4f67-9f0b-ff67ef1e62ed",
+   "name": "강릉 소랑호랑 호텔 by 아늑",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "82a01ad4-714a-4f67-9f0b-ff67ef1e62ed"
+   ],
+   "names": [
+    "강릉 소랑호랑 호텔 by 아늑"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "강릉 소랑호랑 호텔 by아늑"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 율곡로2874번길 32 (교동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "eab183fb-adbd-473a-9aad-3dbaef5c9e3b",
+   "name": "강릉 하우스 블랑",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "eab183fb-adbd-473a-9aad-3dbaef5c9e3b"
+   ],
+   "names": [
+    "강릉 하우스 블랑"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "하우스블랑"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 해안로 1183"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "14eee154-df56-448e-8e4f-4b413286540c",
+   "name": "라카이 샌드파인 리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "14eee154-df56-448e-8e4f-4b413286540c"
+   ],
+   "names": [
+    "라카이 샌드파인 리조트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "라카이샌드파인리조트"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 해안로 536 (안현동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c562aeb1-7249-4556-97b5-2b0dca637c15",
+   "name": "브라운도트 강릉역점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "c562aeb1-7249-4556-97b5-2b0dca637c15"
+   ],
+   "names": [
+    "브라운도트 강릉역점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트 강릉교동점"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 솔올로5번길 12-3 (교동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3ea0a029-d025-400e-8dbf-209d39584fc6",
+   "name": "세인트존스호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "3ea0a029-d025-400e-8dbf-209d39584fc6"
+   ],
+   "names": [
+    "세인트존스호텔"
+   ],
+   "mentions_4w": 20,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "세인트존스호텔"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 창해로 307 (강문동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ebf912c9-1d6f-4ab1-bd4b-95426a5f3e52",
+   "name": "스테이 오솔채",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ebf912c9-1d6f-4ab1-bd4b-95426a5f3e52"
+   ],
+   "names": [
+    "스테이 오솔채"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "강릉스테이오솔채풀빌라"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 이설당2길 67-7"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "58e6a398-ae98-4203-87d7-e648fe16b005",
+   "name": "신라모노그램 강릉 레지던스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "58e6a398-ae98-4203-87d7-e648fe16b005"
+   ],
+   "names": [
+    "신라모노그램 강릉 레지던스"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "신라모노그램 강릉 레지던스"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 해안로 210, 타원형 생활숙박시설 A,B,단독빌라 (송정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e895af8f-0b8c-4876-b68a-101c437c3f0d",
+   "name": "여유로운가",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e895af8f-0b8c-4876-b68a-101c437c3f0d"
+   ],
+   "names": [
+    "여유로운가"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "여유로운가"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 중앙서로 330-52"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cb533957-2c90-457e-b182-574502fb8d99",
+   "name": "파인아트라벨 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "cb533957-2c90-457e-b182-574502fb8d99"
+   ],
+   "names": [
+    "파인아트라벨 호텔"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "파인아트라벨"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 해안로 32 (견소동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b63934fb-611b-4501-bfb0-cb173bd32574",
+   "name": "해피몽펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b63934fb-611b-4501-bfb0-cb173bd32574"
+   ],
+   "names": [
+    "해피몽펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "해피몽펜션"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 성산면 삼왕길 171-13, (에이동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a369d460-915f-4789-a6b5-ae11c829d1b9",
+   "name": "호텔 위더스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "a369d460-915f-4789-a6b5-ae11c829d1b9"
+   ],
+   "names": [
+    "호텔 위더스"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔위더스 정동진"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 강동면 헌화로 920-16"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "3ea0a029-d025-400e-8dbf-209d39584fc6",
+   "name": "세인트존스호텔",
+   "mentions_4w": 20,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "세인트존스호텔"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 창해로 307 (강문동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 세인트존스호텔 | 강문해변 인근, 펫룸 운영, 도그파크 및 산책로 보유 | 펫룸 예약 필수, 대형견 1마리 한정 가능 |"
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "중·대형견 투숙 가능 객실도 운영 중입니다."
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "*   펫룸에는 침구, 배변패드, 식기, 샴푸 등 기본적인 어메니티가 준비되어 있으나, 대형견 동반 시 별도 용품 요청이 필요할 수 있습니다.[2] [4]"
+    }
+   ]
+  },
+  {
+   "id": "cb533957-2c90-457e-b182-574502fb8d99",
+   "name": "파인아트라벨 호텔",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "파인아트라벨"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 해안로 32 (견소동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "96317d6e-2bb4-420c-b7d4-73179b044952",
+   "name": "파인독",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "파인독(pine dog)",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사천면 송암골길 ***",
+    "licensed_on": "2021-06-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.794613,
+    "lon": 128.832512,
+    "nearest_vet": {
+     "name": "하슬라동물병원",
+     "distance_m": 5119
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "소형견·대형견 운동장이 분리돼 있고, 호텔링과 유치원을 함께 운영해요."
+    }
+   ]
+  },
+  {
+   "id": "90b70a1e-c9a0-446f-9cc5-91f770d9c134",
+   "name": "강릉댕댕이애견펜션블루",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c367d9e-1f18-44f2-b50e-48306de973a3",
+   "name": "콩이네하우스",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "콩이네하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 옥봉안길 *",
+    "licensed_on": "2020-02-26",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.705254,
+    "lon": 128.902922,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 4641
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3731b33f-68e8-4732-9db9-9fbd42bf11f3",
+   "name": "꼬순내",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꼬순내",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 원대로 ***, *층 (교동)",
+    "licensed_on": "2026-05-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.770569,
+    "lon": 128.881908,
+    "nearest_vet": {
+     "name": "나은동물병원",
+     "distance_m": 729
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "58e6a398-ae98-4203-87d7-e648fe16b005",
+   "name": "신라모노그램 강릉 레지던스",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "신라모노그램 강릉 레지던스"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 해안로 210, 타원형 생활숙박시설 A,B,단독빌라 (송정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f1e8f642-eada-456c-adc5-f0539d6715ec",
+   "name": "반려견호텔 로젯펫살롱 세인트존스호텔점",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.791307,
+    "lon": 128.921048,
+    "nearest_vet": {
+     "name": "강남가축병원",
+     "distance_m": 3094
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f505e641-c2e8-4bb7-a095-8ac4e1a20cbb",
+   "name": "위드랜드 멤버스하우스 강릉",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "(주)위드랜드 멤버스하우스 강릉",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 공항길***번길 **(남항진동)",
+    "licensed_on": "2022-08-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0336522271",
+    "work_type": null,
+    "lat": 37.765595,
+    "lon": 128.950977,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 3211
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fdbce10b-42f9-41ca-8287-a3fd1a5baf37",
+   "name": "로젯펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+     "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "강릉 반려견 호텔 유치원 로젯펫살롱 세인트존스호텔점",
+     "address": "강원특별자치도 강릉시 창해로 ***, 세인트존스 호텔 (강문동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "로젯펫 트레이닝 센터",
+     "address": "강원특별자치도 강릉시 성덕포남로***번길 ** (포남동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d093aaa6-98c8-42d0-b455-a9e117808e15",
+   "name": "젠틀퍼리클럽 카페&호텔데이케어",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "젠틀퍼리클럽",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 연곡면 남평길 **",
+    "licensed_on": "2026-06-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0338230001",
+    "work_type": null,
+    "lat": 37.856226,
+    "lon": 128.844669,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 2691
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4fa56b9f-4d15-4163-a4dd-cb3d0c28db96",
+   "name": "The 돌봄 애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봄",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 사천면 이설당*길 **-**",
+    "licensed_on": "2026-10-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.838027,
+    "lon": 128.859441,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 5089
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a369d460-915f-4789-a6b5-ae11c829d1b9",
+   "name": "호텔 위더스",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔위더스 정동진"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 강동면 헌화로 920-16"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ff025259-99cc-4bc6-a792-1f250a82ce33",
+   "name": "강릉 Sea멍's 애견펜션",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "sea멍쓰펜션(씨멍쓰펜션)"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 해안로 1072"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "사천면에 \"sea멍쓰펜션(씨멍쓰펜션)\" 농어촌민박이 영업 중이다. 표기만 다르다(멍's와 멍쓰). 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "a5a94edb-f9e6-4634-b495-1f4d1ed03747",
+   "name": "강릉 편안한가 독채 풀빌라",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "847cced5-8f03-413e-9f82-d66dd696822d",
+   "name": "댕댕클럽",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕클럽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사임당로 ***, *층 (홍제동)",
+    "licensed_on": "2018-12-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757275,
+    "lon": 128.865154,
+    "nearest_vet": {
+     "name": "위드동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "안내된 24시간 요금은 체중에 따라 **2만 8천~4만 2천 원**이지만 변동될 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "3f1f4edc-cdcc-44a4-bf40-4746e6ec1575",
+   "name": "블루앤펫",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ebf912c9-1d6f-4ab1-bd4b-95426a5f3e52",
+   "name": "스테이 오솔채",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "강릉스테이오솔채풀빌라"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 이설당2길 67-7"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "27cba56a-c619-4d86-89b0-4a913b0c9304",
+   "name": "웨이블런트 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 웨이블런트 호텔 | 양양 인구해변 근처, 오션뷰, 대형견 동반 가능 (에어비앤비 이용) | 일반 호텔 예약 불가, 에어비앤비 이용 필요 |"
+    }
+   ]
+  },
+  {
+   "id": "1ff32023-8d17-44ea-b4b3-37e2575aee4c",
+   "name": "강릉 나인원 애견펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "04a27ec9-87c4-48cb-bef1-586309c158f3",
+   "name": "강릉 베이스캠프 애견동반 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "82a01ad4-714a-4f67-9f0b-ff67ef1e62ed",
+   "name": "강릉 소랑호랑 호텔 by 아늑",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "강릉 소랑호랑 호텔 by아늑"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 율곡로2874번길 32 (교동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "47b39d38-e407-453f-b4c9-ad3b9f597273",
+   "name": "강릉 수와래 애견 동반 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fcfc57a9-284c-4b1e-ac00-31c065433148",
+   "name": "강릉 아띠랑스 스파&애견동반펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9c7d4961-bbe2-462e-ba91-fa31c1b5d62e",
+   "name": "강릉 파인힐애견펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eab183fb-adbd-473a-9aad-3dbaef5c9e3b",
+   "name": "강릉 하우스 블랑",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "하우스블랑"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 해안로 1183"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "823fc50c-5630-44c3-9961-b120e2f8c2e2",
+   "name": "강릉애견하우스",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강릉애견하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 솔올로*번길 ** (교동)",
+    "licensed_on": "2018-10-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.763925,
+    "lon": 128.87496,
+    "nearest_vet": {
+     "name": "강원양돈축산업협동조합동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c1478a5-b385-4c9b-aa7a-3ca8c0fb9675",
+   "name": "개버랜드",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개버랜드",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 구정중앙로 ***-*",
+    "licensed_on": "2018-10-06",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-03-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.714242,
+    "lon": 128.873762,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 2449
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "bdbd75e0-fc64-4109-a396-b13173f609cf",
+   "name": "경포몽애견펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3fed36d3-6187-4229-b589-9155aba3d571",
+   "name": "꿈꾸는풍차 애견동반펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "da106d58-a915-400d-99cf-f10260822792",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b47e22ca-1b4c-4f03-a26e-1c4fdd2de690",
+   "name": "댕댕클럽애견호텔미용유치원카페",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕클럽",
+    "match_step": 2,
+    "address": "강원특별자치도 강릉시 사임당로 ***, *층 (홍제동)",
+    "licensed_on": "2018-12-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.757275,
+    "lon": 128.865154,
+    "nearest_vet": {
+     "name": "위드동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14eee154-df56-448e-8e4f-4b413286540c",
+   "name": "라카이 샌드파인 리조트",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "라카이샌드파인리조트"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 해안로 536 (안현동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "253a4da6-9288-4b13-9c1f-fedce571d454",
+   "name": "로뎀나무 애견동반펜션",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8174b888-20d4-4e98-bb0b-dafc8aa4083f",
+   "name": "로젯펫살롱 교동본점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강릉 반려견 호텔 유치원 로젯펫살롱 교동본점",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 원대로*번길 **, *층 (교동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.756998,
+    "lon": 128.884495,
+    "nearest_vet": {
+     "name": "24시보듬동물병원",
+     "distance_m": 941
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c562aeb1-7249-4556-97b5-2b0dca637c15",
+   "name": "브라운도트 강릉역점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트 강릉교동점"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 솔올로5번길 12-3 (교동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b3913c05-10f2-44eb-af08-f04ae51dc6ed",
+   "name": "사천견생",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사천견생",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사천면 이설당*길 **-**",
+    "licensed_on": "2023-05-08",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.838027,
+    "lon": 128.859441,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 5089
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fac8c631-fdba-42c5-a805-3bc56463cd38",
+   "name": "소노펫 클럽 & 리조트 비발디파크",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0c13e33e-54b6-43e3-8d50-13c2f629398e",
+   "name": "애견클럽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견클럽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 율곡로 **** (옥천동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-09-29",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.755863,
+    "lon": 128.899744,
+    "nearest_vet": {
+     "name": "애견종합동물병원",
+     "distance_m": 81
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "e895af8f-0b8c-4876-b68a-101c437c3f0d",
+   "name": "여유로운가",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "여유로운가"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 사천면 중앙서로 330-52"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2599ce60-5d4b-41bf-aadf-bea1e73d2bad",
+   "name": "오늘은바다애견펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5571e2f-034a-4e68-a754-2b26fc437abe",
+   "name": "오션투유리조트 속초설악비치",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03eb726c-e31b-46d4-b238-9389febaefed",
+   "name": "젠틀스테이",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5b2596bd-48ef-4c74-865d-94efc221c42a",
+   "name": "젠틀퍼리클럽",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "젠틀퍼리클럽",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 연곡면 남평길 **",
+    "licensed_on": "2026-06-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0338230001",
+    "work_type": null,
+    "lat": 37.856226,
+    "lon": 128.844669,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 2691
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "275d8a6b-eae8-43da-85d4-485b7e9d5c4e",
+   "name": "커밍퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커밍퍼피",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 구정면 구정옥봉길 ***",
+    "licensed_on": "2024-09-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.699344,
+    "lon": 128.893069,
+    "nearest_vet": {
+     "name": "민해동물병원",
+     "distance_m": 4739
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4682b9c4-d606-4b29-baa1-b9908acc8e42",
+   "name": "코스테 오션뷰 애견펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f8d567b4-7aca-4415-a5e1-93157171b26c",
+   "name": "푸른바다독스쿨",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "푸른바다독스쿨",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 사천면 구라미길 ***, 가동",
+    "licensed_on": "2024-03-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.832303,
+    "lon": 128.812285,
+    "nearest_vet": {
+     "name": "동물병원 All Pets",
+     "distance_m": 4933
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b63934fb-611b-4501-bfb0-cb173bd32574",
+   "name": "해피몽펜션",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "해피몽펜션"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 강릉시 성산면 삼왕길 171-13, (에이동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "25d8654b-5116-48f0-9fce-d7f623e98d04",
+   "name": "휘닉스 평창 리조트",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

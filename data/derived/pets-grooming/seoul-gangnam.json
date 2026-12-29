@@ -1,0 +1,3465 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "seoul-gangnam",
+  "name": "강남구",
+  "address_prefixes": [
+   "서울특별시 강남구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--seoul-gangnam",
+  "text": "강남 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 52,
+  "registered_open": 38,
+  "registered_not_open": 0,
+  "other_pet_license": 1,
+  "not_in_ledger": 13,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 4,
+   "not_business": 1,
+   "unverified": 8
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 35,
+  "registered_not_open": 0,
+  "other_pet_license": 1,
+  "human_lodging": 0,
+  "other_region": 4,
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 38,
+   "registered_not_open": 0,
+   "other_pet_license": 1,
+   "human_lodging": 0,
+   "other_region": 4
+  }
+ },
+ "overrides": {
+  "total": 7,
+  "cut": 1,
+  "link": 6,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "2c92dfc6-4156-4dcb-b165-b4d198a213d3",
+   "name": "BAOBEI",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2c92dfc6-4156-4dcb-b165-b4d198a213d3"
+   ],
+   "names": [
+    "BAOBEI"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "BAOBEI(바오베이)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도산대로**길 **, *층 (논현동)",
+    "licensed_on": "2020-12-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.51562,
+    "lon": 127.029185,
+    "nearest_vet": {
+     "name": "예은동물의료센터",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e1924d62-6041-42d1-a4ab-8f45cf3f0476",
+   "name": "개스타일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e1924d62-6041-42d1-a4ab-8f45cf3f0476"
+   ],
+   "names": [
+    "개스타일"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개스타일",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 **, *층 (삼성동)",
+    "licensed_on": "2019-02-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025011008",
+    "work_type": null,
+    "lat": 37.51215,
+    "lon": 127.044204,
+    "nearest_vet": {
+     "name": "퍼피즌동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f436ffd2-360e-4350-8651-f7716c22d0e7",
+   "name": "그레이스펫그루밍스튜디오",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f436ffd2-360e-4350-8651-f7716c22d0e7"
+   ],
+   "names": [
+    "그레이스펫그루밍스튜디오"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그레이스펫그루밍스튜디오",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로***길 **-*, *층 (논현동)",
+    "licensed_on": "2019-04-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025450014",
+    "work_type": null,
+    "lat": 37.521319,
+    "lon": 127.037154,
+    "nearest_vet": {
+     "name": "청담동물병원",
+     "distance_m": 57
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bf13eb6e-14ea-4701-8a46-be97f3f18a33",
+   "name": "그루밍박스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bf13eb6e-14ea-4701-8a46-be97f3f18a33"
+   ],
+   "names": [
+    "그루밍박스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍박스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 *, *층 (삼성동)",
+    "licensed_on": "2018-06-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025119780",
+    "work_type": null,
+    "lat": 37.512815,
+    "lon": 127.050687,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 267
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "df65b3dc-20ef-4f41-bdea-2f9ad8c67fba",
+   "name": "놀로 그루밍센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "df65b3dc-20ef-4f41-bdea-2f9ad8c67fba"
+   ],
+   "names": [
+    "놀로 그루밍센터"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "놀로 아쿠아센터",
+    "match_step": 4,
+    "address": "서울특별시 강남구 삼성로***길 *, 베디베로스퀘어 지하*층 (청담동)",
+    "licensed_on": "2024-12-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "16448590",
+    "work_type": null,
+    "lat": 37.51944,
+    "lon": 127.04903,
+    "nearest_vet": {
+     "name": "VIP동물한방재활의학센터by.Dr.신사경",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7c35a854-b49b-4ba3-8893-0836c2c8a155",
+   "name": "다올",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7c35a854-b49b-4ba3-8893-0836c2c8a155"
+   ],
+   "names": [
+    "다올"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다올",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도산대로**길 **, *층 (청담동)",
+    "licensed_on": "2018-05-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0234530001",
+    "work_type": null,
+    "lat": 37.526102,
+    "lon": 127.051536,
+    "nearest_vet": {
+     "name": "청담 고운 피부과 동물병원",
+     "distance_m": 125
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e29de13c-03bf-41a5-b2d0-31f638e4bc68",
+   "name": "담담그루밍샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e29de13c-03bf-41a5-b2d0-31f638e4bc68"
+   ],
+   "names": [
+    "담담그루밍샵"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "담담 그루밍 샵",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 *, *층 ***호 (삼성동, 로프트원)",
+    "licensed_on": "2020-08-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512751,
+    "lon": 127.049846,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "582db94e-667e-4b3b-b62f-dd5c84873bdb",
+   "name": "디자인독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "582db94e-667e-4b3b-b62f-dd5c84873bdb"
+   ],
+   "names": [
+    "디자인독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디자인독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로***길 **, *층 (논현동)",
+    "licensed_on": "2020-03-23",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.50814,
+    "lon": 127.030833,
+    "nearest_vet": {
+     "name": "충현동물병원",
+     "distance_m": 197
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1886e469-0d1e-42f2-bb60-d0e3892f4eba",
+   "name": "릴리줄리살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1886e469-0d1e-42f2-bb60-d0e3892f4eba"
+   ],
+   "names": [
+    "릴리줄리살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "릴리줄리살롱",
+    "match_step": 1,
+    "address": "서울특별시 강남구 삼성로***길 ** (삼성동)",
+    "licensed_on": "2018-12-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025491128",
+    "work_type": null,
+    "lat": 37.514097,
+    "lon": 127.048705,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 370
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3ef76aab-fdcd-4322-8d90-e3a777d3ce9a",
+   "name": "마이리틀프렌드 강남점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3ef76aab-fdcd-4322-8d90-e3a777d3ce9a"
+   ],
+   "names": [
+    "마이리틀프렌드 강남점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마이리틀프렌드 강남점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 학동로*길 *, B층 ***호 (논현동)",
+    "licensed_on": "2025-07-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0234430430",
+    "work_type": null,
+    "lat": 37.511283,
+    "lon": 127.023878,
+    "nearest_vet": {
+     "name": "와이즈24시 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "82380217-f269-4653-8f89-9bed4600f651",
+   "name": "마이뷰티독 강남점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "82380217-f269-4653-8f89-9bed4600f651"
+   ],
+   "names": [
+    "마이뷰티독 강남점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마이뷰티독 강남점 애견미용(역삼)",
+    "match_step": 2,
+    "address": "서울특별시 강남구 논현로 ***, 지하*층 (역삼동)",
+    "licensed_on": "2025-11-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.495473,
+    "lon": 127.039813,
+    "nearest_vet": {
+     "name": "24시SNC동물메디컬센터",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a75f4974-2b0f-46ef-b04b-fc6aa4fe8b95",
+   "name": "머멍펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a75f4974-2b0f-46ef-b04b-fc6aa4fe8b95"
+   ],
+   "names": [
+    "머멍펫살롱"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "머멍펫살롱(MuMung)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 **, 코너스톤 주상복합 ***호 (논현동)",
+    "licensed_on": "2020-09-17",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0264011778",
+    "work_type": null,
+    "lat": 37.510459,
+    "lon": 127.039803,
+    "nearest_vet": {
+     "name": "퍼피즌동물병원",
+     "distance_m": 417
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17a6d343-871f-40a9-9c52-428607ac6877",
+   "name": "멍돌핀",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17a6d343-871f-40a9-9c52-428607ac6877"
+   ],
+   "names": [
+    "멍돌핀"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍돌핀",
+    "match_step": 1,
+    "address": "서울특별시 강남구 강남대로***길 **, *층 (논현동)",
+    "licensed_on": "2022-04-26",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507964,
+    "lon": 127.027242,
+    "nearest_vet": {
+     "name": "논현동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "475b6a61-34de-4843-8579-e0ea289780f4",
+   "name": "몽구구 펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "475b6a61-34de-4843-8579-e0ea289780f4"
+   ],
+   "names": [
+    "몽구구 펫살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽구구",
+    "match_step": 2,
+    "address": "서울특별시 강남구 언주로 ***, *층 ***호 (논현동, ACROHILLS논현)",
+    "licensed_on": "2026-02-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.509525,
+    "lon": 127.038955,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 442
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f00abc28-f732-49f1-84de-503a9d42fb07",
+   "name": "바우라움 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f00abc28-f732-49f1-84de-503a9d42fb07"
+   ],
+   "names": [
+    "바우라움 그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "바우라움 메인캠퍼스",
+    "match_step": 4,
+    "address": "서울특별시 강남구 논현로***길 ** (논현동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15664508",
+    "work_type": null,
+    "lat": 37.515753,
+    "lon": 127.033422,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0ad21532-4bde-4899-a8b0-3d46a95b3e94",
+   "name": "반려담",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0ad21532-4bde-4899-a8b0-3d46a95b3e94",
+    "883ff19d-97df-4c60-9940-c46d4fe69ebb",
+    "f2a3e544-aa6a-4586-bec3-163f8ec27a30"
+   ],
+   "names": [
+    "반려담",
+    "반려담 호텔&미용",
+    "반려담동물병원"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "반려담",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 **, *층 (역삼동)",
+    "licensed_on": "2025-06-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505779,
+    "lon": 127.042402,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "16cedbc5-dc6d-46e9-a999-ab945ab6d9dd",
+   "name": "슈몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "16cedbc5-dc6d-46e9-a999-ab945ab6d9dd"
+   ],
+   "names": [
+    "슈몽"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "슈몽(SHUMONG)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 테헤란로**길 **-**, 지층 (역삼동, 꿈꾸지오 다세대주택)",
+    "licensed_on": "2018-12-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0264150202",
+    "work_type": null,
+    "lat": 37.506048,
+    "lon": 127.04375,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "39be41e5-2a1d-4238-8591-5b6cef9f7b7d",
+   "name": "시저독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "39be41e5-2a1d-4238-8591-5b6cef9f7b7d"
+   ],
+   "names": [
+    "시저독"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "시저독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도곡로**길 **, 샤인빌 *층 ***호 (대치동)",
+    "licensed_on": "2018-04-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025553173",
+    "work_type": null,
+    "lat": 37.499142,
+    "lon": 127.058218,
+    "nearest_vet": {
+     "name": "원동물병원",
+     "distance_m": 422
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2faf7e64-3c73-4282-ad88-bf14ae926018",
+   "name": "쏘큐트 펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2faf7e64-3c73-4282-ad88-bf14ae926018"
+   ],
+   "names": [
+    "쏘큐트 펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쏘큐트 펫살롱",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도곡로**길 **, 상가동 ***-*호 (역삼동, 역삼동 롯데캐슬 노블)",
+    "licensed_on": "2021-10-19",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.492309,
+    "lon": 127.035776,
+    "nearest_vet": {
+     "name": "원성준영상의학과동물병원",
+     "distance_m": 200
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7f317274-8a97-47d6-9219-9f68fb85f41e",
+   "name": "아지케어",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7f317274-8a97-47d6-9219-9f68fb85f41e"
+   ],
+   "names": [
+    "아지케어"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아지케어",
+    "match_step": 1,
+    "address": "서울특별시 강남구 강남대로***길 **, *층 (논현동)",
+    "licensed_on": "2018-06-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025154454",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "107f7fa3-5cf4-4c90-9461-41b1654950c5",
+   "name": "애니살롱 1호점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "107f7fa3-5cf4-4c90-9461-41b1654950c5"
+   ],
+   "names": [
+    "애니살롱 1호점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애니살롱 1호점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로***길 **-*, ***호 (삼성동)",
+    "licensed_on": "2024-06-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.516831,
+    "lon": 127.063953,
+    "nearest_vet": {
+     "name": "삼성펫클리닉",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "13a3bb12-741e-4634-bd70-a69846046434",
+   "name": "애니살롱본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "13a3bb12-741e-4634-bd70-a69846046434"
+   ],
+   "names": [
+    "애니살롱본점"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애니살롱 본점",
+    "match_step": 4,
+    "address": "서울특별시 강남구 언주로***길 *, 지산빌딩 *층 A호 (역삼동)",
+    "licensed_on": "2021-08-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507867,
+    "lon": 127.040359,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 294
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "47cb9ca8-1a8d-43cb-be20-67acbbcddf79",
+   "name": "엘리스펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "47cb9ca8-1a8d-43cb-be20-67acbbcddf79"
+   ],
+   "names": [
+    "엘리스펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "엘리스펫",
+    "match_step": 1,
+    "address": "서울특별시 강남구 선릉로**길 **, 신호빌딩 *층 (대치동)",
+    "licensed_on": "2019-05-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025581716",
+    "work_type": null,
+    "lat": 37.502151,
+    "lon": 127.053765,
+    "nearest_vet": {
+     "name": "서울동물의료센터",
+     "distance_m": 98
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0cf538d3-3b08-4946-8269-60c57941aaf9",
+   "name": "오리지널그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0cf538d3-3b08-4946-8269-60c57941aaf9"
+   ],
+   "names": [
+    "오리지널그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오리지널 그루밍",
+    "match_step": 1,
+    "address": "서울특별시 강남구 테헤란로**길 **, *층 (역삼동)",
+    "licensed_on": "2025-11-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.506065,
+    "lon": 127.039934,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 221
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c203a82e-1885-4537-8f7c-b102875aac64",
+   "name": "이베르 그루밍 신사",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "c203a82e-1885-4537-8f7c-b102875aac64"
+   ],
+   "names": [
+    "이베르 그루밍 신사"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이베르그루밍",
+    "match_step": 4,
+    "address": "서울특별시 강남구 강남대로***길 **-**, *층 (신사동)",
+    "licensed_on": "2026-09-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15512779",
+    "work_type": null,
+    "lat": 37.521901,
+    "lon": 127.021176,
+    "nearest_vet": {
+     "name": "압구정웰동물병원",
+     "distance_m": 125
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "916e99c1-8e38-4b37-991b-c3eb6b99d032",
+   "name": "일랑일랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "916e99c1-8e38-4b37-991b-c3eb6b99d032"
+   ],
+   "names": [
+    "일랑일랑"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "일랑일랑",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로***길 **, 지하*층 *호 (역삼동)",
+    "licensed_on": "2022-02-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505837,
+    "lon": 127.036753,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 296
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0997bcab-26b0-48d7-a15a-1178415ccdcd",
+   "name": "중앙 애견 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0997bcab-26b0-48d7-a15a-1178415ccdcd"
+   ],
+   "names": [
+    "중앙 애견 미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "중앙 애견 미용실",
+    "match_step": 1,
+    "address": "서울특별시 강남구 영동대로 ***, 스타빌딩 *층 (삼성동)",
+    "licensed_on": "2024-05-24",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.516497,
+    "lon": 127.059487,
+    "nearest_vet": {
+     "name": "중앙동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9c0e0cb9-e401-4374-bf7e-38cd14496176",
+   "name": "청담 글레이트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9c0e0cb9-e401-4374-bf7e-38cd14496176"
+   ],
+   "names": [
+    "청담 글레이트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "글레이트",
+    "match_step": 1,
+    "address": "서울특별시 강남구 압구정로**길 **, ***호 (청담동)",
+    "licensed_on": "2024-01-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025120885",
+    "work_type": null,
+    "lat": 37.526025,
+    "lon": 127.053448,
+    "nearest_vet": {
+     "name": "청담 고운 피부과 동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "dac46918-084f-4cd8-bd74-731cd43f644b",
+   "name": "청담우리동물병원 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "dac46918-084f-4cd8-bd74-731cd43f644b"
+   ],
+   "names": [
+    "청담우리동물병원 미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "24시청담우리동물병원",
+    "match_step": 0,
+    "address": "서울특별시 강남구 삼성로 ***, *층 (삼성동)",
+    "licensed_on": "2019-04-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025417515",
+    "work_type": null,
+    "lat": 37.514489,
+    "lon": 127.052856,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0fa7303a-0f80-44a2-a35c-1ef4e7182dca",
+   "name": "캐릭터그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0fa7303a-0f80-44a2-a35c-1ef4e7182dca"
+   ],
+   "names": [
+    "캐릭터그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "캐릭터그루밍",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로 ***, *층 ***호 (도곡동, 우성캐릭터***)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.486516,
+    "lon": 127.051883,
+    "nearest_vet": {
+     "name": "그레이동물병원 강남점",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c745d74b-e17e-4e57-af5b-e11e5e1c53fa",
+   "name": "페스츄리 펫살롱 화이트역삼점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c745d74b-e17e-4e57-af5b-e11e5e1c53fa",
+    "6299c40f-7081-4f8d-abc0-73f0e5ad3bd7"
+   ],
+   "names": [
+    "페스츄리 펫살롱 화이트역삼점",
+    "페스츄리펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "페스츄리(PET'S TREE)",
+    "match_step": 2,
+    "address": "서울특별시 강남구 역삼로 ***, 태광빌딩 ***호 (역삼동)",
+    "licensed_on": "2019-08-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "028428183",
+    "work_type": null,
+    "lat": 37.494722,
+    "lon": 127.036238,
+    "nearest_vet": {
+     "name": "하나카동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "5a3b6ccb-057e-49c2-acce-d522dcfe8fb2",
+   "name": "펫코도니아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "5a3b6ccb-057e-49c2-acce-d522dcfe8fb2"
+   ],
+   "names": [
+    "펫코도니아"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "(주)펫코도니아 토탈케어센터",
+    "match_step": 0,
+    "address": "서울특별시 강남구 언주로 *** (논현동)",
+    "licensed_on": "2024-10-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512516,
+    "lon": 127.035129,
+    "nearest_vet": {
+     "name": "펫코도니아 동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "116d0221-bcc4-4e4a-b242-ba9c0259b54f",
+   "name": "플러피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "116d0221-bcc4-4e4a-b242-ba9c0259b54f"
+   ],
+   "names": [
+    "플러피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "플러피(fluffy)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 압구정로**길 **, *층 (청담동)",
+    "licensed_on": "2018-09-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.525736,
+    "lon": 127.052125,
+    "nearest_vet": {
+     "name": "청담 고운 피부과 동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d2fd6264-bba8-4977-abda-a368541aa0b8",
+   "name": "필스타",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d2fd6264-bba8-4977-abda-a368541aa0b8"
+   ],
+   "names": [
+    "필스타"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "필스타",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로***길 **, *층 일부층 (신사동)",
+    "licensed_on": "2019-07-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025530345",
+    "work_type": null,
+    "lat": 37.523531,
+    "lon": 127.029797,
+    "nearest_vet": {
+     "name": "서울 반려동물 행동클리닉",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2298495b-17ca-4d3d-98b9-8825d333131e",
+   "name": "하미그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2298495b-17ca-4d3d-98b9-8825d333131e"
+   ],
+   "names": [
+    "하미그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하미그루밍",
+    "match_step": 1,
+    "address": "서울특별시 강남구 선릉로***길 **, ***호 (역삼동)",
+    "licensed_on": "2026-03-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.50882,
+    "lon": 127.042182,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 338
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0db036b3-9b81-4b20-b8e6-a24c79d85628",
+   "name": "치료멍멍 미용실",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "0db036b3-9b81-4b20-b8e6-a24c79d85628"
+   ],
+   "names": [
+    "치료멍멍 미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "동물병원",
+    "name": "치료멍멍동물병원",
+    "match_step": 0,
+    "address": "서울특별시 강남구 언주로172길 11, 1층 (신사동)",
+    "licensed_on": "2015-01-16",
+    "years": 11,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527948,
+    "lon": 127.03478,
+    "nearest_vet": {
+     "name": "치료멍멍동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "419de1a8-7d2b-49be-b41d-7712a71a5c66",
+   "name": "내품에 강아지",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "419de1a8-7d2b-49be-b41d-7712a71a5c66"
+   ],
+   "names": [
+    "내품에 강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "내품에 강아지",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 강남대로**길 **, *층 ***호 (서초동)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "6c4ad9fc-6e2f-4832-b4bb-bcd8e97170e2",
+   "name": "디오네도그케어살롱",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "6c4ad9fc-6e2f-4832-b4bb-bcd8e97170e2"
+   ],
+   "names": [
+    "디오네도그케어살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "디오네 도그케어 살롱",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 반포대로*길 **, *층 (서초동)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "19908f99-d3e3-4603-b888-91ace03b5d41",
+   "name": "스타몽 애견미용실",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "manual",
+   "name_ids": [
+    "19908f99-d3e3-4603-b888-91ace03b5d41"
+   ],
+   "names": [
+    "스타몽 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "(주)스타몽",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 서초대로**길 **, 세계빌딩 지하*층 (서초동)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "2546b30a-b9b1-4958-9ebf-031e8a3344e9",
+   "name": "켈리 독",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "manual",
+   "name_ids": [
+    "2546b30a-b9b1-4958-9ebf-031e8a3344e9"
+   ],
+   "names": [
+    "켈리 독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "켈리 독, 강남 애견호텔 애견유치원",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 사평대로**길 **, *층 (반포동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "13a3bb12-741e-4634-bd70-a69846046434",
+   "name": "애니살롱본점",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "애니살롱 본점",
+    "match_step": 4,
+    "address": "서울특별시 강남구 언주로***길 *, 지산빌딩 *층 A호 (역삼동)",
+    "licensed_on": "2021-08-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507867,
+    "lon": 127.040359,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 294
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ad21532-4bde-4899-a8b0-3d46a95b3e94",
+   "name": "반려담",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "반려담",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 **, *층 (역삼동)",
+    "licensed_on": "2025-06-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505779,
+    "lon": 127.042402,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "16cedbc5-dc6d-46e9-a999-ab945ab6d9dd",
+   "name": "슈몽",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "슈몽(SHUMONG)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 테헤란로**길 **-**, 지층 (역삼동, 꿈꾸지오 다세대주택)",
+    "licensed_on": "2018-12-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0264150202",
+    "work_type": null,
+    "lat": 37.506048,
+    "lon": 127.04375,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c203a82e-1885-4537-8f7c-b102875aac64",
+   "name": "이베르 그루밍 신사",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "이베르그루밍",
+    "match_step": 4,
+    "address": "서울특별시 강남구 강남대로***길 **-**, *층 (신사동)",
+    "licensed_on": "2026-09-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15512779",
+    "work_type": null,
+    "lat": 37.521901,
+    "lon": 127.021176,
+    "nearest_vet": {
+     "name": "압구정웰동물병원",
+     "distance_m": 125
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e1924d62-6041-42d1-a4ab-8f45cf3f0476",
+   "name": "개스타일",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개스타일",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 **, *층 (삼성동)",
+    "licensed_on": "2019-02-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025011008",
+    "work_type": null,
+    "lat": 37.51215,
+    "lon": 127.044204,
+    "nearest_vet": {
+     "name": "퍼피즌동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e29de13c-03bf-41a5-b2d0-31f638e4bc68",
+   "name": "담담그루밍샵",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "담담 그루밍 샵",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 *, *층 ***호 (삼성동, 로프트원)",
+    "licensed_on": "2020-08-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512751,
+    "lon": 127.049846,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "82380217-f269-4653-8f89-9bed4600f651",
+   "name": "마이뷰티독 강남점",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마이뷰티독 강남점 애견미용(역삼)",
+    "match_step": 2,
+    "address": "서울특별시 강남구 논현로 ***, 지하*층 (역삼동)",
+    "licensed_on": "2025-11-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.495473,
+    "lon": 127.039813,
+    "nearest_vet": {
+     "name": "24시SNC동물메디컬센터",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "오픈형 매장이고, 가위컷·첫 미용·대형견 케어를 안내하고 있어요."
+    }
+   ]
+  },
+  {
+   "id": "a75f4974-2b0f-46ef-b04b-fc6aa4fe8b95",
+   "name": "머멍펫살롱",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "머멍펫살롱(MuMung)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 **, 코너스톤 주상복합 ***호 (논현동)",
+    "licensed_on": "2020-09-17",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0264011778",
+    "work_type": null,
+    "lat": 37.510459,
+    "lon": 127.039803,
+    "nearest_vet": {
+     "name": "퍼피즌동물병원",
+     "distance_m": 417
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "인스타그램 소개에 따르면 강아지 통유리 오픈 미용실이며 스타일컷을 전문으로 하고, 논현동에 위치하며 예약제로 운영됩니다."
+    }
+   ]
+  },
+  {
+   "id": "17a6d343-871f-40a9-9c52-428607ac6877",
+   "name": "멍돌핀",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍돌핀",
+    "match_step": 1,
+    "address": "서울특별시 강남구 강남대로***길 **, *층 (논현동)",
+    "licensed_on": "2022-04-26",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507964,
+    "lon": 127.027242,
+    "nearest_vet": {
+     "name": "논현동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "39be41e5-2a1d-4238-8591-5b6cef9f7b7d",
+   "name": "시저독",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "시저독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도곡로**길 **, 샤인빌 *층 ***호 (대치동)",
+    "licensed_on": "2018-04-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025553173",
+    "work_type": null,
+    "lat": 37.499142,
+    "lon": 127.058218,
+    "nearest_vet": {
+     "name": "원동물병원",
+     "distance_m": 422
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7f9bbf9c-be9f-4bfd-9eee-084777ccd297",
+   "name": "서초·강남 애견호텔 (스타몽)",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4a0016ca-ffac-4e5b-9444-f9f98b28b5e0",
+   "name": "이바우펫 강남 캠퍼스",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "45f849dd-0e0d-48ba-a0e5-07a0b2ab6590",
+   "name": "펌킨 펫하우스 청담",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "cut",
+    "reason": "이름이 같은 폐업 기록은 논현동인데 답의 주소는 삼성로120길 36이다. 확인 못 함",
+    "date": "2026-12-26"
+   },
+   "quotes": []
+  },
+  {
+   "id": "916e99c1-8e38-4b37-991b-c3eb6b99d032",
+   "name": "일랑일랑",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "일랑일랑",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로***길 **, 지하*층 *호 (역삼동)",
+    "licensed_on": "2022-02-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505837,
+    "lon": 127.036753,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 296
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "107f7fa3-5cf4-4c90-9461-41b1654950c5",
+   "name": "애니살롱 1호점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애니살롱 1호점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로***길 **-*, ***호 (삼성동)",
+    "licensed_on": "2024-06-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.516831,
+    "lon": 127.063953,
+    "nearest_vet": {
+     "name": "삼성펫클리닉",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2c92dfc6-4156-4dcb-b165-b4d198a213d3",
+   "name": "BAOBEI",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "BAOBEI(바오베이)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도산대로**길 **, *층 (논현동)",
+    "licensed_on": "2020-12-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.51562,
+    "lon": 127.029185,
+    "nearest_vet": {
+     "name": "예은동물의료센터",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "df65b3dc-20ef-4f41-bdea-2f9ad8c67fba",
+   "name": "놀로 그루밍센터",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "놀로 아쿠아센터",
+    "match_step": 4,
+    "address": "서울특별시 강남구 삼성로***길 *, 베디베로스퀘어 지하*층 (청담동)",
+    "licensed_on": "2024-12-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "16448590",
+    "work_type": null,
+    "lat": 37.51944,
+    "lon": 127.04903,
+    "nearest_vet": {
+     "name": "VIP동물한방재활의학센터by.Dr.신사경",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "475b6a61-34de-4843-8579-e0ea289780f4",
+   "name": "몽구구 펫살롱",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽구구",
+    "match_step": 2,
+    "address": "서울특별시 강남구 언주로 ***, *층 ***호 (논현동, ACROHILLS논현)",
+    "licensed_on": "2026-02-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.509525,
+    "lon": 127.038955,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 442
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7f317274-8a97-47d6-9219-9f68fb85f41e",
+   "name": "아지케어",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아지케어",
+    "match_step": 1,
+    "address": "서울특별시 강남구 강남대로***길 **, *층 (논현동)",
+    "licensed_on": "2018-06-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025154454",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c963e94a-6b1b-4628-832a-1c88f18b1772",
+   "name": "그루밍다온",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b6eea919-5056-45d2-b033-81d2711563a0",
+   "name": "디오지엠",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3ef76aab-fdcd-4322-8d90-e3a777d3ce9a",
+   "name": "마이리틀프렌드 강남점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마이리틀프렌드 강남점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 학동로*길 *, B층 ***호 (논현동)",
+    "licensed_on": "2025-07-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0234430430",
+    "work_type": null,
+    "lat": 37.511283,
+    "lon": 127.023878,
+    "nearest_vet": {
+     "name": "와이즈24시 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0cf538d3-3b08-4946-8269-60c57941aaf9",
+   "name": "오리지널그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오리지널 그루밍",
+    "match_step": 1,
+    "address": "서울특별시 강남구 테헤란로**길 **, *층 (역삼동)",
+    "licensed_on": "2025-11-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.506065,
+    "lon": 127.039934,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 221
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d2fd6264-bba8-4977-abda-a368541aa0b8",
+   "name": "필스타",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "필스타",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로***길 **, *층 일부층 (신사동)",
+    "licensed_on": "2019-07-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025530345",
+    "work_type": null,
+    "lat": 37.523531,
+    "lon": 127.029797,
+    "nearest_vet": {
+     "name": "서울 반려동물 행동클리닉",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f436ffd2-360e-4350-8651-f7716c22d0e7",
+   "name": "그레이스펫그루밍스튜디오",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그레이스펫그루밍스튜디오",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로***길 **-*, *층 (논현동)",
+    "licensed_on": "2019-04-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025450014",
+    "work_type": null,
+    "lat": 37.521319,
+    "lon": 127.037154,
+    "nearest_vet": {
+     "name": "청담동물병원",
+     "distance_m": 57
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bf13eb6e-14ea-4701-8a46-be97f3f18a33",
+   "name": "그루밍박스",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍박스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로**길 *, *층 (삼성동)",
+    "licensed_on": "2018-06-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025119780",
+    "work_type": null,
+    "lat": 37.512815,
+    "lon": 127.050687,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 267
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "419de1a8-7d2b-49be-b41d-7712a71a5c66",
+   "name": "내품에 강아지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "내품에 강아지",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 강남대로**길 **, *층 ***호 (서초동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "872b5d38-ac40-40a1-a674-9a0aa2fb61fb",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c35a854-b49b-4ba3-8893-0836c2c8a155",
+   "name": "다올",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다올",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도산대로**길 **, *층 (청담동)",
+    "licensed_on": "2018-05-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0234530001",
+    "work_type": null,
+    "lat": 37.526102,
+    "lon": 127.051536,
+    "nearest_vet": {
+     "name": "청담 고운 피부과 동물병원",
+     "distance_m": 125
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c4ad9fc-6e2f-4832-b4bb-bcd8e97170e2",
+   "name": "디오네도그케어살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "디오네 도그케어 살롱",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 반포대로*길 **, *층 (서초동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "582db94e-667e-4b3b-b62f-dd5c84873bdb",
+   "name": "디자인독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디자인독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로***길 **, *층 (논현동)",
+    "licensed_on": "2020-03-23",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.50814,
+    "lon": 127.030833,
+    "nearest_vet": {
+     "name": "충현동물병원",
+     "distance_m": 197
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "대형견"
+     ],
+     "text": "예약제로 운영하며 대형견 미용·목욕도 가능하고 주차 정보가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "1886e469-0d1e-42f2-bb60-d0e3892f4eba",
+   "name": "릴리줄리살롱",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "릴리줄리살롱",
+    "match_step": 1,
+    "address": "서울특별시 강남구 삼성로***길 ** (삼성동)",
+    "licensed_on": "2018-12-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025491128",
+    "work_type": null,
+    "lat": 37.514097,
+    "lon": 127.048705,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 370
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f00abc28-f732-49f1-84de-503a9d42fb07",
+   "name": "바우라움 그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "바우라움 메인캠퍼스",
+    "match_step": 4,
+    "address": "서울특별시 강남구 논현로***길 ** (논현동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15664508",
+    "work_type": null,
+    "lat": 37.515753,
+    "lon": 127.033422,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "883ff19d-97df-4c60-9940-c46d4fe69ebb",
+   "name": "반려담 호텔&미용",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "반려담",
+    "match_step": 2,
+    "address": "서울특별시 강남구 봉은사로**길 **, *층 (역삼동)",
+    "licensed_on": "2025-06-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505779,
+    "lon": 127.042402,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f2a3e544-aa6a-4586-bec3-163f8ec27a30",
+   "name": "반려담동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "반려담",
+    "match_step": 2,
+    "address": "서울특별시 강남구 봉은사로**길 **, *층 (역삼동)",
+    "licensed_on": "2025-06-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505779,
+    "lon": 127.042402,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19908f99-d3e3-4603-b888-91ace03b5d41",
+   "name": "스타몽 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "(주)스타몽",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 서초대로**길 **, 세계빌딩 지하*층 (서초동)"
+   },
+   "override": {
+    "action": "link",
+    "reason": "답의 서초대로73길 세계빌딩 지하 1층과 등록 주소가 맞는 \"(주)스타몽\"이 미용업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "2faf7e64-3c73-4282-ad88-bf14ae926018",
+   "name": "쏘큐트 펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쏘큐트 펫살롱",
+    "match_step": 1,
+    "address": "서울특별시 강남구 도곡로**길 **, 상가동 ***-*호 (역삼동, 역삼동 롯데캐슬 노블)",
+    "licensed_on": "2021-10-19",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.492309,
+    "lon": 127.035776,
+    "nearest_vet": {
+     "name": "원성준영상의학과동물병원",
+     "distance_m": 200
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0c57da5-5a4c-4dc4-b7ac-efcfdbb1cb82",
+   "name": "알로하",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "173e425d-303f-4634-8cae-75e4402da8e0",
+   "name": "알로하 강아지 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "47cb9ca8-1a8d-43cb-be20-67acbbcddf79",
+   "name": "엘리스펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "엘리스펫",
+    "match_step": 1,
+    "address": "서울특별시 강남구 선릉로**길 **, 신호빌딩 *층 (대치동)",
+    "licensed_on": "2019-05-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025581716",
+    "work_type": null,
+    "lat": 37.502151,
+    "lon": 127.053765,
+    "nearest_vet": {
+     "name": "서울동물의료센터",
+     "distance_m": 98
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0c7fc778-e69f-4e82-aa6e-3ccef4b36d7c",
+   "name": "이바우펫 애견미용학원 강남점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0997bcab-26b0-48d7-a15a-1178415ccdcd",
+   "name": "중앙 애견 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "중앙 애견 미용실",
+    "match_step": 1,
+    "address": "서울특별시 강남구 영동대로 ***, 스타빌딩 *층 (삼성동)",
+    "licensed_on": "2024-05-24",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.516497,
+    "lon": 127.059487,
+    "nearest_vet": {
+     "name": "중앙동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9c0e0cb9-e401-4374-bf7e-38cd14496176",
+   "name": "청담 글레이트",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "글레이트",
+    "match_step": 1,
+    "address": "서울특별시 강남구 압구정로**길 **, ***호 (청담동)",
+    "licensed_on": "2024-01-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025120885",
+    "work_type": null,
+    "lat": 37.526025,
+    "lon": 127.053448,
+    "nearest_vet": {
+     "name": "청담 고운 피부과 동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dac46918-084f-4cd8-bd74-731cd43f644b",
+   "name": "청담우리동물병원 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "24시청담우리동물병원",
+    "match_step": 0,
+    "address": "서울특별시 강남구 삼성로 ***, *층 (삼성동)",
+    "licensed_on": "2019-04-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025417515",
+    "work_type": null,
+    "lat": 37.514489,
+    "lon": 127.052856,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "삼성동에 \"24시청담우리동물병원\"이 미용업으로 영업 중이다. \"24시\"와 업종 말만 다르다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "0db036b3-9b81-4b20-b8e6-a24c79d85628",
+   "name": "치료멍멍 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "동물병원",
+    "name": "치료멍멍동물병원",
+    "match_step": 0,
+    "address": "서울특별시 강남구 언주로172길 11, 1층 (신사동)",
+    "licensed_on": "2015-01-16",
+    "years": 11,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527948,
+    "lon": 127.03478,
+    "nearest_vet": {
+     "name": "치료멍멍동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 신사동의 동물병원 건물 안 미용실이고, 신사동에 \"치료멍멍동물병원\"이 동물병원으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "0fa7303a-0f80-44a2-a35c-1ef4e7182dca",
+   "name": "캐릭터그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "캐릭터그루밍",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로 ***, *층 ***호 (도곡동, 우성캐릭터***)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.486516,
+    "lon": 127.051883,
+    "nearest_vet": {
+     "name": "그레이동물병원 강남점",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2546b30a-b9b1-4958-9ebf-031e8a3344e9",
+   "name": "켈리 독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "켈리 독, 강남 애견호텔 애견유치원",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 사평대로**길 **, *층 (반포동)"
+   },
+   "override": {
+    "action": "link",
+    "reason": "반포동에 \"켈리 독, 강남 애견호텔 애견유치원\"이 미용업으로 영업 중이다. 등록 이름의 앞부분이 이 이름과 같고 뒤에 강남이라고 적혀 있다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "c745d74b-e17e-4e57-af5b-e11e5e1c53fa",
+   "name": "페스츄리 펫살롱 화이트역삼점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "페스츄리(PET'S TREE)",
+    "match_step": 2,
+    "address": "서울특별시 강남구 역삼로 ***, 태광빌딩 ***호 (역삼동)",
+    "licensed_on": "2019-08-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "028428183",
+    "work_type": null,
+    "lat": 37.494722,
+    "lon": 127.036238,
+    "nearest_vet": {
+     "name": "하나카동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6299c40f-7081-4f8d-abc0-73f0e5ad3bd7",
+   "name": "페스츄리펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "페스츄리(PET'S TREE)",
+    "match_step": 0,
+    "address": "서울특별시 강남구 역삼로 ***, 태광빌딩 ***호 (역삼동)",
+    "licensed_on": "2019-08-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "028428183",
+    "work_type": null,
+    "lat": 37.494722,
+    "lon": 127.036238,
+    "nearest_vet": {
+     "name": "하나카동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "그린논현점의 폐업 기록에 이어졌으나 답의 주소는 역삼로 156 태광빌딩이고, 같은 건물의 페스츄리(PET'S TREE)가 영업 중이다",
+    "date": "2026-12-26"
+   },
+   "quotes": []
+  },
+  {
+   "id": "5a3b6ccb-057e-49c2-acce-d522dcfe8fb2",
+   "name": "펫코도니아",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "(주)펫코도니아 토탈케어센터",
+    "match_step": 0,
+    "address": "서울특별시 강남구 언주로 *** (논현동)",
+    "licensed_on": "2024-10-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512516,
+    "lon": 127.035129,
+    "nearest_vet": {
+     "name": "펫코도니아 동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "논현동에 \"(주)펫코도니아 토탈케어센터\"가 미용업으로 영업 중이다. 업종 말만 다르다. 답은 강남권이라고만 적었다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 펫코도니아 — 중·대형견 미용 태그와 함께 안내되는 강남권 애견미용실로, 예약 문의(02-512-2575)를 통해 가능 여부와 요금을 확인해야 해요."
+    }
+   ]
+  },
+  {
+   "id": "116d0221-bcc4-4e4a-b242-ba9c0259b54f",
+   "name": "플러피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "플러피(fluffy)",
+    "match_step": 1,
+    "address": "서울특별시 강남구 압구정로**길 **, *층 (청담동)",
+    "licensed_on": "2018-09-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.525736,
+    "lon": 127.052125,
+    "nearest_vet": {
+     "name": "청담 고운 피부과 동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2298495b-17ca-4d3d-98b9-8825d333131e",
+   "name": "하미그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하미그루밍",
+    "match_step": 1,
+    "address": "서울특별시 강남구 선릉로***길 **, ***호 (역삼동)",
+    "licensed_on": "2026-03-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.50882,
+    "lon": 127.042182,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 338
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

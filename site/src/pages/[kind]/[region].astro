@@ -1,0 +1,368 @@
+---
+import { SITE } from '../../../site.config.ts';
+import KindTabs from '../../components/KindTabs.astro';
+import Legend from '../../components/Legend.astro';
+import PlaceCard from '../../components/PlaceCard.astro';
+import Strap from '../../components/Strap.astro';
+import Tag from '../../components/Tag.astro';
+import Base from '../../layouts/Base.astro';
+import { KIND_LIST, KINDS, loadIndex, loadRegions, type Kind, type Region } from '../../lib/data.ts';
+import { FILTERS, VET_LIMIT_M, type Filter } from '../../lib/filter.ts';
+import { to } from '../../lib/url.ts';
+import { byNeighborhood, checklistUrl, closedTitle, formatDate, otherGroups, placesAndNames, regionArea, regionLabel } from '../../lib/view.ts';
+
+export function getStaticPaths() {
+  return KIND_LIST.flatMap((kind) =>
+    loadRegions(kind).map((data) => ({ params: { kind: KINDS[kind].slug, region: data.region.slug }, props: { kind, data } })),
+  );
+}
+
+interface Props { kind: Kind; data: Region }
+const { kind, data } = Astro.props;
+const { noun } = KINDS[kind];
+const index = loadIndex(kind);
+const slug = data.region.slug;
+const label = regionLabel(data.question.text);
+const area = regionArea(data);
+const c = data.counts;
+const n = data.place_counts;
+const open = data.places.filter((p) => p.class === 'registered_open');
+const hoods = byNeighborhood(open);
+const others = otherGroups(data, kind);
+const otherLabel = '같은 이름의 다른 업종 등록은 영업 중';
+const terms = data.answer_terms;
+const said = Object.entries(terms).filter(([term]) => term !== 'answers').map(([term, n]) => ({ term, n }));
+const tabs = KIND_LIST.filter((k) => loadIndex(k).regions.some((r) => r.slug === slug)).map((k) => ({ kind: k, href: to(`/${KINDS[k].slug}/${slug}/`) }));
+const checklist = to(`/checklist/${KINDS[kind].slug}/?region=${slug}`);
+const filters: Record<Filter, string> = {
+  years: '운영 1년 넘은 곳만',
+  vet: `동물병원 ${VET_LIMIT_M}m 안에 있는 곳만`,
+  also: '위탁관리업 등록도 있는 곳만',
+};
+const [first, ...more] = FILTERS[kind];
+const second = n.names.human_lodging ? `사람이 묵는 숙소 ${placesAndNames(n, 'human_lodging')}` : `${closedTitle(data.places)} ${placesAndNames(n, 'registered_not_open')}`;
+const title = `${label} ${noun}, 등록·영업 확인 ${n.registered_open}곳 | ${SITE.name}`;
+const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 등록 자료와 맞춰 봤어요. 등록·영업이 확인된 곳 ${placesAndNames(n, 'registered_open')}, ${second}. ${formatDate(index.as_of)} 기준.`;
+---
+<Base kind={kind} title={title} description={description} image={`/og/${KINDS[kind].slug}-${slug}.png`} imageAlt={`AI가 ${label} ${noun}로 부른 이름 ${c.total}개 중 등록·영업이 확인된 곳 ${n.registered_open}곳`}>
+  <div class="wrap top">
+    {tabs.length > 1 && <KindTabs links={tabs} now={kind} />}
+    <h1>{label} {noun}</h1>
+    <p class="soft">{area}의 등록 자료와 맞춰 봤어요.</p>
+  </div>
+  <Strap counts={c} places={n} />
+  <div class="wrap facts">
+    <Tag kind={kind}>
+      <p><span>AI가 부른 이름 {c.total}개 중</span> <span>등록·영업이 확인된 곳 {placesAndNames(n, 'registered_open')}</span></p>
+      {n.partial.registered_open > 0 && <p>이 가운데 {n.partial.registered_open}곳은 등록 이름과 일부만 맞아요. 카드에 등록 이름을 함께 적었어요.</p>}
+    </Tag>
+    <div class="key">
+      <Legend counts={c} places={n} />
+      <p class="small soft">AI 답은 {formatDate(data.week)}에 시작한 주까지 4주 동안 잰 것이고, 등록 자료는 {formatDate(index.as_of)} 기준이에요. <a href={`https://www.genrank.com/ko-kr/q/${encodeURIComponent(data.question.slug)}`} rel="noopener">GenRank에서 이 질문 보기</a></p>
+    </div>
+  </div>
+  <p class="wrap unsaid">
+    {terms.등록 > 0
+      ? <><b>이번 주 AI 답 {terms.answers}편 중 ‘등록’이라는 낱말이 든 답은 {terms.등록}편이에요.</b> 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요.</>
+      : <b>이번 주 AI 답 {terms.answers}편에는 ‘등록’이라는 낱말이 없었어요.</b>} <a href={checklist}>직접 물어볼 다섯 가지</a>
+  </p>
+
+  <section class="wrap" aria-labelledby="open">
+    <h2 id="open">등록·영업이 확인된 곳 {n.registered_open}</h2>
+    {open.length ? (
+      <>
+        <p class="lead">동네별 가나다순이고, 순위나 추천이 아니에요.</p>
+        <div class="tools" id="tools">
+          <div class="chips" role="group" aria-label="걸러 보기와 순서">
+            <label class="chip"><input type="checkbox" data-filter={first} />{filters[first]}</label>
+            <button class="chip" type="button" id="near" aria-pressed="false">내 위치에서 가까운 순</button>
+            {more.map((f) => <label class="chip"><input type="checkbox" data-filter={f} />{filters[f]}</label>)}
+          </div>
+          <p class="small soft">운영 기간은 등록한 날부터 셌어요. 위치는 거리만 재고 어디로도 보내지 않아요.</p>
+          <p id="shown" role="status"></p>
+        </div>
+        <div class="none" id="none" hidden>
+          <p>이 조건에 맞는 곳이 없어요.</p>
+          <button class="button solid" type="button" id="clear">조건 풀고 {open.length}곳 모두 보기</button>
+        </div>
+        {hoods.length > 1 && (
+          <nav class="hoods" aria-label="동네로 이동">
+            {hoods.map((h, i) => <a href={`#hood-${i + 1}`}>{h.name}{' '}<span>{h.places.length}</span></a>)}
+          </nav>
+        )}
+        <section id="by-distance" aria-labelledby="by-distance-title" hidden>
+          <h3 id="by-distance-title">내 위치에서 가까운 순</h3>
+          <ul class="cards"></ul>
+        </section>
+        {hoods.map((h, i) => (
+          <section class="hood" aria-labelledby={`hood-${i + 1}`}>
+            <h3 id={`hood-${i + 1}`}>{h.name} <span>{h.places.length}곳</span></h3>
+            <ul class="cards">
+              {h.places.map((p) => (
+                <li data-place data-years={p.record!.years} data-vet={p.record!.nearest_vet?.distance_m} data-also={p.also_registered.length ? '' : undefined} data-at={p.record!.lat === null ? undefined : `${p.record!.lat},${p.record!.lon}`}>
+                  <PlaceCard kind={kind} place={p} names={data.names} region={slug} area={label} services={index.services} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </>
+    ) : (
+      <p class="lead empty">이 지역에서는 AI가 부른 이름 가운데 등록·영업 기록과 이어진 곳이 없어요. 아래 이름에 맡기려면 <a href={checklist}>등록번호부터 물어보세요</a>.</p>
+    )}
+  </section>
+
+  {others.length > 0 && (
+    <section class="wrap" aria-labelledby="others">
+      <h2 id="others">맡기는 곳이 아니거나 확인이 필요한 이름 {c.total - c.registered_open}개</h2>
+      <div class="groups">
+        {others.map((g) => (
+          <details>
+            <summary><span class="g-title">{g.title}</span> <span class="g-n">{g.size}</span>{g.entries.some((e) => e.brief) && <span class="briefs">{g.entries.map((e) => <span>{e.brief} {e.spot && <span class:list={['spot', { no: !e.checked }]}>{e.spot}</span>} {e.otherOpen && <strong class="other-open">{otherLabel} · {e.otherOpen.join(', ')}</strong>}</span>)}</span>}</summary>
+            <p class="meaning">{g.meaning}</p>
+            <ul data-group={g.key}>
+              {g.entries.map(({ names, note, otherOpen }) => (
+                <li>
+                  <b>{names.join(', ')}</b>
+                  {otherOpen && <strong class="other-open">{otherLabel} · {otherOpen.join(', ')}</strong>}
+                  {note && <span class="note">{note}</span>}
+                  {g.ask && <a href={checklistUrl(kind, names[0], slug)}>물어볼 것 챙기기<span class="sr">: {names[0]}</span></a>}
+                </li>
+              ))}
+            </ul>
+            {!!g.withheld && <p class="meaning">사람 이름으로 보여 적지 않은 이름 {g.withheld}개</p>}
+          </details>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="wrap said" aria-labelledby="said">
+    <h2 id="said">AI 답에는 이 말이 있었나요?</h2>
+    <p class="lead">“{data.question.text}”에 대한 이번 주 AI 답 {terms.answers}편에서 낱말만 세었어요.{terms.등록 > 0 && ' 지도에 등록됐다는 말처럼 다른 뜻으로 쓴 것도 들어 있어요.'}</p>
+    <dl>
+      {said.map((s) => (
+        <div><dt>{s.term}</dt><dd>{s.n === 0 ? `${terms.answers}편 모두 말하지 않음` : `${terms.answers}편 중 ${s.n}편이 말함`}</dd></div>
+      ))}
+    </dl>
+    <p><a class="button solid" href={checklist}>직접 물어볼 다섯 가지 보기</a></p>
+  </section>
+  <div class="picked" id="picked" data-kind={kind} hidden>
+    <div class="wrap"><p id="picked-text" role="status"></p> <a class="button" id="picked-link" href={to(`/checklist/${KINDS[kind].slug}/`)}>나란히 물어보기</a></div>
+  </div>
+</Base>
+
+<script>
+  import type { Kind } from '../../lib/data.ts';
+  import { byDistance, passes, type Conditions, type Filter, type Spot } from '../../lib/filter.ts';
+  import { candidatesTo, openStore } from '../../lib/picks.ts';
+  import { to } from '../../lib/url.ts';
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
+  // 후보에 담기
+  const kind = $('picked').dataset.kind as Kind;
+  const list = to(`/checklist/${kind}/`);
+  const store = openStore(kind, () => localStorage);
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-pick]')];
+  const candidate = (b: HTMLButtonElement) => ({ name: b.dataset.name!, region: b.dataset.region! });
+  const showPicks = () => {
+    const picks = store.picks();
+    for (const b of buttons) b.setAttribute('aria-pressed', String(store.has(candidate(b))));
+    $('picked').hidden = picks.length === 0;
+    document.body.classList.toggle('has-picked', picks.length > 0);
+    $('picked-text').textContent = !picks.length ? ''
+      : store.saving ? `담은 후보 ${picks.length}곳`
+      : `담은 후보 ${picks.length}곳. 이 브라우저에서는 저장할 수 없어 화면을 닫으면 사라져요.`;
+    // 저장할 수 없을 때는 주소에 실어 보낸다.
+    $<HTMLAnchorElement>('picked-link').href = store.saving ? list : list + candidatesTo(picks);
+    $('picked-link').textContent = picks.length > 1 ? '나란히 물어보기' : '물어볼 것 보기';
+  };
+  for (const b of buttons) {
+    b.addEventListener('click', () => {
+      const c = candidate(b);
+      if (store.has(c)) store.remove(c);
+      else store.add(c);
+      showPicks();
+    });
+  }
+  showPicks();
+  // 확인 목록에서 빼고 뒤로 돌아왔을 때
+  addEventListener('pageshow', (e) => { if (e.persisted) showPicks(); });
+
+  // 걸러 보기
+  if (document.getElementById('tools')) {
+    const filters = [...document.querySelectorAll<HTMLInputElement>('[data-filter]')];
+    const near = $<HTMLButtonElement>('near');
+    const flat = $('by-distance');
+    const nav = document.querySelector<HTMLElement>('.hoods');
+    const links = [...(nav?.querySelectorAll('a') ?? [])];
+    const hoods = [...document.querySelectorAll<HTMLElement>('.hood')].map((el, i) => ({ el, count: el.querySelector('h3 span')!, link: links[i] }));
+    const number = (v: string | undefined) => (v === undefined ? null : Number(v));
+    const items = [...document.querySelectorAll<HTMLElement>('[data-place]')].map((el) => ({
+      el, home: el.parentElement!, away: el.querySelector('[data-away]')!,
+      years: number(el.dataset.years), vet: number(el.dataset.vet), also: 'also' in el.dataset,
+      at: el.dataset.at ? (el.dataset.at.split(',').map(Number) as Spot) : null,
+    }));
+    let here: Spot | null = null;
+    let note = '';
+
+    const draw = () => {
+      const on: Conditions = Object.fromEntries(filters.map((f) => [f.dataset.filter as Filter, f.checked]));
+      let shown = 0;
+      for (const i of items) {
+        i.el.hidden = !passes(i, on);
+        if (!i.el.hidden) shown++;
+      }
+      if (here) {
+        for (const { item, km } of byDistance(items, here)) {
+          item.away.textContent = km === null ? '거리를 잴 수 없어요' : `직선 ${km < 1 ? `${Math.round(km * 100) * 10}m` : `${km.toFixed(1)}km`}`;
+          flat.querySelector('ul')!.append(item.el);
+        }
+      } else {
+        for (const i of items) {
+          i.away.textContent = '';
+          i.home.append(i.el);
+        }
+      }
+      for (const h of hoods) {
+        const n = items.filter((i) => h.el.contains(i.home) && !i.el.hidden).length;
+        h.el.hidden = here !== null || n === 0;
+        h.count.textContent = `${n}곳`;
+        if (h.link) {
+          h.link.hidden = n === 0;
+          h.link.querySelector('span')!.textContent = String(n);
+        }
+      }
+      if (nav) nav.hidden = here !== null || shown === 0;
+      flat.hidden = here === null || shown === 0;
+      near.setAttribute('aria-pressed', String(here !== null));
+      $('none').hidden = shown > 0;
+      const filtered = filters.some((f) => f.checked) ? `${items.length}곳 중 ${shown}곳을 보고 있어요.` : '';
+      $('shown').textContent = [note, filtered].filter(Boolean).join(' ');
+
+      const url = new URL(location.href);
+      for (const [key, value] of Object.entries(on)) {
+        if (value) url.searchParams.set(key, '1');
+        else url.searchParams.delete(key);
+      }
+      history.replaceState(history.state, '', url);
+    };
+
+    const params = new URLSearchParams(location.search);
+    for (const f of filters) {
+      f.checked = params.has(f.dataset.filter!);
+      f.addEventListener('change', draw);
+    }
+    $('clear').addEventListener('click', () => {
+      for (const f of filters) f.checked = false;
+      draw();
+      filters[0].focus();
+    });
+
+    const stay = (why: string) => {
+      near.disabled = false;
+      here = null;
+      note = `${why} 동네별 순서로 두었어요.`;
+      draw();
+    };
+    near.addEventListener('click', () => {
+      if (here) {
+        here = null;
+        note = '';
+        return draw();
+      }
+      if (!navigator.geolocation) return stay('이 브라우저는 위치를 알려 주지 않아요.');
+      near.disabled = true;
+      $('shown').textContent = '위치를 확인하고 있어요.';
+      navigator.geolocation.getCurrentPosition(
+        ({ coords }) => {
+          near.disabled = false;
+          here = [coords.latitude, coords.longitude];
+          const first = byDistance(items, here)[0]?.km;
+          note = first != null && first > 40 ? `가장 가까운 곳도 ${Math.round(first)}km쯤 떨어져 있어요.` : '가까운 순서로 바꿨어요.';
+          draw();
+        },
+        (error) => stay(error.code === error.PERMISSION_DENIED
+          ? '위치를 쓰지 않도록 되어 있어요. 브라우저의 사이트 설정에서 허용할 수 있어요.'
+          : '지금은 위치를 찾지 못했어요.'),
+        { timeout: 10000, maximumAge: 600000 },
+      );
+    });
+    draw();
+  }
+</script>
+
+<style>
+  .top { padding-top: 0; padding-bottom: 22px; }
+  .top p { margin-top: .4rem; }
+  .facts { display: grid; justify-items: center; }
+  .facts :global(.tag span) { display: block; }
+  .key { margin-top: 1.3rem; width: 100%; max-width: 34rem; }
+  .key p { margin-top: .7rem; }
+  .unsaid { margin-top: 1.4rem; }
+  .unsaid a { display: inline-flex; align-items: center; min-height: 32px; }
+  section.wrap { margin-top: 31px; }
+  .tools { margin-top: .9rem; }
+  .tools p { margin-top: .5rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+  .chip { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; padding: .3em .75em; background: transparent; border: 1.5px solid var(--strap); border-radius: 22px; color: var(--strap); font-size: .9rem; font-weight: 700; cursor: pointer; }
+  .chip input { width: 1.1em; height: 1.1em; margin: 0; accent-color: var(--strap); }
+  .chip:has(:checked), .chip[aria-pressed='true'] { background: var(--strap); color: var(--paper); }
+  .chip:has(:checked) input { accent-color: var(--tongue); }
+  .chip:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .chip:disabled { opacity: .6; cursor: progress; }
+  #shown:not(:empty) { padding: .5em .9em; background: var(--paper); border-radius: 10px; }
+  .none { margin-top: 1rem; padding: 1.1rem; background: var(--paper); border-radius: 10px; }
+  .none .button { margin-top: .7rem; }
+  @media (scripting: none) { .tools { display: none; } }
+  .picked { position: fixed; z-index: 3; inset: auto 0 0; padding-block: 8px calc(8px + env(safe-area-inset-bottom)); background: var(--tongue); }
+  .picked .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .picked p { font-weight: 700; line-height: 1.4; }
+  .picked .button { flex: none; min-height: 44px; background: var(--paper); }
+  :global(body.has-picked footer) { padding-bottom: 110px; }
+  .lead { margin-top: .6rem; max-width: 40em; }
+  .empty { padding: 1em 1.1em; background: var(--paper); border-radius: 10px; }
+  .hoods { display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; margin-top: .7rem; }
+  .hoods a { display: inline-flex; align-items: center; gap: .3em; min-height: 44px; font-weight: 700; }
+  h3 {
+    position: sticky; top: 0; z-index: 2; margin: 16px calc(var(--edge) * -1) 10px; padding: .5rem var(--edge);
+    background: var(--strap); color: var(--paper); font-size: 1.2rem;
+    background-image: repeating-linear-gradient(90deg, #7fc3ad 0 9px, transparent 9px 15px), repeating-linear-gradient(90deg, #7fc3ad 0 9px, transparent 9px 15px);
+    background-size: 100% 1.5px; background-position: 0 4px, 0 calc(100% - 4px); background-repeat: no-repeat;
+  }
+  h3 span { color: #cfe6dc; }
+  .cards { display: grid; gap: 8px; }
+  .cards:has(details[open]) { align-items: start; }
+  .groups { margin-top: 1.1rem; border-bottom: 1.5px solid var(--line); }
+  details { border-top: 1.5px solid var(--line); }
+  summary { display: flex; align-items: center; gap: .6rem; min-height: 50px; padding-block: .5rem; cursor: pointer; list-style: none; font-size: 1.1rem; font-weight: 700; line-height: 1.35; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ''; flex: none; width: .62em; height: .62em; margin: -.25em .3em 0 .2em; border: solid var(--strap); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+  details[open] summary::after { margin-top: .3em; transform: rotate(-135deg); }
+  .g-n { flex: none; margin-left: auto; color: var(--ink-soft); font-size: .95rem; text-align: right; }
+  .g-title { flex: 1 1 0; min-width: 0; }
+  .groups summary { flex-wrap: wrap; row-gap: .2rem; }
+  .groups summary::after { order: 1; }
+  .briefs { order: 2; flex: 0 0 100%; color: var(--ink-soft); font-size: .95rem; font-weight: 400; line-height: 1.5; }
+  .briefs span { display: block; }
+  .spot { padding-left: .8rem; color: var(--strap); font-size: .92rem; }
+  .spot.no { color: var(--ink); font-weight: 700; }
+  .other-open { display: block; color: var(--ink); font-size: .94rem; margin-bottom: .35rem; }
+  details[open] .briefs { display: none; }
+  .meaning { max-width: 42em; }
+  details ul { margin-top: .7rem; padding-bottom: 1.2rem; }
+  details li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .05rem .9rem; padding-block: .5rem; border-top: 1px solid var(--line); }
+  .note { flex: 1 0 100%; max-width: 46em; color: var(--ink-soft); font-size: .95rem; line-height: 1.55; }
+  details li a { display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; font-size: .95rem; }
+  .said dl { margin-block: 1rem 1.4rem; max-width: 34rem; }
+  .said dl div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .6rem; border-top: 1.5px solid var(--line); }
+  .said dt { font-weight: 700; }
+  @media (min-width: 760px) {
+    .top { padding-top: 32px; }
+    .facts { grid-template-columns: 1fr auto; gap: 40px; justify-items: start; }
+    .key { order: -1; margin-top: 1.8rem; }
+    h3 { margin-inline: 0; padding-inline: 1.1rem; }
+    .cards { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+  }
+</style>

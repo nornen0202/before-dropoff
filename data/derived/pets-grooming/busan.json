@@ -1,0 +1,4759 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "busan",
+  "name": "부산광역시",
+  "address_prefixes": [
+   "부산광역시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--busan",
+  "text": "부산 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 79,
+  "registered_open": 54,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 19,
+  "ambiguous": 5,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 3,
+   "unverified": 16
+  },
+  "partial": {
+   "registered_open": 6,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 51,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 54,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "CCTV": 1,
+  "요금표": 0,
+  "자격": 3
+ },
+ "places": [
+  {
+   "id": "b2651071-780a-48eb-ad9c-c946716e8591",
+   "name": "38℃",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b2651071-780a-48eb-ad9c-c946716e8591"
+   ],
+   "names": [
+    "38℃"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "38℃",
+    "match_step": 1,
+    "address": "부산광역시 금정구 온천장로 *** (장전동)",
+    "licensed_on": "2018-12-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.223333,
+    "lon": 129.085254,
+    "nearest_vet": {
+     "name": "보담동물의료센터",
+     "distance_m": 144
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "68184732-97a0-41e8-a7e7-76a556e428a4",
+   "name": "BAM’S 강아지 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "68184732-97a0-41e8-a7e7-76a556e428a4"
+   ],
+   "names": [
+    "BAM’S 강아지 미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "밤스(BAM'S) 강아지 미용실",
+    "match_step": 4,
+    "address": "부산광역시 수영구 남천동로**번길 ** (남천동)",
+    "licensed_on": "2021-05-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141887,
+    "lon": 129.109599,
+    "nearest_vet": {
+     "name": "더프라임동물의료원",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8af80d79-116c-4d89-8cf9-043547c80afe",
+   "name": "강아지 이발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8af80d79-116c-4d89-8cf9-043547c80afe"
+   ],
+   "names": [
+    "강아지 이발소"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지 이발소",
+    "match_step": 1,
+    "address": "부산광역시 금정구 금강로 ***(남산동)",
+    "licensed_on": "2021-08-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0515142555",
+    "work_type": null,
+    "lat": 35.269065,
+    "lon": 129.088823,
+    "nearest_vet": {
+     "name": "남산동물병원",
+     "distance_m": 137
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "599afecb-6e42-4f22-a50c-7ab2e2c429a9",
+   "name": "강아지당",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "599afecb-6e42-4f22-a50c-7ab2e2c429a9"
+   ],
+   "names": [
+    "강아지당"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지당",
+    "match_step": 1,
+    "address": "부산광역시 동래구 명장로**번길 ***, *층 ***호 (명장동)",
+    "licensed_on": "2021-10-28",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.209432,
+    "lon": 129.104656,
+    "nearest_vet": {
+     "name": "포레동물병원",
+     "distance_m": 594
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e1a912d7-c90d-4601-9f10-57f8704005b0",
+   "name": "고든펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e1a912d7-c90d-4601-9f10-57f8704005b0"
+   ],
+   "names": [
+    "고든펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "고든펫",
+    "match_step": 1,
+    "address": "부산광역시 수영구 연수로 *** (광안동)",
+    "licensed_on": "2022-07-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.171541,
+    "lon": 129.107298,
+    "nearest_vet": {
+     "name": "세진동물병원",
+     "distance_m": 155
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6e02859e-9f04-4707-a925-a8590b6261e9",
+   "name": "광안리 펫스테이션",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6e02859e-9f04-4707-a925-a8590b6261e9"
+   ],
+   "names": [
+    "광안리 펫스테이션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "(주)펫스테이션",
+    "match_step": 1,
+    "address": "부산광역시 수영구 수영로 지하***, 도시철도 광안역 E*·*호 (광안동)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.158153,
+    "lon": 129.115962,
+    "nearest_vet": {
+     "name": "숲 동물병원 펫스테이션점",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e6d1ec7b-43b6-4d42-8e8e-d927d2d93585",
+   "name": "달리애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e6d1ec7b-43b6-4d42-8e8e-d927d2d93585"
+   ],
+   "names": [
+    "달리애견"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "달리애견",
+    "match_step": 1,
+    "address": "부산광역시 북구 효열로 ***, 우정빌딩 *층 (금곡동)",
+    "licensed_on": "2018-09-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0513634535",
+    "work_type": null,
+    "lat": 35.263315,
+    "lon": 129.018904,
+    "nearest_vet": {
+     "name": "그랜드 동물병원",
+     "distance_m": 1836
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "936a732c-6d6f-422b-8739-fe582e661f29",
+   "name": "댕곤댕곤 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "936a732c-6d6f-422b-8739-fe582e661f29"
+   ],
+   "names": [
+    "댕곤댕곤 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕곤댕곤",
+    "match_step": 2,
+    "address": "부산광역시 북구 금곡대로 *** (화명동)",
+    "licensed_on": "2025-05-07",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.226053,
+    "lon": 129.010113,
+    "nearest_vet": {
+     "name": "카이저동물치과병원",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0a31f780-4814-4c52-a86c-1844826be0f5",
+   "name": "댕댕사우나",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0a31f780-4814-4c52-a86c-1844826be0f5"
+   ],
+   "names": [
+    "댕댕사우나"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕사우나",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 성지로 **, 상가*동 ***호 (연지동, 래미안어반파크)",
+    "licensed_on": "2023-10-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.175005,
+    "lon": 129.051103,
+    "nearest_vet": {
+     "name": "더원동물의료센터",
+     "distance_m": 217
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "cc6e4a81-2c37-4f31-a474-48d13cfdf4ab",
+   "name": "댕실댕실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cc6e4a81-2c37-4f31-a474-48d13cfdf4ab"
+   ],
+   "names": [
+    "댕실댕실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕실댕실",
+    "match_step": 1,
+    "address": "부산광역시 기장군 정관읍 정관*로 **, ***동 ***호 (정관롯데캐슬*차)",
+    "licensed_on": "2023-12-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.331023,
+    "lon": 129.168829,
+    "nearest_vet": {
+     "name": "지 동물병원",
+     "distance_m": 1058
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a48c88db-edfd-41ce-b582-e22291243383",
+   "name": "데려오개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a48c88db-edfd-41ce-b582-e22291243383"
+   ],
+   "names": [
+    "데려오개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "데려오개",
+    "match_step": 1,
+    "address": "부산광역시 남구 황령대로 ***, 상가동 ***호 (대연동, 더비치푸르지오써밋)",
+    "licensed_on": "2025-06-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.136547,
+    "lon": 129.108357,
+    "nearest_vet": {
+     "name": "남천동물병원",
+     "distance_m": 133
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "707174b2-8749-449b-b574-f0ac99d0528c",
+   "name": "도그마미",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "707174b2-8749-449b-b574-f0ac99d0528c"
+   ],
+   "names": [
+    "도그마미"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그마미",
+    "match_step": 1,
+    "address": "부산광역시 금정구 중앙대로 **** (남산동)",
+    "licensed_on": "2018-09-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0515810907",
+    "work_type": null,
+    "lat": 35.265195,
+    "lon": 129.092677,
+    "nearest_vet": {
+     "name": "부산 24시다솜동물메디컬센터 금정점",
+     "distance_m": 438
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a9a0f5f8-6d12-441c-9aae-db5296833139",
+   "name": "독dog도",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "a9a0f5f8-6d12-441c-9aae-db5296833139"
+   ],
+   "names": [
+    "독dog도"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "독(DOG)도",
+    "match_step": 4,
+    "address": "부산광역시 부산진구 새싹로 ***, 세동한신아파트 상가동 ***-*호 (연지동)",
+    "licensed_on": "2021-07-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172351,
+    "lon": 129.048975,
+    "nearest_vet": {
+     "name": "애경동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b984cd9c-d832-4b0c-ae5a-e4e358481f1c",
+   "name": "동물사랑애견의집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b984cd9c-d832-4b0c-ae5a-e4e358481f1c"
+   ],
+   "names": [
+    "동물사랑애견의집"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "동물사랑애견의집",
+    "match_step": 1,
+    "address": "부산광역시 영도구 청학로 **, ***호 (청학동)",
+    "licensed_on": "2018-09-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.091961,
+    "lon": 129.060889,
+    "nearest_vet": {
+     "name": "천동물병원",
+     "distance_m": 696
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ac32116e-2da3-401c-8039-4f7ab9008768",
+   "name": "또만나애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ac32116e-2da3-401c-8039-4f7ab9008768"
+   ],
+   "names": [
+    "또만나애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또만나 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 신암로 ***, ***동 **호 (범천동, e편한세상 서면 더센트럴)",
+    "licensed_on": "2026-06-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151858,
+    "lon": 129.049517,
+    "nearest_vet": {
+     "name": "정훈동물병원",
+     "distance_m": 675
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "77882972-8365-4e95-9833-3d8dca302301",
+   "name": "또와또",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "77882972-8365-4e95-9833-3d8dca302301"
+   ],
+   "names": [
+    "또와또"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또와또",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 마린시티*로 ***, ***호 (우동, 현대카멜리아)",
+    "licensed_on": "2024-03-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.157532,
+    "lon": 129.149746,
+    "nearest_vet": {
+     "name": "마린시티 종합동물병원",
+     "distance_m": 273
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7811740f-637a-4e9c-bc57-7119ad277e1c",
+   "name": "라이크몽그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7811740f-637a-4e9c-bc57-7119ad277e1c"
+   ],
+   "names": [
+    "라이크몽그루밍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "라이크몽",
+    "match_step": 2,
+    "address": "부산광역시 연제구 거제대로 ***, 대승빌딩 *층 (거제동)",
+    "licensed_on": "2022-09-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178859,
+    "lon": 129.068957,
+    "nearest_vet": {
+     "name": "거제동물병원",
+     "distance_m": 312
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f7b7c28a-90d1-4bbc-8753-3a8568c2d326",
+   "name": "로운이네살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f7b7c28a-90d1-4bbc-8753-3a8568c2d326"
+   ],
+   "names": [
+    "로운이네살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로운이네 살롱",
+    "match_step": 1,
+    "address": "부산광역시 동래구 사직로 **, *층 (사직동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.195414,
+    "lon": 129.05831,
+    "nearest_vet": {
+     "name": "자연동물병원",
+     "distance_m": 234
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "428ecaae-6167-477e-8f1f-ac7b71b75f73",
+   "name": "루비네 목욕탕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "428ecaae-6167-477e-8f1f-ac7b71b75f73"
+   ],
+   "names": [
+    "루비네 목욕탕"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루비네 목욕탕",
+    "match_step": 1,
+    "address": "부산광역시 중구 보수대로***번길 **, *층 (보수동*가)",
+    "licensed_on": "2025-04-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.105052,
+    "lon": 129.025322,
+    "nearest_vet": {
+     "name": "만박동물병원",
+     "distance_m": 608
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cccc46ba-e69f-4b06-80a6-2e10ef4c5319",
+   "name": "리틀베어",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cccc46ba-e69f-4b06-80a6-2e10ef4c5319"
+   ],
+   "names": [
+    "리틀베어"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "리틀베어",
+    "match_step": 1,
+    "address": "부산광역시 연제구 중앙천로 *, *층 (연산동)",
+    "licensed_on": "2024-11-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.175832,
+    "lon": 129.08421,
+    "nearest_vet": {
+     "name": "부산24시 연산동물의료센터",
+     "distance_m": 152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4d329cb7-df8a-47c4-8495-19ae2c4e91e9",
+   "name": "맘바이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4d329cb7-df8a-47c4-8495-19ae2c4e91e9"
+   ],
+   "names": [
+    "맘바이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "맘바이 강아지 미용실 서면본점",
+    "match_step": 2,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-10-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b14ba4c3-ffab-4587-bc12-8040ecc88cc9",
+   "name": "멍개집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b14ba4c3-ffab-4587-bc12-8040ecc88cc9"
+   ],
+   "names": [
+    "멍개집"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍개집",
+    "match_step": 1,
+    "address": "부산광역시 연제구 거제천로 ***, 상가동 ***호 (거제동, 우성아파트)",
+    "licensed_on": "2026-06-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192393,
+    "lon": 129.085251,
+    "nearest_vet": {
+     "name": "피정현 동물병원",
+     "distance_m": 92
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ff542c44-f870-4030-9a50-d080e9c9958f",
+   "name": "멍멍부띠끄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ff542c44-f870-4030-9a50-d080e9c9958f",
+    "2bb26773-6617-43c1-a396-e4b1d386c395"
+   ],
+   "names": [
+    "멍멍부띠끄",
+    "멍멍부띠끄 해운대 강아지 애견미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍부띠끄",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 좌동순환로*번길 ** (중동, 해운대메트로하이츠)",
+    "licensed_on": "2024-07-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169649,
+    "lon": 129.170374,
+    "nearest_vet": {
+     "name": "조앤박동물병원",
+     "distance_m": 458
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bf0ce163-586a-46a8-9375-17bf5be5f451",
+   "name": "멍샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bf0ce163-586a-46a8-9375-17bf5be5f451"
+   ],
+   "names": [
+    "멍샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍샵",
+    "match_step": 1,
+    "address": "부산광역시 동구 초량로**번길 **, *층 (초량동)",
+    "licensed_on": "2022-07-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.120556,
+    "lon": 129.037222,
+    "nearest_vet": {
+     "name": "시민동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "079f59a7-436f-4515-9dd5-ef188460d28a",
+   "name": "멍스살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "079f59a7-436f-4515-9dd5-ef188460d28a"
+   ],
+   "names": [
+    "멍스살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스",
+    "match_step": 3,
+    "address": "부산광역시 사하구 괴정로 ***, 한성아파트 (괴정동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0512916366",
+    "work_type": null,
+    "lat": 35.096628,
+    "lon": 128.986983,
+    "nearest_vet": {
+     "name": "참조은 동물병원",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e6bf8de-71a8-4a23-bb11-f2ad2bb863da",
+   "name": "멍탕멍컷",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "3e6bf8de-71a8-4a23-bb11-f2ad2bb863da"
+   ],
+   "names": [
+    "멍탕멍컷"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍탕멍컷 해운대 강아지 애견미용실",
+    "match_step": 4,
+    "address": "부산광역시 해운대구 좌동순환로**번길 **, 상가동 ***호 (좌동, 경남아너스빌아파트)",
+    "licensed_on": "2023-08-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.17755,
+    "lon": 129.167267,
+    "nearest_vet": {
+     "name": "훈동물병원",
+     "distance_m": 711
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "514753a3-9718-456d-839e-3987e5fa1294",
+   "name": "메리몰펫샵 괴정점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "514753a3-9718-456d-839e-3987e5fa1294"
+   ],
+   "names": [
+    "메리몰펫샵 괴정점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메리몰 펫샵 괴정점",
+    "match_step": 1,
+    "address": "부산광역시 사하구 낙동대로 ***, ***호, ***호 (괴정동)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.098934,
+    "lon": 128.988677,
+    "nearest_vet": {
+     "name": "참조은 동물병원",
+     "distance_m": 358
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1be2537b-c81c-4552-9c36-74277684b60e",
+   "name": "몽몽샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1be2537b-c81c-4552-9c36-74277684b60e"
+   ],
+   "names": [
+    "몽몽샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽샵",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 연수로**번길 * (양정동)",
+    "licensed_on": "2018-08-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.174724,
+    "lon": 129.077073,
+    "nearest_vet": {
+     "name": "Jpet동물병원",
+     "distance_m": 407
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "315b2d43-f33a-47bf-b3d2-4bd0e810b19a",
+   "name": "무아몽 해운대",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "315b2d43-f33a-47bf-b3d2-4bd0e810b19a",
+    "66061a24-528d-4617-93de-afbebcba4a48",
+    "3281a1bd-40b7-43e2-bd3c-56f28524eed8"
+   ],
+   "names": [
+    "무아몽 해운대",
+    "무아몽 애견미용",
+    "무아몽 펫미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "무아몽 해운대 강아지 애견미용",
+    "match_step": 2,
+    "address": "부산광역시 해운대구 해운대로 ***, 상가동 ***~***호 (우동, 동부올림픽타운)",
+    "licensed_on": "2023-11-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07049167778",
+    "work_type": null,
+    "lat": 35.166235,
+    "lon": 129.139903,
+    "nearest_vet": {
+     "name": "벡스코 동물병원",
+     "distance_m": 481
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "90fc40c9-8a83-42ff-8267-2accfe4ae9d6",
+   "name": "미몽펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "90fc40c9-8a83-42ff-8267-2accfe4ae9d6"
+   ],
+   "names": [
+    "미몽펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미몽펫",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 백양순환로 **, *층 (당감동)",
+    "licensed_on": "2026-06-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169632,
+    "lon": 129.033508,
+    "nearest_vet": {
+     "name": "리치동물병원",
+     "distance_m": 410
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "de75d639-f799-4192-9623-800f10fd3e0d",
+   "name": "미소애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "de75d639-f799-4192-9623-800f10fd3e0d"
+   ],
+   "names": [
+    "미소애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미소애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 가야대로 ***, ***호 (부전동, 한솔폴라리스)",
+    "licensed_on": "2018-08-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0518942009",
+    "work_type": null,
+    "lat": 35.157124,
+    "lon": 129.053883,
+    "nearest_vet": {
+     "name": "미소동물치과병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "cf42d17f-fdf6-4d56-b873-0bcd9cec4863",
+   "name": "미스터독 스파점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cf42d17f-fdf6-4d56-b873-0bcd9cec4863"
+   ],
+   "names": [
+    "미스터독 스파점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미스터독",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 전포대로 *** (전포동,대우디오빌투상가)",
+    "licensed_on": "2011-11-16",
+    "years": 15,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0518673400",
+    "work_type": null,
+    "lat": 35.16093,
+    "lon": 129.065795,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e0fda74-2299-4fa9-b64c-7513ef73dc40",
+   "name": "미찌동펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3e0fda74-2299-4fa9-b64c-7513ef73dc40"
+   ],
+   "names": [
+    "미찌동펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미찌동펫",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 신암로 ** (범천동)",
+    "licensed_on": "2018-09-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0516371713",
+    "work_type": null,
+    "lat": 35.145479,
+    "lon": 129.055597,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 373
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c67032e8-bc8a-40b2-ac12-64415ac222a2",
+   "name": "반자주 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c67032e8-bc8a-40b2-ac12-64415ac222a2"
+   ],
+   "names": [
+    "반자주 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "반자주 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 기장군 일광읍 해빛로 **-*, ***호",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.266541,
+    "lon": 129.223419,
+    "nearest_vet": {
+     "name": "바른진료 동물병원",
+     "distance_m": 267
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8d67cc7d-5fe5-49b2-a038-6b692617bb8a",
+   "name": "버블독스 대연푸르지오점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "8d67cc7d-5fe5-49b2-a038-6b692617bb8a"
+   ],
+   "names": [
+    "버블독스 대연푸르지오점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블독스 대연 푸르지오점",
+    "match_step": 0,
+    "address": "부산광역시 남구 수영로***번길 **, ***동 B***호 (대연동, 부산대연동푸르지오)",
+    "licensed_on": "2024-12-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.139087,
+    "lon": 129.102006,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 102
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e0c6df2e-4ec4-4551-a399-8638b3806f7b",
+   "name": "보듬 반려견미용실 하단당리본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e0c6df2e-4ec4-4551-a399-8638b3806f7b"
+   ],
+   "names": [
+    "보듬 반려견미용실 하단당리본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "보듬 반려견미용실",
+    "match_step": 1,
+    "address": "부산광역시 사하구 낙동대로***번길 **, B동 *층 ***호 (당리동, 한성금강빌라)",
+    "licensed_on": "2022-05-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.104851,
+    "lon": 128.973976,
+    "nearest_vet": {
+     "name": "박 동물병원",
+     "distance_m": 174
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "121ead57-0fd7-4699-80c7-4ac4f5817661",
+   "name": "빛날개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "121ead57-0fd7-4699-80c7-4ac4f5817661"
+   ],
+   "names": [
+    "빛날개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "빛날개",
+    "match_step": 1,
+    "address": "부산광역시 남구 수영로**번길 **, 코끼리부동산중개사무소 (문현동)",
+    "licensed_on": "2026-02-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.139442,
+    "lon": 129.072171,
+    "nearest_vet": {
+     "name": "25시 동물병원",
+     "distance_m": 334
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6762abf7-3812-4e2a-a97d-9e93bb4db53d",
+   "name": "빵그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6762abf7-3812-4e2a-a97d-9e93bb4db53d"
+   ],
+   "names": [
+    "빵그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "빵그루밍",
+    "match_step": 1,
+    "address": "부산광역시 수영구 호암로 **-*, *층 (광안동)",
+    "licensed_on": "2024-09-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.156676,
+    "lon": 129.110913,
+    "nearest_vet": {
+     "name": "서울동물병원",
+     "distance_m": 370
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "52cc6b8f-b0fb-4212-a1b6-aefcdc522005",
+   "name": "뽀도독살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "52cc6b8f-b0fb-4212-a1b6-aefcdc522005"
+   ],
+   "names": [
+    "뽀도독살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독살롱",
+    "match_step": 1,
+    "address": "부산광역시 사하구 하신중앙로 ***, *층 (하단동)",
+    "licensed_on": "2025-12-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.103577,
+    "lon": 128.963165,
+    "nearest_vet": {
+     "name": "하단동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fcaa425d-b90c-40d5-811b-1fdeb4787889",
+   "name": "쁘띠몽 펫샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fcaa425d-b90c-40d5-811b-1fdeb4787889"
+   ],
+   "names": [
+    "쁘띠몽 펫샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠몽펫샵",
+    "match_step": 1,
+    "address": "부산광역시 수영구 망미번영로**번길 ***, *층 (수영동)",
+    "licensed_on": "2022-05-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517542022",
+    "work_type": null,
+    "lat": 35.16906,
+    "lon": 129.113887,
+    "nearest_vet": {
+     "name": "센텀동물메디컬센터 24시",
+     "distance_m": 71
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ef1153fb-9716-4caf-96ac-720d432be23b",
+   "name": "사랑스럽댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ef1153fb-9716-4caf-96ac-720d432be23b"
+   ],
+   "names": [
+    "사랑스럽댕"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑스럽댕",
+    "match_step": 1,
+    "address": "부산광역시 남구 용호로***번길 **, 상가동 ***호 (용호동, 롯데캐슬아인스)",
+    "licensed_on": "2026-03-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.111079,
+    "lon": 129.114603,
+    "nearest_vet": {
+     "name": "해온동물병원",
+     "distance_m": 307
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "195e6f03-5cbc-4b24-8c9f-55f51e612366",
+   "name": "아멜리몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "195e6f03-5cbc-4b24-8c9f-55f51e612366"
+   ],
+   "names": [
+    "아멜리몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아멜리몽",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 동성로 ***, 동성의원 *층 (전포동)",
+    "licensed_on": "2021-04-12",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.15982,
+    "lon": 129.067281,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "206fdb1d-d79f-472a-8dcd-ca3b255ec9b6",
+   "name": "온니애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "206fdb1d-d79f-472a-8dcd-ca3b255ec9b6"
+   ],
+   "names": [
+    "온니애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "온니애견미용",
+    "match_step": 1,
+    "address": "부산광역시 동래구 수안로*번길 **, ***동 ***호 (수안동, 온천천 경동리인타워 *차)",
+    "licensed_on": "2024-04-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517111552",
+    "work_type": null,
+    "lat": 35.194379,
+    "lon": 129.090056,
+    "nearest_vet": {
+     "name": "청조동물병원",
+     "distance_m": 196
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7c49d884-705d-4e60-9ddc-439386ad04bb",
+   "name": "우한수애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7c49d884-705d-4e60-9ddc-439386ad04bb"
+   ],
+   "names": [
+    "우한수애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우한수 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 북구 금곡대로 ***, 화명동대림타운 상가동 ***호 (화명동)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.231121,
+    "lon": 129.015495,
+    "nearest_vet": {
+     "name": "원 동물병원",
+     "distance_m": 394
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dfead16e-efd3-419e-ae44-298b19896491",
+   "name": "이브애견샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dfead16e-efd3-419e-ae44-298b19896491"
+   ],
+   "names": [
+    "이브애견샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이브애견샵",
+    "match_step": 1,
+    "address": "부산광역시 중구 대영로 ***, *층 (영주동)",
+    "licensed_on": "2024-05-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.112332,
+    "lon": 129.035179,
+    "nearest_vet": {
+     "name": "시민동물병원",
+     "distance_m": 825
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "c04aec24-c9f4-4fa3-acd8-3e841ef5fe0d",
+   "name": "퍼피스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c04aec24-c9f4-4fa3-acd8-3e841ef5fe0d"
+   ],
+   "names": [
+    "퍼피스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피스",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 부전로 **, *층 (부전동)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151641,
+    "lon": 129.056909,
+    "nearest_vet": {
+     "name": "정훈동물병원",
+     "distance_m": 480
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "525ba408-53e1-47fe-b907-30bc9f19224f",
+   "name": "펫코스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "525ba408-53e1-47fe-b907-30bc9f19224f"
+   ],
+   "names": [
+    "펫코스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫코스(Pet-cose)",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 해운대해변로***번길 **, *층 (중동)",
+    "licensed_on": "2018-07-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517102002",
+    "work_type": null,
+    "lat": 35.16468,
+    "lon": 129.167724,
+    "nearest_vet": {
+     "name": "큰마음동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ef755b6f-04e2-406f-8ddb-b2f6558abb60",
+   "name": "프롬유어독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ef755b6f-04e2-406f-8ddb-b2f6558abb60"
+   ],
+   "names": [
+    "프롬유어독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "프롬유어독",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 세실로 **, *층 ***호 (좌동, 경동지플러스)",
+    "licensed_on": "2025-02-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.168408,
+    "lon": 129.17943,
+    "nearest_vet": {
+     "name": "해운대 플러스동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b1be6daa-e742-4498-bab4-68b309add115",
+   "name": "프리미엄펫살롱소운",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1be6daa-e742-4498-bab4-68b309add115"
+   ],
+   "names": [
+    "프리미엄펫살롱소운"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "프리미엄 펫살롱 소운",
+    "match_step": 1,
+    "address": "부산광역시 수영구 연수로***번길 ** (수영동)",
+    "licensed_on": "2026-03-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170422,
+    "lon": 129.112115,
+    "nearest_vet": {
+     "name": "센텀동물메디컬센터 24시",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9d31d0c7-ac5c-498b-86b0-39ccfb043d04",
+   "name": "황실애견미용살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9d31d0c7-ac5c-498b-86b0-39ccfb043d04"
+   ],
+   "names": [
+    "황실애견미용살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "황실 애견미용 살롱",
+    "match_step": 1,
+    "address": "부산광역시 북구 만덕*로**번길 **, 온누리빌딩 *층 (만덕동)",
+    "licensed_on": "2023-09-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.210579,
+    "lon": 129.035094,
+    "nearest_vet": {
+     "name": "백양동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "03ded9c9-4867-42cf-a942-8ca49be07eb3",
+   "name": "희야네애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "03ded9c9-4867-42cf-a942-8ca49be07eb3"
+   ],
+   "names": [
+    "희야네애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "희야네 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 사상구 백양대로***번나길 ** (모라동)",
+    "licensed_on": "2020-01-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.194739,
+    "lon": 128.994522,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 559
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "76321238-08ee-4741-88eb-3b8eea47c7b1",
+   "name": "강아지풀",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "76321238-08ee-4741-88eb-3b8eea47c7b1"
+   ],
+   "names": [
+    "강아지풀"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지풀",
+    "match_step": 1,
+    "address": "부산광역시 금정구 금강로 *** (남산동)",
+    "licensed_on": "2018-10-02",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-08-19",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.269065,
+    "lon": 129.088823,
+    "nearest_vet": {
+     "name": "남산동물병원",
+     "distance_m": 137
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  }
+ ],
+ "names": [
+  {
+   "id": "6e232dab-115d-410e-8a74-e23dc5236eee",
+   "name": "이바우펫 서면점",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb4b9ee1-5e7b-4b0f-8de0-d0f40d345743",
+   "name": "이바우펫 애견미용학원 연산점",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7811740f-637a-4e9c-bc57-7119ad277e1c",
+   "name": "라이크몽그루밍",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "라이크몽",
+    "match_step": 2,
+    "address": "부산광역시 연제구 거제대로 ***, 대승빌딩 *층 (거제동)",
+    "licensed_on": "2022-09-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178859,
+    "lon": 129.068957,
+    "nearest_vet": {
+     "name": "거제동물병원",
+     "distance_m": 312
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68184732-97a0-41e8-a7e7-76a556e428a4",
+   "name": "BAM’S 강아지 미용실",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "밤스(BAM'S) 강아지 미용실",
+    "match_step": 4,
+    "address": "부산광역시 수영구 남천동로**번길 ** (남천동)",
+    "licensed_on": "2021-05-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141887,
+    "lon": 129.109599,
+    "nearest_vet": {
+     "name": "더프라임동물의료원",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "beb9c363-a083-42cf-b965-eea1813f0ce5",
+   "name": "몽아띠 애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f21fcad1-f7c9-4e8b-86d3-52957b789058",
+   "name": "수영애견미용전문학원",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c49d884-705d-4e60-9ddc-439386ad04bb",
+   "name": "우한수애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "우한수 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 북구 금곡대로 ***, 화명동대림타운 상가동 ***호 (화명동)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.231121,
+    "lon": 129.015495,
+    "nearest_vet": {
+     "name": "원 동물병원",
+     "distance_m": 394
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a9a0f5f8-6d12-441c-9aae-db5296833139",
+   "name": "독dog도",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "독(DOG)도",
+    "match_step": 4,
+    "address": "부산광역시 부산진구 새싹로 ***, 세동한신아파트 상가동 ***-*호 (연지동)",
+    "licensed_on": "2021-07-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172351,
+    "lon": 129.048975,
+    "nearest_vet": {
+     "name": "애경동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b984cd9c-d832-4b0c-ae5a-e4e358481f1c",
+   "name": "동물사랑애견의집",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "동물사랑애견의집",
+    "match_step": 1,
+    "address": "부산광역시 영도구 청학로 **, ***호 (청학동)",
+    "licensed_on": "2018-09-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.091961,
+    "lon": 129.060889,
+    "nearest_vet": {
+     "name": "천동물병원",
+     "distance_m": 696
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "315b2d43-f33a-47bf-b3d2-4bd0e810b19a",
+   "name": "무아몽 해운대",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "무아몽 해운대 강아지 애견미용",
+    "match_step": 2,
+    "address": "부산광역시 해운대구 해운대로 ***, 상가동 ***~***호 (우동, 동부올림픽타운)",
+    "licensed_on": "2023-11-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07049167778",
+    "work_type": null,
+    "lat": 35.166235,
+    "lon": 129.139903,
+    "nearest_vet": {
+     "name": "벡스코 동물병원",
+     "distance_m": 481
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d31d0c7-ac5c-498b-86b0-39ccfb043d04",
+   "name": "황실애견미용살롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "황실 애견미용 살롱",
+    "match_step": 1,
+    "address": "부산광역시 북구 만덕*로**번길 **, 온누리빌딩 *층 (만덕동)",
+    "licensed_on": "2023-09-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.210579,
+    "lon": 129.035094,
+    "nearest_vet": {
+     "name": "백양동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03ded9c9-4867-42cf-a942-8ca49be07eb3",
+   "name": "희야네애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "희야네 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 사상구 백양대로***번나길 ** (모라동)",
+    "licensed_on": "2020-01-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.194739,
+    "lon": 128.994522,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 559
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b2651071-780a-48eb-ad9c-c946716e8591",
+   "name": "38℃",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "38℃",
+    "match_step": 1,
+    "address": "부산광역시 금정구 온천장로 *** (장전동)",
+    "licensed_on": "2018-12-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.223333,
+    "lon": 129.085254,
+    "nearest_vet": {
+     "name": "보담동물의료센터",
+     "distance_m": 144
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8af80d79-116c-4d89-8cf9-043547c80afe",
+   "name": "강아지 이발소",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지 이발소",
+    "match_step": 1,
+    "address": "부산광역시 금정구 금강로 ***(남산동)",
+    "licensed_on": "2021-08-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0515142555",
+    "work_type": null,
+    "lat": 35.269065,
+    "lon": 129.088823,
+    "nearest_vet": {
+     "name": "남산동물병원",
+     "distance_m": 137
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e1a912d7-c90d-4601-9f10-57f8704005b0",
+   "name": "고든펫",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "고든펫",
+    "match_step": 1,
+    "address": "부산광역시 수영구 연수로 *** (광안동)",
+    "licensed_on": "2022-07-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.171541,
+    "lon": 129.107298,
+    "nearest_vet": {
+     "name": "세진동물병원",
+     "distance_m": 155
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1fb9807d-d8cf-430a-a0f1-05cb11e219b9",
+   "name": "더행복하개",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "exact",
+   "record": null,
+   "candidates": [
+    {
+     "name": "더행복하개 애견미용 부산서면점",
+     "address": "부산광역시 부산진구 서전로**번길 **, 오기빌딩 ***호 (부전동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-05-26"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "707174b2-8749-449b-b574-f0ac99d0528c",
+   "name": "도그마미",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그마미",
+    "match_step": 1,
+    "address": "부산광역시 금정구 중앙대로 **** (남산동)",
+    "licensed_on": "2018-09-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0515810907",
+    "work_type": null,
+    "lat": 35.265195,
+    "lon": 129.092677,
+    "nearest_vet": {
+     "name": "부산 24시다솜동물메디컬센터 금정점",
+     "distance_m": 438
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ac32116e-2da3-401c-8039-4f7ab9008768",
+   "name": "또만나애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또만나 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 신암로 ***, ***동 **호 (범천동, e편한세상 서면 더센트럴)",
+    "licensed_on": "2026-06-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151858,
+    "lon": 129.049517,
+    "nearest_vet": {
+     "name": "정훈동물병원",
+     "distance_m": 675
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "- 또만나애견미용실(범천동)은 100% 예약제이며 원장이 1:1로 전담 케어하고, 상가 주차장을 이용할 수 있다고 소개합니다."
+    }
+   ]
+  },
+  {
+   "id": "b14ba4c3-ffab-4587-bc12-8040ecc88cc9",
+   "name": "멍개집",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍개집",
+    "match_step": 1,
+    "address": "부산광역시 연제구 거제천로 ***, 상가동 ***호 (거제동, 우성아파트)",
+    "licensed_on": "2026-06-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192393,
+    "lon": 129.085251,
+    "nearest_vet": {
+     "name": "피정현 동물병원",
+     "distance_m": 92
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2bb26773-6617-43c1-a396-e4b1d386c395",
+   "name": "멍멍부띠끄 해운대 강아지 애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍부띠끄",
+    "match_step": 4,
+    "address": "부산광역시 해운대구 좌동순환로*번길 ** (중동, 해운대메트로하이츠)",
+    "licensed_on": "2024-07-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169649,
+    "lon": 129.170374,
+    "nearest_vet": {
+     "name": "조앤박동물병원",
+     "distance_m": 458
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e6bf8de-71a8-4a23-bb11-f2ad2bb863da",
+   "name": "멍탕멍컷",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍탕멍컷 해운대 강아지 애견미용실",
+    "match_step": 4,
+    "address": "부산광역시 해운대구 좌동순환로**번길 **, 상가동 ***호 (좌동, 경남아너스빌아파트)",
+    "licensed_on": "2023-08-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.17755,
+    "lon": 129.167267,
+    "nearest_vet": {
+     "name": "훈동물병원",
+     "distance_m": 711
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "90fc40c9-8a83-42ff-8267-2accfe4ae9d6",
+   "name": "미몽펫",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미몽펫",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 백양순환로 **, *층 (당감동)",
+    "licensed_on": "2026-06-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169632,
+    "lon": 129.033508,
+    "nearest_vet": {
+     "name": "리치동물병원",
+     "distance_m": 410
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d67cc7d-5fe5-49b2-a038-6b692617bb8a",
+   "name": "버블독스 대연푸르지오점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블독스 대연 푸르지오점",
+    "match_step": 0,
+    "address": "부산광역시 남구 수영로***번길 **, ***동 B***호 (대연동, 부산대연동푸르지오)",
+    "licensed_on": "2024-12-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.139087,
+    "lon": 129.102006,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 102
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 대연동이고, 대연동 푸르지오에 \"버블독스 대연 푸르지오점\"이 미용업으로 영업 중이다. 띄어쓰기만 다르다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "121ead57-0fd7-4699-80c7-4ac4f5817661",
+   "name": "빛날개",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "빛날개",
+    "match_step": 1,
+    "address": "부산광역시 남구 수영로**번길 **, 코끼리부동산중개사무소 (문현동)",
+    "licensed_on": "2026-02-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.139442,
+    "lon": 129.072171,
+    "nearest_vet": {
+     "name": "25시 동물병원",
+     "distance_m": 334
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "76321238-08ee-4741-88eb-3b8eea47c7b1",
+   "name": "강아지풀",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지풀",
+    "match_step": 1,
+    "address": "부산광역시 금정구 금강로 *** (남산동)",
+    "licensed_on": "2018-10-02",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-08-19",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.269065,
+    "lon": 129.088823,
+    "nearest_vet": {
+     "name": "남산동물병원",
+     "distance_m": 137
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "a2957f80-8fd5-4735-8347-ea8a8e580d2f",
+   "name": "네이버 지도",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a31f780-4814-4c52-a86c-1844826be0f5",
+   "name": "댕댕사우나",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕사우나",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 성지로 **, 상가*동 ***호 (연지동, 래미안어반파크)",
+    "licensed_on": "2023-10-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.175005,
+    "lon": 129.051103,
+    "nearest_vet": {
+     "name": "더원동물의료센터",
+     "distance_m": 217
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a48c88db-edfd-41ce-b582-e22291243383",
+   "name": "데려오개",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "데려오개",
+    "match_step": 1,
+    "address": "부산광역시 남구 황령대로 ***, 상가동 ***호 (대연동, 더비치푸르지오써밋)",
+    "licensed_on": "2025-06-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.136547,
+    "lon": 129.108357,
+    "nearest_vet": {
+     "name": "남천동물병원",
+     "distance_m": 133
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "428ecaae-6167-477e-8f1f-ac7b71b75f73",
+   "name": "루비네 목욕탕",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루비네 목욕탕",
+    "match_step": 1,
+    "address": "부산광역시 중구 보수대로***번길 **, *층 (보수동*가)",
+    "licensed_on": "2025-04-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.105052,
+    "lon": 129.025322,
+    "nearest_vet": {
+     "name": "만박동물병원",
+     "distance_m": 608
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1be2537b-c81c-4552-9c36-74277684b60e",
+   "name": "몽몽샵",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽샵",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 연수로**번길 * (양정동)",
+    "licensed_on": "2018-08-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.174724,
+    "lon": 129.077073,
+    "nearest_vet": {
+     "name": "Jpet동물병원",
+     "distance_m": 407
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6762abf7-3812-4e2a-a97d-9e93bb4db53d",
+   "name": "빵그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "빵그루밍",
+    "match_step": 1,
+    "address": "부산광역시 수영구 호암로 **-*, *층 (광안동)",
+    "licensed_on": "2024-09-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.156676,
+    "lon": 129.110913,
+    "nearest_vet": {
+     "name": "서울동물병원",
+     "distance_m": 370
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ef1153fb-9716-4caf-96ac-720d432be23b",
+   "name": "사랑스럽댕",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑스럽댕",
+    "match_step": 1,
+    "address": "부산광역시 남구 용호로***번길 **, 상가동 ***호 (용호동, 롯데캐슬아인스)",
+    "licensed_on": "2026-03-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.111079,
+    "lon": 129.114603,
+    "nearest_vet": {
+     "name": "해온동물병원",
+     "distance_m": 307
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f721b01f-5138-459a-813f-9db0d5c4b839",
+   "name": "애견동화",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "42260da7-bd77-466a-9005-80f5617600c7",
+   "name": "이바우펫 덕천점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dfead16e-efd3-419e-ae44-298b19896491",
+   "name": "이브애견샵",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이브애견샵",
+    "match_step": 1,
+    "address": "부산광역시 중구 대영로 ***, *층 (영주동)",
+    "licensed_on": "2024-05-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.112332,
+    "lon": 129.035179,
+    "nearest_vet": {
+     "name": "시민동물병원",
+     "distance_m": 825
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86a728d2-3fde-4a1c-a681-8f33212fd478",
+   "name": "인스타그램",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "* 미용할 때 극심한 스트레스를 받는 아이들이라면 **'오픈형 미용실'** 이나 **'행동교정사 자격증'**이 있는 그루머가 운영하는 곳, 혹은 **100% 예약제**로 한 마리에게만 집중하는 곳을 선택하시는 것이 안전합니다."
+    }
+   ]
+  },
+  {
+   "id": "c04aec24-c9f4-4fa3-acd8-3e841ef5fe0d",
+   "name": "퍼피스",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피스",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 부전로 **, *층 (부전동)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151641,
+    "lon": 129.056909,
+    "nearest_vet": {
+     "name": "정훈동물병원",
+     "distance_m": 480
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b1be6daa-e742-4498-bab4-68b309add115",
+   "name": "프리미엄펫살롱소운",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "프리미엄 펫살롱 소운",
+    "match_step": 1,
+    "address": "부산광역시 수영구 연수로***번길 ** (수영동)",
+    "licensed_on": "2026-03-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170422,
+    "lon": 129.112115,
+    "nearest_vet": {
+     "name": "센텀동물메디컬센터 24시",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "95e13670-11fb-4c5f-9df1-0901dab1f34f",
+   "name": "MBC아카데미애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "599afecb-6e42-4f22-a50c-7ab2e2c429a9",
+   "name": "강아지당",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지당",
+    "match_step": 1,
+    "address": "부산광역시 동래구 명장로**번길 ***, *층 ***호 (명장동)",
+    "licensed_on": "2021-10-28",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.209432,
+    "lon": 129.104656,
+    "nearest_vet": {
+     "name": "포레동물병원",
+     "distance_m": 594
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d6a363a4-be5f-4a70-845f-8b792bd50d5f",
+   "name": "개고생 부산 애견미용 가이드",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6e02859e-9f04-4707-a925-a8590b6261e9",
+   "name": "광안리 펫스테이션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "(주)펫스테이션",
+    "match_step": 1,
+    "address": "부산광역시 수영구 수영로 지하***, 도시철도 광안역 E*·*호 (광안동)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.158153,
+    "lon": 129.115962,
+    "nearest_vet": {
+     "name": "숲 동물병원 펫스테이션점",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dd8d6197-d145-45c9-81e2-2ddeb511b38d",
+   "name": "까리하개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c5b19fc-9be8-4ca1-9d86-69ed774682f8",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e6d1ec7b-43b6-4d42-8e8e-d927d2d93585",
+   "name": "달리애견",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "달리애견",
+    "match_step": 1,
+    "address": "부산광역시 북구 효열로 ***, 우정빌딩 *층 (금곡동)",
+    "licensed_on": "2018-09-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0513634535",
+    "work_type": null,
+    "lat": 35.263315,
+    "lon": 129.018904,
+    "nearest_vet": {
+     "name": "그랜드 동물병원",
+     "distance_m": 1836
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "936a732c-6d6f-422b-8739-fe582e661f29",
+   "name": "댕곤댕곤 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕곤댕곤",
+    "match_step": 2,
+    "address": "부산광역시 북구 금곡대로 *** (화명동)",
+    "licensed_on": "2025-05-07",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.226053,
+    "lon": 129.010113,
+    "nearest_vet": {
+     "name": "카이저동물치과병원",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cc6e4a81-2c37-4f31-a474-48d13cfdf4ab",
+   "name": "댕실댕실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕실댕실",
+    "match_step": 1,
+    "address": "부산광역시 기장군 정관읍 정관*로 **, ***동 ***호 (정관롯데캐슬*차)",
+    "licensed_on": "2023-12-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.331023,
+    "lon": 129.168829,
+    "nearest_vet": {
+     "name": "지 동물병원",
+     "distance_m": 1058
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "77882972-8365-4e95-9833-3d8dca302301",
+   "name": "또와또",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또와또",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 마린시티*로 ***, ***호 (우동, 현대카멜리아)",
+    "licensed_on": "2024-03-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.157532,
+    "lon": 129.149746,
+    "nearest_vet": {
+     "name": "마린시티 종합동물병원",
+     "distance_m": 273
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f7b7c28a-90d1-4bbc-8753-3a8568c2d326",
+   "name": "로운이네살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로운이네 살롱",
+    "match_step": 1,
+    "address": "부산광역시 동래구 사직로 **, *층 (사직동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.195414,
+    "lon": 129.05831,
+    "nearest_vet": {
+     "name": "자연동물병원",
+     "distance_m": 234
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cccc46ba-e69f-4b06-80a6-2e10ef4c5319",
+   "name": "리틀베어",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "리틀베어",
+    "match_step": 1,
+    "address": "부산광역시 연제구 중앙천로 *, *층 (연산동)",
+    "licensed_on": "2024-11-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.175832,
+    "lon": 129.08421,
+    "nearest_vet": {
+     "name": "부산24시 연산동물의료센터",
+     "distance_m": 152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- 리틀베어(연산동)는 안전을 가장 중요하게 여기는 1:1 반려견 미용실로 소개됩니다."
+    }
+   ]
+  },
+  {
+   "id": "4d329cb7-df8a-47c4-8495-19ae2c4e91e9",
+   "name": "맘바이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "맘바이 강아지 미용실 서면본점",
+    "match_step": 2,
+    "address": "부산광역시 부산진구 자유평화로 **, *층 (범천동)",
+    "licensed_on": "2023-10-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.141617,
+    "lon": 129.061745,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 560
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ff542c44-f870-4030-9a50-d080e9c9958f",
+   "name": "멍멍부띠끄",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍부띠끄",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 좌동순환로*번길 ** (중동, 해운대메트로하이츠)",
+    "licensed_on": "2024-07-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169649,
+    "lon": 129.170374,
+    "nearest_vet": {
+     "name": "조앤박동물병원",
+     "distance_m": 458
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bf0ce163-586a-46a8-9375-17bf5be5f451",
+   "name": "멍샵",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍샵",
+    "match_step": 1,
+    "address": "부산광역시 동구 초량로**번길 **, *층 (초량동)",
+    "licensed_on": "2022-07-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.120556,
+    "lon": 129.037222,
+    "nearest_vet": {
+     "name": "시민동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "079f59a7-436f-4515-9dd5-ef188460d28a",
+   "name": "멍스살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스",
+    "match_step": 3,
+    "address": "부산광역시 사하구 괴정로 ***, 한성아파트 (괴정동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0512916366",
+    "work_type": null,
+    "lat": 35.096628,
+    "lon": 128.986983,
+    "nearest_vet": {
+     "name": "참조은 동물병원",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "88eeb509-c1f3-4db8-8f66-270a9daecc31",
+   "name": "메리몰펫샵",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "514753a3-9718-456d-839e-3987e5fa1294",
+   "name": "메리몰펫샵 괴정점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리몰 펫샵 괴정점",
+    "match_step": 1,
+    "address": "부산광역시 사하구 낙동대로 ***, ***호, ***호 (괴정동)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.098934,
+    "lon": 128.988677,
+    "nearest_vet": {
+     "name": "참조은 동물병원",
+     "distance_m": 358
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "66061a24-528d-4617-93de-afbebcba4a48",
+   "name": "무아몽 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "무아몽 해운대 강아지 애견미용",
+    "match_step": 4,
+    "address": "부산광역시 해운대구 해운대로 ***, 상가동 ***~***호 (우동, 동부올림픽타운)",
+    "licensed_on": "2023-11-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07049167778",
+    "work_type": null,
+    "lat": 35.166235,
+    "lon": 129.139903,
+    "nearest_vet": {
+     "name": "벡스코 동물병원",
+     "distance_m": 481
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3281a1bd-40b7-43e2-bd3c-56f28524eed8",
+   "name": "무아몽 펫미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "무아몽 해운대 강아지 애견미용",
+    "match_step": 4,
+    "address": "부산광역시 해운대구 해운대로 ***, 상가동 ***~***호 (우동, 동부올림픽타운)",
+    "licensed_on": "2023-11-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07049167778",
+    "work_type": null,
+    "lat": 35.166235,
+    "lon": 129.139903,
+    "nearest_vet": {
+     "name": "벡스코 동물병원",
+     "distance_m": 481
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de75d639-f799-4192-9623-800f10fd3e0d",
+   "name": "미소애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미소애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 가야대로 ***, ***호 (부전동, 한솔폴라리스)",
+    "licensed_on": "2018-08-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0518942009",
+    "work_type": null,
+    "lat": 35.157124,
+    "lon": 129.053883,
+    "nearest_vet": {
+     "name": "미소동물치과병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cf42d17f-fdf6-4d56-b873-0bcd9cec4863",
+   "name": "미스터독 스파점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미스터독",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 전포대로 *** (전포동,대우디오빌투상가)",
+    "licensed_on": "2011-11-16",
+    "years": 15,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0518673400",
+    "work_type": null,
+    "lat": 35.16093,
+    "lon": 129.065795,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e0fda74-2299-4fa9-b64c-7513ef73dc40",
+   "name": "미찌동펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미찌동펫",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 신암로 ** (범천동)",
+    "licensed_on": "2018-09-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0516371713",
+    "work_type": null,
+    "lat": 35.145479,
+    "lon": 129.055597,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 373
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c67032e8-bc8a-40b2-ac12-64415ac222a2",
+   "name": "반자주 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "반자주 애견미용실",
+    "match_step": 1,
+    "address": "부산광역시 기장군 일광읍 해빛로 **-*, ***호",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.266541,
+    "lon": 129.223419,
+    "nearest_vet": {
+     "name": "바른진료 동물병원",
+     "distance_m": 267
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d411921-f908-494f-8b42-b0a96271194c",
+   "name": "벨라루시 부산점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c38acae-5a9f-4255-b933-98991dce5a29",
+   "name": "변석준 애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0c6df2e-4ec4-4551-a399-8638b3806f7b",
+   "name": "보듬 반려견미용실 하단당리본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "보듬 반려견미용실",
+    "match_step": 1,
+    "address": "부산광역시 사하구 낙동대로***번길 **, B동 *층 ***호 (당리동, 한성금강빌라)",
+    "licensed_on": "2022-05-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.104851,
+    "lon": 128.973976,
+    "nearest_vet": {
+     "name": "박 동물병원",
+     "distance_m": 174
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "52cc6b8f-b0fb-4212-a1b6-aefcdc522005",
+   "name": "뽀도독살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독살롱",
+    "match_step": 1,
+    "address": "부산광역시 사하구 하신중앙로 ***, *층 (하단동)",
+    "licensed_on": "2025-12-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.103577,
+    "lon": 128.963165,
+    "nearest_vet": {
+     "name": "하단동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fcaa425d-b90c-40d5-811b-1fdeb4787889",
+   "name": "쁘띠몽 펫샵",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠몽펫샵",
+    "match_step": 1,
+    "address": "부산광역시 수영구 망미번영로**번길 ***, *층 (수영동)",
+    "licensed_on": "2022-05-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517542022",
+    "work_type": null,
+    "lat": 35.16906,
+    "lon": 129.113887,
+    "nearest_vet": {
+     "name": "센텀동물메디컬센터 24시",
+     "distance_m": 71
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "195e6f03-5cbc-4b24-8c9f-55f51e612366",
+   "name": "아멜리몽",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아멜리몽",
+    "match_step": 1,
+    "address": "부산광역시 부산진구 동성로 ***, 동성의원 *층 (전포동)",
+    "licensed_on": "2021-04-12",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.15982,
+    "lon": 129.067281,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "59213863-0005-490a-add4-54b976df4e9f",
+   "name": "애견미용마당개",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f1937c8e-9ba9-41d9-837b-c769d1961f82",
+   "name": "앤(ANNE) 반려견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "예약제이고 주차 공간이 있다고 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "206fdb1d-d79f-472a-8dcd-ca3b255ec9b6",
+   "name": "온니애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "온니애견미용",
+    "match_step": 1,
+    "address": "부산광역시 동래구 수안로*번길 **, ***동 ***호 (수안동, 온천천 경동리인타워 *차)",
+    "licensed_on": "2024-04-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517111552",
+    "work_type": null,
+    "lat": 35.194379,
+    "lon": 129.090056,
+    "nearest_vet": {
+     "name": "청조동물병원",
+     "distance_m": 196
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5486fe22-6752-4570-8958-e27b360a9bf7",
+   "name": "이바우펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "46ded001-5e9b-419e-a1ec-14a022de41ae",
+   "name": "이바우펫 부산",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de0a761a-ac24-48b4-a301-e38222caf36f",
+   "name": "이바우펫 애견미용학원 덕천동",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "48699268-e914-4c04-9306-c3f4ac455efa",
+   "name": "저스트애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d9c3b0f9-4788-4806-a310-e4ddd4e1e88f",
+   "name": "코리아펫아카데미 부산점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "525ba408-53e1-47fe-b907-30bc9f19224f",
+   "name": "펫코스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫코스(Pet-cose)",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 해운대해변로***번길 **, *층 (중동)",
+    "licensed_on": "2018-07-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0517102002",
+    "work_type": null,
+    "lat": 35.16468,
+    "lon": 129.167724,
+    "nearest_vet": {
+     "name": "큰마음동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ef755b6f-04e2-406f-8ddb-b2f6558abb60",
+   "name": "프롬유어독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "프롬유어독",
+    "match_step": 1,
+    "address": "부산광역시 해운대구 세실로 **, *층 ***호 (좌동, 경동지플러스)",
+    "licensed_on": "2025-02-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.168408,
+    "lon": 129.17943,
+    "nearest_vet": {
+     "name": "해운대 플러스동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e630d1cb-31fd-4ba4-9654-b4441a97bf80",
+   "name": "해피퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

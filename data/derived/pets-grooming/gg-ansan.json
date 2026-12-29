@@ -1,0 +1,3164 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-ansan",
+  "name": "안산시",
+  "address_prefixes": [
+   "경기도 안산시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-ansan",
+  "text": "안산 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 46,
+  "registered_open": 36,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 9,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 9
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 35,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 36,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 1,
+  "요금표": 1,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "7f61f590-223a-4923-a5a5-bcc7a022a6ac",
+   "name": "LOVEDIG Pet salon",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "7f61f590-223a-4923-a5a5-bcc7a022a6ac"
+   ],
+   "names": [
+    "LOVEDIG Pet salon"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Pet salon",
+    "match_step": 4,
+    "address": "경기도 안산시 단원구 선부광장*로 ***, 상가동 ***호 (선부동)",
+    "licensed_on": "2022-03-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334005,
+    "lon": 126.806207,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 447
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "564ecea2-37c5-4f0b-8bb6-8afef15e959c",
+   "name": "강아지 이모",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "564ecea2-37c5-4f0b-8bb6-8afef15e959c"
+   ],
+   "names": [
+    "강아지 이모"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지 이모",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 황금길 **, ***호 (고잔동)",
+    "licensed_on": "2024-04-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.33169,
+    "lon": 126.830137,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2b30bc08-5b42-4426-bde3-cfeaff7b89f8",
+   "name": "고대영 동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2b30bc08-5b42-4426-bde3-cfeaff7b89f8"
+   ],
+   "names": [
+    "고대영 동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "고대영동물병원",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 예술광장*로 **, ***호 (성포동)",
+    "licensed_on": "2018-07-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314138275",
+    "work_type": null,
+    "lat": 37.326464,
+    "lon": 126.847045,
+    "nearest_vet": {
+     "name": "고대영동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "95d6d748-41bb-4a4c-9a9b-ad8d1fba0a6c",
+   "name": "귀여운댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "95d6d748-41bb-4a4c-9a9b-ad8d1fba0a6c"
+   ],
+   "names": [
+    "귀여운댕"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "귀여운댕",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 매화로*길 *, ***호 (이동)",
+    "licensed_on": "2022-05-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.304495,
+    "lon": 126.860376,
+    "nearest_vet": {
+     "name": "온즈동물의료센터",
+     "distance_m": 764
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5ef3447d-7087-47af-bfa0-1bd3c3e446a4",
+   "name": "그루몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5ef3447d-7087-47af-bfa0-1bd3c3e446a4"
+   ],
+   "names": [
+    "그루몽"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루몽",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕서로 **, 세종빌딩 ***호 (고잔동)",
+    "licensed_on": "2022-04-01",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.313233,
+    "lon": 126.82766,
+    "nearest_vet": {
+     "name": "웰니스동물병원(고잔점)",
+     "distance_m": 309
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "659d7ffa-c227-4f67-8513-29334dcaf16e",
+   "name": "꼬리살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "659d7ffa-c227-4f67-8513-29334dcaf16e"
+   ],
+   "names": [
+    "꼬리살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬리살롱",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 엠티브이**로 *, 반달섬라군타워 *층 ***호 (성곡동)",
+    "licensed_on": "2026-04-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.303743,
+    "lon": 126.73603,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 4579
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f3034314-d4bf-4768-92d2-0d92c546b8ad",
+   "name": "꼬맹이그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f3034314-d4bf-4768-92d2-0d92c546b8ad"
+   ],
+   "names": [
+    "꼬맹이그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬맹이그루밍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화랑로 ***, 초지역메이져타운푸르지오-에코단지 에코상가*동 ***호 (원곡동)",
+    "licensed_on": "2021-12-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.323969,
+    "lon": 126.803336,
+    "nearest_vet": {
+     "name": "온담동물의료센터",
+     "distance_m": 210
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "adc8a376-3783-41fb-b928-f06c3aa93c3c",
+   "name": "꽃댕댕싸롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "adc8a376-3783-41fb-b928-f06c3aa93c3c"
+   ],
+   "names": [
+    "꽃댕댕싸롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃댕댕싸롱",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화정천서로 ***, 그린빌주공**단지아파트 상가 ***호 (초지동)",
+    "licensed_on": "2024-05-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.311503,
+    "lon": 126.818896,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1cfad07c-270a-419e-8c43-e8fc1282bcec",
+   "name": "늘솜",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1cfad07c-270a-419e-8c43-e8fc1282bcec"
+   ],
+   "names": [
+    "늘솜"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "늘솜",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 광덕*로 ***, 덕성프라자 ***호 (이동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308269,
+    "lon": 126.852044,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 583
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5231ea24-46ad-4a63-bf74-e6dd51e0389d",
+   "name": "단풍이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5231ea24-46ad-4a63-bf74-e6dd51e0389d"
+   ],
+   "names": [
+    "단풍이네"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "단풍이네 그루밍샵",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 광덕*로 ***, 트윈타운 B동 ***호 (고잔동)",
+    "licensed_on": "2021-03-11",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.314768,
+    "lon": 126.828813,
+    "nearest_vet": {
+     "name": "쥬쥬동물병원",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "63a1fdbe-ffec-4a60-aa80-561977ade34a",
+   "name": "댕그루",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "63a1fdbe-ffec-4a60-aa80-561977ade34a"
+   ],
+   "names": [
+    "댕그루"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 초당로 **, ***호 (사동)",
+    "licensed_on": "2021-05-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284652,
+    "lon": 126.853211,
+    "nearest_vet": {
+     "name": "공원애견동물병원",
+     "distance_m": 1337
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9df952e4-3dbb-4024-8efd-36d64b83eaaf",
+   "name": "댕글몽글 (안산 애견미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9df952e4-3dbb-4024-8efd-36d64b83eaaf"
+   ],
+   "names": [
+    "댕글몽글 (안산 애견미용샵)"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글몽글",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 광덕*로 ***, 그랜드빌딩 *층 (사동)",
+    "licensed_on": "2026-04-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.306742,
+    "lon": 126.844561,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 773
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "49d70ecb-81c8-4747-907f-13a1e50994c8",
+   "name": "댕발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "49d70ecb-81c8-4747-907f-13a1e50994c8"
+   ],
+   "names": [
+    "댕발소"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕발소",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 양지편*길 **, *층 (이동)",
+    "licensed_on": "2022-12-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.310103,
+    "lon": 126.849498,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 815
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5702a073-9493-41cc-93da-8d9972843350",
+   "name": "러브독 (LOVEDOG)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5702a073-9493-41cc-93da-8d9972843350"
+   ],
+   "names": [
+    "러브독 (LOVEDOG)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러브독펫살롱",
+    "match_step": 3,
+    "address": "경기도 안산시 단원구 선부광장북로 **, ***호 (선부동, 벽산블루밍아파트)",
+    "licensed_on": "2018-08-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.337769,
+    "lon": 126.81124,
+    "nearest_vet": {
+     "name": "선부중앙동물의료센터",
+     "distance_m": 217
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cf98cfad-8e6a-4934-bff5-75369fea1989",
+   "name": "러비더비 (안산 애견미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cf98cfad-8e6a-4934-bff5-75369fea1989"
+   ],
+   "names": [
+    "러비더비 (안산 애견미용샵)"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러비더비",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 석호로 ***, ***호 (본오동)",
+    "licensed_on": "2024-09-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.293262,
+    "lon": 126.865787,
+    "nearest_vet": {
+     "name": "본오365동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2b345809-a88c-4071-95ed-f3cf7fb7c79b",
+   "name": "멍쥬",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2b345809-a88c-4071-95ed-f3cf7fb7c79b"
+   ],
+   "names": [
+    "멍쥬"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍쥬",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 석호로 ***, 신안코아 B*층 **호 (본오동)",
+    "licensed_on": "2023-05-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.295126,
+    "lon": 126.865007,
+    "nearest_vet": {
+     "name": "본오365동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dcdc5cec-f344-47a8-a15f-07fb7bd943f1",
+   "name": "바둑아놀자",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dcdc5cec-f344-47a8-a15f-07fb7bd943f1"
+   ],
+   "names": [
+    "바둑아놀자"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "바둑아 놀자",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 석수로 **, ***호 (선부동)",
+    "licensed_on": "2018-05-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314109777",
+    "work_type": null,
+    "lat": 37.340032,
+    "lon": 126.80747,
+    "nearest_vet": {
+     "name": "선부중앙동물의료센터",
+     "distance_m": 635
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "5a53e486-b6b8-4813-96c8-f67f78f3d7cb",
+   "name": "버블독스 안산초지점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5a53e486-b6b8-4813-96c8-f67f78f3d7cb"
+   ],
+   "names": [
+    "버블독스 안산초지점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블독스(안산초지점)",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화랑로 ***, 단지내 상가 ***호 (초지동)",
+    "licensed_on": "2023-05-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.324305,
+    "lon": 126.807429,
+    "nearest_vet": {
+     "name": "온담동물의료센터",
+     "distance_m": 570
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e3f6783e-e920-47a8-9c33-d9abcd8cd3b4",
+   "name": "베스애견 (안산 애견미용실)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e3f6783e-e920-47a8-9c33-d9abcd8cd3b4"
+   ],
+   "names": [
+    "베스애견 (안산 애견미용실)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "베스애견",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 중보로 **, 숭실프라자 ***호 (이동)",
+    "licensed_on": "2018-08-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.307679,
+    "lon": 126.852126,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 518
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "85306590-3b83-4c24-b1f1-65eb63c225c4",
+   "name": "보노도그 (안산 애견미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "85306590-3b83-4c24-b1f1-65eb63c225c4"
+   ],
+   "names": [
+    "보노도그 (안산 애견미용샵)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "보노도그",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 세류로*길 *, ***호 (본오동)",
+    "licensed_on": "2021-03-23",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.285924,
+    "lon": 126.862794,
+    "nearest_vet": {
+     "name": "공원애견동물병원",
+     "distance_m": 571
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "71116ae9-47f3-41b5-92fd-dc186c2544b0",
+   "name": "사랑네 애견미용 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "71116ae9-47f3-41b5-92fd-dc186c2544b0"
+   ],
+   "names": [
+    "사랑네 애견미용 호텔"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑네 애견미용 호텔",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 폴리타운 A동 ***호 (고잔동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308114,
+    "lon": 126.830648,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "700f3fd8-477d-4154-8157-acd43e63993c",
+   "name": "살롱드멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "700f3fd8-477d-4154-8157-acd43e63993c"
+   ],
+   "names": [
+    "살롱드멍멍"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드멍멍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕*로 ***, 그린빌주공*단지아파트 상가동 ***호 (고잔동)",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.310671,
+    "lon": 126.837533,
+    "nearest_vet": {
+     "name": "스타동물병원",
+     "distance_m": 330
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a8284761-6df0-4492-a36c-f554e47c11ac",
+   "name": "샤도캣",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a8284761-6df0-4492-a36c-f554e47c11ac"
+   ],
+   "names": [
+    "샤도캣"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샤도캣",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화정천서로 ***, 호수마을아파트 주상가동 ***호 (초지동)",
+    "licensed_on": "2018-09-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.305865,
+    "lon": 126.818293,
+    "nearest_vet": {
+     "name": "닥터K동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8275daaa-ff9d-4a6a-a069-212a9cf51ae3",
+   "name": "샤워하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8275daaa-ff9d-4a6a-a069-212a9cf51ae3"
+   ],
+   "names": [
+    "샤워하개"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샤워하개",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 적금로 **, ***호 (고잔동)",
+    "licensed_on": "2019-01-15",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.314666,
+    "lon": 126.825397,
+    "nearest_vet": {
+     "name": "웰니스동물병원(고잔점)",
+     "distance_m": 508
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "69f1de75-673f-4ce8-9bd8-5666879ec93d",
+   "name": "세온애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "69f1de75-673f-4ce8-9bd8-5666879ec93d",
+    "a6c5b5a4-3ee4-47c6-9d05-3e04cf493c2c"
+   ],
+   "names": [
+    "세온애견미용",
+    "세온동물병원"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "세온그루밍",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 초지로 ***, 주공프라자 ***호 (초지동)",
+    "licensed_on": "2020-04-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313625475",
+    "work_type": null,
+    "lat": 37.30883,
+    "lon": 126.815293,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "605f61d9-4410-45a0-b99b-b9ca8a101033",
+   "name": "슈슈캣",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "605f61d9-4410-45a0-b99b-b9ca8a101033"
+   ],
+   "names": [
+    "슈슈캣"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "슈슈캣",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕*로 **, 메디프라자 ***호 (초지동)",
+    "licensed_on": "2022-12-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308774,
+    "lon": 126.816713,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "113caad2-21f8-4e3d-8580-6f1e26c10102",
+   "name": "아워멍스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "113caad2-21f8-4e3d-8580-6f1e26c10102"
+   ],
+   "names": [
+    "아워멍스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아워멍스",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 와동로 *, 상가동 *층 ***호 (와동)",
+    "licensed_on": "2026-12-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331711,
+    "lon": 126.826387,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 1073
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "411b3389-0e60-40b4-b136-6e4caac1b25a",
+   "name": "오늘도, 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "411b3389-0e60-40b4-b136-6e4caac1b25a"
+   ],
+   "names": [
+    "오늘도, 그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도, 그루밍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화정천서로 ***, 호수마을아파트 주상가동 주상가동 ***호 (초지동)",
+    "licensed_on": "2024-02-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.305865,
+    "lon": 126.818293,
+    "nearest_vet": {
+     "name": "닥터K동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5ab89b47-1dd9-4bb8-88b6-0d86f6ef1b60",
+   "name": "웃는강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5ab89b47-1dd9-4bb8-88b6-0d86f6ef1b60"
+   ],
+   "names": [
+    "웃는강아지"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "웃는강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 각골로 ***, ***호 (본오동, 대한빌라)",
+    "licensed_on": "2018-08-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299404,
+    "lon": 126.873118,
+    "nearest_vet": {
+     "name": "온즈동물의료센터",
+     "distance_m": 580
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6f0d19c3-0164-4bc3-9e57-fc6ead9cb56b",
+   "name": "웜웜",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6f0d19c3-0164-4bc3-9e57-fc6ead9cb56b"
+   ],
+   "names": [
+    "웜웜"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "웜웜",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 이삭*길 **, *층 (고잔동)",
+    "licensed_on": "2021-03-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.312337,
+    "lon": 126.840313,
+    "nearest_vet": {
+     "name": "스타동물병원",
+     "distance_m": 345
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b15cd8f1-267e-4c48-afb2-8b48d9b7f137",
+   "name": "잔다냥 안산점 (고양이·강아지 미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b15cd8f1-267e-4c48-afb2-8b48d9b7f137"
+   ],
+   "names": [
+    "잔다냥 안산점 (고양이·강아지 미용샵)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "잔다냥 안산점",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 골든빌 ***호 (고잔동)",
+    "licensed_on": "2020-09-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.314719,
+    "lon": 126.831205,
+    "nearest_vet": {
+     "name": "쥬쥬동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ae565ff9-a526-4595-93a7-67fd2be4add6",
+   "name": "짱구야놀자 애견유치원 & 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ae565ff9-a526-4595-93a7-67fd2be4add6"
+   ],
+   "names": [
+    "짱구야놀자 애견유치원 & 애견미용실"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "짱구야 놀자",
+    "match_step": 2,
+    "address": "경기도 안산시 상록구 충장로 **, *층 ***호 (본오동)",
+    "licensed_on": "2021-09-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.288477,
+    "lon": 126.857393,
+    "nearest_vet": {
+     "name": "본오365동물병원",
+     "distance_m": 804
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "31bbea1a-e887-4cf2-a6e4-7f23c077281d",
+   "name": "코코 펫 미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "31bbea1a-e887-4cf2-a6e4-7f23c077281d"
+   ],
+   "names": [
+    "코코 펫 미용"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "코코 펫 미용",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 석호로 ***-*, *층층 (사동)",
+    "licensed_on": "2024-08-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314080323",
+    "work_type": null,
+    "lat": 37.297215,
+    "lon": 126.850075,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 664
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "75d1f680-9edc-4ea4-8e5e-6e0f1a578cd0",
+   "name": "포캣멍 (안산 애견미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "75d1f680-9edc-4ea4-8e5e-6e0f1a578cd0"
+   ],
+   "names": [
+    "포캣멍 (안산 애견미용샵)"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포캣멍",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 광덕*로 ***, 센타프라자 ***호 (이동)",
+    "licensed_on": "2019-01-22",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308127,
+    "lon": 126.850462,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 582
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b17fe98d-d206-4ec5-9642-8dc0a11bd1ae",
+   "name": "하룻강아지 (안산 애견미용실)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b17fe98d-d206-4ec5-9642-8dc0a11bd1ae"
+   ],
+   "names": [
+    "하룻강아지 (안산 애견미용실)"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하룻강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕동로 **, 로진프라자 ***호 (고잔동)",
+    "licensed_on": "2023-09-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308174,
+    "lon": 126.832107,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "id": "b17fe98d-d206-4ec5-9642-8dc0a11bd1ae",
+   "name": "하룻강아지 (안산 애견미용실)",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하룻강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕동로 **, 로진프라자 ***호 (고잔동)",
+    "licensed_on": "2023-09-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308174,
+    "lon": 126.832107,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ae565ff9-a526-4595-93a7-67fd2be4add6",
+   "name": "짱구야놀자 애견유치원 & 애견미용실",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "짱구야 놀자",
+    "match_step": 2,
+    "address": "경기도 안산시 상록구 충장로 **, *층 ***호 (본오동)",
+    "licensed_on": "2021-09-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.288477,
+    "lon": 126.857393,
+    "nearest_vet": {
+     "name": "본오365동물병원",
+     "distance_m": 804
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5ef3447d-7087-47af-bfa0-1bd3c3e446a4",
+   "name": "그루몽",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루몽",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕서로 **, 세종빌딩 ***호 (고잔동)",
+    "licensed_on": "2022-04-01",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.313233,
+    "lon": 126.82766,
+    "nearest_vet": {
+     "name": "웰니스동물병원(고잔점)",
+     "distance_m": 309
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cf98cfad-8e6a-4934-bff5-75369fea1989",
+   "name": "러비더비 (안산 애견미용샵)",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러비더비",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 석호로 ***, ***호 (본오동)",
+    "licensed_on": "2024-09-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.293262,
+    "lon": 126.865787,
+    "nearest_vet": {
+     "name": "본오365동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "709a4bcf-4ebb-4585-bb27-67574e99596c",
+   "name": "에이스애견미용학원 안산점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9df952e4-3dbb-4024-8efd-36d64b83eaaf",
+   "name": "댕글몽글 (안산 애견미용샵)",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글몽글",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 광덕*로 ***, 그랜드빌딩 *층 (사동)",
+    "licensed_on": "2026-04-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.306742,
+    "lon": 126.844561,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 773
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "71116ae9-47f3-41b5-92fd-dc186c2544b0",
+   "name": "사랑네 애견미용 호텔",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑네 애견미용 호텔",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 폴리타운 A동 ***호 (고잔동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308114,
+    "lon": 126.830648,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "| 사랑네 애견미용 호텔 | 포메 가위컷 및 비숑 디자인컷 전문, 픽업 및 야간 미용 가능 | 강아지 성향 파악 후 스트레스 없이 미용함 |"
+    }
+   ]
+  },
+  {
+   "id": "8275daaa-ff9d-4a6a-a069-212a9cf51ae3",
+   "name": "샤워하개",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샤워하개",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 적금로 **, ***호 (고잔동)",
+    "licensed_on": "2019-01-15",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.314666,
+    "lon": 126.825397,
+    "nearest_vet": {
+     "name": "웰니스동물병원(고잔점)",
+     "distance_m": 508
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **샤워하개**: 가위컷 전문샵으로, 비숑, 푸들, 말티, 포메, 말티푸, 대형견 미용을 한다고 소개되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "75d1f680-9edc-4ea4-8e5e-6e0f1a578cd0",
+   "name": "포캣멍 (안산 애견미용샵)",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포캣멍",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 광덕*로 ***, 센타프라자 ***호 (이동)",
+    "licensed_on": "2019-01-22",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308127,
+    "lon": 126.850462,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 582
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5231ea24-46ad-4a63-bf74-e6dd51e0389d",
+   "name": "단풍이네",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "단풍이네 그루밍샵",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 광덕*로 ***, 트윈타운 B동 ***호 (고잔동)",
+    "licensed_on": "2021-03-11",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.314768,
+    "lon": 126.828813,
+    "nearest_vet": {
+     "name": "쥬쥬동물병원",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "700f3fd8-477d-4154-8157-acd43e63993c",
+   "name": "살롱드멍멍",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드멍멍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕*로 ***, 그린빌주공*단지아파트 상가동 ***호 (고잔동)",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.310671,
+    "lon": 126.837533,
+    "nearest_vet": {
+     "name": "스타동물병원",
+     "distance_m": 330
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "31bbea1a-e887-4cf2-a6e4-7f23c077281d",
+   "name": "코코 펫 미용",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "코코 펫 미용",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 석호로 ***-*, *층층 (사동)",
+    "licensed_on": "2024-08-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314080323",
+    "work_type": null,
+    "lat": 37.297215,
+    "lon": 126.850075,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 664
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5a53e486-b6b8-4813-96c8-f67f78f3d7cb",
+   "name": "버블독스 안산초지점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블독스(안산초지점)",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화랑로 ***, 단지내 상가 ***호 (초지동)",
+    "licensed_on": "2023-05-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.324305,
+    "lon": 126.807429,
+    "nearest_vet": {
+     "name": "온담동물의료센터",
+     "distance_m": 570
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "adc8a376-3783-41fb-b928-f06c3aa93c3c",
+   "name": "꽃댕댕싸롱",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃댕댕싸롱",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화정천서로 ***, 그린빌주공**단지아파트 상가 ***호 (초지동)",
+    "licensed_on": "2024-05-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.311503,
+    "lon": 126.818896,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "경기도 안산시에서 1:1 집중 케어, 가위컷, 지역 인지도 기준으로 눈여겨볼 만한 애견미용실은 하룻강아지, 코코펫미용, 꽃댕댕싸롱 입니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "반려견의 성향(예민함·노령견·대형견 여부)이나 원하는 스타일에 따라 단원구·상록구 중심으로 골라보세요."
+    }
+   ]
+  },
+  {
+   "id": "5ab89b47-1dd9-4bb8-88b6-0d86f6ef1b60",
+   "name": "웃는강아지",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "웃는강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 각골로 ***, ***호 (본오동, 대한빌라)",
+    "licensed_on": "2018-08-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299404,
+    "lon": 126.873118,
+    "nearest_vet": {
+     "name": "온즈동물의료센터",
+     "distance_m": 580
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69f1de75-673f-4ce8-9bd8-5666879ec93d",
+   "name": "세온애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "세온그루밍",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 초지로 ***, 주공프라자 ***호 (초지동)",
+    "licensed_on": "2020-04-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313625475",
+    "work_type": null,
+    "lat": 37.30883,
+    "lon": 126.815293,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b15cd8f1-267e-4c48-afb2-8b48d9b7f137",
+   "name": "잔다냥 안산점 (고양이·강아지 미용샵)",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "잔다냥 안산점",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 골든빌 ***호 (고잔동)",
+    "licensed_on": "2020-09-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.314719,
+    "lon": 126.831205,
+    "nearest_vet": {
+     "name": "쥬쥬동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "49d70ecb-81c8-4747-907f-13a1e50994c8",
+   "name": "댕발소",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕발소",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 양지편*길 **, *층 (이동)",
+    "licensed_on": "2022-12-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.310103,
+    "lon": 126.849498,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 815
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "082ba118-e980-4633-acdf-a852f68949c3",
+   "name": "멍쓰홀릭 반려견 웰니스 센터",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "웰니스동물병원",
+     "address": "경기도 안산시 상록구 항가울로 ***, 롯데마트 *층 (성포동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍쓰홀릭",
+     "address": "경기도 안산시 상록구 해양*로 **, ****~****호 (사동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "95d6d748-41bb-4a4c-9a9b-ad8d1fba0a6c",
+   "name": "귀여운댕",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "귀여운댕",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 매화로*길 *, ***호 (이동)",
+    "licensed_on": "2022-05-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.304495,
+    "lon": 126.860376,
+    "nearest_vet": {
+     "name": "온즈동물의료센터",
+     "distance_m": 764
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e3f6783e-e920-47a8-9c33-d9abcd8cd3b4",
+   "name": "베스애견 (안산 애견미용실)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "베스애견",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 중보로 **, 숭실프라자 ***호 (이동)",
+    "licensed_on": "2018-08-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.307679,
+    "lon": 126.852126,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 518
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85306590-3b83-4c24-b1f1-65eb63c225c4",
+   "name": "보노도그 (안산 애견미용샵)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "보노도그",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 세류로*길 *, ***호 (본오동)",
+    "licensed_on": "2021-03-23",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.285924,
+    "lon": 126.862794,
+    "nearest_vet": {
+     "name": "공원애견동물병원",
+     "distance_m": 571
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a8284761-6df0-4492-a36c-f554e47c11ac",
+   "name": "샤도캣",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샤도캣",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화정천서로 ***, 호수마을아파트 주상가동 ***호 (초지동)",
+    "licensed_on": "2018-09-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.305865,
+    "lon": 126.818293,
+    "nearest_vet": {
+     "name": "닥터K동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb92b1b1-c103-4ad5-aa5c-5dd5cae014d4",
+   "name": "크라운애견미용학원",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **크라운애견미용학원**: 1:1 개인 실습으로 자격증반, 펫미용반, 주말반, 취미반을 운영한다고 안내되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "7f61f590-223a-4923-a5a5-bcc7a022a6ac",
+   "name": "LOVEDIG Pet salon",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "Pet salon",
+    "match_step": 4,
+    "address": "경기도 안산시 단원구 선부광장*로 ***, 상가동 ***호 (선부동)",
+    "licensed_on": "2022-03-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334005,
+    "lon": 126.806207,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 447
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "564ecea2-37c5-4f0b-8bb6-8afef15e959c",
+   "name": "강아지 이모",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지 이모",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 황금길 **, ***호 (고잔동)",
+    "licensed_on": "2024-04-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.33169,
+    "lon": 126.830137,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2b30bc08-5b42-4426-bde3-cfeaff7b89f8",
+   "name": "고대영 동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "고대영동물병원",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 예술광장*로 **, ***호 (성포동)",
+    "licensed_on": "2018-07-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314138275",
+    "work_type": null,
+    "lat": 37.326464,
+    "lon": 126.847045,
+    "nearest_vet": {
+     "name": "고대영동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "659d7ffa-c227-4f67-8513-29334dcaf16e",
+   "name": "꼬리살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬리살롱",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 엠티브이**로 *, 반달섬라군타워 *층 ***호 (성곡동)",
+    "licensed_on": "2026-04-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.303743,
+    "lon": 126.73603,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 4579
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f3034314-d4bf-4768-92d2-0d92c546b8ad",
+   "name": "꼬맹이그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬맹이그루밍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화랑로 ***, 초지역메이져타운푸르지오-에코단지 에코상가*동 ***호 (원곡동)",
+    "licensed_on": "2021-12-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.323969,
+    "lon": 126.803336,
+    "nearest_vet": {
+     "name": "온담동물의료센터",
+     "distance_m": 210
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1cfad07c-270a-419e-8c43-e8fc1282bcec",
+   "name": "늘솜",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "늘솜",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 광덕*로 ***, 덕성프라자 ***호 (이동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308269,
+    "lon": 126.852044,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 583
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63a1fdbe-ffec-4a60-aa80-561977ade34a",
+   "name": "댕그루",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 초당로 **, ***호 (사동)",
+    "licensed_on": "2021-05-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284652,
+    "lon": 126.853211,
+    "nearest_vet": {
+     "name": "공원애견동물병원",
+     "distance_m": 1337
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ad1c309b-8856-423e-bffa-d557eb5061bd",
+   "name": "더아트펫애견미용학원 안산지점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5702a073-9493-41cc-93da-8d9972843350",
+   "name": "러브독 (LOVEDOG)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러브독펫살롱",
+    "match_step": 3,
+    "address": "경기도 안산시 단원구 선부광장북로 **, ***호 (선부동, 벽산블루밍아파트)",
+    "licensed_on": "2018-08-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.337769,
+    "lon": 126.81124,
+    "nearest_vet": {
+     "name": "선부중앙동물의료센터",
+     "distance_m": 217
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9b1fb65f-563d-40ff-9066-75de082c619a",
+   "name": "멍실묭실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2b345809-a88c-4071-95ed-f3cf7fb7c79b",
+   "name": "멍쥬",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍쥬",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 석호로 ***, 신안코아 B*층 **호 (본오동)",
+    "licensed_on": "2023-05-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.295126,
+    "lon": 126.865007,
+    "nearest_vet": {
+     "name": "본오365동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dcdc5cec-f344-47a8-a15f-07fb7bd943f1",
+   "name": "바둑아놀자",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "바둑아 놀자",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 석수로 **, ***호 (선부동)",
+    "licensed_on": "2018-05-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314109777",
+    "work_type": null,
+    "lat": 37.340032,
+    "lon": 126.80747,
+    "nearest_vet": {
+     "name": "선부중앙동물의료센터",
+     "distance_m": 635
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dd42fffe-5d15-4c9f-a27b-ff11aca04a56",
+   "name": "뽀독뽀독 안산 강아지미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a6c5b5a4-3ee4-47c6-9d05-3e04cf493c2c",
+   "name": "세온동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "세온그루밍",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 초지로 ***, 주공프라자 ***호 (초지동)",
+    "licensed_on": "2020-04-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313625475",
+    "work_type": null,
+    "lat": 37.30883,
+    "lon": 126.815293,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "605f61d9-4410-45a0-b99b-b9ca8a101033",
+   "name": "슈슈캣",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "슈슈캣",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕*로 **, 메디프라자 ***호 (초지동)",
+    "licensed_on": "2022-12-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308774,
+    "lon": 126.816713,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "고양이"
+     ],
+     "text": "- 슈슈캣: 강아지 미용실이 아니라 고양이 전용 호텔·무마취 미용샵입니다(단원구 광덕1로 63 메디프라자 205호, 010-○○○○-○○○○)."
+    }
+   ]
+  },
+  {
+   "id": "113caad2-21f8-4e3d-8580-6f1e26c10102",
+   "name": "아워멍스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아워멍스",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 와동로 *, 상가동 *층 ***호 (와동)",
+    "licensed_on": "2026-12-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331711,
+    "lon": 126.826387,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 1073
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5bbed1b2-4f4e-47a5-ab84-0978fed6f561",
+   "name": "안산 펫마트 (선부점)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3793d441-80d2-4a95-bd8f-9c3b9c372e2c",
+   "name": "안산애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "411b3389-0e60-40b4-b136-6e4caac1b25a",
+   "name": "오늘도, 그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도, 그루밍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 화정천서로 ***, 호수마을아파트 주상가동 주상가동 ***호 (초지동)",
+    "licensed_on": "2024-02-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.305865,
+    "lon": 126.818293,
+    "nearest_vet": {
+     "name": "닥터K동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "- **오늘도, 그루밍 — 단원구 화정천서로**: 1:1 맞춤 예약제로 운영하고, 무료주차가 안내돼 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "- **댕글몽글 — 상록구 사동·한대앞 근처**: 1:1 예약제라고 안내하고, 소형견 전체미용은 3만 5천 원부터예요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "**우선 하나만 고르자면**, 후기가 많은 곳을 원하면 사랑네, 한 마리씩 진행하는 예약제나 가위컷을 원하면 하룻강아지를 먼저 문의해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "6f0d19c3-0164-4bc3-9e57-fc6ead9cb56b",
+   "name": "웜웜",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "웜웜",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 이삭*길 **, *층 (고잔동)",
+    "licensed_on": "2021-03-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.312337,
+    "lon": 126.840313,
+    "nearest_vet": {
+     "name": "스타동물병원",
+     "distance_m": 345
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "* **특징:** 깔끔한 시설과 1:1 맞춤 스타일링으로 인기가 많은 미용실입니다."
+    }
+   ]
+  },
+  {
+   "id": "b2f40633-c9ca-4034-8e6f-6e4c5647f306",
+   "name": "이바우펫 애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "29cce9fd-69d8-4426-b716-6161218079b1",
+   "name": "탑 애견미용학원(안산점)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

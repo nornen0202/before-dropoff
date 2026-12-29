@@ -1,0 +1,2433 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gumi",
+  "name": "구미시",
+  "address_prefixes": [
+   "경상북도 구미시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gumi",
+  "text": "구미 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 37,
+  "registered_open": 19,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 17,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 12,
+   "other_region": 1,
+   "not_business": 0,
+   "unverified": 4
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 1,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 1,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 17,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 10,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 19,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 12,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 4
+ },
+ "places": [
+  {
+   "id": "ec8174ee-581d-4a19-afb7-7b728ea72cb9",
+   "name": "까만코댕치원 (구미)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ec8174ee-581d-4a19-afb7-7b728ea72cb9"
+   ],
+   "names": [
+    "까만코댕치원 (구미)"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "까만코댕치원",
+    "match_step": 1,
+    "address": "경상북도 구미시 신비로 ***, 신비로빌딩 *층 (비산동)",
+    "licensed_on": "2025-01-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.121307,
+    "lon": 128.375798,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 구미점",
+     "distance_m": 1262
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5a0db998-ca22-4064-b9b4-b7b8efc6ba3e",
+   "name": "놀러오개 애견유치원·호텔 산동옥계점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5a0db998-ca22-4064-b9b4-b7b8efc6ba3e",
+    "677aaaf8-d558-48f9-b53a-1c58d8b32e43"
+   ],
+   "names": [
+    "놀러오개 애견유치원·호텔 산동옥계점",
+    "놀러오개"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개",
+    "match_step": 2,
+    "address": "경상북도 구미시 산동읍 강동로 ****-**",
+    "licensed_on": "2024-04-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544728686",
+    "work_type": null,
+    "lat": 36.161535,
+    "lon": 128.42453,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 830
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68be9ca8-7e55-4eea-a5a9-b3076d45b3e2",
+   "name": "놀러왕 애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68be9ca8-7e55-4eea-a5a9-b3076d45b3e2"
+   ],
+   "names": [
+    "놀러왕 애견유치원 애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러왕",
+    "match_step": 2,
+    "address": "경상북도 구미시 인동**길 ** (진평동)",
+    "licensed_on": "2025-04-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.098645,
+    "lon": 128.424957,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 180
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a09d9993-3647-4213-a8b5-c57ce50701f4",
+   "name": "다녀오개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a09d9993-3647-4213-a8b5-c57ce50701f4"
+   ],
+   "names": [
+    "다녀오개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다녀오개",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡서로 ** (봉곡동)",
+    "licensed_on": "2020-12-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155249,
+    "lon": 128.307012,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 772
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "558e28a8-79ab-402a-b900-634693e0394e",
+   "name": "딩굴딩굴",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "558e28a8-79ab-402a-b900-634693e0394e"
+   ],
+   "names": [
+    "딩굴딩굴"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩굴딩굴",
+    "match_step": 1,
+    "address": "경상북도 구미시 옥계신당로*안길 **, 동일빌딩 ***호 (옥계동)",
+    "licensed_on": "2023-07-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.143408,
+    "lon": 128.420529,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 714
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c777b737-122d-42f7-940b-7f9b962204e2",
+   "name": "멍도르 애견유치원 및 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "c777b737-122d-42f7-940b-7f9b962204e2"
+   ],
+   "names": [
+    "멍도르 애견유치원 및 애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍도르",
+    "match_step": 4,
+    "address": "경상북도 구미시 새마을로*길 **, *층 (사곡동)",
+    "licensed_on": "2026-07-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103152,
+    "lon": 128.354224,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 975
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fa060256-26b1-4aaa-9d2c-7091c41c0c97",
+   "name": "멍뭉이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fa060256-26b1-4aaa-9d2c-7091c41c0c97"
+   ],
+   "names": [
+    "멍뭉이네"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍뭉이네",
+    "match_step": 1,
+    "address": "경상북도 구미시 신시로**길 **-*, *층 (송정동)",
+    "licensed_on": "2018-05-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0546046161",
+    "work_type": null,
+    "lat": 36.116435,
+    "lon": 128.344945,
+    "nearest_vet": {
+     "name": "라온 동물 메디컬센터",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a25d5642-72a8-48c6-ab47-1b8f1ee7d4d3",
+   "name": "비바도기",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a25d5642-72a8-48c6-ab47-1b8f1ee7d4d3"
+   ],
+   "names": [
+    "비바도기"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "비바도기",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로 **, 아이프라자 ***호",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155836,
+    "lon": 128.428649,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2fae7016-675c-4734-a359-25882a2a1905",
+   "name": "뽀댕유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2fae7016-675c-4734-a359-25882a2a1905"
+   ],
+   "names": [
+    "뽀댕유치원 애견호텔"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀댕유치원 애견호텔",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 산호대로**길 *-**",
+    "licensed_on": "2026-03-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.138545,
+    "lon": 128.442716,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 1617
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ac55c3d6-c6ee-4d37-93f5-5f6d62b9ca73",
+   "name": "뽀도독애견미용호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ac55c3d6-c6ee-4d37-93f5-5f6d62b9ca73"
+   ],
+   "names": [
+    "뽀도독애견미용호텔"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀도독 애견카페",
+    "match_step": 2,
+    "address": "경상북도 구미시 고아읍 들성로 ***, ***호",
+    "licensed_on": "2019-12-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160463,
+    "lon": 128.34499,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 17
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6d869a9a-10ef-4da2-9d95-d2cef537d36f",
+   "name": "뽀프퍼피 (구미 문성)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6d869a9a-10ef-4da2-9d95-d2cef537d36f"
+   ],
+   "names": [
+    "뽀프퍼피 (구미 문성)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀프퍼피",
+    "match_step": 1,
+    "address": "경상북도 구미시 고아읍 들성로 ***, *층",
+    "licensed_on": "2025-01-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160484,
+    "lon": 128.346011,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 109
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "bcd578f9-a079-4522-85a4-80353b159c23",
+   "name": "어도러블멍이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bcd578f9-a079-4522-85a4-80353b159c23"
+   ],
+   "names": [
+    "어도러블멍이"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어도러블 멍이",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동남길 * (진평동)",
+    "licensed_on": "2020-04-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.104717,
+    "lon": 128.420182,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b1749174-144a-49e9-b1cd-2a2840fd9428",
+   "name": "월스트리트 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1749174-144a-49e9-b1cd-2a2840fd9428"
+   ],
+   "names": [
+    "월스트리트 애견유치원"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "월 스트리트 애견유치원",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 **-*, 금강타운 *층 (인의동)",
+    "licensed_on": "2021-09-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.100485,
+    "lon": 128.429348,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 396
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "591245d8-5459-4097-b3be-7861f4c67c89",
+   "name": "위위",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "591245d8-5459-4097-b3be-7861f4c67c89"
+   ],
+   "names": [
+    "위위"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "OuiOui(위위)",
+    "match_step": 4,
+    "address": "경상북도 구미시 선기로*길 *-** (선기동)",
+    "licensed_on": "2019-03-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.130205,
+    "lon": 128.314458,
+    "nearest_vet": {
+     "name": "선샤인 동물병원",
+     "distance_m": 614
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1ef7e2b2-0830-489a-8ea8-e38c36d3f80d",
+   "name": "커멍플레이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ef7e2b2-0830-489a-8ea8-e38c36d3f80d"
+   ],
+   "names": [
+    "커멍플레이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커멍플레이",
+    "match_step": 1,
+    "address": "경상북도 구미시 야은로 ***, 명건빌딩 *층 (신평동)",
+    "licensed_on": "2026-12-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.124646,
+    "lon": 128.358908,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 1149
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "80972e3e-90fa-4fd4-b173-e1a9592b7748",
+   "name": "쿨쿨펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "80972e3e-90fa-4fd4-b173-e1a9592b7748",
+    "575a0f01-791b-437b-8a2e-a6e1703502bd"
+   ],
+   "names": [
+    "쿨쿨펫",
+    "쿨쿨펫 구미애견호텔"
+   ],
+   "mentions_4w": 19,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿨쿨펫",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동*길 **, *층 (진평동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103944,
+    "lon": 128.420063,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 145
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "86a875ce-7677-4832-93df-a7ebc7e6b938",
+   "name": "품에",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "86a875ce-7677-4832-93df-a7ebc7e6b938"
+   ],
+   "names": [
+    "품에"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "품에",
+    "match_step": 1,
+    "address": "경상북도 구미시 송동로 **(도량동)",
+    "licensed_on": "2021-10-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544586682",
+    "work_type": null,
+    "lat": 36.134779,
+    "lon": 128.323499,
+    "nearest_vet": {
+     "name": "구미TOP동물의료센터",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "c6304501-52d0-48f9-96d3-1eaa7e3d00e5",
+   "name": "개님",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c6304501-52d0-48f9-96d3-1eaa7e3d00e5"
+   ],
+   "names": [
+    "개님"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개님",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로*길 **, *층",
+    "licensed_on": "2020-09-01",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-08-07",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155813,
+    "lon": 128.430475,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "527ddccd-38e1-46dd-bd9b-9d909d3e1b7f",
+   "name": "구미 더그로브 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "527ddccd-38e1-46dd-bd9b-9d909d3e1b7f",
+    "44b2186f-43f1-40c8-8767-7541133dabb9",
+    "b57a92bd-98b6-4cf5-b206-320bfa83ef36"
+   ],
+   "names": [
+    "구미 더그로브 호텔",
+    "더그로브 풀빌라",
+    "구미 인동 더 그로브 (THE GROVE)"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더그로브"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동36길 95 (구평동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "10455506-4745-418e-b82e-c8ccb2ec057e",
+   "name": "굿모닝션샤인",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "10455506-4745-418e-b82e-c8ccb2ec057e"
+   ],
+   "names": [
+    "굿모닝션샤인"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "굿모닝 션샤인"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 선산읍 유학8길 3"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7c8faf23-06e0-4f9d-ae54-2ad504773fd1",
+   "name": "라마다 바이 윈덤 구미",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "7c8faf23-06e0-4f9d-ae54-2ad504773fd1"
+   ],
+   "names": [
+    "라마다 바이 윈덤 구미"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "라마다바이윈덤구미호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동중앙로3길 41, 라마다 구미 호텔 (황상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "32d37710-897b-4902-baf8-00a103087a13",
+   "name": "선산촌집",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "32d37710-897b-4902-baf8-00a103087a13"
+   ],
+   "names": [
+    "선산촌집"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "선산촌집"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 도개면 용산5길 19"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a9e59820-5b30-4c74-a062-c0362c2fd58b",
+   "name": "스테이더담 구미 선산점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a9e59820-5b30-4c74-a062-c0362c2fd58b"
+   ],
+   "names": [
+    "스테이더담 구미 선산점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이더담 구미선산점"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 선산읍 선산봉곡4길 30-6"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a71200e0-e7c4-4e4d-b14f-dfddb62bebec",
+   "name": "스테이더담 무을점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a71200e0-e7c4-4e4d-b14f-dfddb62bebec"
+   ],
+   "names": [
+    "스테이더담 무을점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이더담 구미무을점"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 무을면 상무로 947-13"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "59c89d27-4b9c-4ca1-9146-98294e70317d",
+   "name": "핑크로즈모텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "59c89d27-4b9c-4ca1-9146-98294e70317d"
+   ],
+   "names": [
+    "핑크로즈모텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "모텔핑크로즈"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 금오산상가길 29 (남통동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0aa3c6bf-787d-47bd-8c45-dce039b887ff",
+   "name": "호텔 금오산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "0aa3c6bf-787d-47bd-8c45-dce039b887ff"
+   ],
+   "names": [
+    "호텔 금오산"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔금오산"
+    ],
+    "matches": 2,
+    "address": "경상북도 구미시 금오산로 400 (남통동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a9efb382-804c-455e-a9b9-13b07cb252e3",
+   "name": "호텔 소하",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a9efb382-804c-455e-a9b9-13b07cb252e3"
+   ],
+   "names": [
+    "호텔 소하"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔소하"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동중앙로3길 38-9 (황상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "56a2931c-b611-49c5-ae03-f84eab35b449",
+   "name": "호텔더스테이",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "56a2931c-b611-49c5-ae03-f84eab35b449"
+   ],
+   "names": [
+    "호텔더스테이"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔더스테이"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 신시로7길 9 (형곡동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "18daa509-d38b-4026-a311-50ea312495cd",
+   "name": "북삼 모모랜드",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "manual",
+   "name_ids": [
+    "18daa509-d38b-4026-a311-50ea312495cd"
+   ],
+   "names": [
+    "북삼 모모랜드"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "칠곡군",
+    "name": "모모랜드",
+    "open": false,
+    "status": "휴업",
+    "address": "경상북도 칠곡군 북삼읍 금오대로 ***, *층"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "80972e3e-90fa-4fd4-b173-e1a9592b7748",
+   "name": "쿨쿨펫",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿨쿨펫",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동*길 **, *층 (진평동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103944,
+    "lon": 128.420063,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 145
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "CCTV"
+     ],
+     "text": "- **쿨쿨펫** — **인동 쪽**이고, 업체는 24시간 운영과 객실별 CCTV를 안내하고 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "밤에도 관리자가 상주하는 곳을 우선 찾는다면 문의해 볼 만합니다."
+    }
+   ]
+  },
+  {
+   "id": "575a0f01-791b-437b-8a2e-a6e1703502bd",
+   "name": "쿨쿨펫 구미애견호텔",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿨쿨펫",
+    "match_step": 4,
+    "address": "경상북도 구미시 인동*길 **, *층 (진평동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103944,
+    "lon": 128.420063,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 145
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "CCTV"
+     ],
+     "text": "- **쿨쿨펫 구미애견호텔 (진평동)**: 24시간 운영되고 각 방에 CCTV가 있다고 안내합니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- **까만코 댕치원 (비산동)**: 애견 유치원과 호텔 놀이방을 운영하며 목욕과 픽업·드롭 서비스도 한다고 소개합니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "* 전문 스태프가 **24시간 상주**하며 아이들을 케어합니다."
+    }
+   ]
+  },
+  {
+   "id": "06dbb878-e9f5-4c17-9c25-357d0200ba23",
+   "name": "산동 애견호텔 강아지놀이터",
+   "mentions_4w": 9,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2fae7016-675c-4734-a359-25882a2a1905",
+   "name": "뽀댕유치원 애견호텔",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀댕유치원 애견호텔",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 산호대로**길 *-**",
+    "licensed_on": "2026-03-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.138545,
+    "lon": 128.442716,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 1617
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a25d5642-72a8-48c6-ab47-1b8f1ee7d4d3",
+   "name": "비바도기",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "비바도기",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로 **, 아이프라자 ***호",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155836,
+    "lon": 128.428649,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec8174ee-581d-4a19-afb7-7b728ea72cb9",
+   "name": "까만코댕치원 (구미)",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "까만코댕치원",
+    "match_step": 1,
+    "address": "경상북도 구미시 신비로 ***, 신비로빌딩 *층 (비산동)",
+    "licensed_on": "2025-01-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.121307,
+    "lon": 128.375798,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 구미점",
+     "distance_m": 1262
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "558e28a8-79ab-402a-b900-634693e0394e",
+   "name": "딩굴딩굴",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩굴딩굴",
+    "match_step": 1,
+    "address": "경상북도 구미시 옥계신당로*안길 **, 동일빌딩 ***호 (옥계동)",
+    "licensed_on": "2023-07-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.143408,
+    "lon": 128.420529,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 714
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "업체 안내에 실내·야외 공간이 있고, 대형견도 가능하다고 나와 있어 대형견이거나 뛰어놀 공간을 중요하게 보면 후보로 고려해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "ac55c3d6-c6ee-4d37-93f5-5f6d62b9ca73",
+   "name": "뽀도독애견미용호텔",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀도독 애견카페",
+    "match_step": 2,
+    "address": "경상북도 구미시 고아읍 들성로 ***, ***호",
+    "licensed_on": "2019-12-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160463,
+    "lon": 128.34499,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 17
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5a0db998-ca22-4064-b9b4-b7b8efc6ba3e",
+   "name": "놀러오개 애견유치원·호텔 산동옥계점",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개",
+    "match_step": 2,
+    "address": "경상북도 구미시 산동읍 강동로 ****-**",
+    "licensed_on": "2024-04-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544728686",
+    "work_type": null,
+    "lat": 36.161535,
+    "lon": 128.42453,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 830
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86a875ce-7677-4832-93df-a7ebc7e6b938",
+   "name": "품에",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "품에",
+    "match_step": 1,
+    "address": "경상북도 구미시 송동로 **(도량동)",
+    "licensed_on": "2021-10-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544586682",
+    "work_type": null,
+    "lat": 36.134779,
+    "lon": 128.323499,
+    "nearest_vet": {
+     "name": "구미TOP동물의료센터",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c6304501-52d0-48f9-96d3-1eaa7e3d00e5",
+   "name": "개님",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개님",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로*길 **, *층",
+    "licensed_on": "2020-09-01",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-08-07",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155813,
+    "lon": 128.430475,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "44b2186f-43f1-40c8-8767-7541133dabb9",
+   "name": "더그로브 풀빌라",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더그로브"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동36길 95 (구평동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "527ddccd-38e1-46dd-bd9b-9d909d3e1b7f",
+   "name": "구미 더그로브 호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더그로브"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동36길 95 (구평동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a09d9993-3647-4213-a8b5-c57ce50701f4",
+   "name": "다녀오개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다녀오개",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡서로 ** (봉곡동)",
+    "licensed_on": "2020-12-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155249,
+    "lon": 128.307012,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 772
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c8faf23-06e0-4f9d-ae54-2ad504773fd1",
+   "name": "라마다 바이 윈덤 구미",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "라마다바이윈덤구미호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동중앙로3길 41, 라마다 구미 호텔 (황상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fa060256-26b1-4aaa-9d2c-7091c41c0c97",
+   "name": "멍뭉이네",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍뭉이네",
+    "match_step": 1,
+    "address": "경상북도 구미시 신시로**길 **-*, *층 (송정동)",
+    "licensed_on": "2018-05-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0546046161",
+    "work_type": null,
+    "lat": 36.116435,
+    "lon": 128.344945,
+    "nearest_vet": {
+     "name": "라온 동물 메디컬센터",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "18daa509-d38b-4026-a311-50ea312495cd",
+   "name": "북삼 모모랜드",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "칠곡군",
+    "name": "모모랜드",
+    "open": false,
+    "status": "휴업",
+    "address": "경상북도 칠곡군 북삼읍 금오대로 ***, *층"
+   },
+   "override": {
+    "action": "link",
+    "reason": "이름에 든 북삼과 등록 주소(칠곡군 북삼읍)가 맞다. 위탁관리업 \"모모랜드\"는 휴업 중이다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "6d869a9a-10ef-4da2-9d95-d2cef537d36f",
+   "name": "뽀프퍼피 (구미 문성)",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀프퍼피",
+    "match_step": 1,
+    "address": "경상북도 구미시 고아읍 들성로 ***, *층",
+    "licensed_on": "2025-01-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160484,
+    "lon": 128.346011,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 109
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b1749174-144a-49e9-b1cd-2a2840fd9428",
+   "name": "월스트리트 애견유치원",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "월 스트리트 애견유치원",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 **-*, 금강타운 *층 (인의동)",
+    "licensed_on": "2021-09-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.100485,
+    "lon": 128.429348,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 396
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0aa3c6bf-787d-47bd-8c45-dce039b887ff",
+   "name": "호텔 금오산",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔금오산"
+    ],
+    "matches": 2,
+    "address": "경상북도 구미시 금오산로 400 (남통동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a9efb382-804c-455e-a9b9-13b07cb252e3",
+   "name": "호텔 소하",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔소하"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동중앙로3길 38-9 (황상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68be9ca8-7e55-4eea-a5a9-b3076d45b3e2",
+   "name": "놀러왕 애견유치원 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러왕",
+    "match_step": 2,
+    "address": "경상북도 구미시 인동**길 ** (진평동)",
+    "licensed_on": "2025-04-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.098645,
+    "lon": 128.424957,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 180
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bcd578f9-a079-4522-85a4-80353b159c23",
+   "name": "어도러블멍이",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어도러블 멍이",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동남길 * (진평동)",
+    "licensed_on": "2020-04-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.104717,
+    "lon": 128.420182,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "59c89d27-4b9c-4ca1-9146-98294e70317d",
+   "name": "핑크로즈모텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "모텔핑크로즈"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 금오산상가길 29 (남통동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "56a2931c-b611-49c5-ae03-f84eab35b449",
+   "name": "호텔더스테이",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔더스테이"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 신시로7길 9 (형곡동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b57a92bd-98b6-4cf5-b206-320bfa83ef36",
+   "name": "구미 인동 더 그로브 (THE GROVE)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더그로브"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 인동36길 95 (구평동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "10455506-4745-418e-b82e-c8ccb2ec057e",
+   "name": "굿모닝션샤인",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "굿모닝 션샤인"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 선산읍 유학8길 3"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "677aaaf8-d558-48f9-b53a-1c58d8b32e43",
+   "name": "놀러오개",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 강동로 ****-**",
+    "licensed_on": "2024-04-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544728686",
+    "work_type": null,
+    "lat": 36.161535,
+    "lon": 128.42453,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 830
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "안내 요금은 24시간 기준 **0~4.9kg 3만 원, 5~12kg 4만 원**으로 나와 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "다만 야간에 직원이 상주하는지는 예약 전에 확인해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "ffc416f5-740f-4d32-bc07-6613041313ad",
+   "name": "마이펫빌리지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c777b737-122d-42f7-940b-7f9b962204e2",
+   "name": "멍도르 애견유치원 및 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍도르",
+    "match_step": 4,
+    "address": "경상북도 구미시 새마을로*길 **, *층 (사곡동)",
+    "licensed_on": "2026-07-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103152,
+    "lon": 128.354224,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 975
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "32d37710-897b-4902-baf8-00a103087a13",
+   "name": "선산촌집",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "선산촌집"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 도개면 용산5길 19"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견도 가능하고, 마당에 펜스가 있어 뛰어놀기 좋아 보입니다."
+    }
+   ]
+  },
+  {
+   "id": "a9e59820-5b30-4c74-a062-c0362c2fd58b",
+   "name": "스테이더담 구미 선산점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이더담 구미선산점"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 선산읍 선산봉곡4길 30-6"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a71200e0-e7c4-4e4d-b14f-dfddb62bebec",
+   "name": "스테이더담 무을점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이더담 구미무을점"
+    ],
+    "matches": 1,
+    "address": "경상북도 구미시 무을면 상무로 947-13"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "591245d8-5459-4097-b3be-7861f4c67c89",
+   "name": "위위",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "OuiOui(위위)",
+    "match_step": 4,
+    "address": "경상북도 구미시 선기로*길 *-** (선기동)",
+    "licensed_on": "2019-03-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.130205,
+    "lon": 128.314458,
+    "nearest_vet": {
+     "name": "선샤인 동물병원",
+     "distance_m": 614
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1ef7e2b2-0830-489a-8ea8-e38c36d3f80d",
+   "name": "커멍플레이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "커멍플레이",
+    "match_step": 1,
+    "address": "경상북도 구미시 야은로 ***, 명건빌딩 *층 (신평동)",
+    "licensed_on": "2026-12-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.124646,
+    "lon": 128.358908,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 1149
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "55b13d84-9065-4487-aeb4-a6abb1500116",
+   "name": "펫앤피스 플러스룸",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "65d16cb3-8894-4b46-b435-5ce3a1f6d311",
+   "name": "헬로 멍멍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

@@ -1,0 +1,3516 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-dongtan",
+  "name": "화성시",
+  "address_prefixes": [
+   "경기도 화성시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-dongtan",
+  "text": "동탄 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 50,
+  "registered_open": 41,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "not_in_ledger": 6,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 2,
+   "unverified": 4
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 37,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 41,
+   "registered_not_open": 2,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 1,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "85f5fc04-f08d-41aa-8bfc-31f2d206c78d",
+   "name": "개이쁨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "85f5fc04-f08d-41aa-8bfc-31f2d206c78d"
+   ],
+   "names": [
+    "개이쁨"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개이쁨",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 **용사*길 **, *층 (반송동)",
+    "licensed_on": "2021-07-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.193683,
+    "lon": 127.066821,
+    "nearest_vet": {
+     "name": "21세기동물병원",
+     "distance_m": 585
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "07e50bb9-a3ca-4005-9a65-c58d99875e21",
+   "name": "고순내",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "07e50bb9-a3ca-4005-9a65-c58d99875e21"
+   ],
+   "names": [
+    "고순내"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "고순내",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 더샵 동탄센텀폴리스 *단지 그랑파사쥬동 ****호 (송동)",
+    "licensed_on": "2026-11-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.167078,
+    "lon": 127.106158,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fe589399-3a87-484f-b320-5d239a5c73ce",
+   "name": "귀엽꾸멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fe589399-3a87-484f-b320-5d239a5c73ce"
+   ],
+   "names": [
+    "귀엽꾸멍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "귀엽꾸멍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄신리천로*길 **, 상가동 B***호 (신동, 동탄* 신동포레 경기행복주택)",
+    "licensed_on": "2024-09-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.175564,
+    "lon": 127.127088,
+    "nearest_vet": {
+     "name": "아인스 동물병원",
+     "distance_m": 721
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "fc23c00b-72cd-470d-a541-ae7f88dabec8",
+   "name": "금동살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fc23c00b-72cd-470d-a541-ae7f88dabec8"
+   ],
+   "names": [
+    "금동살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "금동살롱",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 대방 엘리움 레이크파크 *층 ***호 (송동)",
+    "licensed_on": "2025-03-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.16612,
+    "lon": 127.104389,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 190
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a632f5a3-9546-4b95-94a6-928c3ac42b90",
+   "name": "기대봄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a632f5a3-9546-4b95-94a6-928c3ac42b90"
+   ],
+   "names": [
+    "기대봄"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "기대봄",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 메타폴리스로 **, *층 ***호 (반송동, 동탄파라곤II)",
+    "licensed_on": "2026-04-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.201618,
+    "lon": 127.073174,
+    "nearest_vet": {
+     "name": "메타 동물의료센터",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1d62288c-adb0-4209-817c-d0398465c50c",
+   "name": "꼬순 반려견 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1d62288c-adb0-4209-817c-d0398465c50c",
+    "f57fbe32-b804-41de-90fc-627b0769a80a",
+    "69633ff9-d1d9-44d8-aa83-189f8e832359"
+   ],
+   "names": [
+    "꼬순 반려견 미용실",
+    "꼬순 애견미용",
+    "꼬순"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄하나*길 **, ***호 (능동)",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5d207525-f5c2-42da-a76c-15500c833bd2",
+   "name": "꾸미독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "5d207525-f5c2-42da-a76c-15500c833bd2"
+   ],
+   "names": [
+    "꾸미독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꾸미독 동탄애견미용",
+    "match_step": 4,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 *-**, ***호 (반송동)",
+    "licensed_on": "2023-08-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202035,
+    "lon": 127.061746,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d7f04ffe-7a0b-4283-be63-048a973bf7a6",
+   "name": "냉큼오레오",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d7f04ffe-7a0b-4283-be63-048a973bf7a6"
+   ],
+   "names": [
+    "냉큼오레오"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "냉큼오레오",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 **-**, ***호 (반송동)",
+    "licensed_on": "2025-10-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202965,
+    "lon": 127.060981,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dd7d93be-6f73-4184-b9c9-ec4869e90ca1",
+   "name": "댕그룸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dd7d93be-6f73-4184-b9c9-ec4869e90ca1"
+   ],
+   "names": [
+    "댕그룸"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그룸",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄기흥로***번길 **, 제상가동 제*층 제***호 (여울동, 동탄* LH C**단지)",
+    "licensed_on": "2026-12-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.185865,
+    "lon": 127.091403,
+    "nearest_vet": {
+     "name": "도하동물병원",
+     "distance_m": 852
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2623d68e-02a2-4e65-a2d1-2ebf646eccac",
+   "name": "댕댕즈 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2623d68e-02a2-4e65-a2d1-2ebf646eccac"
+   ],
+   "names": [
+    "댕댕즈 애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕즈",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 동탄반석로 ***, 동탄 스카이뷰 빌딩 ***호 (반송동)",
+    "licensed_on": "2025-08-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.2017,
+    "lon": 127.071196,
+    "nearest_vet": {
+     "name": "24시동탄윌동물의료센터",
+     "distance_m": 77
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68152d5e-f45a-40b6-8eaa-87c8e29e571c",
+   "name": "디얼독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68152d5e-f45a-40b6-8eaa-87c8e29e571c"
+   ],
+   "names": [
+    "디얼독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디얼독",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로 ***, *층 ***호 (영천동)",
+    "licensed_on": "2018-07-31",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313748282",
+    "work_type": null,
+    "lat": 37.207189,
+    "lon": 127.098335,
+    "nearest_vet": {
+     "name": "동탄봄날동물의료센터",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "4884c614-13a4-4ef7-a489-6ee77bc486df",
+   "name": "똑독 반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4884c614-13a4-4ef7-a489-6ee77bc486df"
+   ],
+   "names": [
+    "똑독 반려견미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "똑독",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 여울로*길 *, *층 ***호 (능동)",
+    "licensed_on": "2026-07-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.216776,
+    "lon": 127.057533,
+    "nearest_vet": {
+     "name": "나래동물의료센터",
+     "distance_m": 159
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8e91f53d-b8c2-4f09-af81-ac8cfe1717ad",
+   "name": "로이몽펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8e91f53d-b8c2-4f09-af81-ac8cfe1717ad"
+   ],
+   "names": [
+    "로이몽펫살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로이몽펫살롱(ROEI MONG pet salon)",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로**길 **, 더퍼스트타워 ***호 (영천동)",
+    "licensed_on": "2019-10-22",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.207897,
+    "lon": 127.097782,
+    "nearest_vet": {
+     "name": "동탄봄날동물의료센터",
+     "distance_m": 198
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "46d4cf26-c748-4c09-87b6-c6f6a13440b4",
+   "name": "리앤도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "46d4cf26-c748-4c09-87b6-c6f6a13440b4"
+   ],
+   "names": [
+    "리앤도그"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "리앤도그",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄기흥로 ***-**, *층 ***호 (오산동, 동탄역 파라곤)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.19636,
+    "lon": 127.090759,
+    "nearest_vet": {
+     "name": "더엘동물병원",
+     "distance_m": 330
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ce5f5d55-c087-43e7-84c5-032096ec6bcf",
+   "name": "마인드몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ce5f5d55-c087-43e7-84c5-032096ec6bcf",
+    "ac3c8f92-46f8-47ae-9d61-d16a8cc7f91b"
+   ],
+   "names": [
+    "마인드몽",
+    "마인드몽 애견유치원 애견호텔 미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "(주)마인드몽",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로 ***, 라스플로레스 ***호 (오산동)",
+    "licensed_on": "2021-08-11",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202201,
+    "lon": 127.097945,
+    "nearest_vet": {
+     "name": "데이즈동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "efb5e903-2050-4930-8f6c-cd635ad04d0b",
+   "name": "머즐",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "efb5e903-2050-4930-8f6c-cd635ad04d0b"
+   ],
+   "names": [
+    "머즐"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "머즐(Muzzle)",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 파케이드아크 ***호 (산척동)",
+    "licensed_on": "2020-05-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.170582,
+    "lon": 127.112838,
+    "nearest_vet": {
+     "name": "24시 이음동물의료센터",
+     "distance_m": 442
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "86fcf4dd-a3fa-434d-9846-742eff0f70ac",
+   "name": "메이저독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "86fcf4dd-a3fa-434d-9846-742eff0f70ac"
+   ],
+   "names": [
+    "메이저독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메이저독",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 지산*길 **-*, *층 (영천동)",
+    "licensed_on": "2024-06-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.208806,
+    "lon": 127.112073,
+    "nearest_vet": {
+     "name": "파트너 동물의료센터",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3b7e12ae-2780-4c54-a9b2-1f92ae684186",
+   "name": "몽슈몽슈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3b7e12ae-2780-4c54-a9b2-1f92ae684186"
+   ],
+   "names": [
+    "몽슈몽슈"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽슈몽슈",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 **-**, ***호 (반송동)",
+    "licensed_on": "2026-08-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.207619,
+    "lon": 127.062355,
+    "nearest_vet": {
+     "name": "S동물의료센터",
+     "distance_m": 152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "dfbef31d-1fd8-4d28-bf41-27e1d09783d3",
+   "name": "문멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dfbef31d-1fd8-4d28-bf41-27e1d09783d3"
+   ],
+   "names": [
+    "문멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "문멍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄역로 ***, ****호 (오산동, 동탄역 린스트라우스)",
+    "licensed_on": "2024-06-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.196223,
+    "lon": 127.097407,
+    "nearest_vet": {
+     "name": "24시핸즈동물의료센터",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3a9c0c49-6622-403f-9959-f386f0e1f3da",
+   "name": "벨라루시 애견미용학원 동탄점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3a9c0c49-6622-403f-9959-f386f0e1f3da"
+   ],
+   "names": [
+    "벨라루시 애견미용학원 동탄점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "벨라루시 펫살롱",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 동탄대로시범길 ***, ****호 (청계동, 시범 반도유보라 아이비파크*.*)",
+    "licensed_on": "2018-06-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313768812",
+    "work_type": null,
+    "lat": 37.199174,
+    "lon": 127.114278,
+    "nearest_vet": {
+     "name": "플로동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "af6d041f-3614-4074-a460-70b326a86dec",
+   "name": "샤인멍 노작공원점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "af6d041f-3614-4074-a460-70b326a86dec"
+   ],
+   "names": [
+    "샤인멍 노작공원점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샤인멍 노작공원점",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 노작로*길 *, ***호 (반송동)",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.195021,
+    "lon": 127.080646,
+    "nearest_vet": {
+     "name": "누리동물병원",
+     "distance_m": 538
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "03258a96-aab4-43e5-a471-d380c3e7d1a0",
+   "name": "손길",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "03258a96-aab4-43e5-a471-d380c3e7d1a0"
+   ],
+   "names": [
+    "손길"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "손길",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로**길 **, ***호 (영천동)",
+    "licensed_on": "2022-08-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.207228,
+    "lon": 127.09664,
+    "nearest_vet": {
+     "name": "동탄봄날동물의료센터",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "012e449f-dbe0-410e-9445-9c01b2baa736",
+   "name": "쓰담쓰담 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "012e449f-dbe0-410e-9445-9c01b2baa736"
+   ],
+   "names": [
+    "쓰담쓰담 그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쓰담쓰담",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 동탄순환대로*길 **, ***호 (송동)",
+    "licensed_on": "2024-07-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.165971,
+    "lon": 127.099673,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cd4ca36e-e6c3-4df5-883c-336dc3811e43",
+   "name": "아도라블",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cd4ca36e-e6c3-4df5-883c-336dc3811e43",
+    "0ee3db3f-9eb6-4237-9a9f-f49eb2e6e61a"
+   ],
+   "names": [
+    "아도라블",
+    "아도라블 (동탄 라크몽점)"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아도라블",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 라크몽 E***호 (송동)",
+    "licensed_on": "2024-11-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.166888,
+    "lon": 127.105139,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c76d5c7b-4652-401b-920e-9e99d38ded46",
+   "name": "아지묭실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c76d5c7b-4652-401b-920e-9e99d38ded46"
+   ],
+   "names": [
+    "아지묭실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아지묭실",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄감배산로 ***, ***동 *층 ***호 (오산동, 동탄역 유림노르웨이숲)",
+    "licensed_on": "2025-05-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.19894,
+    "lon": 127.088905,
+    "nearest_vet": {
+     "name": "더엘동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d017013b-8a38-4ca3-a8a6-618e116b414d",
+   "name": "앙볼리펫살롱 (동탄점)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d017013b-8a38-4ca3-a8a6-618e116b414d"
+   ],
+   "names": [
+    "앙볼리펫살롱 (동탄점)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "앙볼리펫살롱",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄순환대로 ***, ***호 (영천동)",
+    "licensed_on": "2022-03-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313730725",
+    "work_type": null,
+    "lat": 37.208485,
+    "lon": 127.108238,
+    "nearest_vet": {
+     "name": "파트너 동물의료센터",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "972d3b05-03f0-4cf9-a6de-98a7341b0f17",
+   "name": "애견백화점 동탄점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "972d3b05-03f0-4cf9-a6de-98a7341b0f17"
+   ],
+   "names": [
+    "애견백화점 동탄점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애견백화점 동탄점",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로 ***, 라스플로레스 C동 *층 ****호 (오산동)",
+    "licensed_on": "2022-11-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202201,
+    "lon": 127.097945,
+    "nearest_vet": {
+     "name": "데이즈동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ddb43f0b-d850-43f7-81da-7bfdb2c03c78",
+   "name": "오늘도예쁘개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ddb43f0b-d850-43f7-81da-7bfdb2c03c78"
+   ],
+   "names": [
+    "오늘도예쁘개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도예쁘개",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 *, 산척호수프라자 B***호 (산척동)",
+    "licensed_on": "2023-12-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.168734,
+    "lon": 127.107837,
+    "nearest_vet": {
+     "name": "아이덴안과치과동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e5ad21eb-4d1d-42d0-bf97-366fc220823e",
+   "name": "오아시스펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e5ad21eb-4d1d-42d0-bf97-366fc220823e"
+   ],
+   "names": [
+    "오아시스펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오아시스펫살롱",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로시범길 **, 상가*동 지***호 (청계동, 동탄역시범대원칸타빌아파트)",
+    "licensed_on": "2026-01-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.199069,
+    "lon": 127.105938,
+    "nearest_vet": {
+     "name": "뉴엘동물의료센터",
+     "distance_m": 441
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "546b8860-ec2f-4be4-95fe-a70fdb999b59",
+   "name": "즐거운애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "546b8860-ec2f-4be4-95fe-a70fdb999b59"
+   ],
+   "names": [
+    "즐거운애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "즐거운애견미용실",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 **-*, ***호 (반송동)",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180153759",
+    "work_type": null,
+    "lat": 37.20318,
+    "lon": 127.060017,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 33
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e60b65b-5010-4540-b271-c16184208094",
+   "name": "쵸쵸그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3e60b65b-5010-4540-b271-c16184208094"
+   ],
+   "names": [
+    "쵸쵸그루밍"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쵸쵸그루밍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 *-*, ***호 (반송동)",
+    "licensed_on": "2026-03-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.206729,
+    "lon": 127.06083,
+    "nearest_vet": {
+     "name": "동탄동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "14a5262e-2e04-483f-aa7d-0af47be73d51",
+   "name": "크루멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "14a5262e-2e04-483f-aa7d-0af47be73d51"
+   ],
+   "names": [
+    "크루멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "크루멍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄역로 ***, *층 L*-***호 (오산동, 동탄역 예미지 시그너스)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.204184,
+    "lon": 127.09688,
+    "nearest_vet": {
+     "name": "24시동탄리더스동물의료원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c37d2727-94de-4c49-879d-4a9cc05ada12",
+   "name": "털뭉탱이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c37d2727-94de-4c49-879d-4a9cc05ada12"
+   ],
+   "names": [
+    "털뭉탱이"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "털뭉탱이",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄순환대로*가길 ** (송동)",
+    "licensed_on": "2020-01-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.165591,
+    "lon": 127.094836,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 1019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d5702a96-5a15-4b24-a450-d4fb7b0b6cf8",
+   "name": "파트라슈 동탄산척점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d5702a96-5a15-4b24-a450-d4fb7b0b6cf8"
+   ],
+   "names": [
+    "파트라슈 동탄산척점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "파트라슈",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄순환대로**길 **, ****동 ***호 (산척동, 레이크힐 반도유보라 아이비파크 **.*)",
+    "licensed_on": "2023-01-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.165191,
+    "lon": 127.129322,
+    "nearest_vet": {
+     "name": "동탄원더스동물의료센터",
+     "distance_m": 1238
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "469ef34f-4366-4d0f-a7ae-f3006fc64e06",
+   "name": "펫바스로 동탄본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "469ef34f-4366-4d0f-a7ae-f3006fc64e06"
+   ],
+   "names": [
+    "펫바스로 동탄본점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫바스로 동탄",
+    "match_step": 4,
+    "address": "경기도 화성시 동탄구 지산*길 **-*, ***호 (영천동)",
+    "licensed_on": "2022-01-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.208543,
+    "lon": 127.112045,
+    "nearest_vet": {
+     "name": "파트너 동물의료센터",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7acb85b8-543f-4441-b6e0-1dca227f1b1e",
+   "name": "하울링",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "7acb85b8-543f-4441-b6e0-1dca227f1b1e"
+   ],
+   "names": [
+    "하울링"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하울링 Howling",
+    "match_step": 4,
+    "address": "경기도 화성시 동탄구 동탄장지천*길 **-*, 와우스퀘어 ***-***호 (장지동)",
+    "licensed_on": "2020-10-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.159116,
+    "lon": 127.104327,
+    "nearest_vet": {
+     "name": "메디스동물병원",
+     "distance_m": 606
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f563361c-f566-4fdf-9134-c90610df7712",
+   "name": "항상,예쁘개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f563361c-f566-4fdf-9134-c90610df7712"
+   ],
+   "names": [
+    "항상,예쁘개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "항상,예쁘개",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄광역환승로 **, ***동 ***호 (오산동, 동탄역 반도유보라 아이비파크 *.*)",
+    "licensed_on": "2022-03-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202364,
+    "lon": 127.090763,
+    "nearest_vet": {
+     "name": "여울동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cb0378c8-2aec-4549-a994-d0f6d0c825ad",
+   "name": "박준뷰티랩 끼멍끼냥 동탄본점",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cb0378c8-2aec-4549-a994-d0f6d0c825ad"
+   ],
+   "names": [
+    "박준뷰티랩 끼멍끼냥 동탄본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "박준뷰티랩 끼멍끼냥 동탄본점",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄신리천로 ***, 동탄리더스퀘어 *층 ***호,***호 (목동)",
+    "licensed_on": "2021-12-30",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-05-23",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.182348,
+    "lon": 127.122684,
+    "nearest_vet": {
+     "name": "아인스 동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "ce2c4428-ec05-43fd-8fdc-d6cb22271066",
+   "name": "플레이어스",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ce2c4428-ec05-43fd-8fdc-d6cb22271066"
+   ],
+   "names": [
+    "플레이어스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "플레이어스",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 노작로*길 **-*, *층 (반송동)",
+    "licensed_on": "2018-07-31",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-07-23",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.196498,
+    "lon": 127.07889,
+    "nearest_vet": {
+     "name": "누리동물병원",
+     "distance_m": 452
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "other_open_ledgers": [
+    "위탁관리업"
+   ],
+   "location_check": "answer"
+  }
+ ],
+ "names": [
+  {
+   "id": "3b7e12ae-2780-4c54-a9b2-1f92ae684186",
+   "name": "몽슈몽슈",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽슈몽슈",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 **-**, ***호 (반송동)",
+    "licensed_on": "2026-08-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.207619,
+    "lon": 127.062355,
+    "nearest_vet": {
+     "name": "S동물의료센터",
+     "distance_m": 152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "100% 오픈형 애견미용실이며 원장 2명이 운영한다고 하고, 대형견이나 입질이 있는 아이도 두 명이 나눠 맡을 수 있다고 적혀 있습니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "반송동 동탄공원로3길 18-23에 있고, 1:1 맞춤 케어와 가위컷을 안내해요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "사전 예약제로 운영한다고 합니다."
+    }
+   ]
+  },
+  {
+   "id": "efb5e903-2050-4930-8f6c-cd635ad04d0b",
+   "name": "머즐",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "머즐(Muzzle)",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 파케이드아크 ***호 (산척동)",
+    "licensed_on": "2020-05-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.170582,
+    "lon": 127.112838,
+    "nearest_vet": {
+     "name": "24시 이음동물의료센터",
+     "distance_m": 442
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- 견종·털 상태: 엉킴, 배넷미용, 노견 여부, 무마취/1:1 진행 가능 여부에 따라 추가 요금이나 거절 기준이 다릅니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- 동선과 대기: 호수공원·라크몽 일대는 주말에 주차나 픽업 동선이 붐빌 수 있으니 방문 시간대를 미리 맞춰 두는 편이 편합니다."
+    }
+   ]
+  },
+  {
+   "id": "3e60b65b-5010-4540-b271-c16184208094",
+   "name": "쵸쵸그루밍",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쵸쵸그루밍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 *-*, ***호 (반송동)",
+    "licensed_on": "2026-03-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.206729,
+    "lon": 127.06083,
+    "nearest_vet": {
+     "name": "동탄동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4884c614-13a4-4ef7-a489-6ee77bc486df",
+   "name": "똑독 반려견미용실",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "똑독",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 여울로*길 *, *층 ***호 (능동)",
+    "licensed_on": "2026-07-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.216776,
+    "lon": 127.057533,
+    "nearest_vet": {
+     "name": "나래동물의료센터",
+     "distance_m": 159
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "| 똑독 반려견미용실 | 1인샵 운영, 1:1 맞춤형 교감 미용, 쉬는 시간 및 간식 타임 제공 | VIP 멤버십 혜택이 있으며, 미용 비용은 견종 및 털 상태에 따라 다름 |"
+    }
+   ]
+  },
+  {
+   "id": "cd4ca36e-e6c3-4df5-883c-336dc3811e43",
+   "name": "아도라블",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아도라블",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 라크몽 E***호 (송동)",
+    "licensed_on": "2024-11-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.166888,
+    "lon": 127.105139,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "- 아도라블 반려동물미용실: 동탄호수공원 인근 라크몽(동탄대로5길 21, E152호)에 위치한 1:1 예약제 미용실로 가위컷, 목욕·스파, 피부 케어 상담 등을 안내합니다."
+    }
+   ]
+  },
+  {
+   "id": "ddb43f0b-d850-43f7-81da-7bfdb2c03c78",
+   "name": "오늘도예쁘개",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도예쁘개",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 *, 산척호수프라자 B***호 (산척동)",
+    "licensed_on": "2023-12-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.168734,
+    "lon": 127.107837,
+    "nearest_vet": {
+     "name": "아이덴안과치과동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV",
+      "1:1"
+     ],
+     "text": "| 오늘도예쁘개 | 1:1 전담 케어, 사각지대 없는 CCTV 설치, 천연 허브 오일 샴푸 사용 | 프라이빗한 환경을 제공하며, 영업시간은 10:00 \\~ 20:00임 |"
+    }
+   ]
+  },
+  {
+   "id": "469ef34f-4366-4d0f-a7ae-f3006fc64e06",
+   "name": "펫바스로 동탄본점",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫바스로 동탄",
+    "match_step": 4,
+    "address": "경기도 화성시 동탄구 지산*길 **-*, ***호 (영천동)",
+    "licensed_on": "2022-01-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.208543,
+    "lon": 127.112045,
+    "nearest_vet": {
+     "name": "파트너 동물의료센터",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f563361c-f566-4fdf-9134-c90610df7712",
+   "name": "항상,예쁘개",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "항상,예쁘개",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄광역환승로 **, ***동 ***호 (오산동, 동탄역 반도유보라 아이비파크 *.*)",
+    "licensed_on": "2022-03-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202364,
+    "lon": 127.090763,
+    "nearest_vet": {
+     "name": "여울동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2623d68e-02a2-4e65-a2d1-2ebf646eccac",
+   "name": "댕댕즈 애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕즈",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 동탄반석로 ***, 동탄 스카이뷰 빌딩 ***호 (반송동)",
+    "licensed_on": "2025-08-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.2017,
+    "lon": 127.071196,
+    "nearest_vet": {
+     "name": "24시동탄윌동물의료센터",
+     "distance_m": 77
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "46d4cf26-c748-4c09-87b6-c6f6a13440b4",
+   "name": "리앤도그",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "리앤도그",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄기흥로 ***-**, *층 ***호 (오산동, 동탄역 파라곤)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.19636,
+    "lon": 127.090759,
+    "nearest_vet": {
+     "name": "더엘동물병원",
+     "distance_m": 330
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **동탄역 쪽·1:1 미용을 원한다면 — 리앤도그**"
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "동탄역 파라곤(오산동), 동탄기흥로 393-20에 있고, 1인샵·1:1 케어를 안내해요."
+    }
+   ]
+  },
+  {
+   "id": "972d3b05-03f0-4cf9-a6de-98a7341b0f17",
+   "name": "애견백화점 동탄점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애견백화점 동탄점",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로 ***, 라스플로레스 C동 *층 ****호 (오산동)",
+    "licensed_on": "2022-11-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202201,
+    "lon": 127.097945,
+    "nearest_vet": {
+     "name": "데이즈동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85f5fc04-f08d-41aa-8bfc-31f2d206c78d",
+   "name": "개이쁨",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개이쁨",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 **용사*길 **, *층 (반송동)",
+    "licensed_on": "2021-07-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.193683,
+    "lon": 127.066821,
+    "nearest_vet": {
+     "name": "21세기동물병원",
+     "distance_m": 585
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1e541e5a-7d92-47f1-8635-461679a82afb",
+   "name": "네이버 예약",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c76d5c7b-4652-401b-920e-9e99d38ded46",
+   "name": "아지묭실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아지묭실",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄감배산로 ***, ***동 *층 ***호 (오산동, 동탄역 유림노르웨이숲)",
+    "licensed_on": "2025-05-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.19894,
+    "lon": 127.088905,
+    "nearest_vet": {
+     "name": "더엘동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "36d82924-1e50-4674-936a-01e8cba8f664",
+   "name": "꼬모로",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8e91f53d-b8c2-4f09-af81-ac8cfe1717ad",
+   "name": "로이몽펫살롱",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로이몽펫살롱(ROEI MONG pet salon)",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로**길 **, 더퍼스트타워 ***호 (영천동)",
+    "licensed_on": "2019-10-22",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.207897,
+    "lon": 127.097782,
+    "nearest_vet": {
+     "name": "동탄봄날동물의료센터",
+     "distance_m": 198
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a632f5a3-9546-4b95-94a6-928c3ac42b90",
+   "name": "기대봄",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "기대봄",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 메타폴리스로 **, *층 ***호 (반송동, 동탄파라곤II)",
+    "licensed_on": "2026-04-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.201618,
+    "lon": 127.073174,
+    "nearest_vet": {
+     "name": "메타 동물의료센터",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5d207525-f5c2-42da-a76c-15500c833bd2",
+   "name": "꾸미독",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "꾸미독 동탄애견미용",
+    "match_step": 4,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 *-**, ***호 (반송동)",
+    "licensed_on": "2023-08-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202035,
+    "lon": 127.061746,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "07e50bb9-a3ca-4005-9a65-c58d99875e21",
+   "name": "고순내",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "고순내",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 더샵 동탄센텀폴리스 *단지 그랑파사쥬동 ****호 (송동)",
+    "licensed_on": "2026-11-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.167078,
+    "lon": 127.106158,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fe589399-3a87-484f-b320-5d239a5c73ce",
+   "name": "귀엽꾸멍",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "귀엽꾸멍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄신리천로*길 **, 상가동 B***호 (신동, 동탄* 신동포레 경기행복주택)",
+    "licensed_on": "2024-09-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.175564,
+    "lon": 127.127088,
+    "nearest_vet": {
+     "name": "아인스 동물병원",
+     "distance_m": 721
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1d62288c-adb0-4209-817c-d0398465c50c",
+   "name": "꼬순 반려견 미용실",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄하나*길 **, ***호 (능동)",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f57fbe32-b804-41de-90fc-627b0769a80a",
+   "name": "꼬순 애견미용",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄하나*길 **, ***호 (능동)",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "예약제로 운영되고 오픈형 미용실이라는 후기가 있는 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "ce5f5d55-c087-43e7-84c5-032096ec6bcf",
+   "name": "마인드몽",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "(주)마인드몽",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로 ***, 라스플로레스 ***호 (오산동)",
+    "licensed_on": "2021-08-11",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202201,
+    "lon": 127.097945,
+    "nearest_vet": {
+     "name": "데이즈동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86fcf4dd-a3fa-434d-9846-742eff0f70ac",
+   "name": "메이저독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메이저독",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 지산*길 **-*, *층 (영천동)",
+    "licensed_on": "2024-06-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.208806,
+    "lon": 127.112073,
+    "nearest_vet": {
+     "name": "파트너 동물의료센터",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c37d2727-94de-4c49-879d-4a9cc05ada12",
+   "name": "털뭉탱이",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "털뭉탱이",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄순환대로*가길 ** (송동)",
+    "licensed_on": "2020-01-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.165591,
+    "lon": 127.094836,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 1019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d5702a96-5a15-4b24-a450-d4fb7b0b6cf8",
+   "name": "파트라슈 동탄산척점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "파트라슈",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄순환대로**길 **, ****동 ***호 (산척동, 레이크힐 반도유보라 아이비파크 **.*)",
+    "licensed_on": "2023-01-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.165191,
+    "lon": 127.129322,
+    "nearest_vet": {
+     "name": "동탄원더스동물의료센터",
+     "distance_m": 1238
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce2c4428-ec05-43fd-8fdc-d6cb22271066",
+   "name": "플레이어스",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "플레이어스",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 노작로*길 **-*, *층 (반송동)",
+    "licensed_on": "2018-07-31",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-07-23",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.196498,
+    "lon": 127.07889,
+    "nearest_vet": {
+     "name": "누리동물병원",
+     "distance_m": 452
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "fc23c00b-72cd-470d-a541-ae7f88dabec8",
+   "name": "금동살롱",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "금동살롱",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 대방 엘리움 레이크파크 *층 ***호 (송동)",
+    "licensed_on": "2025-03-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.16612,
+    "lon": 127.104389,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 190
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69633ff9-d1d9-44d8-aa83-189f8e832359",
+   "name": "꼬순",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄하나*길 **, ***호 (능동)",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d7f04ffe-7a0b-4283-be63-048a973bf7a6",
+   "name": "냉큼오레오",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "냉큼오레오",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 **-**, ***호 (반송동)",
+    "licensed_on": "2025-10-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202965,
+    "lon": 127.060981,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dd7d93be-6f73-4184-b9c9-ec4869e90ca1",
+   "name": "댕그룸",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그룸",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄기흥로***번길 **, 제상가동 제*층 제***호 (여울동, 동탄* LH C**단지)",
+    "licensed_on": "2026-12-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.185865,
+    "lon": 127.091403,
+    "nearest_vet": {
+     "name": "도하동물병원",
+     "distance_m": 852
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63b7f0b9-72ff-428d-9090-6554f398004b",
+   "name": "동탄에이스애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68152d5e-f45a-40b6-8eaa-87c8e29e571c",
+   "name": "디얼독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디얼독",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로 ***, *층 ***호 (영천동)",
+    "licensed_on": "2018-07-31",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313748282",
+    "work_type": null,
+    "lat": 37.207189,
+    "lon": 127.098335,
+    "nearest_vet": {
+     "name": "동탄봄날동물의료센터",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ac3c8f92-46f8-47ae-9d61-d16a8cc7f91b",
+   "name": "마인드몽 애견유치원 애견호텔 미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "(주)마인드몽",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 동탄대로 ***, 라스플로레스 ***호 (오산동)",
+    "licensed_on": "2021-08-11",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.202201,
+    "lon": 127.097945,
+    "nearest_vet": {
+     "name": "데이즈동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dfbef31d-1fd8-4d28-bf41-27e1d09783d3",
+   "name": "문멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "문멍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄역로 ***, ****호 (오산동, 동탄역 린스트라우스)",
+    "licensed_on": "2024-06-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.196223,
+    "lon": 127.097407,
+    "nearest_vet": {
+     "name": "24시핸즈동물의료센터",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cb0378c8-2aec-4549-a994-d0f6d0c825ad",
+   "name": "박준뷰티랩 끼멍끼냥 동탄본점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "박준뷰티랩 끼멍끼냥 동탄본점",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄신리천로 ***, 동탄리더스퀘어 *층 ***호,***호 (목동)",
+    "licensed_on": "2021-12-30",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-05-23",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.182348,
+    "lon": 127.122684,
+    "nearest_vet": {
+     "name": "아인스 동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "3a9c0c49-6622-403f-9959-f386f0e1f3da",
+   "name": "벨라루시 애견미용학원 동탄점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "벨라루시 펫살롱",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 동탄대로시범길 ***, ****호 (청계동, 시범 반도유보라 아이비파크*.*)",
+    "licensed_on": "2018-06-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313768812",
+    "work_type": null,
+    "lat": 37.199174,
+    "lon": 127.114278,
+    "nearest_vet": {
+     "name": "플로동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "afa5d6e5-aaf0-48f4-b7d3-d70e9f159756",
+   "name": "샤인멍",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "af6d041f-3614-4074-a460-70b326a86dec",
+   "name": "샤인멍 노작공원점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샤인멍 노작공원점",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 노작로*길 *, ***호 (반송동)",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.195021,
+    "lon": 127.080646,
+    "nearest_vet": {
+     "name": "누리동물병원",
+     "distance_m": 538
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03258a96-aab4-43e5-a471-d380c3e7d1a0",
+   "name": "손길",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "손길",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로**길 **, ***호 (영천동)",
+    "licensed_on": "2022-08-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.207228,
+    "lon": 127.09664,
+    "nearest_vet": {
+     "name": "동탄봄날동물의료센터",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1a987cb5-f9cd-4b95-b47f-796928f269b3",
+   "name": "시티 독 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "012e449f-dbe0-410e-9445-9c01b2baa736",
+   "name": "쓰담쓰담 그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쓰담쓰담",
+    "match_step": 2,
+    "address": "경기도 화성시 동탄구 동탄순환대로*길 **, ***호 (송동)",
+    "licensed_on": "2024-07-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.165971,
+    "lon": 127.099673,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ee3db3f-9eb6-4237-9a9f-f49eb2e6e61a",
+   "name": "아도라블 (동탄 라크몽점)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아도라블",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로*길 **, 라크몽 E***호 (송동)",
+    "licensed_on": "2024-11-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.166888,
+    "lon": 127.105139,
+    "nearest_vet": {
+     "name": "이프동물의료센터",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d017013b-8a38-4ca3-a8a6-618e116b414d",
+   "name": "앙볼리펫살롱 (동탄점)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "앙볼리펫살롱",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄순환대로 ***, ***호 (영천동)",
+    "licensed_on": "2022-03-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313730725",
+    "work_type": null,
+    "lat": 37.208485,
+    "lon": 127.108238,
+    "nearest_vet": {
+     "name": "파트너 동물의료센터",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e5ad21eb-4d1d-42d0-bf97-366fc220823e",
+   "name": "오아시스펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오아시스펫살롱",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄대로시범길 **, 상가*동 지***호 (청계동, 동탄역시범대원칸타빌아파트)",
+    "licensed_on": "2026-01-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.199069,
+    "lon": 127.105938,
+    "nearest_vet": {
+     "name": "뉴엘동물의료센터",
+     "distance_m": 441
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0e9e29e-0bfc-4b7f-bc5f-a7d3aaf02510",
+   "name": "인스타그램",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "546b8860-ec2f-4be4-95fe-a70fdb999b59",
+   "name": "즐거운애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "즐거운애견미용실",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄공원로*길 **-*, ***호 (반송동)",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180153759",
+    "work_type": null,
+    "lat": 37.20318,
+    "lon": 127.060017,
+    "nearest_vet": {
+     "name": "숲속동물병원",
+     "distance_m": 33
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "47e7bb1d-d9ad-4ac9-b06a-85bfccf91d03",
+   "name": "카카오 채널",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14a5262e-2e04-483f-aa7d-0af47be73d51",
+   "name": "크루멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "크루멍",
+    "match_step": 1,
+    "address": "경기도 화성시 동탄구 동탄역로 ***, *층 L*-***호 (오산동, 동탄역 예미지 시그너스)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.204184,
+    "lon": 127.09688,
+    "nearest_vet": {
+     "name": "24시동탄리더스동물의료원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7acb85b8-543f-4441-b6e0-1dca227f1b1e",
+   "name": "하울링",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "하울링 Howling",
+    "match_step": 4,
+    "address": "경기도 화성시 동탄구 동탄장지천*길 **-*, 와우스퀘어 ***-***호 (장지동)",
+    "licensed_on": "2020-10-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.159116,
+    "lon": 127.104327,
+    "nearest_vet": {
+     "name": "메디스동물병원",
+     "distance_m": 606
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

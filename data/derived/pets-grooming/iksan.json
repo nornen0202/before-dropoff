@@ -1,0 +1,2362 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "iksan",
+  "name": "익산시",
+  "address_prefixes": [
+   "전북특별자치도 익산시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--iksan",
+  "text": "익산 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 36,
+  "registered_open": 25,
+  "registered_not_open": 0,
+  "other_pet_license": 1,
+  "not_in_ledger": 10,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 3,
+   "unverified": 7
+  },
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 24,
+  "registered_not_open": 0,
+  "other_pet_license": 1,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 25,
+   "registered_not_open": 0,
+   "other_pet_license": 1,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "CCTV": 0,
+  "요금표": 1,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "4f37601a-f672-45d3-a3de-d3509504556a",
+   "name": "BG독케어센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4f37601a-f672-45d3-a3de-d3509504556a"
+   ],
+   "names": [
+    "BG독케어센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "BG독케어센터",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로*길 **-* (신동)",
+    "licensed_on": "2021-04-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.966968,
+    "lon": 126.963621,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 1220
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0ab88238-8bf6-47f4-8a9b-cdfcdd84e1b4",
+   "name": "귀엽개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0ab88238-8bf6-47f4-8a9b-cdfcdd84e1b4"
+   ],
+   "names": [
+    "귀엽개"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "귀엽개",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 궁동로 ** (영등동)",
+    "licensed_on": "2019-02-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638322345",
+    "work_type": null,
+    "lat": 35.961818,
+    "lon": 126.980449,
+    "nearest_vet": {
+     "name": "늘봄동물메디컬센터",
+     "distance_m": 340
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d5e4fb6d-fddd-4431-9b86-06bcbe702903",
+   "name": "꼬몽펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d5e4fb6d-fddd-4431-9b86-06bcbe702903"
+   ],
+   "names": [
+    "꼬몽펫살롱"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬몽펫살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로**길 ** (어양동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956308,
+    "lon": 126.978841,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 384
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7ecf4191-f5eb-4bfd-bdcb-3050374aa945",
+   "name": "꼬순내",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7ecf4191-f5eb-4bfd-bdcb-3050374aa945"
+   ],
+   "names": [
+    "꼬순내"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순내",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 고현로**길 ** (모현동*가)",
+    "licensed_on": "2025-09-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.944188,
+    "lon": 126.945301,
+    "nearest_vet": {
+     "name": "퍼피존동물병원",
+     "distance_m": 320
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b1f208d1-b969-45e2-98f2-48df1733ea7f",
+   "name": "댕구르르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1f208d1-b969-45e2-98f2-48df1733ea7f"
+   ],
+   "names": [
+    "댕구르르"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕구르르",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 배산로 ***, 이레빌딩 *층 (모현동*가)",
+    "licensed_on": "2026-09-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.952139,
+    "lon": 126.941007,
+    "nearest_vet": {
+     "name": "익산산업동물병원",
+     "distance_m": 171
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "22ad8df5-6463-4f31-b90e-ba3a9f57430f",
+   "name": "댕댕이 치장실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "22ad8df5-6463-4f31-b90e-ba3a9f57430f"
+   ],
+   "names": [
+    "댕댕이 치장실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이 치장실",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로**길 *, 코아루디펠리체 상가 *층 ***호 (마동)",
+    "licensed_on": "2022-11-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.946011,
+    "lon": 126.964047,
+    "nearest_vet": {
+     "name": "전북동물의료센터",
+     "distance_m": 527
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "48b751b7-687a-4af8-998d-56613ab4f84c",
+   "name": "더예뻐지개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "48b751b7-687a-4af8-998d-56613ab4f84c"
+   ],
+   "names": [
+    "더예뻐지개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더 예뻐지개",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 학곤로 ***-*, ***호 (송학동, 송학 지안리즈)",
+    "licensed_on": "2025-08-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.940567,
+    "lon": 126.929262,
+    "nearest_vet": {
+     "name": "유스동물병원",
+     "distance_m": 820
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "da28d5d6-3d38-4f25-880d-b06937dd0b48",
+   "name": "도그프렌즈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "da28d5d6-3d38-4f25-880d-b06937dd0b48"
+   ],
+   "names": [
+    "도그프렌즈"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그프렌즈",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로**길 **-** (영등동)",
+    "licensed_on": "2018-08-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638355566",
+    "work_type": null,
+    "lat": 35.963163,
+    "lon": 126.980393,
+    "nearest_vet": {
+     "name": "늘봄동물메디컬센터",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b8108186-1f62-4764-8818-0d49752eec51",
+   "name": "멍동이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b8108186-1f62-4764-8818-0d49752eec51"
+   ],
+   "names": [
+    "멍동이네"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍동이네",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 평동로 *** (동산동)",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.928303,
+    "lon": 126.961211,
+    "nearest_vet": {
+     "name": "동물진료법인하림애니멀클리닉센터",
+     "distance_m": 1026
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e1d4a08f-e2e8-4384-b337-ebb3d1d32657",
+   "name": "멍멍살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e1d4a08f-e2e8-4384-b337-ebb3d1d32657"
+   ],
+   "names": [
+    "멍멍살롱"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로**길 **, 멍멍살롱 (어양동)",
+    "licensed_on": "2019-04-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956706,
+    "lon": 126.978818,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 361
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c577fd9f-f685-4312-9ed7-60d432c6d289",
+   "name": "모현동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c577fd9f-f685-4312-9ed7-60d432c6d289"
+   ],
+   "names": [
+    "모현동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모현동물병원",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로*길 * (모현동*가)",
+    "licensed_on": "2018-10-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638555975",
+    "work_type": null,
+    "lat": 35.948264,
+    "lon": 126.943217,
+    "nearest_vet": {
+     "name": "모현동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b36882fd-0bf1-4e52-b8c0-054ce586fd17",
+   "name": "몽하스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b36882fd-0bf1-4e52-b8c0-054ce586fd17"
+   ],
+   "names": [
+    "몽하스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽하스",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로**길 **, 우미아파트 *층 ***호 (어양동)",
+    "licensed_on": "2022-02-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.955346,
+    "lon": 126.988048,
+    "nearest_vet": {
+     "name": "에버그린 펫 클리닉",
+     "distance_m": 271
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d539420c-7c3c-441b-820d-5f6865949477",
+   "name": "쁘띠멍살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d539420c-7c3c-441b-820d-5f6865949477"
+   ],
+   "names": [
+    "쁘띠멍살롱"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로**길 *, ***호 (모현동*가)",
+    "licensed_on": "2020-08-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.947483,
+    "lon": 126.945724,
+    "nearest_vet": {
+     "name": "모현동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bf3b7362-dfba-4157-8b4d-f5ec99cc2afd",
+   "name": "순이순이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bf3b7362-dfba-4157-8b4d-f5ec99cc2afd"
+   ],
+   "names": [
+    "순이순이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "순이순이",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 서동로*길 ** (동산동)",
+    "licensed_on": "2026-08-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.931122,
+    "lon": 126.959737,
+    "nearest_vet": {
+     "name": "동물진료법인하림애니멀클리닉센터",
+     "distance_m": 707
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "200c37a6-1204-474b-81bd-117233cb3459",
+   "name": "슈가펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "200c37a6-1204-474b-81bd-117233cb3459"
+   ],
+   "names": [
+    "슈가펫살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "슈가펫살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 하나로 ***, 쌍용아파트(상가) ***동 ***호 (어양동)",
+    "licensed_on": "2024-11-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.952694,
+    "lon": 126.982304,
+    "nearest_vet": {
+     "name": "에버그린 펫 클리닉",
+     "distance_m": 500
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4900e0c6-43dd-45c7-847d-b315d646fc9a",
+   "name": "싹독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4900e0c6-43dd-45c7-847d-b315d646fc9a"
+   ],
+   "names": [
+    "싹독"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "싹독",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 하나로*길 *, *층 (어양동)",
+    "licensed_on": "2022-11-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.959603,
+    "lon": 126.982732,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 143
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fdbf256e-4209-489d-b455-a040c7e7969d",
+   "name": "애견보육센터 하늘개린이집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fdbf256e-4209-489d-b455-a040c7e7969d"
+   ],
+   "names": [
+    "애견보육센터 하늘개린이집"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애견보육센터 하늘개린이집",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 함열읍 익산대로 ****",
+    "licensed_on": "2019-12-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.076712,
+    "lon": 126.967791,
+    "nearest_vet": {
+     "name": "진수동물병원",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f4a279ba-96d4-4377-9253-e1f453e970f8",
+   "name": "애견카페 그르르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f4a279ba-96d4-4377-9253-e1f453e970f8"
+   ],
+   "names": [
+    "애견카페 그르르"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그르르",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로 ****, 그르르 지하 *층 (석왕동)",
+    "licensed_on": "2023-11-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.971531,
+    "lon": 127.025351,
+    "nearest_vet": {
+     "name": "우리들동물병원",
+     "distance_m": 3170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1d2b5773-2ff3-4d3f-8b99-e8ab7107ea7c",
+   "name": "야옹아 멍멍해봐(야멍펫케어시스템)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1d2b5773-2ff3-4d3f-8b99-e8ab7107ea7c",
+    "eeffadf3-3907-4962-bcd8-e5de61f933ae"
+   ],
+   "names": [
+    "야옹아 멍멍해봐(야멍펫케어시스템)",
+    "야옹아멍멍해봐(전북 익산점)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "야옹아멍멍해봐(전북 익산점)",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 인북로 ***, 코리아나빌딩 (갈산동)",
+    "licensed_on": "2018-08-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638359080",
+    "work_type": null,
+    "lat": 35.938895,
+    "lon": 126.953532,
+    "nearest_vet": {
+     "name": "이리서울동물병원",
+     "distance_m": 295
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "dd623763-d266-432d-b743-d25faeb4a70a",
+   "name": "예쁘고멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dd623763-d266-432d-b743-d25faeb4a70a"
+   ],
+   "names": [
+    "예쁘고멍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "예쁘고멍",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로*길 ***-** (모현동*가)",
+    "licensed_on": "2023-05-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956803,
+    "lon": 126.939421,
+    "nearest_vet": {
+     "name": "익산산업동물병원",
+     "distance_m": 627
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f472c09a-82e8-4f73-9d1e-ff4f19db67b5",
+   "name": "파트라슈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f472c09a-82e8-4f73-9d1e-ff4f19db67b5"
+   ],
+   "names": [
+    "파트라슈"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "파트라슈",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 서동로 **, 파트라슈 (동산동)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638571356",
+    "work_type": null,
+    "lat": 35.932682,
+    "lon": 126.960157,
+    "nearest_vet": {
+     "name": "동물진료법인하림애니멀클리닉센터",
+     "distance_m": 534
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "dd20e085-55e1-4102-9ef3-ee06d46f3ef7",
+   "name": "퍼피데이 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dd20e085-55e1-4102-9ef3-ee06d46f3ef7"
+   ],
+   "names": [
+    "퍼피데이 애견미용실"
+   ],
+   "mentions_4w": 15,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피데이",
+    "match_step": 2,
+    "address": "전북특별자치도 익산시 부송로 **, 푸른솔아파트 상가 *층 (부송동)",
+    "licensed_on": "2026-01-09",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956792,
+    "lon": 126.991816,
+    "nearest_vet": {
+     "name": "휴안과동물병원",
+     "distance_m": 446
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4bfeeeb4-1c33-4d28-9b37-7c9643a4abb5",
+   "name": "페르시안캣",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4bfeeeb4-1c33-4d28-9b37-7c9643a4abb5"
+   ],
+   "names": [
+    "페르시안캣"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "페르시안캣",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 익산대로**길 *, 페르시안캣 (남중동)",
+    "licensed_on": "2018-06-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075713361",
+    "work_type": null,
+    "lat": 35.949664,
+    "lon": 126.951307,
+    "nearest_vet": {
+     "name": "금강동물병원",
+     "distance_m": 633
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "47e6b5ac-4050-4a63-bbb0-99ddb1e70de0",
+   "name": "퐁이네애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "47e6b5ac-4050-4a63-bbb0-99ddb1e70de0"
+   ],
+   "names": [
+    "퐁이네애견"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퐁이네 애견",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로 **, 대성열쇠 (모현동*가)",
+    "licensed_on": "2018-09-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638415358",
+    "work_type": null,
+    "lat": 35.950423,
+    "lon": 126.935306,
+    "nearest_vet": {
+     "name": "유스동물병원",
+     "distance_m": 404
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b0c536da-78ba-4e6c-bacf-96486c52bdd5",
+   "name": "유앤독 U&Dog",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "b0c536da-78ba-4e6c-bacf-96486c52bdd5"
+   ],
+   "names": [
+    "유앤독 U&Dog"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "유앤독",
+    "match_step": 0,
+    "address": "전북특별자치도 익산시 동서로**길 **-*, 보보스 (신동)",
+    "licensed_on": "2018-08-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.961575,
+    "lon": 126.958245,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 1268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "dd20e085-55e1-4102-9ef3-ee06d46f3ef7",
+   "name": "퍼피데이 애견미용실",
+   "mentions_4w": 15,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피데이",
+    "match_step": 2,
+    "address": "전북특별자치도 익산시 부송로 **, 푸른솔아파트 상가 *층 (부송동)",
+    "licensed_on": "2026-01-09",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956792,
+    "lon": 126.991816,
+    "nearest_vet": {
+     "name": "휴안과동물병원",
+     "distance_m": 446
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7ecf4191-f5eb-4bfd-bdcb-3050374aa945",
+   "name": "꼬순내",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬순내",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 고현로**길 ** (모현동*가)",
+    "licensed_on": "2025-09-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.944188,
+    "lon": 126.945301,
+    "nearest_vet": {
+     "name": "퍼피존동물병원",
+     "distance_m": 320
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ab88238-8bf6-47f4-8a9b-cdfcdd84e1b4",
+   "name": "귀엽개",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "귀엽개",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 궁동로 ** (영등동)",
+    "licensed_on": "2019-02-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638322345",
+    "work_type": null,
+    "lat": 35.961818,
+    "lon": 126.980449,
+    "nearest_vet": {
+     "name": "늘봄동물메디컬센터",
+     "distance_m": 340
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "- **귀엽개 — 영등동**: **1:1 예약제**로 운영한다고 안내하고, 견종·피부 특성에 맞춘 샴푸를 사용한다고 해요."
+    }
+   ]
+  },
+  {
+   "id": "d5e4fb6d-fddd-4431-9b86-06bcbe702903",
+   "name": "꼬몽펫살롱",
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬몽펫살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로**길 ** (어양동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956308,
+    "lon": 126.978841,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 384
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e1d4a08f-e2e8-4384-b337-ebb3d1d32657",
+   "name": "멍멍살롱",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로**길 **, 멍멍살롱 (어양동)",
+    "licensed_on": "2019-04-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956706,
+    "lon": 126.978818,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 361
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4bfeeeb4-1c33-4d28-9b37-7c9643a4abb5",
+   "name": "페르시안캣",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "페르시안캣",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 익산대로**길 *, 페르시안캣 (남중동)",
+    "licensed_on": "2018-06-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075713361",
+    "work_type": null,
+    "lat": 35.949664,
+    "lon": 126.951307,
+    "nearest_vet": {
+     "name": "금강동물병원",
+     "distance_m": 633
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b8108186-1f62-4764-8818-0d49752eec51",
+   "name": "멍동이네",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍동이네",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 평동로 *** (동산동)",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.928303,
+    "lon": 126.961211,
+    "nearest_vet": {
+     "name": "동물진료법인하림애니멀클리닉센터",
+     "distance_m": 1026
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4900e0c6-43dd-45c7-847d-b315d646fc9a",
+   "name": "싹독",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "싹독",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 하나로*길 *, *층 (어양동)",
+    "licensed_on": "2022-11-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.959603,
+    "lon": 126.982732,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 143
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d539420c-7c3c-441b-820d-5f6865949477",
+   "name": "쁘띠멍살롱",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로**길 *, ***호 (모현동*가)",
+    "licensed_on": "2020-08-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.947483,
+    "lon": 126.945724,
+    "nearest_vet": {
+     "name": "모현동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 쁘띠멍살롱 | 예민하고 겁 많은 강아지에게 추천, 스트레스 최소화 | 모현동 위치, 100% 예약제 |"
+    }
+   ]
+  },
+  {
+   "id": "47e6b5ac-4050-4a63-bbb0-99ddb1e70de0",
+   "name": "퐁이네애견",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퐁이네 애견",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로 **, 대성열쇠 (모현동*가)",
+    "licensed_on": "2018-09-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638415358",
+    "work_type": null,
+    "lat": 35.950423,
+    "lon": 126.935306,
+    "nearest_vet": {
+     "name": "유스동물병원",
+     "distance_m": 404
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "607345ab-f7c4-4ae6-9ee5-e81f6458a78a",
+   "name": "헬로멍",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69eb50d9-3c18-48f2-81e0-b0058f94a8f4",
+   "name": "네이버 지도",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "200c37a6-1204-474b-81bd-117233cb3459",
+   "name": "슈가펫살롱",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "슈가펫살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 하나로 ***, 쌍용아파트(상가) ***동 ***호 (어양동)",
+    "licensed_on": "2024-11-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.952694,
+    "lon": 126.982304,
+    "nearest_vet": {
+     "name": "에버그린 펫 클리닉",
+     "distance_m": 500
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dd623763-d266-432d-b743-d25faeb4a70a",
+   "name": "예쁘고멍",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "예쁘고멍",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로*길 ***-** (모현동*가)",
+    "licensed_on": "2023-05-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.956803,
+    "lon": 126.939421,
+    "nearest_vet": {
+     "name": "익산산업동물병원",
+     "distance_m": 627
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "- 예쁘고멍 (모현동): 강아지의 안전과 스트레스 최소화를 최우선으로 100% 예약제 및 1:1 상담을 진행합니다."
+    }
+   ]
+  },
+  {
+   "id": "d5a4c055-5316-43a3-8bbf-8bf576f81b6d",
+   "name": "쥬티펫 익산점",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "645a8090-7cf7-469a-8b90-927252e3d279",
+   "name": "Instagram",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "da28d5d6-3d38-4f25-880d-b06937dd0b48",
+   "name": "도그프렌즈",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그프렌즈",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로**길 **-** (영등동)",
+    "licensed_on": "2018-08-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638355566",
+    "work_type": null,
+    "lat": 35.963163,
+    "lon": 126.980393,
+    "nearest_vet": {
+     "name": "늘봄동물메디컬센터",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "48b751b7-687a-4af8-998d-56613ab4f84c",
+   "name": "더예뻐지개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더 예뻐지개",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 학곤로 ***-*, ***호 (송학동, 송학 지안리즈)",
+    "licensed_on": "2025-08-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.940567,
+    "lon": 126.929262,
+    "nearest_vet": {
+     "name": "유스동물병원",
+     "distance_m": 820
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "22ad8df5-6463-4f31-b90e-ba3a9f57430f",
+   "name": "댕댕이 치장실",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이 치장실",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로**길 *, 코아루디펠리체 상가 *층 ***호 (마동)",
+    "licensed_on": "2022-11-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.946011,
+    "lon": 126.964047,
+    "nearest_vet": {
+     "name": "전북동물의료센터",
+     "distance_m": 527
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7af1b2e7-af24-4b16-a42b-43e0600a4c95",
+   "name": "잇츠로빈",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2fa486ff-33d4-455c-986a-6812d592ae0b",
+   "name": "카카오맵",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f472c09a-82e8-4f73-9d1e-ff4f19db67b5",
+   "name": "파트라슈",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "파트라슈",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 서동로 **, 파트라슈 (동산동)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638571356",
+    "work_type": null,
+    "lat": 35.932682,
+    "lon": 126.960157,
+    "nearest_vet": {
+     "name": "동물진료법인하림애니멀클리닉센터",
+     "distance_m": 534
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4f37601a-f672-45d3-a3de-d3509504556a",
+   "name": "BG독케어센터",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "BG독케어센터",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로*길 **-* (신동)",
+    "licensed_on": "2021-04-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.966968,
+    "lon": 126.963621,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 1220
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d758cca7-7f4e-40ec-9e46-c915ebecdd66",
+   "name": "당근마켓",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b1f208d1-b969-45e2-98f2-48df1733ea7f",
+   "name": "댕구르르",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕구르르",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 배산로 ***, 이레빌딩 *층 (모현동*가)",
+    "licensed_on": "2026-09-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.952139,
+    "lon": 126.941007,
+    "nearest_vet": {
+     "name": "익산산업동물병원",
+     "distance_m": 171
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c577fd9f-f685-4312-9ed7-60d432c6d289",
+   "name": "모현동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "모현동물병원",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 선화로*길 * (모현동*가)",
+    "licensed_on": "2018-10-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638555975",
+    "work_type": null,
+    "lat": 35.948264,
+    "lon": 126.943217,
+    "nearest_vet": {
+     "name": "모현동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b36882fd-0bf1-4e52-b8c0-054ce586fd17",
+   "name": "몽하스",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽하스",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로**길 **, 우미아파트 *층 ***호 (어양동)",
+    "licensed_on": "2022-02-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.955346,
+    "lon": 126.988048,
+    "nearest_vet": {
+     "name": "에버그린 펫 클리닉",
+     "distance_m": 271
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bf3b7362-dfba-4157-8b4d-f5ec99cc2afd",
+   "name": "순이순이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "순이순이",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 서동로*길 ** (동산동)",
+    "licensed_on": "2026-08-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.931122,
+    "lon": 126.959737,
+    "nearest_vet": {
+     "name": "동물진료법인하림애니멀클리닉센터",
+     "distance_m": 707
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "320f6af1-307d-44f9-bc51-a2816768436c",
+   "name": "스타일멍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "007d5f70-0668-46b2-b90b-cf4a32aae863",
+   "name": "아프리카",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fdbf256e-4209-489d-b455-a040c7e7969d",
+   "name": "애견보육센터 하늘개린이집",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애견보육센터 하늘개린이집",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 함열읍 익산대로 ****",
+    "licensed_on": "2019-12-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.076712,
+    "lon": 126.967791,
+    "nearest_vet": {
+     "name": "진수동물병원",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "대부분의 1:1 애견미용실은 사전 예약제로 운영되며, 털 엉킴 정도나 견종·무게에 따라 추가 요금 및 소요 시간이 달라집니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- 애견보육센터 하늘개린이집: 애견미용뿐만 아니라 애견유치원, 호텔, 펫택시(픽업)까지 한 번에 이용할 수 있는 토탈 케어 센터입니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "익산 시내권에서는 거리가 다소 있지만, 휴가철 호텔링과 미용을 함께 맡기거나 자차 이동이 어려워 픽업 서비스가 필요할 때 대안이 됩니다."
+    }
+   ]
+  },
+  {
+   "id": "f4a279ba-96d4-4377-9253-e1f453e970f8",
+   "name": "애견카페 그르르",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그르르",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 무왕로 ****, 그르르 지하 *층 (석왕동)",
+    "licensed_on": "2023-11-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.971531,
+    "lon": 127.025351,
+    "nearest_vet": {
+     "name": "우리들동물병원",
+     "distance_m": 3170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1d2b5773-2ff3-4d3f-8b99-e8ab7107ea7c",
+   "name": "야옹아 멍멍해봐(야멍펫케어시스템)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "야옹아멍멍해봐(전북 익산점)",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 인북로 ***, 코리아나빌딩 (갈산동)",
+    "licensed_on": "2018-08-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638359080",
+    "work_type": null,
+    "lat": 35.938895,
+    "lon": 126.953532,
+    "nearest_vet": {
+     "name": "이리서울동물병원",
+     "distance_m": 295
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eeffadf3-3907-4962-bcd8-e5de61f933ae",
+   "name": "야옹아멍멍해봐(전북 익산점)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "야옹아멍멍해봐(전북 익산점)",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 인북로 ***, 코리아나빌딩 (갈산동)",
+    "licensed_on": "2018-08-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638359080",
+    "work_type": null,
+    "lat": 35.938895,
+    "lon": 126.953532,
+    "nearest_vet": {
+     "name": "이리서울동물병원",
+     "distance_m": 295
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0c536da-78ba-4e6c-bacf-96486c52bdd5",
+   "name": "유앤독 U&Dog",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "유앤독",
+    "match_step": 0,
+    "address": "전북특별자치도 익산시 동서로**길 **-*, 보보스 (신동)",
+    "licensed_on": "2018-08-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.961575,
+    "lon": 126.958245,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 1268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "같은 이름을 적은 호텔 답의 동서로19길과 등록 도로(동서로**길, 신동)가 맞는 \"유앤독\"이 위탁관리업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "b9c7dde8-12c6-45a4-afa0-ebaef56bd20a",
+   "name": "카카오 채널",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

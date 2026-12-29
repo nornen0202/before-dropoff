@@ -1,0 +1,4102 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "jeju",
+  "name": "제주특별자치도",
+  "address_prefixes": [
+   "제주특별자치도"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--jeju",
+  "text": "제주 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 57,
+  "registered_open": 43,
+  "registered_not_open": 5,
+  "other_pet_license": 0,
+  "not_in_ledger": 8,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 8
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 42,
+  "registered_not_open": 5,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 43,
+   "registered_not_open": 5,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 3,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "a00af5d7-afd7-493f-83b9-9102621924c8",
+   "name": "599애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "a00af5d7-afd7-493f-83b9-9102621924c8"
+   ],
+   "names": [
+    "599애견미용"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫599",
+    "match_step": 0,
+    "address": "제주특별자치도 제주시 한라대학로 *** (노형동)",
+    "licensed_on": "2025-10-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.475539,
+    "lon": 126.482931,
+    "nearest_vet": {
+     "name": "호호동물병원",
+     "distance_m": 380
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ab11963d-44d0-4bc7-b977-27ab0225c082",
+   "name": "강삼지 강아지 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ab11963d-44d0-4bc7-b977-27ab0225c082"
+   ],
+   "names": [
+    "강삼지 강아지 미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강삼지 강아지 미용실",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 사계남로 **-**",
+    "licensed_on": "2023-05-08",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.22613,
+    "lon": 126.296723,
+    "nearest_vet": {
+     "name": "케어팜동물병원",
+     "distance_m": 912
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "33c281bc-6c3d-4b55-a182-b1177b741e33",
+   "name": "강아지미용실_편안",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "33c281bc-6c3d-4b55-a182-b1177b741e33"
+   ],
+   "names": [
+    "강아지미용실_편안"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지미용실_편안",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 우평로 **-*, ***호 (도평동)",
+    "licensed_on": "2025-04-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.478998,
+    "lon": 126.461286,
+    "nearest_vet": {
+     "name": "노형 꿈 동물병원",
+     "distance_m": 665
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "66427d7d-b841-4be0-8752-e169b9440c09",
+   "name": "개미남",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "66427d7d-b841-4be0-8752-e169b9440c09",
+    "6abf9e58-1b74-45e3-91e5-98e6ae4aa480"
+   ],
+   "names": [
+    "개미남",
+    "개미남(개미용하는남자)"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개미남",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 구산로 **, ***호 (아라일동)",
+    "licensed_on": "2022-10-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.483031,
+    "lon": 126.537988,
+    "nearest_vet": {
+     "name": "힘찬동물메디컬센터",
+     "distance_m": 389
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "715b7902-3d7a-435b-9833-e88af74626ee",
+   "name": "구름이펫미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "715b7902-3d7a-435b-9833-e88af74626ee"
+   ],
+   "names": [
+    "구름이펫미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "구름이 펫 미용샵",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 도남로 **, *층 (도남동)",
+    "licensed_on": "2022-09-05",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.496031,
+    "lon": 126.527115,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 517
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7d8a46bc-7b96-4cc8-8628-437fe3cc8c69",
+   "name": "굿독애견미용클럽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7d8a46bc-7b96-4cc8-8628-437fe3cc8c69"
+   ],
+   "names": [
+    "굿독애견미용클럽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "굿독 애견미용클럽",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서사로 **, *층 *호 (삼도이동)",
+    "licensed_on": "2018-09-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.50499,
+    "lon": 126.520151,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 99
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "509e00d8-461c-4624-96bd-52cceb9a7dd5",
+   "name": "그루밍 다올",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "509e00d8-461c-4624-96bd-52cceb9a7dd5"
+   ],
+   "names": [
+    "그루밍 다올"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 다올(grooming daol)",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 귀아랑길 **, *층 (연동)",
+    "licensed_on": "2022-06-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.491001,
+    "lon": 126.497551,
+    "nearest_vet": {
+     "name": "웰니스 동물병원",
+     "distance_m": 594
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b861e3a0-7d26-4c66-9818-e045cafff203",
+   "name": "그루밍 제주",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "b861e3a0-7d26-4c66-9818-e045cafff203"
+   ],
+   "names": [
+    "그루밍 제주"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍제주",
+    "match_step": 0,
+    "address": "제주특별자치도 서귀포시 천제연로 *** (회수동)",
+    "licensed_on": "2020-01-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.252529,
+    "lon": 126.442793,
+    "nearest_vet": {
+     "name": "중문동물병원",
+     "distance_m": 922
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c6afc43b-bf02-4912-b6c8-e829dfb6bf02",
+   "name": "꼬망스펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c6afc43b-bf02-4912-b6c8-e829dfb6bf02"
+   ],
+   "names": [
+    "꼬망스펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬망스펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 광평중길 **, *층 (노형동)",
+    "licensed_on": "2019-10-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0649029889",
+    "work_type": null,
+    "lat": 33.480093,
+    "lon": 126.468327,
+    "nearest_vet": {
+     "name": "노형 꿈 동물병원",
+     "distance_m": 552
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "40b63e73-a2f5-48c3-b385-aee2de869ced",
+   "name": "내일더예쁘개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "40b63e73-a2f5-48c3-b385-aee2de869ced"
+   ],
+   "names": [
+    "내일더예쁘개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "내일더예쁘개",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 중산간동로 ****, *층 (서호동)",
+    "licensed_on": "2019-04-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0649018777",
+    "work_type": null,
+    "lat": 33.261117,
+    "lon": 126.52425,
+    "nearest_vet": {
+     "name": "정든동물병원",
+     "distance_m": 1640
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "52b03a08-3a5c-4ee5-bb7a-8bb4caa179a9",
+   "name": "놀멍자멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "52b03a08-3a5c-4ee5-bb7a-8bb4caa179a9"
+   ],
+   "names": [
+    "놀멍자멍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "놀멍자멍",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 사계로***번길 **-**, 라온제나 지하*층 ***호",
+    "licensed_on": "2025-05-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.242438,
+    "lon": 126.304972,
+    "nearest_vet": {
+     "name": "케어팜동물병원",
+     "distance_m": 1742
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "21b9a5ce-a23e-4d10-aaa2-c27e27d3d65f",
+   "name": "댕그르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "21b9a5ce-a23e-4d10-aaa2-c27e27d3d65f"
+   ],
+   "names": [
+    "댕그르"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그르",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 원남*길 **, *층 ***호 (도남동)",
+    "licensed_on": "2026-02-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484854,
+    "lon": 126.52978,
+    "nearest_vet": {
+     "name": "힘찬동물메디컬센터",
+     "distance_m": 880
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d3aa6a31-b1ae-46b2-a6ba-72be3a1bad11",
+   "name": "댕댕살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d3aa6a31-b1ae-46b2-a6ba-72be3a1bad11"
+   ],
+   "names": [
+    "댕댕살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕살롱",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 신대로**길 **, ***호 (연동, 연동 한양아트빌)",
+    "licensed_on": "2018-09-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647477728",
+    "work_type": null,
+    "lat": 33.487648,
+    "lon": 126.493626,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 197
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c5f833c1-0535-48db-a734-d5f431cd78a4",
+   "name": "댕댕샤워",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c5f833c1-0535-48db-a734-d5f431cd78a4"
+   ],
+   "names": [
+    "댕댕샤워"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕샤워",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 애월읍 하귀*길 **-*, *층",
+    "licensed_on": "2021-07-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.482804,
+    "lon": 126.414777,
+    "nearest_vet": {
+     "name": "제주 길동물병원",
+     "distance_m": 314
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8dd5cabb-03e0-4da6-a0f8-097c6c2f5c76",
+   "name": "도곤도곤 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8dd5cabb-03e0-4da6-a0f8-097c6c2f5c76"
+   ],
+   "names": [
+    "도곤도곤 애견미용실"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도곤도곤 애견미용실",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 성신로*길 **, *층 ***호 (연동)",
+    "licensed_on": "2021-11-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.491851,
+    "lon": 126.487724,
+    "nearest_vet": {
+     "name": "제주동물메디컬센터",
+     "distance_m": 35
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "07720256-69f7-4ae5-9cd8-a61a8bef5096",
+   "name": "도도펫 (애견미용실)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "07720256-69f7-4ae5-9cd8-a61a8bef5096"
+   ],
+   "names": [
+    "도도펫 (애견미용실)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도도펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 우령*길 **-**, 도도빌 *층층 (외도일동)",
+    "licensed_on": "2021-07-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.485363,
+    "lon": 126.42825,
+    "nearest_vet": {
+     "name": "백록동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d0ff03a8-1d2c-4cb4-912e-b06b02344699",
+   "name": "두나의하루",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d0ff03a8-1d2c-4cb4-912e-b06b02344699"
+   ],
+   "names": [
+    "두나의하루"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "두나의 하루",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 남성로 **, *층 (용담일동)",
+    "licensed_on": "2025-06-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.50368,
+    "lon": 126.512761,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 688
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a583c109-0ece-4e7e-b3f0-a1173007f4a4",
+   "name": "드림펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a583c109-0ece-4e7e-b3f0-a1173007f4a4"
+   ],
+   "names": [
+    "드림펫"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "드림펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월광로 **, *층 (노형동)",
+    "licensed_on": "2018-09-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484166,
+    "lon": 126.464912,
+    "nearest_vet": {
+     "name": "노형 꿈 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "76d122c6-3d65-4580-a512-bc3962e1bc19",
+   "name": "로운 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "76d122c6-3d65-4580-a512-bc3962e1bc19"
+   ],
+   "names": [
+    "로운 그루밍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "제주애견미용 로운",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 한라대학로 **, *층 (노형동)",
+    "licensed_on": "2026-06-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.476535,
+    "lon": 126.478386,
+    "nearest_vet": {
+     "name": "신제주동물병원",
+     "distance_m": 671
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "75995999-39dd-40cf-a92d-46ed171762db",
+   "name": "만마루펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "75995999-39dd-40cf-a92d-46ed171762db"
+   ],
+   "names": [
+    "만마루펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "만마루펫살롱",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 아란*길 **, ***호 (아라일동)",
+    "licensed_on": "2025-12-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.474904,
+    "lon": 126.542483,
+    "nearest_vet": {
+     "name": "나아라 동물병원",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2653c082-a0a3-40b7-b228-c9e10c975cff",
+   "name": "멍바우",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2653c082-a0a3-40b7-b228-c9e10c975cff"
+   ],
+   "names": [
+    "멍바우"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍바우",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 진남로**길 **, *층 (화북일동)",
+    "licensed_on": "2023-11-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.52316,
+    "lon": 126.567112,
+    "nearest_vet": {
+     "name": "호크마 동물병원",
+     "distance_m": 567
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "87a4e891-1ff9-4878-9747-2eaada70d654",
+   "name": "몽story",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "87a4e891-1ff9-4878-9747-2eaada70d654"
+   ],
+   "names": [
+    "몽story"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽story",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 애월읍 하귀*길 **, *층 ***호",
+    "licensed_on": "2022-01-18",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647119979",
+    "work_type": null,
+    "lat": 33.48406,
+    "lon": 126.416028,
+    "nearest_vet": {
+     "name": "제주 길동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a4f7ca54-cde6-41fb-9215-3a3a5987f4c7",
+   "name": "몽블리 펫샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a4f7ca54-cde6-41fb-9215-3a3a5987f4c7"
+   ],
+   "names": [
+    "몽블리 펫샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽블리 펫샵",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 녹차분재로 **, *층",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.289368,
+    "lon": 126.302044,
+    "nearest_vet": {
+     "name": "정직한 동물병원",
+     "distance_m": 2413
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a0fdcf6a-1edb-422c-992d-82870fdd5965",
+   "name": "몽실몽실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a0fdcf6a-1edb-422c-992d-82870fdd5965"
+   ],
+   "names": [
+    "몽실몽실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실몽실",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 남광로*길 **-*, *층 (이도이동)",
+    "licensed_on": "2026-01-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.49123,
+    "lon": 126.538548,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 88
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "390873aa-09a6-42ae-b40e-6e984a4481d4",
+   "name": "몽쥬르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "390873aa-09a6-42ae-b40e-6e984a4481d4"
+   ],
+   "names": [
+    "몽쥬르"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬르",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 신설로 **, ***동 B***호 (이도이동, 한일베라체아파트)",
+    "licensed_on": "2023-04-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.492998,
+    "lon": 126.547341,
+    "nearest_vet": {
+     "name": "해밀동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ad6f1ba1-7d61-45d4-93c2-583b33a39baf",
+   "name": "미나그루밍 (제주)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "ad6f1ba1-7d61-45d4-93c2-583b33a39baf"
+   ],
+   "names": [
+    "미나그루밍 (제주)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "mina grooming (미나그루밍)",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 한림읍 한림해안로 ***",
+    "licensed_on": "2022-01-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.413478,
+    "lon": 126.259892,
+    "nearest_vet": {
+     "name": "한수풀동물병원",
+     "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0af9900e-5c7c-4b3e-9ab4-60f8d74963b8",
+   "name": "산책가개애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0af9900e-5c7c-4b3e-9ab4-60f8d74963b8"
+   ],
+   "names": [
+    "산책가개애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "산책가개",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 ****로 ****, *층 (노형동)",
+    "licensed_on": "2023-05-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.473823,
+    "lon": 126.483741,
+    "nearest_vet": {
+     "name": "호호동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2a43c253-fc79-443a-8d53-8078d58d1b83",
+   "name": "슈몽슈몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2a43c253-fc79-443a-8d53-8078d58d1b83"
+   ],
+   "names": [
+    "슈몽슈몽"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "슈몽슈몽",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 우정로**길 **, *층 (외도일동)",
+    "licensed_on": "2022-12-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484846,
+    "lon": 126.429641,
+    "nearest_vet": {
+     "name": "백록동물병원",
+     "distance_m": 237
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0410451d-053a-484e-ad86-e3732adbf5f7",
+   "name": "아꼬미",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "0410451d-053a-484e-ad86-e3732adbf5f7"
+   ],
+   "names": [
+    "아꼬미"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아꼬미 제주 강아지유치원 & 미용케어",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 서사로 **, 삼성리빙프라자 제주삼도점 *층 (삼도일동)",
+    "licensed_on": "2026-07-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.509876,
+    "lon": 126.519536,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8e980ea6-8424-46d1-8094-18121574c4fb",
+   "name": "아코코",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8e980ea6-8424-46d1-8094-18121574c4fb"
+   ],
+   "names": [
+    "아코코"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아코코",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서광로**길 ** (이도일동, 광양미화연립주택)",
+    "licensed_on": "2020-04-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.501745,
+    "lon": 126.526767,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ee3637ec-38fb-491e-aeea-5a8b64b24fce",
+   "name": "안녕, 상이 친구들",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "ee3637ec-38fb-491e-aeea-5a8b64b24fce"
+   ],
+   "names": [
+    "안녕, 상이 친구들"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "안녕, 상이 친구들!",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 아란*길 **, *층층 (아라일동, 미빌딩)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.474239,
+    "lon": 126.540376,
+    "nearest_vet": {
+     "name": "나아라 동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "5a93b2a1-b4d1-4c74-baf0-975d51b32a3d",
+   "name": "앙리젤",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5a93b2a1-b4d1-4c74-baf0-975d51b32a3d"
+   ],
+   "names": [
+    "앙리젤"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "앙리젤",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 노형**길 **, *층 (노형동)",
+    "licensed_on": "2021-11-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.482632,
+    "lon": 126.480494,
+    "nearest_vet": {
+     "name": "신제주동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d3589db7-ce8d-401a-a2ff-d09838ead899",
+   "name": "요술강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d3589db7-ce8d-401a-a2ff-d09838ead899"
+   ],
+   "names": [
+    "요술강아지"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "요술강아지",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월랑로 * (노형동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.486926,
+    "lon": 126.478014,
+    "nearest_vet": {
+     "name": "예서동물병원",
+     "distance_m": 295
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ccbd893c-3f2d-44eb-8fdf-c9ddeeba9349",
+   "name": "위드더독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ccbd893c-3f2d-44eb-8fdf-c9ddeeba9349"
+   ],
+   "names": [
+    "위드더독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "위드 더 독",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 복지로북길 **, *층 (도남동)",
+    "licensed_on": "2023-10-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.489144,
+    "lon": 126.523418,
+    "nearest_vet": {
+     "name": "서사라동물병원",
+     "distance_m": 1165
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b13b0dec-1cc5-42b7-a8f7-efa2ec0b283e",
+   "name": "절세미견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b13b0dec-1cc5-42b7-a8f7-efa2ec0b283e"
+   ],
+   "names": [
+    "절세미견"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "절세미견",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 성산읍 신양로 **",
+    "licensed_on": "2019-05-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.436219,
+    "lon": 126.918553,
+    "nearest_vet": {
+     "name": "동아동물병원",
+     "distance_m": 1393
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3d312dee-3197-4fd3-830e-c4a354d6dd5e",
+   "name": "제라펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d312dee-3197-4fd3-830e-c4a354d6dd5e"
+   ],
+   "names": [
+    "제라펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "제라펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 용담로**길 ** (용담일동)",
+    "licensed_on": "2019-06-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.507902,
+    "lon": 126.513435,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 753
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "39fec85e-5bbb-41ac-a8e0-2f1387f6e881",
+   "name": "제주독앤캣",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "39fec85e-5bbb-41ac-a8e0-2f1387f6e881"
+   ],
+   "names": [
+    "제주독앤캣"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "제주독앤캣",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 표선면 표선중앙로 **-*, *호",
+    "licensed_on": "2025-09-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.32675,
+    "lon": 126.832709,
+    "nearest_vet": {
+     "name": "표선가축병원",
+     "distance_m": 332
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "440e71b3-e516-4ce5-a885-3123079e5f8b",
+   "name": "제주멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "440e71b3-e516-4ce5-a885-3123079e5f8b"
+   ],
+   "names": [
+    "제주멍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "제주멍",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 중문로**번길 *, *층 (중문동)",
+    "licensed_on": "2026-06-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.258407,
+    "lon": 126.426337,
+    "nearest_vet": {
+     "name": "중문동물병원",
+     "distance_m": 1001
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0064880b-1e9a-4891-bb91-7e2d96102267",
+   "name": "차차그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0064880b-1e9a-4891-bb91-7e2d96102267"
+   ],
+   "names": [
+    "차차그루밍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "차차그루밍",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서광로 *** (용담일동)",
+    "licensed_on": "2023-08-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.500347,
+    "lon": 126.512599,
+    "nearest_vet": {
+     "name": "서사라동물병원",
+     "distance_m": 667
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c5ddb8c6-61d2-45aa-8efd-adf0a7a24ef4",
+   "name": "쿠키네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c5ddb8c6-61d2-45aa-8efd-adf0a7a24ef4"
+   ],
+   "names": [
+    "쿠키네"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쿠키네",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 애월읍 일주서로 ****, *층",
+    "licensed_on": "2021-12-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647993889",
+    "work_type": null,
+    "lat": 33.471422,
+    "lon": 126.366791,
+    "nearest_vet": {
+     "name": "마야동물병원",
+     "distance_m": 3887
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "cc059b4e-d91f-4ba2-b4d4-207ad889e479",
+   "name": "핏어팻",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cc059b4e-d91f-4ba2-b4d4-207ad889e479"
+   ],
+   "names": [
+    "핏어팻"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "핏어팻",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 연동*길 **, *층 (연동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.487756,
+    "lon": 126.490557,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 401
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3d40a53b-6d65-4419-8b8b-3ad0129f6a06",
+   "name": "하우바",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d40a53b-6d65-4419-8b8b-3ad0129f6a06"
+   ],
+   "names": [
+    "하우바"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하우바",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 고마로 ***, 은경빌딩 *층 (이도이동)",
+    "licensed_on": "2026-10-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.502363,
+    "lon": 126.54251,
+    "nearest_vet": {
+     "name": "이소영동물병원",
+     "distance_m": 262
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f004d4e5-9cee-4085-8641-5777dcced635",
+   "name": "동글랑반려견미용실",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f004d4e5-9cee-4085-8641-5777dcced635"
+   ],
+   "names": [
+    "동글랑반려견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "동글랑 반려견 미용실",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 동문로**길 *(일도이동)",
+    "licensed_on": "2021-09-16",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-12-19",
+    "phone": "0649004019",
+    "work_type": null,
+    "lat": 33.512759,
+    "lon": 126.533116,
+    "nearest_vet": {
+     "name": "제주축산업협동조합 동물병원",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "a676cc60-b372-4fb5-a8d3-b8d3facc2269",
+   "name": "몽스파",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a676cc60-b372-4fb5-a8d3-b8d3facc2269"
+   ],
+   "names": [
+    "몽스파"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽스파",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서사로 **, 삼성리빙프라자 제주삼도점 *층 (삼도일동)",
+    "licensed_on": "2025-06-04",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.509876,
+    "lon": 126.519536,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "79c47f41-33ad-47ef-965d-6a7860adaf08",
+   "name": "브레이브독스",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "79c47f41-33ad-47ef-965d-6a7860adaf08"
+   ],
+   "names": [
+    "브레이브독스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "브레이브독스",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 한림읍 한수풀로 ***",
+    "licensed_on": "2019-01-03",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2021-04-02",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.421722,
+    "lon": 126.276628,
+    "nearest_vet": {
+     "name": "이의종동물병원",
+     "distance_m": 1146
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "56160bfd-767b-4c4b-9444-8a20d3d79409",
+   "name": "토즈 그루밍",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "56160bfd-767b-4c4b-9444-8a20d3d79409"
+   ],
+   "names": [
+    "토즈 그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "토즈 그루밍",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 아봉로 **-**, *층 ***호 (아라이동, 타임 빌(TIME VILLE))",
+    "licensed_on": "2021-10-18",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.47698,
+    "lon": 126.552675,
+    "nearest_vet": {
+     "name": "한사랑 동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "75153406-0cd5-46c4-8d0c-657bb98ff71a",
+   "name": "핏더독",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "75153406-0cd5-46c4-8d0c-657bb98ff71a"
+   ],
+   "names": [
+    "핏더독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "핏더독",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월광로 **, *층 (노형동)",
+    "licensed_on": "2024-02-29",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-04-23",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484254,
+    "lon": 126.465036,
+    "nearest_vet": {
+     "name": "노형동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  }
+ ],
+ "names": [
+  {
+   "id": "2a43c253-fc79-443a-8d53-8078d58d1b83",
+   "name": "슈몽슈몽",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "슈몽슈몽",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 우정로**길 **, *층 (외도일동)",
+    "licensed_on": "2022-12-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484846,
+    "lon": 126.429641,
+    "nearest_vet": {
+     "name": "백록동물병원",
+     "distance_m": 237
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8dd5cabb-03e0-4da6-a0f8-097c6c2f5c76",
+   "name": "도곤도곤 애견미용실",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도곤도곤 애견미용실",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 성신로*길 **, *층 ***호 (연동)",
+    "licensed_on": "2021-11-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.491851,
+    "lon": 126.487724,
+    "nearest_vet": {
+     "name": "제주동물메디컬센터",
+     "distance_m": 35
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a00af5d7-afd7-493f-83b9-9102621924c8",
+   "name": "599애견미용",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫599",
+    "match_step": 0,
+    "address": "제주특별자치도 제주시 한라대학로 *** (노형동)",
+    "licensed_on": "2025-10-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.475539,
+    "lon": 126.482931,
+    "nearest_vet": {
+     "name": "호호동물병원",
+     "distance_m": 380
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 한라대학로(노형동)와 도로·동이 같은 \"펫599\"가 영업 중이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "390873aa-09a6-42ae-b40e-6e984a4481d4",
+   "name": "몽쥬르",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬르",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 신설로 **, ***동 B***호 (이도이동, 한일베라체아파트)",
+    "licensed_on": "2023-04-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.492998,
+    "lon": 126.547341,
+    "nearest_vet": {
+     "name": "해밀동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "고양이"
+     ],
+     "text": "당근마켓 후기에는 목욕이 주 목적이라고 말했는데 각질이 제대로 씻기지 않았다는 불만이 있었고, 같은 페이지에 고양이 미용을 칭찬하는 후기도 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "33c281bc-6c3d-4b55-a182-b1177b741e33",
+   "name": "강아지미용실_편안",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지미용실_편안",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 우평로 **-*, ***호 (도평동)",
+    "licensed_on": "2025-04-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.478998,
+    "lon": 126.461286,
+    "nearest_vet": {
+     "name": "노형 꿈 동물병원",
+     "distance_m": 665
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b861e3a0-7d26-4c66-9818-e045cafff203",
+   "name": "그루밍 제주",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍제주",
+    "match_step": 0,
+    "address": "제주특별자치도 서귀포시 천제연로 *** (회수동)",
+    "licensed_on": "2020-01-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.252529,
+    "lon": 126.442793,
+    "nearest_vet": {
+     "name": "중문동물병원",
+     "distance_m": 922
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 서귀포시 천제연로이고, 천제연로(회수동)에 \"그루밍제주\"가 미용업으로 영업 중이다. 띄어쓰기만 다르다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "ee3637ec-38fb-491e-aeea-5a8b64b24fce",
+   "name": "안녕, 상이 친구들",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "안녕, 상이 친구들!",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 아란*길 **, *층층 (아라일동, 미빌딩)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.474239,
+    "lon": 126.540376,
+    "nearest_vet": {
+     "name": "나아라 동물병원",
+     "distance_m": 428
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "배냇미용, 훈육미용부터 노령견과 대형견 미용까지 폭넓게 다루는 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "c5f833c1-0535-48db-a734-d5f431cd78a4",
+   "name": "댕댕샤워",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕샤워",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 애월읍 하귀*길 **-*, *층",
+    "licensed_on": "2021-07-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.482804,
+    "lon": 126.414777,
+    "nearest_vet": {
+     "name": "제주 길동물병원",
+     "distance_m": 314
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "66427d7d-b841-4be0-8752-e169b9440c09",
+   "name": "개미남",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개미남",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 구산로 **, ***호 (아라일동)",
+    "licensed_on": "2022-10-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.483031,
+    "lon": 126.537988,
+    "nearest_vet": {
+     "name": "힘찬동물메디컬센터",
+     "distance_m": 389
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "715b7902-3d7a-435b-9833-e88af74626ee",
+   "name": "구름이펫미용실",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "구름이 펫 미용샵",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 도남로 **, *층 (도남동)",
+    "licensed_on": "2022-09-05",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.496031,
+    "lon": 126.527115,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 517
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d8a46bc-7b96-4cc8-8628-437fe3cc8c69",
+   "name": "굿독애견미용클럽",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "굿독 애견미용클럽",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서사로 **, *층 *호 (삼도이동)",
+    "licensed_on": "2018-09-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.50499,
+    "lon": 126.520151,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 99
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "509e00d8-461c-4624-96bd-52cceb9a7dd5",
+   "name": "그루밍 다올",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 다올(grooming daol)",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 귀아랑길 **, *층 (연동)",
+    "licensed_on": "2022-06-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.491001,
+    "lon": 126.497551,
+    "nearest_vet": {
+     "name": "웰니스 동물병원",
+     "distance_m": 594
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c6afc43b-bf02-4912-b6c8-e829dfb6bf02",
+   "name": "꼬망스펫",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬망스펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 광평중길 **, *층 (노형동)",
+    "licensed_on": "2019-10-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0649029889",
+    "work_type": null,
+    "lat": 33.480093,
+    "lon": 126.468327,
+    "nearest_vet": {
+     "name": "노형 꿈 동물병원",
+     "distance_m": 552
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d3aa6a31-b1ae-46b2-a6ba-72be3a1bad11",
+   "name": "댕댕살롱",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕살롱",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 신대로**길 **, ***호 (연동, 연동 한양아트빌)",
+    "licensed_on": "2018-09-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647477728",
+    "work_type": null,
+    "lat": 33.487648,
+    "lon": 126.493626,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 197
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a583c109-0ece-4e7e-b3f0-a1173007f4a4",
+   "name": "드림펫",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "드림펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월광로 **, *층 (노형동)",
+    "licensed_on": "2018-09-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484166,
+    "lon": 126.464912,
+    "nearest_vet": {
+     "name": "노형 꿈 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "87a4e891-1ff9-4878-9747-2eaada70d654",
+   "name": "몽story",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽story",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 애월읍 하귀*길 **, *층 ***호",
+    "licensed_on": "2022-01-18",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647119979",
+    "work_type": null,
+    "lat": 33.48406,
+    "lon": 126.416028,
+    "nearest_vet": {
+     "name": "제주 길동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a4f7ca54-cde6-41fb-9215-3a3a5987f4c7",
+   "name": "몽블리 펫샵",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽블리 펫샵",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 녹차분재로 **, *층",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.289368,
+    "lon": 126.302044,
+    "nearest_vet": {
+     "name": "정직한 동물병원",
+     "distance_m": 2413
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "21b9a5ce-a23e-4d10-aaa2-c27e27d3d65f",
+   "name": "댕그르",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그르",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 원남*길 **, *층 ***호 (도남동)",
+    "licensed_on": "2026-02-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484854,
+    "lon": 126.52978,
+    "nearest_vet": {
+     "name": "힘찬동물메디컬센터",
+     "distance_m": 880
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b13b0dec-1cc5-42b7-a8f7-efa2ec0b283e",
+   "name": "절세미견",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "절세미견",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 성산읍 신양로 **",
+    "licensed_on": "2019-05-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.436219,
+    "lon": 126.918553,
+    "nearest_vet": {
+     "name": "동아동물병원",
+     "distance_m": 1393
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "440e71b3-e516-4ce5-a885-3123079e5f8b",
+   "name": "제주멍",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "제주멍",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 중문로**번길 *, *층 (중문동)",
+    "licensed_on": "2026-06-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.258407,
+    "lon": 126.426337,
+    "nearest_vet": {
+     "name": "중문동물병원",
+     "distance_m": 1001
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "52b03a08-3a5c-4ee5-bb7a-8bb4caa179a9",
+   "name": "놀멍자멍",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "놀멍자멍",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 사계로***번길 **-**, 라온제나 지하*층 ***호",
+    "licensed_on": "2025-05-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.242438,
+    "lon": 126.304972,
+    "nearest_vet": {
+     "name": "케어팜동물병원",
+     "distance_m": 1742
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "76d122c6-3d65-4580-a512-bc3962e1bc19",
+   "name": "로운 그루밍",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "제주애견미용 로운",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 한라대학로 **, *층 (노형동)",
+    "licensed_on": "2026-06-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.476535,
+    "lon": 126.478386,
+    "nearest_vet": {
+     "name": "신제주동물병원",
+     "distance_m": 671
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a676cc60-b372-4fb5-a8d3-b8d3facc2269",
+   "name": "몽스파",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽스파",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서사로 **, 삼성리빙프라자 제주삼도점 *층 (삼도일동)",
+    "licensed_on": "2025-06-04",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.509876,
+    "lon": 126.519536,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "0064880b-1e9a-4891-bb91-7e2d96102267",
+   "name": "차차그루밍",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "차차그루밍",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서광로 *** (용담일동)",
+    "licensed_on": "2023-08-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.500347,
+    "lon": 126.512599,
+    "nearest_vet": {
+     "name": "서사라동물병원",
+     "distance_m": 667
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 차차그루밍 | 맞춤 케어, 스트레스 최소화, 예약제 운영 | 제주시 |"
+    }
+   ]
+  },
+  {
+   "id": "07720256-69f7-4ae5-9cd8-a61a8bef5096",
+   "name": "도도펫 (애견미용실)",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도도펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 우령*길 **-**, 도도빌 *층층 (외도일동)",
+    "licensed_on": "2021-07-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.485363,
+    "lon": 126.42825,
+    "nearest_vet": {
+     "name": "백록동물병원",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d0ff03a8-1d2c-4cb4-912e-b06b02344699",
+   "name": "두나의하루",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "두나의 하루",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 남성로 **, *층 (용담일동)",
+    "licensed_on": "2025-06-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.50368,
+    "lon": 126.512761,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 688
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "100% 예약제로 운영되어 다른 강아지들과 마주칠 일이 적고, 한 아이에게 온전히 집중하는 1:1 케어를 선호하시는 분께 알맞습니다."
+    }
+   ]
+  },
+  {
+   "id": "75995999-39dd-40cf-a92d-46ed171762db",
+   "name": "만마루펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "만마루펫살롱",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 아란*길 **, ***호 (아라일동)",
+    "licensed_on": "2025-12-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.474904,
+    "lon": 126.542483,
+    "nearest_vet": {
+     "name": "나아라 동물병원",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ad6f1ba1-7d61-45d4-93c2-583b33a39baf",
+   "name": "미나그루밍 (제주)",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "mina grooming (미나그루밍)",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 한림읍 한림해안로 ***",
+    "licensed_on": "2022-01-24",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.413478,
+    "lon": 126.259892,
+    "nearest_vet": {
+     "name": "한수풀동물병원",
+     "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8e980ea6-8424-46d1-8094-18121574c4fb",
+   "name": "아코코",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아코코",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 서광로**길 ** (이도일동, 광양미화연립주택)",
+    "licensed_on": "2020-04-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.501745,
+    "lon": 126.526767,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5a93b2a1-b4d1-4c74-baf0-975d51b32a3d",
+   "name": "앙리젤",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "앙리젤",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 노형**길 **, *층 (노형동)",
+    "licensed_on": "2021-11-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.482632,
+    "lon": 126.480494,
+    "nearest_vet": {
+     "name": "신제주동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8fe0bb18-f0bb-43ed-9ba5-7de8a9e4f079",
+   "name": "애견카페왈 구억점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d3589db7-ce8d-401a-a2ff-d09838ead899",
+   "name": "요술강아지",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "요술강아지",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월랑로 * (노형동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.486926,
+    "lon": 126.478014,
+    "nearest_vet": {
+     "name": "예서동물병원",
+     "distance_m": 295
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ab11963d-44d0-4bc7-b977-27ab0225c082",
+   "name": "강삼지 강아지 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강삼지 강아지 미용실",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 사계남로 **-**",
+    "licensed_on": "2023-05-08",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.22613,
+    "lon": 126.296723,
+    "nearest_vet": {
+     "name": "케어팜동물병원",
+     "distance_m": 912
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6abf9e58-1b74-45e3-91e5-98e6ae4aa480",
+   "name": "개미남(개미용하는남자)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개미남",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 구산로 **, ***호 (아라일동)",
+    "licensed_on": "2022-10-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.483031,
+    "lon": 126.537988,
+    "nearest_vet": {
+     "name": "힘찬동물메디컬센터",
+     "distance_m": 389
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "171c6ebf-a15e-4093-988f-1e6b5c12caea",
+   "name": "그루밍애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "40b63e73-a2f5-48c3-b385-aee2de869ced",
+   "name": "내일더예쁘개",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "내일더예쁘개",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 중산간동로 ****, *층 (서호동)",
+    "licensed_on": "2019-04-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0649018777",
+    "work_type": null,
+    "lat": 33.261117,
+    "lon": 126.52425,
+    "nearest_vet": {
+     "name": "정든동물병원",
+     "distance_m": 1640
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4cc0faf5-1ce8-4d6c-8e22-0a91b528fc06",
+   "name": "놀자개",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f004d4e5-9cee-4085-8641-5777dcced635",
+   "name": "동글랑반려견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "동글랑 반려견 미용실",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 동문로**길 *(일도이동)",
+    "licensed_on": "2021-09-16",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-12-19",
+    "phone": "0649004019",
+    "work_type": null,
+    "lat": 33.512759,
+    "lon": 126.533116,
+    "nearest_vet": {
+     "name": "제주축산업협동조합 동물병원",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "de50ea14-988e-4ac3-b509-a5da0db78a73",
+   "name": "똥강아지애견",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2653c082-a0a3-40b7-b228-c9e10c975cff",
+   "name": "멍바우",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍바우",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 진남로**길 **, *층 (화북일동)",
+    "licensed_on": "2023-11-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.52316,
+    "lon": 126.567112,
+    "nearest_vet": {
+     "name": "호크마 동물병원",
+     "distance_m": 567
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "**1:1 맞춤·100% 예약제**라 미용 스트레스가 걱정되는 아이에게 살펴볼 만해요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "**제일 무난하게 먼저 알아볼 곳**은 노형 쪽이면 599, 1:1 케어를 우선하면 멍바우예요."
+    }
+   ]
+  },
+  {
+   "id": "a0fdcf6a-1edb-422c-992d-82870fdd5965",
+   "name": "몽실몽실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실몽실",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 남광로*길 **-*, *층 (이도이동)",
+    "licensed_on": "2026-01-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.49123,
+    "lon": 126.538548,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 88
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3838c32-bdd7-4333-ba4d-e4215fb3f1d9",
+   "name": "미아옹",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "79c47f41-33ad-47ef-965d-6a7860adaf08",
+   "name": "브레이브독스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "브레이브독스",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 한림읍 한수풀로 ***",
+    "licensed_on": "2019-01-03",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2021-04-02",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.421722,
+    "lon": 126.276628,
+    "nearest_vet": {
+     "name": "이의종동물병원",
+     "distance_m": 1146
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "0af9900e-5c7c-4b3e-9ab4-60f8d74963b8",
+   "name": "산책가개애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "산책가개",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 ****로 ****, *층 (노형동)",
+    "licensed_on": "2023-05-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.473823,
+    "lon": 126.483741,
+    "nearest_vet": {
+     "name": "호호동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13423ef9-98cf-4264-aab0-a0547683e7f9",
+   "name": "스타독스 (제주)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0410451d-053a-484e-ad86-e3732adbf5f7",
+   "name": "아꼬미",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "아꼬미 제주 강아지유치원 & 미용케어",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 서사로 **, 삼성리빙프라자 제주삼도점 *층 (삼도일동)",
+    "licensed_on": "2026-07-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.509876,
+    "lon": 126.519536,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ccbd893c-3f2d-44eb-8fdf-c9ddeeba9349",
+   "name": "위드더독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "위드 더 독",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 복지로북길 **, *층 (도남동)",
+    "licensed_on": "2023-10-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.489144,
+    "lon": 126.523418,
+    "nearest_vet": {
+     "name": "서사라동물병원",
+     "distance_m": 1165
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3d312dee-3197-4fd3-830e-c4a354d6dd5e",
+   "name": "제라펫",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "제라펫",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 용담로**길 ** (용담일동)",
+    "licensed_on": "2019-06-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.507902,
+    "lon": 126.513435,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 753
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "39fec85e-5bbb-41ac-a8e0-2f1387f6e881",
+   "name": "제주독앤캣",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "제주독앤캣",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 표선면 표선중앙로 **-*, *호",
+    "licensed_on": "2025-09-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.32675,
+    "lon": 126.832709,
+    "nearest_vet": {
+     "name": "표선가축병원",
+     "distance_m": 332
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c5ddb8c6-61d2-45aa-8efd-adf0a7a24ef4",
+   "name": "쿠키네",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쿠키네",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 애월읍 일주서로 ****, *층",
+    "licensed_on": "2021-12-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647993889",
+    "work_type": null,
+    "lat": 33.471422,
+    "lon": 126.366791,
+    "nearest_vet": {
+     "name": "마야동물병원",
+     "distance_m": 3887
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ffc6bbe8-1a42-4347-8325-91faaaf77f7c",
+   "name": "쿨펫애견미용학원 제주점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "56160bfd-767b-4c4b-9444-8a20d3d79409",
+   "name": "토즈 그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "토즈 그루밍",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 아봉로 **-**, *층 ***호 (아라이동, 타임 빌(TIME VILLE))",
+    "licensed_on": "2021-10-18",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.47698,
+    "lon": 126.552675,
+    "nearest_vet": {
+     "name": "한사랑 동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "33b68009-70da-4374-a6a8-33f5cba9585a",
+   "name": "퍼피홀릭",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "퍼피홀릭",
+     "address": "제주특별자치도 제주시 중앙로 *** (삼도이동)",
+     "open": false,
+     "status": "말소",
+     "closed_on": "2024-12-11"
+    },
+    {
+     "name": "퍼피홀릭 제주",
+     "address": "제주특별자치도 제주시 다랑곶*길 **, *층 (노형동, 별두빌라)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "삼도이동의 판매업 \"퍼피홀릭\"은 2024-12-11에 말소됐고, 노형동에 미용업 \"퍼피홀릭 제주\"가 영업 중이다. 답에 위치가 없어 어느 곳인지 정할 수 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "20742464-7894-4e92-bc26-579123355f7b",
+   "name": "펫토피아",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "75153406-0cd5-46c4-8d0c-657bb98ff71a",
+   "name": "핏더독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "핏더독",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월광로 **, *층 (노형동)",
+    "licensed_on": "2024-02-29",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-04-23",
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484254,
+    "lon": 126.465036,
+    "nearest_vet": {
+     "name": "노형동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "cc059b4e-d91f-4ba2-b4d4-207ad889e479",
+   "name": "핏어팻",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "핏어팻",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 연동*길 **, *층 (연동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.487756,
+    "lon": 126.490557,
+    "nearest_vet": {
+     "name": "중앙동물병원",
+     "distance_m": 401
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3d40a53b-6d65-4419-8b8b-3ad0129f6a06",
+   "name": "하우바",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하우바",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 고마로 ***, 은경빌딩 *층 (이도이동)",
+    "licensed_on": "2026-10-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.502363,
+    "lon": 126.54251,
+    "nearest_vet": {
+     "name": "이소영동물병원",
+     "distance_m": 262
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

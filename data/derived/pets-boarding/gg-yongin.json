@@ -1,0 +1,3062 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gg-yongin",
+  "name": "용인시",
+  "address_prefixes": [
+   "경기도 용인시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gg-yongin",
+  "text": "용인 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 55,
+  "registered_open": 25,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "not_in_ledger": 24,
+  "ambiguous": 4,
+  "not_in_ledger_detail": {
+   "human_lodging": 5,
+   "other_region": 1,
+   "not_business": 3,
+   "unverified": 15
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 24,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "human_lodging": 5,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 25,
+   "registered_not_open": 2,
+   "other_pet_license": 0,
+   "human_lodging": 5,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 0
+ },
+ "places": [
+  {
+   "id": "a5250b3c-28ce-4906-8e2a-6c6517b4b85e",
+   "name": "개런티",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a5250b3c-28ce-4906-8e2a-6c6517b4b85e"
+   ],
+   "names": [
+    "개런티"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개런티",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 양지읍 양지로 ***",
+    "licensed_on": "2019-06-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.234706,
+    "lon": 127.282457,
+    "nearest_vet": {
+     "name": "양지종합동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8d1c2ea6-6d87-4b21-9869-7edb2dbaed1f",
+   "name": "견사무소 애견호텔&유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8d1c2ea6-6d87-4b21-9869-7edb2dbaed1f"
+   ],
+   "names": [
+    "견사무소 애견호텔&유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견사무소 호텔 유치원",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 용구대로****번길 **, *층 (보라동)",
+    "licensed_on": "2019-11-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.260216,
+    "lon": 127.103187,
+    "nearest_vet": {
+     "name": "보라종합동물병원",
+     "distance_m": 626
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "1ac863e7-1b4d-4c89-bff4-552e3f2a27dd",
+   "name": "꼬모댕 프라이빗 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ac863e7-1b4d-4c89-bff4-552e3f2a27dd"
+   ],
+   "names": [
+    "꼬모댕 프라이빗 애견호텔"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꼬모댕 프라이빗 애견호텔",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백*로 *, 대성빌딩 ***호 (중동)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.270745,
+    "lon": 127.151918,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 148
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f31564f4-6dfb-415d-8f8d-e7df4ff243a0",
+   "name": "놀러오개 기흥점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f31564f4-6dfb-415d-8f8d-e7df4ff243a0"
+   ],
+   "names": [
+    "놀러오개 기흥점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 기흥점",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 구성로 ***, *층 (언남동)",
+    "licensed_on": "2024-12-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312833303",
+    "work_type": null,
+    "lat": 37.291554,
+    "lon": 127.127364,
+    "nearest_vet": {
+     "name": "기흥동물병원",
+     "distance_m": 568
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "28b89753-d91c-4f7e-bc0a-b794d5080882",
+   "name": "놀러오개 모현점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "28b89753-d91c-4f7e-bc0a-b794d5080882"
+   ],
+   "names": [
+    "놀러오개 모현점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 모현읍 오포로 **, *-*층",
+    "licensed_on": "2022-12-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.342546,
+    "lon": 127.176315,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 4242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e9048f99-b821-4833-947c-d9874bc159bd",
+   "name": "놀러오개 애견유치원 고기점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e9048f99-b821-4833-947c-d9874bc159bd"
+   ],
+   "names": [
+    "놀러오개 애견유치원 고기점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 호텔 고기점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 동천로 *** (고기동)",
+    "licensed_on": "2023-05-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.359333,
+    "lon": 127.056176,
+    "nearest_vet": {
+     "name": "판교포레동물병원",
+     "distance_m": 1370
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "29071602-2713-4ae7-b54c-1f061707a2ce",
+   "name": "놀러오개 애견유치원 애견호텔 죽전점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "29071602-2713-4ae7-b54c-1f061707a2ce"
+   ],
+   "names": [
+    "놀러오개 애견유치원 애견호텔 죽전점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 죽전점",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 죽전로 ***, 보람프라자 *층 (죽전동)",
+    "licensed_on": "2026-01-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.323848,
+    "lon": 127.123908,
+    "nearest_vet": {
+     "name": "다나은동물의료센터",
+     "distance_m": 852
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "889f26b0-e4c1-482d-b855-9296c45b620b",
+   "name": "놀러오개 애견유치원 에버랜드점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "889f26b0-e4c1-482d-b855-9296c45b620b"
+   ],
+   "names": [
+    "놀러오개 애견유치원 에버랜드점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 에버랜드점",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 포곡읍 영문로 ***-*, *층",
+    "licensed_on": "2024-08-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313357558",
+    "work_type": null,
+    "lat": 37.281774,
+    "lon": 127.202986,
+    "nearest_vet": {
+     "name": "에버랜드 동물병원",
+     "distance_m": 1509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "312f422e-83d5-4307-8464-4bb297259591",
+   "name": "댕겨올개 애견유치원 & 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "312f422e-83d5-4307-8464-4bb297259591",
+    "432b6764-2b2c-4c9e-896a-3d81eea251f4"
+   ],
+   "names": [
+    "댕겨올개 애견유치원 & 애견호텔",
+    "댕겨올개"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕겨올개",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 동백죽전대로 ***, B***호, B***호 (중동, 동백캐슬 타운하우스)",
+    "licensed_on": "2025-08-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.261471,
+    "lon": 127.158037,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 1019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6c00f223-a0b1-4d4c-ad2b-b785b76d80f3",
+   "name": "댕스케어",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6c00f223-a0b1-4d4c-ad2b-b785b76d80f3"
+   ],
+   "names": [
+    "댕스케어"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕스케어센터",
+    "match_step": 3,
+    "address": "경기도 용인시 수지구 신봉*로 *** (신봉동)",
+    "licensed_on": "2023-11-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334283,
+    "lon": 127.047367,
+    "nearest_vet": {
+     "name": "어울림동물병원",
+     "distance_m": 2023
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "015a9956-96ca-4cc5-9871-dbcc728319f9",
+   "name": "디어댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "015a9956-96ca-4cc5-9871-dbcc728319f9"
+   ],
+   "names": [
+    "디어댕댕"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "디어댕댕",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 이동읍 백옥대로 ***, B*, *층",
+    "licensed_on": "2026-09-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.199549,
+    "lon": 127.207715,
+    "nearest_vet": {
+     "name": "닥터페티앙동물병원",
+     "distance_m": 3174
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "765a9eef-1581-41dd-b4b7-be26a9612f9d",
+   "name": "마인드몽 유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "765a9eef-1581-41dd-b4b7-be26a9612f9d"
+   ],
+   "names": [
+    "마인드몽 유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마인드몽 유치원",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 현암로 ***, 에이스프라자 ***호 (죽전동)",
+    "licensed_on": "2020-04-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331891,
+    "lon": 127.127563,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 279
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0f9c7e2c-d96b-4676-a4d4-fa9ca55d9a32",
+   "name": "멍그니엘 애견호텔 기흥동탄점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0f9c7e2c-d96b-4676-a4d4-fa9ca55d9a32"
+   ],
+   "names": [
+    "멍그니엘 애견호텔 기흥동탄점"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그니엘",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 공세로 **, A동 *층 ***호 (공세동)",
+    "licensed_on": "2023-06-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.233119,
+    "lon": 127.108717,
+    "nearest_vet": {
+     "name": "썬애니멀크리닉",
+     "distance_m": 506
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "198d33e5-a1f7-4d6c-859b-99e3b3ed3b31",
+   "name": "멍블리스 애견호텔 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "198d33e5-a1f7-4d6c-859b-99e3b3ed3b31"
+   ],
+   "names": [
+    "멍블리스 애견호텔 애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블리스",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 현암로 ***, 우성메디피아 ***호 (죽전동)",
+    "licensed_on": "2022-03-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318891119",
+    "work_type": null,
+    "lat": 37.331958,
+    "lon": 127.125783,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "c7a2d4fc-c97e-43d7-8e53-0639b4d76fba",
+   "name": "멍스라이프",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c7a2d4fc-c97e-43d7-8e53-0639b4d76fba"
+   ],
+   "names": [
+    "멍스라이프"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스라이프",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로***번길 ** (청덕동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.290867,
+    "lon": 127.141383,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 32
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f5adc325-b39c-4054-a2b5-5913eeda0fae",
+   "name": "숲속애견랜드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f5adc325-b39c-4054-a2b5-5913eeda0fae"
+   ],
+   "names": [
+    "숲속애견랜드"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "숲속애견랜드",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백죽전대로 ***, B***호 (중동)",
+    "licensed_on": "2025-06-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.26966,
+    "lon": 127.151301,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0d71dc57-c12c-4541-960b-bf0fa390152a",
+   "name": "신라멍스 죽전분당점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0d71dc57-c12c-4541-960b-bf0fa390152a"
+   ],
+   "names": [
+    "신라멍스 죽전분당점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "신라멍스 애견호텔 죽전분당점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 현암로***번길 *, 그린프라자 *층 ***-*호 (죽전동)",
+    "licensed_on": "2026-05-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.332224,
+    "lon": 127.123544,
+    "nearest_vet": {
+     "name": "파우동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7b5686d7-d05d-468d-965f-69355dcea58c",
+   "name": "옐레드 애견유치원&애견호텔 수지동천점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b5686d7-d05d-468d-965f-69355dcea58c"
+   ],
+   "names": [
+    "옐레드 애견유치원&애견호텔 수지동천점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 수지동천점",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 동천로***번길 * (동천동)",
+    "licensed_on": "2026-03-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313063500",
+    "work_type": null,
+    "lat": 37.338697,
+    "lon": 127.08281,
+    "nearest_vet": {
+     "name": "동일동물병원",
+     "distance_m": 765
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "dd7a09d5-294b-40a3-b880-468b291c471b",
+   "name": "오롯하개 (애견호텔)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dd7a09d5-294b-40a3-b880-468b291c471b"
+   ],
+   "names": [
+    "오롯하개 (애견호텔)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오롯하개",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 낙은로 **, 상가동 ***호 (역북동, 역북*단지 우남퍼스트빌)",
+    "licensed_on": "2025-06-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.243133,
+    "lon": 127.196905,
+    "nearest_vet": {
+     "name": "로고스 동물병원",
+     "distance_m": 369
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "26c069ae-d896-4a9c-bbee-cf1e632375d3",
+   "name": "펫허그애견호텔애견카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "26c069ae-d896-4a9c-bbee-cf1e632375d3"
+   ],
+   "names": [
+    "펫허그애견호텔애견카페"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫허그",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 지삼로***번길 ** (지곡동)",
+    "licensed_on": "2026-06-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.229775,
+    "lon": 127.135414,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 2459
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ece21f11-14f7-43da-a981-1075dc8829eb",
+   "name": "폴프렌즈 수지성복점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ece21f11-14f7-43da-a981-1075dc8829eb"
+   ],
+   "names": [
+    "폴프렌즈 수지성복점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "폴프렌즈",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 성복*로 *** (성복동)",
+    "licensed_on": "2024-06-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.321931,
+    "lon": 127.0466,
+    "nearest_vet": {
+     "name": "아침동물병원",
+     "distance_m": 1335
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "87a0f6f2-1661-46be-8bd0-edd63d6cc85c",
+   "name": "허그독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "87a0f6f2-1661-46be-8bd0-edd63d6cc85c"
+   ],
+   "names": [
+    "허그독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "주식회사 허그독",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 마북로***번길 **(마북동)",
+    "licensed_on": "2022-04-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312753275",
+    "work_type": null,
+    "lat": 37.316784,
+    "lon": 127.12877,
+    "nearest_vet": {
+     "name": "해뜰동물병원",
+     "distance_m": 1325
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "47456545-7e29-4a3e-8140-ffb0e3d9f479",
+   "name": "헬로우버디 수지본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "47456545-7e29-4a3e-8140-ffb0e3d9f479"
+   ],
+   "names": [
+    "헬로우버디 수지본점"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우버디 애견유치원 애견호텔 수지본점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 고기로**번길 **, 용인동천동우체국 *층 (동천동)",
+    "licensed_on": "2022-12-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.338569,
+    "lon": 127.09243,
+    "nearest_vet": {
+     "name": "강남동물의료센터",
+     "distance_m": 222
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "eb7366b8-488c-4cfc-993d-d6f79badd4d7",
+   "name": "헬로우버디 용인죽전점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eb7366b8-488c-4cfc-993d-d6f79badd4d7"
+   ],
+   "names": [
+    "헬로우버디 용인죽전점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우버디 애견유치원 애견호텔 용인죽전점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 현암로 **, *,*층 (죽전동)",
+    "licensed_on": "2025-09-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331265,
+    "lon": 127.110465,
+    "nearest_vet": {
+     "name": "경기동물의료원",
+     "distance_m": 108
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c55a28d1-c653-4afd-b11d-3a8589d2686c",
+   "name": "도그밸리",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c55a28d1-c653-4afd-b11d-3a8589d2686c"
+   ],
+   "names": [
+    "도그밸리"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그밸리",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백중앙로 ***, 골드프라자 D동 ***,***,***,***,***,***호 (중동)",
+    "licensed_on": "2021-10-27",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-10-11",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.277686,
+    "lon": 127.153586,
+    "nearest_vet": {
+     "name": "동백동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "1fb535e4-4c87-4f62-9e8b-a5de5415afb9",
+   "name": "예몽 (애견호텔)",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1fb535e4-4c87-4f62-9e8b-a5de5415afb9"
+   ],
+   "names": [
+    "예몽 (애견호텔)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "예몽",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 양지읍 한터로***번길 **-**, *동",
+    "licensed_on": "2025-02-19",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-08",
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "5a476285-7c64-4366-b0c8-79ce361d6cc0",
+   "name": "라마다 용인 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5a476285-7c64-4366-b0c8-79ce361d6cc0"
+   ],
+   "names": [
+    "라마다 용인 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "용인라마다호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 처인구 포곡읍 마성로 420"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "809c7c70-8036-47dd-a757-69f91f83b0ac",
+   "name": "양지파인리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "809c7c70-8036-47dd-a757-69f91f83b0ac"
+   ],
+   "names": [
+    "양지파인리조트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "양지파인리조트"
+    ],
+    "matches": 2,
+    "address": "경기도 용인시 처인구 양지읍 남평로 112"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f0bec43e-e1e5-4187-84d8-c1e8170bd74f",
+   "name": "얼레이 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "f0bec43e-e1e5-4187-84d8-c1e8170bd74f"
+   ],
+   "names": [
+    "얼레이 호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "얼레이호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 기흥구 신정로 231 (신갈동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e86b5c98-b89c-4540-8ce7-fe1dfb8d2440",
+   "name": "용인 로드47펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e86b5c98-b89c-4540-8ce7-fe1dfb8d2440"
+   ],
+   "names": [
+    "용인 로드47펜션"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "로드47"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 처인구 양지읍 죽양대로2071번길 28"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7a806ecf-c066-4d15-aaef-d240faab977e",
+   "name": "이도452",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "7a806ecf-c066-4d15-aaef-d240faab977e"
+   ],
+   "names": [
+    "이도452"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "이도452"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 처인구 이동읍 서리로101번길 28-66"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5b402e68-26f3-4754-a006-d399fa03d8fa",
+   "name": "함께할개",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "5b402e68-26f3-4754-a006-d399fa03d8fa"
+   ],
+   "names": [
+    "함께할개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "고양시 덕양구",
+    "name": "함께할 개",
+    "open": false,
+    "status": "폐업",
+    "address": "경기도 고양시 덕양구 고양대로****번길 * (동산동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "1ac863e7-1b4d-4c89-bff4-552e3f2a27dd",
+   "name": "꼬모댕 프라이빗 애견호텔",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꼬모댕 프라이빗 애견호텔",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백*로 *, 대성빌딩 ***호 (중동)",
+    "licensed_on": "2024-07-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.270745,
+    "lon": 127.151918,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 148
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 특징: 연중무휴 24시간 상주 시스템을 운영하며 1견 1실과 프라이빗 산책·놀이를 원칙으로 합니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "* **추천 포인트:** 24시간 운영 및 소규모 밀착 케어를 선호하고, 예민하거나 사회성이 아주 크지 않은 소형견들이 편안하게 머물기 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "47456545-7e29-4a3e-8140-ffb0e3d9f479",
+   "name": "헬로우버디 수지본점",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우버디 애견유치원 애견호텔 수지본점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 고기로**번길 **, 용인동천동우체국 *층 (동천동)",
+    "licensed_on": "2022-12-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.338569,
+    "lon": 127.09243,
+    "nearest_vet": {
+     "name": "강남동물의료센터",
+     "distance_m": 222
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "33d6992b-6d1f-424d-9afd-becaba0379e4",
+   "name": "골드펫리조트",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "소형견(10kg 미만)은 객실당 최대 4마리, 대형견(10kg 이상)은 최대 3마리까지 가능하며, 견 추가 시 마리당 요금이 붙고 현장 결제입니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "픽업·셔틀은 없습니다."
+    }
+   ]
+  },
+  {
+   "id": "0f9c7e2c-d96b-4676-a4d4-fa9ca55d9a32",
+   "name": "멍그니엘 애견호텔 기흥동탄점",
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그니엘",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 공세로 **, A동 *층 ***호 (공세동)",
+    "licensed_on": "2023-06-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.233119,
+    "lon": 127.108717,
+    "nearest_vet": {
+     "name": "썬애니멀크리닉",
+     "distance_m": 506
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eb7366b8-488c-4cfc-993d-d6f79badd4d7",
+   "name": "헬로우버디 용인죽전점",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우버디 애견유치원 애견호텔 용인죽전점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 현암로 **, *,*층 (죽전동)",
+    "licensed_on": "2025-09-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331265,
+    "lon": 127.110465,
+    "nearest_vet": {
+     "name": "경기동물의료원",
+     "distance_m": 108
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f31564f4-6dfb-415d-8f8d-e7df4ff243a0",
+   "name": "놀러오개 기흥점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 기흥점",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 구성로 ***, *층 (언남동)",
+    "licensed_on": "2024-12-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312833303",
+    "work_type": null,
+    "lat": 37.291554,
+    "lon": 127.127364,
+    "nearest_vet": {
+     "name": "기흥동물병원",
+     "distance_m": 568
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c7a2d4fc-c97e-43d7-8e53-0639b4d76fba",
+   "name": "멍스라이프",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스라이프",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로***번길 ** (청덕동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.290867,
+    "lon": 127.141383,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 32
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0d71dc57-c12c-4541-960b-bf0fa390152a",
+   "name": "신라멍스 죽전분당점",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "신라멍스 애견호텔 죽전분당점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 현암로***번길 *, 그린프라자 *층 ***-*호 (죽전동)",
+    "licensed_on": "2026-05-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.332224,
+    "lon": 127.123544,
+    "nearest_vet": {
+     "name": "파우동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "29071602-2713-4ae7-b54c-1f061707a2ce",
+   "name": "놀러오개 애견유치원 애견호텔 죽전점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 죽전점",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 죽전로 ***, 보람프라자 *층 (죽전동)",
+    "licensed_on": "2026-01-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.323848,
+    "lon": 127.123908,
+    "nearest_vet": {
+     "name": "다나은동물의료센터",
+     "distance_m": 852
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b5686d7-d05d-468d-965f-69355dcea58c",
+   "name": "옐레드 애견유치원&애견호텔 수지동천점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 수지동천점",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 동천로***번길 * (동천동)",
+    "licensed_on": "2026-03-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313063500",
+    "work_type": null,
+    "lat": 37.338697,
+    "lon": 127.08281,
+    "nearest_vet": {
+     "name": "동일동물병원",
+     "distance_m": 765
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "889f26b0-e4c1-482d-b855-9296c45b620b",
+   "name": "놀러오개 애견유치원 에버랜드점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 에버랜드점",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 포곡읍 영문로 ***-*, *층",
+    "licensed_on": "2024-08-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313357558",
+    "work_type": null,
+    "lat": 37.281774,
+    "lon": 127.202986,
+    "nearest_vet": {
+     "name": "에버랜드 동물병원",
+     "distance_m": 1509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c00f223-a0b1-4d4c-ad2b-b785b76d80f3",
+   "name": "댕스케어",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕스케어센터",
+    "match_step": 3,
+    "address": "경기도 용인시 수지구 신봉*로 *** (신봉동)",
+    "licensed_on": "2023-11-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334283,
+    "lon": 127.047367,
+    "nearest_vet": {
+     "name": "어울림동물병원",
+     "distance_m": 2023
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "765a9eef-1581-41dd-b4b7-be26a9612f9d",
+   "name": "마인드몽 유치원",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마인드몽 유치원",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 현암로 ***, 에이스프라자 ***호 (죽전동)",
+    "licensed_on": "2020-04-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331891,
+    "lon": 127.127563,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 279
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "픽업"
+     ],
+     "text": "마인드몽 유치원애견호텔 | 수지구 현암로 165, 2층 | 24시간 호텔링 ~5kg 30,000원~, 픽업·미용 가능"
+    }
+   ]
+  },
+  {
+   "id": "312f422e-83d5-4307-8464-4bb297259591",
+   "name": "댕겨올개 애견유치원 & 애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕겨올개",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 동백죽전대로 ***, B***호, B***호 (중동, 동백캐슬 타운하우스)",
+    "licensed_on": "2025-08-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.261471,
+    "lon": 127.158037,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 1019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "기흥구 중동에서 **24시간 운영**하는 곳을 찾는다면 살펴볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "464a9766-0dcf-4510-8fcf-9c31472112f3",
+   "name": "용인 힐포인트",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "71f1269a-828f-4286-9aff-9a952a4dba46",
+   "name": "유토피아 (애견호텔)",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "015a9956-96ca-4cc5-9871-dbcc728319f9",
+   "name": "디어댕댕",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "디어댕댕",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 이동읍 백옥대로 ***, B*, *층",
+    "licensed_on": "2026-09-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.199549,
+    "lon": 127.207715,
+    "nearest_vet": {
+     "name": "닥터페티앙동물병원",
+     "distance_m": 3174
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 유토피아 | 대형견도 수용 가능한 애견호텔 | 대형견 가능, 리드줄 필수 |"
+    }
+   ]
+  },
+  {
+   "id": "f5adc325-b39c-4054-a2b5-5913eeda0fae",
+   "name": "숲속애견랜드",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "숲속애견랜드",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백죽전대로 ***, B***호 (중동)",
+    "licensed_on": "2025-06-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.26966,
+    "lon": 127.151301,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "65820be3-664f-4ce8-a142-899c3640600a",
+   "name": "오렌지메종",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e86b5c98-b89c-4540-8ce7-fe1dfb8d2440",
+   "name": "용인 로드47펜션",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "로드47"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 처인구 양지읍 죽양대로2071번길 28"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d4ec2bcf-d5c6-41e1-b024-2556273e9c8f",
+   "name": "용인 힐링 삼막골펜션",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "87a0f6f2-1661-46be-8bd0-edd63d6cc85c",
+   "name": "허그독",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "주식회사 허그독",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 마북로***번길 **(마북동)",
+    "licensed_on": "2022-04-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312753275",
+    "work_type": null,
+    "lat": 37.316784,
+    "lon": 127.12877,
+    "nearest_vet": {
+     "name": "해뜰동물병원",
+     "distance_m": 1325
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "432b6764-2b2c-4c9e-896a-3d81eea251f4",
+   "name": "댕겨올개",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕겨올개",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백죽전대로 ***, B***호, B***호 (중동, 동백캐슬 타운하우스)",
+    "licensed_on": "2025-08-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.261471,
+    "lon": 127.158037,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 1019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "30d958bb-1652-425e-bae8-270b6cb74096",
+   "name": "도그레이 본점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c55a28d1-c653-4afd-b11d-3a8589d2686c",
+   "name": "도그밸리",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그밸리",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백중앙로 ***, 골드프라자 D동 ***,***,***,***,***,***호 (중동)",
+    "licensed_on": "2021-10-27",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-10-11",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.277686,
+    "lon": 127.153586,
+    "nearest_vet": {
+     "name": "동백동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "f0bec43e-e1e5-4187-84d8-c1e8170bd74f",
+   "name": "얼레이 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "얼레이호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 기흥구 신정로 231 (신갈동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7ad3f6ad-ebda-4608-b839-667a2d528f7b",
+   "name": "온독 애견카페",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 온독 애견카페 | 대형 천연잔디 운동장 보유 | 소형견 및 대형견 분리 공간 운영 |"
+    }
+   ]
+  },
+  {
+   "id": "c8fae96c-72bd-4b37-a24e-cb97b5fe20cf",
+   "name": "컨츄리독힐링파크",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e4d395d1-7ac9-4737-aecb-3df0b3a9331c",
+   "name": "ATS 반려견 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "* **특징:** 전문 훈련사가 24시간 상주하며 아이들을 케어해주는 곳입니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "* **추천 포인트:** 체계적인 관리와 안전을 최우선으로 생각하는 보호자분들께 적합하며, 대형견 호텔링이나 위탁 목욕, 수영장 등의 부대시설도 함께 연계되어 운영됩니다."
+    }
+   ]
+  },
+  {
+   "id": "79123482-2e1b-4f3a-944e-11eff6d10b1e",
+   "name": "ATS 반려동물훈련학교",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **대형견 또는 장기 호텔링이면 — ATS 반려동물훈련학교**"
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "맡기기 전에는 방문 상담을 하고 **분리 공간, 상주 인력, 응급 시 동물병원, 사진·영상 공유, 예방접종·성향 제한**을 확인하는 걸 권해요."
+    }
+   ]
+  },
+  {
+   "id": "78ea891b-7cd1-49bf-8311-f0d9198c1433",
+   "name": "ATS 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5250b3c-28ce-4906-8e2a-6c6517b4b85e",
+   "name": "개런티",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개런티",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 양지읍 양지로 ***",
+    "licensed_on": "2019-06-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.234706,
+    "lon": 127.282457,
+    "nearest_vet": {
+     "name": "양지종합동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d1c2ea6-6d87-4b21-9869-7edb2dbaed1f",
+   "name": "견사무소 애견호텔&유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견사무소 호텔 유치원",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 용구대로****번길 **, *층 (보라동)",
+    "licensed_on": "2019-11-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.260216,
+    "lon": 127.103187,
+    "nearest_vet": {
+     "name": "보라종합동물병원",
+     "distance_m": 626
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "642916ae-5428-4a9e-95a3-acc54afdff01",
+   "name": "꼬순내반상회",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "45c08c71-8a5d-4a08-a87e-5b76307a3a45",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8761720f-fd9d-4ef8-97f7-fc8f708e9869",
+   "name": "놀러오개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "대형견"
+     ],
+     "text": "놀러오개 애견유치원 애견호텔 모현점 | 처인구 모현읍 오포로 87, 4층 | 안심 호텔링(0~14.9kg) 24시간 40,000원~, 대형견 가능"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "※ 애견호텔은 예방접종 확인서, 중성화·공격성 여부, 체중 구간, 야간 상주 시간대에 따라 입실 가능 여부와 추가 요금이 달라지므로 예약 전 전화나 카카오톡으로 직접 확인하는 것이 안전합니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "실제 이용 후기에서는 야간 상주 여부, 성향별 분리 케어, 사진·영상 공유 빈도가 만족도를 좌우하는 핵심 요소로 꼽힙니다."
+    }
+   ]
+  },
+  {
+   "id": "28b89753-d91c-4f7e-bc0a-b794d5080882",
+   "name": "놀러오개 모현점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 모현읍 오포로 **, *-*층",
+    "licensed_on": "2022-12-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.342546,
+    "lon": 127.176315,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 4242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e9048f99-b821-4833-947c-d9874bc159bd",
+   "name": "놀러오개 애견유치원 고기점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 호텔 고기점",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 동천로 *** (고기동)",
+    "licensed_on": "2023-05-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.359333,
+    "lon": 127.056176,
+    "nearest_vet": {
+     "name": "판교포레동물병원",
+     "distance_m": 1370
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "871e550c-a8b2-4395-a71b-6033c2be382f",
+   "name": "도그파크",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5a476285-7c64-4366-b0c8-79ce361d6cc0",
+   "name": "라마다 용인 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "용인라마다호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 처인구 포곡읍 마성로 420"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "198d33e5-a1f7-4d6c-859b-99e3b3ed3b31",
+   "name": "멍블리스 애견호텔 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블리스",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 현암로 ***, 우성메디피아 ***호 (죽전동)",
+    "licensed_on": "2022-03-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0318891119",
+    "work_type": null,
+    "lat": 37.331958,
+    "lon": 127.125783,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "94aadf09-b17d-46e9-9da6-235f49860784",
+   "name": "반려견공간 예몽",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "예몽",
+     "address": "경기도 용인시 처인구 양지읍 한터로***번길 **-**, *동",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-12-08"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85097394-7ea4-42ed-bbcf-8c32486b3f37",
+   "name": "불리빌로우 센터 애견유치원&애견호텔&데이케어&애견훈련",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 특징: 소형견 호텔링 1일 50,000원~부터 시작하며, 대형견 호텔링과 산책·행동교육 서비스를 함께 다룹니다."
+    }
+   ]
+  },
+  {
+   "id": "d761ae9f-539a-4efa-9646-cdcb82094f7c",
+   "name": "야놀자",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "809c7c70-8036-47dd-a757-69f91f83b0ac",
+   "name": "양지파인리조트",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "양지파인리조트"
+    ],
+    "matches": 2,
+    "address": "경기도 용인시 처인구 양지읍 남평로 112"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "80ca6710-745e-4580-b537-51666483bfdc",
+   "name": "양지파인펫파크",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03381108-e48b-4cca-9c0a-cfbf420b94d2",
+   "name": "여기어때",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1fb535e4-4c87-4f62-9e8b-a5de5415afb9",
+   "name": "예몽 (애견호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "예몽",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 양지읍 한터로***번길 **-**, *동",
+    "licensed_on": "2025-02-19",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-08",
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "dd7a09d5-294b-40a3-b880-468b291c471b",
+   "name": "오롯하개 (애견호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오롯하개",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 낙은로 **, 상가동 ***호 (역북동, 역북*단지 우남퍼스트빌)",
+    "licensed_on": "2025-06-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.243133,
+    "lon": 127.196905,
+    "nearest_vet": {
+     "name": "로고스 동물병원",
+     "distance_m": 369
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7edd1a0b-1263-4ca4-b8da-8a03bc97a178",
+   "name": "용인 한옥펜션 해우당",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a806ecf-c066-4d15-aaef-d240faab977e",
+   "name": "이도452",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "이도452"
+    ],
+    "matches": 1,
+    "address": "경기도 용인시 처인구 이동읍 서리로101번길 28-66"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "26c069ae-d896-4a9c-bbee-cf1e632375d3",
+   "name": "펫허그애견호텔애견카페",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫허그",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 지삼로***번길 ** (지곡동)",
+    "licensed_on": "2026-06-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.229775,
+    "lon": 127.135414,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 2459
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ece21f11-14f7-43da-a981-1075dc8829eb",
+   "name": "폴프렌즈 수지성복점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "폴프렌즈",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 성복*로 *** (성복동)",
+    "licensed_on": "2024-06-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.321931,
+    "lon": 127.0466,
+    "nearest_vet": {
+     "name": "아침동물병원",
+     "distance_m": 1335
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5b402e68-26f3-4754-a006-d399fa03d8fa",
+   "name": "함께할개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "고양시 덕양구",
+    "name": "함께할 개",
+    "open": false,
+    "status": "폐업",
+    "address": "경기도 고양시 덕양구 고양대로****번길 * (동산동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "707f5252-e954-470b-9b69-cceb6f750b54",
+   "name": "헬로우버디 애견유치원 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

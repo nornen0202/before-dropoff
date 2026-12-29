@@ -1,0 +1,3650 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "jeonju",
+  "name": "전주시",
+  "address_prefixes": [
+   "전북특별자치도 전주시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--jeonju",
+  "text": "전주 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 52,
+  "registered_open": 43,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 7,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 2,
+   "unverified": 5
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 39,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 43,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 1,
+  "요금표": 1,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "17ce7d1f-cab9-4b64-aa17-3eb7699613da",
+   "name": "21세기동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17ce7d1f-cab9-4b64-aa17-3eb7699613da"
+   ],
+   "names": [
+    "21세기동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "21세기동물병원",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 시천로 **, **세기동물병원 (송천동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0632721407",
+    "work_type": null,
+    "lat": 35.861515,
+    "lon": 127.114946,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 592
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c16981e8-dca6-4f18-9da6-e002dd5aa542",
+   "name": "강아지 그리다",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c16981e8-dca6-4f18-9da6-e002dd5aa542"
+   ],
+   "names": [
+    "강아지 그리다"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지 그리다",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 덕적골*길 **, *층 ***호 (평화동*가)",
+    "licensed_on": "2022-09-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.795797,
+    "lon": 127.138622,
+    "nearest_vet": {
+     "name": "24시 코끼리동물의료센터",
+     "distance_m": 592
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b0f406df-b76d-460c-8bdc-74f9bdc241f9",
+   "name": "개린이집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b0f406df-b76d-460c-8bdc-74f9bdc241f9"
+   ],
+   "names": [
+    "개린이집"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개린이집",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 서원로 *** (효자동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639016002",
+    "work_type": null,
+    "lat": 35.813247,
+    "lon": 127.11283,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "10d1c6a4-5580-448a-893e-d72706cc8a83",
+   "name": "까까줄개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "10d1c6a4-5580-448a-893e-d72706cc8a83"
+   ],
+   "names": [
+    "까까줄개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까까줄개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 삼천천변*길 **, *층 ***호 (삼천동*가)",
+    "licensed_on": "2023-09-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.798338,
+    "lon": 127.110898,
+    "nearest_vet": {
+     "name": "데이지동물병원",
+     "distance_m": 373
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f511616d-0f2a-46ad-ab2f-398f2d533e78",
+   "name": "눈이부숑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f511616d-0f2a-46ad-ab2f-398f2d533e78"
+   ],
+   "names": [
+    "눈이부숑"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "눈이부숑",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 새터로 **, *층 (서신동)",
+    "licensed_on": "2025-04-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.83536,
+    "lon": 127.111951,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "24678cd3-9558-4c5b-8b23-d9f1dcf9192b",
+   "name": "댕글동글",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "24678cd3-9558-4c5b-8b23-d9f1dcf9192b"
+   ],
+   "names": [
+    "댕글동글"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글동글",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 호성로 ***, 진흥더블파크*단지아파트 상가동 ***호 (호성동*가)",
+    "licensed_on": "2026-07-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.864133,
+    "lon": 127.146949,
+    "nearest_vet": {
+     "name": "패밀리 동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0c594c42-5a28-4bbb-bead-1b7aa7c0d4a3",
+   "name": "디어마이모모",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0c594c42-5a28-4bbb-bead-1b7aa7c0d4a3"
+   ],
+   "names": [
+    "디어마이모모"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디어마이모모",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 사근*길 **, ***, ***호 (송천동*가)",
+    "licensed_on": "2022-12-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.866672,
+    "lon": 127.131462,
+    "nearest_vet": {
+     "name": "자스민 동물병원",
+     "distance_m": 652
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6b372685-2eaa-4d5d-901e-f564b841c8b3",
+   "name": "딜라잇",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b372685-2eaa-4d5d-901e-f564b841c8b3"
+   ],
+   "names": [
+    "딜라잇"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "딜라잇",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 만성동로 **, *층 ***호 (만성동)",
+    "licensed_on": "2023-06-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.842913,
+    "lon": 127.079619,
+    "nearest_vet": {
+     "name": "아이들 동물병원",
+     "distance_m": 464
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8163ac70-ba82-4306-9b21-a5c0edc5f7c7",
+   "name": "럽독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8163ac70-ba82-4306-9b21-a5c0edc5f7c7"
+   ],
+   "names": [
+    "럽독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "럽독",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 중화산로 ***-**, *층 (중화산동*가)",
+    "licensed_on": "2024-05-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.82287,
+    "lon": 127.119323,
+    "nearest_vet": {
+     "name": "메이동물메디컬센터",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "c82bf627-db07-4c65-a39b-8be354a0a491",
+   "name": "로댕펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c82bf627-db07-4c65-a39b-8be354a0a491"
+   ],
+   "names": [
+    "로댕펫살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "로댕 펫 살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 중상보로 **, *층 (우아동*가)",
+    "licensed_on": "2019-05-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.832868,
+    "lon": 127.169318,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 343
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "190a04eb-20bb-4654-9bfc-3a110d6df2e4",
+   "name": "마이멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "190a04eb-20bb-4654-9bfc-3a110d6df2e4"
+   ],
+   "names": [
+    "마이멍멍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마이멍멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 와룡*길 **, ***호 (송천동*가)",
+    "licensed_on": "2025-04-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.865249,
+    "lon": 127.112394,
+    "nearest_vet": {
+     "name": "24시 올리몰스 동물메디컬센터",
+     "distance_m": 799
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3984a114-089d-4cfc-a0e9-28734e2be2c9",
+   "name": "말끔하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3984a114-089d-4cfc-a0e9-28734e2be2c9"
+   ],
+   "names": [
+    "말끔하개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "말끔하개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 봉곡로 **, *층 ***호 (효자동*가)",
+    "licensed_on": "2025-03-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.811783,
+    "lon": 127.102865,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 181
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5aa8e43d-edd2-4684-9a40-f862251cc6e2",
+   "name": "멍멍이 이발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5aa8e43d-edd2-4684-9a40-f862251cc6e2"
+   ],
+   "names": [
+    "멍멍이 이발소"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 이발소",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 소대배기로 **-**, *층 ***호 (평화동*가)",
+    "licensed_on": "2021-04-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.786577,
+    "lon": 127.132276,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c05a25fc-0f64-4fc7-833e-fd7de4795158",
+   "name": "멍스마일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c05a25fc-0f64-4fc7-833e-fd7de4795158"
+   ],
+   "names": [
+    "멍스마일"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스마일",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 송천로 ***-**, *층 (송천동*가)",
+    "licensed_on": "2024-04-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.863097,
+    "lon": 127.117773,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1d382969-c9b8-4fd2-b32e-ca3a6e0e20d1",
+   "name": "멍이댕이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1d382969-c9b8-4fd2-b32e-ca3a6e0e20d1"
+   ],
+   "names": [
+    "멍이댕이"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이댕이",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 가리내*길 ** (덕진동*가)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.84608,
+    "lon": 127.109746,
+    "nearest_vet": {
+     "name": "하나 동물병원",
+     "distance_m": 851
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5173c62b-3925-4dc8-93fb-a2e08ef4a9fa",
+   "name": "모아몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5173c62b-3925-4dc8-93fb-a2e08ef4a9fa"
+   ],
+   "names": [
+    "모아몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모아몽",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 오정*길 **-*, *층 (중동)",
+    "licensed_on": "2020-04-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.835259,
+    "lon": 127.060616,
+    "nearest_vet": {
+     "name": "혁신동물병원",
+     "distance_m": 320
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "03dc76b6-f1dd-49ab-a4c9-7966ca694dca",
+   "name": "뭉미샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "03dc76b6-f1dd-49ab-a4c9-7966ca694dca"
+   ],
+   "names": [
+    "뭉미샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뭉미샵",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 거마평로 ***, *층 (효자동*가)",
+    "licensed_on": "2025-05-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.802702,
+    "lon": 127.116994,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 298
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c11289be-d874-4beb-96df-745627669cde",
+   "name": "바버독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c11289be-d874-4beb-96df-745627669cde"
+   ],
+   "names": [
+    "바버독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "바버독",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 숲정이로 **, *층 (진북동)",
+    "licensed_on": "2026-04-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.831999,
+    "lon": 127.130584,
+    "nearest_vet": {
+     "name": "사라 양한방 동물병원",
+     "distance_m": 369
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6fcef80b-455f-43e3-af94-b306872fbfbd",
+   "name": "바비토르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6fcef80b-455f-43e3-af94-b306872fbfbd"
+   ],
+   "names": [
+    "바비토르"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "바비토르",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 오송*길 **-**, *층 ***호 (송천동*가)",
+    "licensed_on": "2025-07-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.863886,
+    "lon": 127.130654,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 853
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "598ae225-3d46-4392-a3a2-fabbceaff111",
+   "name": "베이지퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "598ae225-3d46-4392-a3a2-fabbceaff111"
+   ],
+   "names": [
+    "베이지퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "베이지 퍼피",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 붓내*길 ** (송천동*가)",
+    "licensed_on": "2026-01-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.86622,
+    "lon": 127.126371,
+    "nearest_vet": {
+     "name": "24시 올리몰스 동물메디컬센터",
+     "distance_m": 469
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c977d5da-cd6e-4aa7-8d73-084dfc7b288b",
+   "name": "벨라펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c977d5da-cd6e-4aa7-8d73-084dfc7b288b"
+   ],
+   "names": [
+    "벨라펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "벨라펫",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 백제대로 ***, *층 (서신동)",
+    "licensed_on": "2023-06-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07041972580",
+    "work_type": null,
+    "lat": 35.826286,
+    "lon": 127.123145,
+    "nearest_vet": {
+     "name": "닥터펫동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a9172148-d5e2-454e-a996-40cbe5b18b3f",
+   "name": "빙구네 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a9172148-d5e2-454e-a996-40cbe5b18b3f"
+   ],
+   "names": [
+    "빙구네 애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "빙구네 애견미용실",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 서신천변*길 *, *층층 (서신동)",
+    "licensed_on": "2020-10-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.828491,
+    "lon": 127.113774,
+    "nearest_vet": {
+     "name": "글로우 동물병원",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fc3a09f7-66d4-4577-a9c9-55f8d56d5b33",
+   "name": "쁘띠멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fc3a09f7-66d4-4577-a9c9-55f8d56d5b33"
+   ],
+   "names": [
+    "쁘띠멍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 화산천변로 ** (중화산동*가)",
+    "licensed_on": "2025-03-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.820376,
+    "lon": 127.116001,
+    "nearest_vet": {
+     "name": "아빠와 동물병원",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "62d2ecdf-7a8e-4ea5-84a7-ec72afef91bd",
+   "name": "사랑받개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "62d2ecdf-7a8e-4ea5-84a7-ec72afef91bd"
+   ],
+   "names": [
+    "사랑받개"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑받개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 용머리로 ***, *층 ***호 (효자동*가)",
+    "licensed_on": "2024-04-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.805572,
+    "lon": 127.124744,
+    "nearest_vet": {
+     "name": "다올동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ff82367d-a25e-4643-b445-558101cf5f39",
+   "name": "수그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ff82367d-a25e-4643-b445-558101cf5f39"
+   ],
+   "names": [
+    "수그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "수그루밍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 구총목로 **, *층 (인후동*가)",
+    "licensed_on": "2025-06-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.8286,
+    "lon": 127.163665,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3bc793a5-4f1f-4eb1-91a7-d048bb329497",
+   "name": "순심이네 펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3bc793a5-4f1f-4eb1-91a7-d048bb329497"
+   ],
+   "names": [
+    "순심이네 펫살롱"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "순심이네 펫 살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 가재미로 ** (인후동*가)",
+    "licensed_on": "2025-04-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.827706,
+    "lon": 127.163056,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 19
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "eb0b90bb-67fc-4c0b-80f0-baab7b5e658e",
+   "name": "쉐리몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eb0b90bb-67fc-4c0b-80f0-baab7b5e658e"
+   ],
+   "names": [
+    "쉐리몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쉐리몽",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 영선로 *-** (중화산동*가)",
+    "licensed_on": "2026-04-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.82397,
+    "lon": 127.124144,
+    "nearest_vet": {
+     "name": "메이동물메디컬센터",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1a312f0a-aabc-4c78-9f87-8449f3bb2647",
+   "name": "아로멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1a312f0a-aabc-4c78-9f87-8449f3bb2647"
+   ],
+   "names": [
+    "아로멍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아로멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 솔내*길 **, *층 (송천동*가)",
+    "licensed_on": "2025-06-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.858067,
+    "lon": 127.124461,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 598
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dc120fd1-c78c-4b23-a74c-6ab470f5018f",
+   "name": "아토살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dc120fd1-c78c-4b23-a74c-6ab470f5018f"
+   ],
+   "names": [
+    "아토살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아토살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 만성로 ***, *층 ***호 (만성동, 골드클래스)",
+    "licensed_on": "2023-12-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.847408,
+    "lon": 127.07817,
+    "nearest_vet": {
+     "name": "아이들 동물병원",
+     "distance_m": 494
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "87c6757d-c72a-429b-8e73-f8e629014ce4",
+   "name": "안아줄개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "87c6757d-c72a-429b-8e73-f8e629014ce4",
+    "93d3bd63-978c-499b-9b7b-f3e6c8c074d6"
+   ],
+   "names": [
+    "안아줄개",
+    "안아줄개 전주애견미용"
+   ],
+   "mentions_4w": 17,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "안아줄개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 우전*길 **-*, *층 ***호 (효자동*가)",
+    "licensed_on": "2022-04-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639091015",
+    "work_type": null,
+    "lat": 35.808011,
+    "lon": 127.105512,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a99ede9f-88bf-44c6-acbb-fd802f28541a",
+   "name": "애견미용샵 조이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a99ede9f-88bf-44c6-acbb-fd802f28541a"
+   ],
+   "names": [
+    "애견미용샵 조이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애견미용샵 조이",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 진버들*길 **, *층 (우아동*가)",
+    "licensed_on": "2022-04-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639057574",
+    "work_type": null,
+    "lat": 35.838309,
+    "lon": 127.165925,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 368
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ee3ce752-1372-4db4-a4df-a89dbc583c7c",
+   "name": "온퍼피 강아지분양 전주본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ee3ce752-1372-4db4-a4df-a89dbc583c7c",
+    "2ab1abad-284f-4e30-952b-edbbfb2f3b22",
+    "c88f8dd0-09f0-4c84-b324-73a3145645a0"
+   ],
+   "names": [
+    "온퍼피 강아지분양 전주본점",
+    "온퍼피 전주강아지애견미용",
+    "온퍼피"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "온퍼피 강아지분양 전주본점",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 중화산로 **, *층 (중화산동*가)",
+    "licensed_on": "2023-06-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.815844,
+    "lon": 127.118392,
+    "nearest_vet": {
+     "name": "링크늘푸른동물병원",
+     "distance_m": 347
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "695f2b76-13a8-4a24-af74-00fa2a6a39b2",
+   "name": "이쁘다멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "695f2b76-13a8-4a24-af74-00fa2a6a39b2"
+   ],
+   "names": [
+    "이쁘다멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘다 멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 시천로 **(송천동*가)",
+    "licensed_on": "2022-05-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.8663,
+    "lon": 127.114768,
+    "nearest_vet": {
+     "name": "24시 올리몰스 동물메디컬센터",
+     "distance_m": 580
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "79e81a04-026c-465c-8cd1-8f3b46170487",
+   "name": "콩삼",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "79e81a04-026c-465c-8cd1-8f3b46170487"
+   ],
+   "names": [
+    "콩삼"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "콩삼",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 팔달로 ***, *층 (전동)",
+    "licensed_on": "2022-12-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.814207,
+    "lon": 127.148658,
+    "nearest_vet": {
+     "name": "박영재 동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d1edd50f-3be7-41c1-9582-a164c9f81bf7",
+   "name": "퍼피무드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d1edd50f-3be7-41c1-9582-a164c9f81bf7",
+    "62a7234b-9d43-41d8-be1d-31260a7c1176"
+   ],
+   "names": [
+    "퍼피무드",
+    "퍼피무드 (애견미용실)"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피무드",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 문학대*길 *, *층 (효자동*가)",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.828543,
+    "lon": 127.102661,
+    "nearest_vet": {
+     "name": "전주동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "becfc40a-de3d-4150-8cb3-3d4255b7fa27",
+   "name": "포메른 펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "becfc40a-de3d-4150-8cb3-3d4255b7fa27"
+   ],
+   "names": [
+    "포메른 펫살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포메른 펫살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 세내로 ***, *층 ***호 (효자동*가, 힐스테이트 효자동)",
+    "licensed_on": "2023-01-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.816214,
+    "lon": 127.111493,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 351
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a5b798ae-79d3-40d9-817f-643264bb2161",
+   "name": "포우미",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a5b798ae-79d3-40d9-817f-643264bb2161"
+   ],
+   "names": [
+    "포우미"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포우미",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 따박골*길 **, ***호 (중화산동*가)",
+    "licensed_on": "2026-10-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.811098,
+    "lon": 127.130123,
+    "nearest_vet": {
+     "name": "다올동물병원",
+     "distance_m": 782
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "883395d6-f75e-476b-82da-64d603223727",
+   "name": "하루동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "883395d6-f75e-476b-82da-64d603223727"
+   ],
+   "names": [
+    "하루동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하루동물병원",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 모악로 ****, *층 (평화동*가)",
+    "licensed_on": "2018-08-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0632325900",
+    "work_type": null,
+    "lat": 35.788374,
+    "lon": 127.130329,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2f9bfa55-deab-42bd-93e9-5287bade329c",
+   "name": "해피그래스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2f9bfa55-deab-42bd-93e9-5287bade329c"
+   ],
+   "names": [
+    "해피그래스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "해피그래스",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 화암*길 *, *층 (송천동*가)",
+    "licensed_on": "2024-07-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.872337,
+    "lon": 127.139858,
+    "nearest_vet": {
+     "name": "자스민 동물병원",
+     "distance_m": 352
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fd57944e-3e9a-4252-9b1b-83d364e6e83d",
+   "name": "꿈을 꾸는 강아지",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fd57944e-3e9a-4252-9b1b-83d364e6e83d"
+   ],
+   "names": [
+    "꿈을 꾸는 강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꿈을 꾸는 강아지",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 장승배기로 *** (평화동*가)",
+    "licensed_on": "2019-01-14",
+    "years": 7,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2023-04-27",
+    "phone": "0639085400",
+    "work_type": null,
+    "lat": 35.79786,
+    "lon": 127.138389,
+    "nearest_vet": {
+     "name": "24시 코끼리동물의료센터",
+     "distance_m": 642
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  }
+ ],
+ "names": [
+  {
+   "id": "87c6757d-c72a-429b-8e73-f8e629014ce4",
+   "name": "안아줄개",
+   "mentions_4w": 12,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "안아줄개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 우전*길 **-*, *층 ***호 (효자동*가)",
+    "licensed_on": "2022-04-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639091015",
+    "work_type": null,
+    "lat": 35.808011,
+    "lon": 127.105512,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "대형견"
+     ],
+     "text": "안아줄개/애견미용/애견호텔 | 완산구 우전1길 49-3 2층 | 월~토 10:00~19:00 | 소·대형견 미용, 호텔·유치원 연계, 예약제 운영"
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "미용뿐만 아니라 애견 호텔, 놀이방(데이케어), 픽업 서비스 등 다양한 편의시설을 함께 운영하고 있어 보호자들의 만족도가 높습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "전주에서는 강아지 체중·성향·원하는 일정(일요일/당일 예약, 대형견 가능 여부)에 맞춰 안아줄개/애견미용/애견호텔, 멍멍이 이발소, 포메른 펫살롱, 콩삼 등을 우선 검토해 보실 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "05c93ee7-98c9-4cab-aca3-c4f31ec09524",
+   "name": "도그인효자샬롱",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "79e81a04-026c-465c-8cd1-8f3b46170487",
+   "name": "콩삼",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "콩삼",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 팔달로 ***, *층 (전동)",
+    "licensed_on": "2022-12-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.814207,
+    "lon": 127.148658,
+    "nearest_vet": {
+     "name": "박영재 동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "전주에서는 강아지 체중·성향·원하는 일정(일요일/당일 예약, 대형견 가능 여부)에 맞춰 안아줄개/애견미용/애견호텔, 멍멍이 이발소, 포메른 펫살롱, 콩삼 등을 우선 검토해 보실 수 있습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "콩삼 | 전주 반려견 미용실 | 샵 안내 확인 필요 | 1:1 맞춤 케어, 체중별 가격표 공개"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 예상 비용: 공개된 기준으로는 콩삼이 체중·모종에 따라 35,000원대부터 시작하며(대형견 별도 상담), 지역 일반 시세 안내에서는 소형견 3만~5만 원대, 중형견 5만~8만 원대, 대형견 8만~12만 원대 범위로 언급됩니다."
+    }
+   ]
+  },
+  {
+   "id": "c05a25fc-0f64-4fc7-833e-fd7de4795158",
+   "name": "멍스마일",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스마일",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 송천로 ***-**, *층 (송천동*가)",
+    "licensed_on": "2024-04-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.863097,
+    "lon": 127.117773,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3bc793a5-4f1f-4eb1-91a7-d048bb329497",
+   "name": "순심이네 펫살롱",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "순심이네 펫 살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 가재미로 ** (인후동*가)",
+    "licensed_on": "2025-04-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.827706,
+    "lon": 127.163056,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 19
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "62d2ecdf-7a8e-4ea5-84a7-ec72afef91bd",
+   "name": "사랑받개",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑받개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 용머리로 ***, *층 ***호 (효자동*가)",
+    "licensed_on": "2024-04-22",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.805572,
+    "lon": 127.124744,
+    "nearest_vet": {
+     "name": "다올동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "93d3bd63-978c-499b-9b7b-f3e6c8c074d6",
+   "name": "안아줄개 전주애견미용",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "안아줄개",
+    "match_step": 4,
+    "address": "전북특별자치도 전주시 완산구 우전*길 **-*, *층 ***호 (효자동*가)",
+    "licensed_on": "2022-04-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639091015",
+    "work_type": null,
+    "lat": 35.808011,
+    "lon": 127.105512,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV",
+      "픽업"
+     ],
+     "text": "| 안아줄개 전주애견미용 | 전주 전북 지역 서비스, 픽업 서비스 제공 | 완산구 우전1길 49-3 2층, CCTV 실시간 확인 가능 |"
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견",
+      "픽업"
+     ],
+     "text": "픽업 서비스와 유치원, 호텔 등 다양한 서비스를 제공하고 대형견 미용도 가능합니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "100% 예약제로 운영되며 최소 3일 전에 예약해야 해요."
+    }
+   ]
+  },
+  {
+   "id": "6b372685-2eaa-4d5d-901e-f564b841c8b3",
+   "name": "딜라잇",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "딜라잇",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 만성동로 **, *층 ***호 (만성동)",
+    "licensed_on": "2023-06-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.842913,
+    "lon": 127.079619,
+    "nearest_vet": {
+     "name": "아이들 동물병원",
+     "distance_m": 464
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2ab1abad-284f-4e30-952b-edbbfb2f3b22",
+   "name": "온퍼피 전주강아지애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "온퍼피 강아지분양 전주본점",
+    "match_step": 4,
+    "address": "전북특별자치도 전주시 완산구 중화산로 **, *층 (중화산동*가)",
+    "licensed_on": "2023-06-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.815844,
+    "lon": 127.118392,
+    "nearest_vet": {
+     "name": "링크늘푸른동물병원",
+     "distance_m": 347
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eb0b90bb-67fc-4c0b-80f0-baab7b5e658e",
+   "name": "쉐리몽",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쉐리몽",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 영선로 *-** (중화산동*가)",
+    "licensed_on": "2026-04-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.82397,
+    "lon": 127.124144,
+    "nearest_vet": {
+     "name": "메이동물메디컬센터",
+     "distance_m": 156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5173c62b-3925-4dc8-93fb-a2e08ef4a9fa",
+   "name": "모아몽",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "모아몽",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 오정*길 **-*, *층 (중동)",
+    "licensed_on": "2020-04-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.835259,
+    "lon": 127.060616,
+    "nearest_vet": {
+     "name": "혁신동물병원",
+     "distance_m": 320
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "100% 예약제로 운영하고, 예민한 강아지도 편하게 미용받았다는 후기가 보여요."
+    }
+   ]
+  },
+  {
+   "id": "dc120fd1-c78c-4b23-a74c-6ab470f5018f",
+   "name": "아토살롱",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아토살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 만성로 ***, *층 ***호 (만성동, 골드클래스)",
+    "licensed_on": "2023-12-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.847408,
+    "lon": 127.07817,
+    "nearest_vet": {
+     "name": "아이들 동물병원",
+     "distance_m": 494
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c88f8dd0-09f0-4c84-b324-73a3145645a0",
+   "name": "온퍼피",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "온퍼피 강아지분양 전주본점",
+    "match_step": 4,
+    "address": "전북특별자치도 전주시 완산구 중화산로 **, *층 (중화산동*가)",
+    "licensed_on": "2023-06-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.815844,
+    "lon": 127.118392,
+    "nearest_vet": {
+     "name": "링크늘푸른동물병원",
+     "distance_m": 347
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d1edd50f-3be7-41c1-9582-a164c9f81bf7",
+   "name": "퍼피무드",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피무드",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 문학대*길 *, *층 (효자동*가)",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.828543,
+    "lon": 127.102661,
+    "nearest_vet": {
+     "name": "전주동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5b798ae-79d3-40d9-817f-643264bb2161",
+   "name": "포우미",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포우미",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 따박골*길 **, ***호 (중화산동*가)",
+    "licensed_on": "2026-10-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.811098,
+    "lon": 127.130123,
+    "nearest_vet": {
+     "name": "다올동물병원",
+     "distance_m": 782
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "190a04eb-20bb-4654-9bfc-3a110d6df2e4",
+   "name": "마이멍멍",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마이멍멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 와룡*길 **, ***호 (송천동*가)",
+    "licensed_on": "2025-04-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.865249,
+    "lon": 127.112394,
+    "nearest_vet": {
+     "name": "24시 올리몰스 동물메디컬센터",
+     "distance_m": 799
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3984a114-089d-4cfc-a0e9-28734e2be2c9",
+   "name": "말끔하개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "말끔하개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 봉곡로 **, *층 ***호 (효자동*가)",
+    "licensed_on": "2025-03-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.811783,
+    "lon": 127.102865,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 181
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eba11e50-249e-426d-a052-572533c75001",
+   "name": "힙독 애견카페/유치원/호텔/미용",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "힙독 애견카페",
+     "address": "전북특별자치도 전주시 완산구 홍산중앙로 **, *층 (효자동*가)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-01-13"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8163ac70-ba82-4306-9b21-a5c0edc5f7c7",
+   "name": "럽독",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "럽독",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 중화산로 ***-**, *층 (중화산동*가)",
+    "licensed_on": "2024-05-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.82287,
+    "lon": 127.119323,
+    "nearest_vet": {
+     "name": "메이동물메디컬센터",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c82bf627-db07-4c65-a39b-8be354a0a491",
+   "name": "로댕펫살롱",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "로댕 펫 살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 중상보로 **, *층 (우아동*가)",
+    "licensed_on": "2019-05-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.832868,
+    "lon": 127.169318,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 343
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1d382969-c9b8-4fd2-b32e-ca3a6e0e20d1",
+   "name": "멍이댕이",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이댕이",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 가리내*길 ** (덕진동*가)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.84608,
+    "lon": 127.109746,
+    "nearest_vet": {
+     "name": "하나 동물병원",
+     "distance_m": 851
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "becfc40a-de3d-4150-8cb3-3d4255b7fa27",
+   "name": "포메른 펫살롱",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포메른 펫살롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 세내로 ***, *층 ***호 (효자동*가, 힐스테이트 효자동)",
+    "licensed_on": "2023-01-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.816214,
+    "lon": 127.111493,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 351
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "전주에서는 강아지 체중·성향·원하는 일정(일요일/당일 예약, 대형견 가능 여부)에 맞춰 안아줄개/애견미용/애견호텔, 멍멍이 이발소, 포메른 펫살롱, 콩삼 등을 우선 검토해 보실 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "c16981e8-dca6-4f18-9da6-e002dd5aa542",
+   "name": "강아지 그리다",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지 그리다",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 덕적골*길 **, *층 ***호 (평화동*가)",
+    "licensed_on": "2022-09-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.795797,
+    "lon": 127.138622,
+    "nearest_vet": {
+     "name": "24시 코끼리동물의료센터",
+     "distance_m": 592
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5aa8e43d-edd2-4684-9a40-f862251cc6e2",
+   "name": "멍멍이 이발소",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 이발소",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 소대배기로 **-**, *층 ***호 (평화동*가)",
+    "licensed_on": "2021-04-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.786577,
+    "lon": 127.132276,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "전주에서는 강아지 체중·성향·원하는 일정(일요일/당일 예약, 대형견 가능 여부)에 맞춰 안아줄개/애견미용/애견호텔, 멍멍이 이발소, 포메른 펫살롱, 콩삼 등을 우선 검토해 보실 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "a9172148-d5e2-454e-a996-40cbe5b18b3f",
+   "name": "빙구네 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "빙구네 애견미용실",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 서신천변*길 *, *층층 (서신동)",
+    "licensed_on": "2020-10-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.828491,
+    "lon": 127.113774,
+    "nearest_vet": {
+     "name": "글로우 동물병원",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc3a09f7-66d4-4577-a9c9-55f8d56d5b33",
+   "name": "쁘띠멍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 화산천변로 ** (중화산동*가)",
+    "licensed_on": "2025-03-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.820376,
+    "lon": 127.116001,
+    "nearest_vet": {
+     "name": "아빠와 동물병원",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1a312f0a-aabc-4c78-9f87-8449f3bb2647",
+   "name": "아로멍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아로멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 솔내*길 **, *층 (송천동*가)",
+    "licensed_on": "2025-06-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.858067,
+    "lon": 127.124461,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 598
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "60700b3e-5c77-4822-9688-24b2e88332dc",
+   "name": "티피",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17ce7d1f-cab9-4b64-aa17-3eb7699613da",
+   "name": "21세기동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "21세기동물병원",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 시천로 **, **세기동물병원 (송천동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0632721407",
+    "work_type": null,
+    "lat": 35.861515,
+    "lon": 127.114946,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 592
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0f406df-b76d-460c-8bdc-74f9bdc241f9",
+   "name": "개린이집",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개린이집",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 서원로 *** (효자동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639016002",
+    "work_type": null,
+    "lat": 35.813247,
+    "lon": 127.11283,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "10d1c6a4-5580-448a-893e-d72706cc8a83",
+   "name": "까까줄개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까까줄개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 삼천천변*길 **, *층 ***호 (삼천동*가)",
+    "licensed_on": "2023-09-19",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.798338,
+    "lon": 127.110898,
+    "nearest_vet": {
+     "name": "데이지동물병원",
+     "distance_m": 373
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fd57944e-3e9a-4252-9b1b-83d364e6e83d",
+   "name": "꿈을 꾸는 강아지",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꿈을 꾸는 강아지",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 장승배기로 *** (평화동*가)",
+    "licensed_on": "2019-01-14",
+    "years": 7,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2023-04-27",
+    "phone": "0639085400",
+    "work_type": null,
+    "lat": 35.79786,
+    "lon": 127.138389,
+    "nearest_vet": {
+     "name": "24시 코끼리동물의료센터",
+     "distance_m": 642
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "b3dd3e9c-33c6-4c12-9150-ec8a17ba04a4",
+   "name": "네이버 지도",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "견종(소형견, 대형견 등)이나 원하시는 지역(덕진구, 완산구 등)을 알려주시면 더 맞는 곳을 좁혀 드릴게요."
+    }
+   ]
+  },
+  {
+   "id": "f511616d-0f2a-46ad-ab2f-398f2d533e78",
+   "name": "눈이부숑",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "눈이부숑",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 새터로 **, *층 (서신동)",
+    "licensed_on": "2025-04-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.83536,
+    "lon": 127.111951,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6ca81ae7-0b59-4e7f-b23b-57b99a0fdf54",
+   "name": "다독다독",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "24678cd3-9558-4c5b-8b23-d9f1dcf9192b",
+   "name": "댕글동글",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글동글",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 호성로 ***, 진흥더블파크*단지아파트 상가동 ***호 (호성동*가)",
+    "licensed_on": "2026-07-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.864133,
+    "lon": 127.146949,
+    "nearest_vet": {
+     "name": "패밀리 동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0c594c42-5a28-4bbb-bead-1b7aa7c0d4a3",
+   "name": "디어마이모모",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어마이모모",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 사근*길 **, ***, ***호 (송천동*가)",
+    "licensed_on": "2022-12-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.866672,
+    "lon": 127.131462,
+    "nearest_vet": {
+     "name": "자스민 동물병원",
+     "distance_m": 652
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03dc76b6-f1dd-49ab-a4c9-7966ca694dca",
+   "name": "뭉미샵",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뭉미샵",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 거마평로 ***, *층 (효자동*가)",
+    "licensed_on": "2025-05-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.802702,
+    "lon": 127.116994,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 298
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7bcf103d-35cc-48f5-b077-7d8d20273cbd",
+   "name": "미남이네",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c11289be-d874-4beb-96df-745627669cde",
+   "name": "바버독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "바버독",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 숲정이로 **, *층 (진북동)",
+    "licensed_on": "2026-04-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.831999,
+    "lon": 127.130584,
+    "nearest_vet": {
+     "name": "사라 양한방 동물병원",
+     "distance_m": 369
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6fcef80b-455f-43e3-af94-b306872fbfbd",
+   "name": "바비토르",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "바비토르",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 오송*길 **-**, *층 ***호 (송천동*가)",
+    "licensed_on": "2025-07-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.863886,
+    "lon": 127.130654,
+    "nearest_vet": {
+     "name": "힐링동물병원",
+     "distance_m": 853
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "598ae225-3d46-4392-a3a2-fabbceaff111",
+   "name": "베이지퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "베이지 퍼피",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 붓내*길 ** (송천동*가)",
+    "licensed_on": "2026-01-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.86622,
+    "lon": 127.126371,
+    "nearest_vet": {
+     "name": "24시 올리몰스 동물메디컬센터",
+     "distance_m": 469
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c977d5da-cd6e-4aa7-8d73-084dfc7b288b",
+   "name": "벨라펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "벨라펫",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 백제대로 ***, *층 (서신동)",
+    "licensed_on": "2023-06-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07041972580",
+    "work_type": null,
+    "lat": 35.826286,
+    "lon": 127.123145,
+    "nearest_vet": {
+     "name": "닥터펫동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ff82367d-a25e-4643-b445-558101cf5f39",
+   "name": "수그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "수그루밍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 구총목로 **, *층 (인후동*가)",
+    "licensed_on": "2025-06-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.8286,
+    "lon": 127.163665,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a99ede9f-88bf-44c6-acbb-fd802f28541a",
+   "name": "애견미용샵 조이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애견미용샵 조이",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 진버들*길 **, *층 (우아동*가)",
+    "licensed_on": "2022-04-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639057574",
+    "work_type": null,
+    "lat": 35.838309,
+    "lon": 127.165925,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 368
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ee3ce752-1372-4db4-a4df-a89dbc583c7c",
+   "name": "온퍼피 강아지분양 전주본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "온퍼피 강아지분양 전주본점",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 중화산로 **, *층 (중화산동*가)",
+    "licensed_on": "2023-06-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.815844,
+    "lon": 127.118392,
+    "nearest_vet": {
+     "name": "링크늘푸른동물병원",
+     "distance_m": 347
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "695f2b76-13a8-4a24-af74-00fa2a6a39b2",
+   "name": "이쁘다멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘다 멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 시천로 **(송천동*가)",
+    "licensed_on": "2022-05-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.8663,
+    "lon": 127.114768,
+    "nearest_vet": {
+     "name": "24시 올리몰스 동물메디컬센터",
+     "distance_m": 580
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "53978d1f-d891-4148-9309-3b083ad473c2",
+   "name": "카카오맵",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "견종(소형견, 대형견 등)이나 원하시는 지역(덕진구, 완산구 등)을 알려주시면 더 맞는 곳을 좁혀 드릴게요."
+    }
+   ]
+  },
+  {
+   "id": "482a6ada-0c0a-49d5-9bf4-9120935cbae4",
+   "name": "티피 (TEEPEE)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "62a7234b-9d43-41d8-be1d-31260a7c1176",
+   "name": "퍼피무드 (애견미용실)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피무드",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 문학대*길 *, *층 (효자동*가)",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.828543,
+    "lon": 127.102661,
+    "nearest_vet": {
+     "name": "전주동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "883395d6-f75e-476b-82da-64d603223727",
+   "name": "하루동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하루동물병원",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 모악로 ****, *층 (평화동*가)",
+    "licensed_on": "2018-08-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0632325900",
+    "work_type": null,
+    "lat": 35.788374,
+    "lon": 127.130329,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2f9bfa55-deab-42bd-93e9-5287bade329c",
+   "name": "해피그래스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "해피그래스",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 화암*길 *, *층 (송천동*가)",
+    "licensed_on": "2024-07-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.872337,
+    "lon": 127.139858,
+    "nearest_vet": {
+     "name": "자스민 동물병원",
+     "distance_m": 352
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

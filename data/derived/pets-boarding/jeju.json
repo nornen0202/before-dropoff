@@ -1,0 +1,3803 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "jeju",
+  "name": "제주특별자치도",
+  "address_prefixes": [
+   "제주특별자치도"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--jeju",
+  "text": "제주 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 72,
+  "registered_open": 12,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 58,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 42,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 16
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 6,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 6,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 12,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 37,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 4,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 12,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 42,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 3,
+  "cut": 1,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 1
+ },
+ "places": [
+  {
+   "id": "6c5ff343-c016-404e-986b-07b68ef2b213",
+   "name": "놀멍애견유치원&호텔 미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6c5ff343-c016-404e-986b-07b68ef2b213"
+   ],
+   "names": [
+    "놀멍애견유치원&호텔 미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀멍",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 도령로**길 **, *층 (연동)",
+    "licensed_on": "2025-05-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647480045",
+    "work_type": null,
+    "lat": 33.492568,
+    "lon": 126.488012,
+    "nearest_vet": {
+     "name": "제주동물메디컬센터",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f707efc9-13a8-4e48-b8af-21dc6121a5b8",
+   "name": "댕댕놀이터 아라점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f707efc9-13a8-4e48-b8af-21dc6121a5b8"
+   ],
+   "names": [
+    "댕댕놀이터 아라점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕놀이터 아라점",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 아봉로 ***, *층 (월평동)",
+    "licensed_on": "2022-07-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.470246,
+    "lon": 126.576258,
+    "nearest_vet": {
+     "name": "제주특별자치도 동물위생시험소 (동물보호센터) 동물병원",
+     "distance_m": 2033
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3993b62b-6523-45f8-8344-a6096f6909cb",
+   "name": "멍더랜드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3993b62b-6523-45f8-8344-a6096f6909cb"
+   ],
+   "names": [
+    "멍더랜드"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더랜드",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월광로 ***, *층 (노형동)",
+    "licensed_on": "2021-06-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.492164,
+    "lon": 126.473394,
+    "nearest_vet": {
+     "name": "예서동물병원",
+     "distance_m": 499
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "27898acb-f2d5-4a82-9301-41ddb7c0064c",
+   "name": "베콩스 애견호텔&놀이터&미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "27898acb-f2d5-4a82-9301-41ddb7c0064c"
+   ],
+   "names": [
+    "베콩스 애견호텔&놀이터&미용"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "베콩스",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 조천읍 신북로 ***-*, *층",
+    "licensed_on": "2023-01-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647833560",
+    "work_type": null,
+    "lat": 33.54354,
+    "lon": 126.661653,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 1062
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "946419bb-e2ab-4efe-9e56-881d9d4016e2",
+   "name": "아꼬미 제주강아지유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "946419bb-e2ab-4efe-9e56-881d9d4016e2"
+   ],
+   "names": [
+    "아꼬미 제주강아지유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아꼬미 제주 강아지유치원 & 미용케어",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 서사로 **, 삼성리빙프라자 제주삼도점 *층 (삼도일동)",
+    "licensed_on": "2026-07-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.509876,
+    "lon": 126.519536,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "32b9ac56-62f0-4b29-8d85-c8c628f2c6b7",
+   "name": "오멍가멍 애견카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "32b9ac56-62f0-4b29-8d85-c8c628f2c6b7"
+   ],
+   "names": [
+    "오멍가멍 애견카페"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오멍가멍 애견카페&호텔",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 어영길 **-** (용담삼동)",
+    "licensed_on": "2019-01-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.517512,
+    "lon": 126.498252,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 2520
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4b383dde-3ba4-4fb0-97e7-662035faf50b",
+   "name": "왈도그케어플레이스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "4b383dde-3ba4-4fb0-97e7-662035faf50b"
+   ],
+   "names": [
+    "왈도그케어플레이스"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왈도그케어센터",
+    "match_step": 0,
+    "address": "제주특별자치도 서귀포시 대정읍 중산간서로 ****",
+    "licensed_on": "2026-11-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.27946,
+    "lon": 126.293047,
+    "nearest_vet": {
+     "name": "정직한 동물병원",
+     "distance_m": 1383
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "4006f5fc-6c62-410a-b373-93c0b730242c",
+   "name": "우프 (WOOF)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4006f5fc-6c62-410a-b373-93c0b730242c"
+   ],
+   "names": [
+    "우프 (WOOF)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우프",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 남원읍 하신로 ***",
+    "licensed_on": "2025-02-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.280407,
+    "lon": 126.631654,
+    "nearest_vet": {
+     "name": "AVC반려동물메디컬센터",
+     "distance_m": 1901
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f91974f6-ede7-4cc3-b4e2-0578ef4c5b1c",
+   "name": "제주펫스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f91974f6-ede7-4cc3-b4e2-0578ef4c5b1c"
+   ],
+   "names": [
+    "제주펫스쿨"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "제주펫스쿨",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 대정읍 칠전로 ***",
+    "licensed_on": "2020-10-18",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.286427,
+    "lon": 126.223154,
+    "nearest_vet": {
+     "name": "한빛동물병원",
+     "distance_m": 3908
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d3b2a073-bc11-47c7-9461-fcbe0bd3a08a",
+   "name": "포썸도그 센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "d3b2a073-bc11-47c7-9461-fcbe0bd3a08a"
+   ],
+   "names": [
+    "포썸도그 센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "제주 포썸도그센터",
+    "match_step": 4,
+    "address": "제주특별자치도 서귀포시 대정읍 영어도시로 **",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.280428,
+    "lon": 126.280079,
+    "nearest_vet": {
+     "name": "정직한 동물병원",
+     "distance_m": 171
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fcbcca07-9224-49eb-9194-0c6307482edd",
+   "name": "해피애견카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fcbcca07-9224-49eb-9194-0c6307482edd"
+   ],
+   "names": [
+    "해피애견카페"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해피 애견 놀이방",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 오라로*길 **-*, *층 (오라삼동)",
+    "licensed_on": "2018-09-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.498056,
+    "lon": 126.507946,
+    "nearest_vet": {
+     "name": "서사라동물병원",
+     "distance_m": 1092
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a33c6ad8-74c9-4af2-9cd4-60d9f44d3b45",
+   "name": "호야별 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a33c6ad8-74c9-4af2-9cd4-60d9f44d3b45"
+   ],
+   "names": [
+    "호야별 애견유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호야별 애견유치원",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 원남*길 ** (도남동)",
+    "licensed_on": "2023-12-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484897,
+    "lon": 126.522026,
+    "nearest_vet": {
+     "name": "힘찬동물메디컬센터",
+     "distance_m": 1593
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "62cb2e50-67e6-4698-b260-71327519b866",
+   "name": "꽃머채펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "62cb2e50-67e6-4698-b260-71327519b866"
+   ],
+   "names": [
+    "꽃머채펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "꽃머채 민박"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 소길남길 202-4"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c884e7c6-6aac-43c3-8f8a-3e3cf8641f54",
+   "name": "나비스호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c884e7c6-6aac-43c3-8f8a-3e3cf8641f54"
+   ],
+   "names": [
+    "나비스호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "나비스 호스텔",
+     "나비스호스텔"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 애월해안로 885"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "364c57b8-5b6b-473b-b2a4-0110ca008b87",
+   "name": "다인리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "364c57b8-5b6b-473b-b2a4-0110ca008b87"
+   ],
+   "names": [
+    "다인리조트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "다인호텔앤리조트"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 애월해안로 400-9"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f5a00a1c-1d6e-4c14-8fff-45dec6184e91",
+   "name": "달담애월",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "f5a00a1c-1d6e-4c14-8fff-45dec6184e91"
+   ],
+   "names": [
+    "달담애월"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "달담애월"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 유수암로1길 41-2, 41-4호"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "de1daafc-7e33-47ee-9e82-d24f7bb0153f",
+   "name": "달빛명월펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "de1daafc-7e33-47ee-9e82-d24f7bb0153f"
+   ],
+   "names": [
+    "달빛명월펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "달빛명월"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한림읍 명월성로 132"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "890c7a42-6e77-4235-9c9d-71367db9d538",
+   "name": "더 그랜드 섬오름",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "890c7a42-6e77-4235-9c9d-71367db9d538"
+   ],
+   "names": [
+    "더 그랜드 섬오름"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "더 그랜드 섬오름",
+     "더그랜드섬오름"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 막숙포로 118 (법환동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8d3b34ed-be3c-4a26-bfa3-c59f638e8974",
+   "name": "더베스트제주성산호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "8d3b34ed-be3c-4a26-bfa3-c59f638e8974"
+   ],
+   "names": [
+    "더베스트제주성산호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "성산더베스트호텔"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 성산읍 동류암로 26"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "05ee8117-c9f6-49d7-9ebc-fcf443b622c5",
+   "name": "돈내코힐리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "05ee8117-c9f6-49d7-9ebc-fcf443b622c5"
+   ],
+   "names": [
+    "돈내코힐리조트"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "돈내코힐 리조트",
+     "돈내코힐리조트"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 돈내코로 178 (상효동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2b8648c9-8220-466f-8572-90a5eece6c3d",
+   "name": "뜨레비호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2b8648c9-8220-466f-8572-90a5eece6c3d"
+   ],
+   "names": [
+    "뜨레비호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "뜨레비호텔"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 연동7길 8 (연동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dd422588-7ad5-49cf-8588-bdee8bc78b2f",
+   "name": "라임오렌지빌",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "dd422588-7ad5-49cf-8588-bdee8bc78b2f"
+   ],
+   "names": [
+    "라임오렌지빌"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "라임오렌지빌"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 칠십리로 310-41 (토평동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17f8d94a-8ead-4926-b6ed-3b36341baa0d",
+   "name": "메종 글래드 제주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "17f8d94a-8ead-4926-b6ed-3b36341baa0d"
+   ],
+   "names": [
+    "메종 글래드 제주"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "글래드호텔앤리조트(주) 메종 글래드 제주",
+     "글래드호텔앤리조트(주)메종글래드제주"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 노연로 80 (연동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e4b6915d-40b6-4acc-9dbb-7794f1d012b9",
+   "name": "모나코풀펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e4b6915d-40b6-4acc-9dbb-7794f1d012b9"
+   ],
+   "names": [
+    "모나코풀펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "모나코풀펜션"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 일주서로 166-56 (강정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cfdbe389-fae0-4813-b0cb-f8695a4e60fe",
+   "name": "브라운캐빈",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "cfdbe389-fae0-4813-b0cb-f8695a4e60fe"
+   ],
+   "names": [
+    "브라운캐빈"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "브라운캐빈2 민박",
+     "브라운캐빈6 민박"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 소길남길 190-40, 제2동"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3c0fcaf7-550f-4526-98f0-b0934776f414",
+   "name": "스테이달담",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "3c0fcaf7-550f-4526-98f0-b0934776f414"
+   ],
+   "names": [
+    "스테이달담"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이 달담"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한림읍 중산간서로 3803"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4e8d6909-0ae1-4a7e-8d5c-6d442bb3c3b6",
+   "name": "스파벨리스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4e8d6909-0ae1-4a7e-8d5c-6d442bb3c3b6"
+   ],
+   "names": [
+    "스파벨리스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스파벨리스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 조천읍 종인내길 133"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8d946c95-9cd8-4756-8a99-33eb45bfd5ad",
+   "name": "신성의숲 리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "8d946c95-9cd8-4756-8a99-33eb45bfd5ad",
+    "f581295c-b249-4785-9378-0656ef63889c"
+   ],
+   "names": [
+    "신성의숲 리조트",
+    "제주 애월 신성의숲"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주식회사신성의숲"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 광령평화8길 47-7"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3b23ec06-123c-496e-b508-cc31bc8fe1ad",
+   "name": "씨사이드 아덴",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "3b23ec06-123c-496e-b508-cc31bc8fe1ad"
+   ],
+   "names": [
+    "씨사이드 아덴"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "씨사이드아덴",
+     "씨사이드아덴(색달해변리조트)"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 중문관광로 124 (색달동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "70cdc441-619e-47cc-a5e0-31d5c1488fcc",
+   "name": "아롬타롬하우스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "70cdc441-619e-47cc-a5e0-31d5c1488fcc"
+   ],
+   "names": [
+    "아롬타롬하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "아롬타롬 하우스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 조천읍 조함해안로 142-44, 가동"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c011284e-3ef0-4f33-843a-528fd9c6b7ec",
+   "name": "야크마을",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c011284e-3ef0-4f33-843a-528fd9c6b7ec"
+   ],
+   "names": [
+    "야크마을"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "야크마을"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 색달중앙로 162 (색달동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "24392d76-d2f5-45c6-a76e-0013618350d6",
+   "name": "엠버퓨어힐호텔앤리조트제주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "24392d76-d2f5-45c6-a76e-0013618350d6",
+    "d4b11d45-6242-4ff3-b9f3-80860410818d"
+   ],
+   "names": [
+    "엠버퓨어힐호텔앤리조트제주",
+    "엠버퓨어힐 호텔&리조트"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "엠버퓨어힐 호텔앤리조트",
+     "엠버퓨어힐호텔앤리조트"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 1100로 2671-30 (노형동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0ffe694d-608d-4957-9ca7-bea169fc8873",
+   "name": "월정가옥",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "0ffe694d-608d-4957-9ca7-bea169fc8873"
+   ],
+   "names": [
+    "월정가옥"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "월정가옥"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 구좌읍 월정중길 39"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4264d151-8699-4463-bfa2-0c6bc62471aa",
+   "name": "웨스티하우스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4264d151-8699-4463-bfa2-0c6bc62471aa"
+   ],
+   "names": [
+    "웨스티하우스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "웨스티하우스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 일주서로1488번길 9"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a7092fe1-8ae7-4c85-8973-123757ceeba8",
+   "name": "제주 에코스위츠",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a7092fe1-8ae7-4c85-8973-123757ceeba8"
+   ],
+   "names": [
+    "제주 에코스위츠"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "제주에코스위츠"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 중문상로 207-13 (중문동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8ac2e92b-69bb-40bf-a42f-6acb32661a01",
+   "name": "제주브릭스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "8ac2e92b-69bb-40bf-a42f-6acb32661a01"
+   ],
+   "names": [
+    "제주브릭스"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "제주브릭스"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 태평로 121 (호근동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8be39ff2-d2a5-4272-a321-3a0de177dc3b",
+   "name": "제주애물들다펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "8be39ff2-d2a5-4272-a321-3a0de177dc3b"
+   ],
+   "names": [
+    "제주애물들다펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "제주서쪽감성숙소 제주애물들다"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한경면 고조로 492-8"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "36d26955-20f0-4a6b-821a-2040137067d7",
+   "name": "제주오션블루호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "36d26955-20f0-4a6b-821a-2040137067d7",
+    "fee30b1f-a3a3-4721-8fac-2ce8c3856bac"
+   ],
+   "names": [
+    "제주오션블루호텔",
+    "제주중문 오션블루 호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "오션블루민박"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한림읍 월령3길 39"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b014640f-2f35-4878-b803-b81fa077053a",
+   "name": "제주헤르멘하우스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b014640f-2f35-4878-b803-b81fa077053a"
+   ],
+   "names": [
+    "제주헤르멘하우스"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "헤르멘하우스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 대정읍 평화로 85, 3동 (대정 헤르멘하우스)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8c2701a0-cab3-4cd1-8792-686ec40e76f8",
+   "name": "조이호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "8c2701a0-cab3-4cd1-8792-686ec40e76f8",
+    "b7692e50-15d8-42d3-a354-b0e38ad0d3ab"
+   ],
+   "names": [
+    "조이호텔",
+    "조이호텔(구 알앤티호텔)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "조이호텔"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 중앙로14길 30-1 (삼도이동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "882519c6-a191-43bc-95a5-3bf6ea330985",
+   "name": "지금애월",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "882519c6-a191-43bc-95a5-3bf6ea330985"
+   ],
+   "names": [
+    "지금애월"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업",
+     "숙박업"
+    ],
+    "names": [
+     "지금",
+     "지금애월"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 광령평화10길 65-9, 103동 303호"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "af0671db-23e4-4cd4-8d9d-4faf2a0729ed",
+   "name": "크리스마스리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "af0671db-23e4-4cd4-8d9d-4faf2a0729ed"
+   ],
+   "names": [
+    "크리스마스리조트"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업",
+     "숙박업"
+    ],
+    "names": [
+     "크리스마스",
+     "크리스마스게스트하우스",
+     "크리스마스애월 민박"
+    ],
+    "matches": 3,
+    "address": "제주특별자치도 서귀포시 중정로 19-6 (서귀동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "62388ef1-ddb4-4f7d-92b7-9982505577d7",
+   "name": "테라스힐",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "62388ef1-ddb4-4f7d-92b7-9982505577d7"
+   ],
+   "names": [
+    "테라스힐"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "테라스힐"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 아봉로 346 (월평동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b90506e0-b58a-4d62-87da-11874a7c943d",
+   "name": "통나무파크펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b90506e0-b58a-4d62-87da-11874a7c943d",
+    "01d1e4fa-428b-432d-8f1b-e04b6b0e4513"
+   ],
+   "names": [
+    "통나무파크펜션",
+    "제주 통나무파크"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "통나무파크"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 도치돌길 293"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1bd422b6-cb39-4826-baf9-9b60777dea26",
+   "name": "하이제주호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "1bd422b6-cb39-4826-baf9-9b60777dea26"
+   ],
+   "names": [
+    "하이제주호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "하이제주호텔"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 한림읍 일주서로 5125"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e019dc6f-174d-47cd-ae65-0a4809b301be",
+   "name": "한화리조트 제주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e019dc6f-174d-47cd-ae65-0a4809b301be"
+   ],
+   "names": [
+    "한화리조트 제주"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "한화리조트제주"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 명림로 575-107, 한화리조트 (회천동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5d2e4dd7-4f50-4a78-a0ba-1f85d500944c",
+   "name": "헤이 서귀포",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5d2e4dd7-4f50-4a78-a0ba-1f85d500944c"
+   ],
+   "names": [
+    "헤이 서귀포"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "헤이 서귀포",
+     "헤이, 서귀포",
+     "헤이애월"
+    ],
+    "matches": 3,
+    "address": "제주특별자치도 제주시 애월읍 유수암로 89-5, 유수암쉘3 제5동 501호"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0b0b6e71-2d8b-48d3-8d3b-62bded6f6a33",
+   "name": "호텔 핀코",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "0b0b6e71-2d8b-48d3-8d3b-62bded6f6a33"
+   ],
+   "names": [
+    "호텔 핀코"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "호텔핀코"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 구좌읍 해맞이해안로 2428-2"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4583a5b3-6cb7-4fac-9b1c-b1c7b0cffce9",
+   "name": "힐스테이트 제주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4583a5b3-6cb7-4fac-9b1c-b1c7b0cffce9"
+   ],
+   "names": [
+    "힐스테이트 제주"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "힐스테이트제주"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 연동6길 5, 제주1번가 더테라스 (연동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "5d2e4dd7-4f50-4a78-a0ba-1f85d500944c",
+   "name": "헤이 서귀포",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "헤이 서귀포",
+     "헤이, 서귀포",
+     "헤이애월"
+    ],
+    "matches": 3,
+    "address": "제주특별자치도 제주시 애월읍 유수암로 89-5, 유수암쉘3 제5동 501호"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "CCTV",
+      "픽업"
+     ],
+     "text": "위탁 호텔은 예방접종 확인서·중성화/사회성 기준·CCTV 제공 여부·픽업 가능 시간이 지점마다 다르니 예약 전에 꼭 한 번 더 확인해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "17f8d94a-8ead-4926-b6ed-3b36341baa0d",
+   "name": "메종 글래드 제주",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "글래드호텔앤리조트(주) 메종 글래드 제주",
+     "글래드호텔앤리조트(주)메종글래드제주"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 노연로 80 (연동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "27898acb-f2d5-4a82-9301-41ddb7c0064c",
+   "name": "베콩스 애견호텔&놀이터&미용",
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "베콩스",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 조천읍 신북로 ***-*, *층",
+    "licensed_on": "2023-01-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647833560",
+    "work_type": null,
+    "lat": 33.54354,
+    "lon": 126.661653,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 1062
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "놀이터가 있고 24시간 상주한다고 안내돼 있어요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 베콩스 애견호텔&놀이터&미용 — 제주시 조천읍 함덕 인근에 위치한 호텔·놀이터·미용 시설로, 소·중·대형견 이용이 가능해요(대형견 사전 문의, 맹견류 불가, 예약금 1만 원 안내)."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "위탁·미용 | 베콩스 애견호텔&놀이터&미용 | 제주시 조천읍 | 놀이터·미용 연계, 대형견 사전 문의"
+    }
+   ]
+  },
+  {
+   "id": "3993b62b-6523-45f8-8344-a6096f6909cb",
+   "name": "멍더랜드",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더랜드",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 월광로 ***, *층 (노형동)",
+    "licensed_on": "2021-06-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.492164,
+    "lon": 126.473394,
+    "nearest_vet": {
+     "name": "예서동물병원",
+     "distance_m": 499
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "연중무휴로 운영되며 대형견은 별도 문의가 필요하니 멍더랜드 인스타그램에서 최신 공지를 확인해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "8a73de6a-43eb-413d-8890-4675010394f6",
+   "name": "휘닉스 아일랜드",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d3b34ed-be3c-4a26-bfa3-c59f638e8974",
+   "name": "더베스트제주성산호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "성산더베스트호텔"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 성산읍 동류암로 26"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2b8648c9-8220-466f-8572-90a5eece6c3d",
+   "name": "뜨레비호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "뜨레비호텔"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 연동7길 8 (연동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7fbe8930-5c76-4357-a138-45af75122c1e",
+   "name": "댕댕놀이터",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "**공항 접근성이 우선이면 오멍가멍, 넓은 공간과 대형견 가능 여부가 중요하면 베콩스**부터 문의해 보세요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "예약 전에는 체중·견종, 예방접종 요건, 1박 요금, 밤에도 사람이 상주하는지, 사진 전송 여부를 확인하는 게 좋아요."
+    }
+   ]
+  },
+  {
+   "id": "890c7a42-6e77-4235-9c9d-71367db9d538",
+   "name": "더 그랜드 섬오름",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "더 그랜드 섬오름",
+     "더그랜드섬오름"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 막숙포로 118 (법환동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8ac2e92b-69bb-40bf-a42f-6acb32661a01",
+   "name": "제주브릭스",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "제주브릭스"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 태평로 121 (호근동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1bd422b6-cb39-4826-baf9-9b60777dea26",
+   "name": "하이제주호텔",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "하이제주호텔"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 한림읍 일주서로 5125"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "* **기준:** 비양도가 보이는 오션뷰 객실에서 소형견부터 대형견까지 조건에 따라 동반 투숙이 가능합니다."
+    }
+   ]
+  },
+  {
+   "id": "fcbcca07-9224-49eb-9194-0c6307482edd",
+   "name": "해피애견카페",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해피 애견 놀이방",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 오라로*길 **-*, *층 (오라삼동)",
+    "licensed_on": "2018-09-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.498056,
+    "lon": 126.507946,
+    "nearest_vet": {
+     "name": "서사라동물병원",
+     "distance_m": 1092
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "05ee8117-c9f6-49d7-9ebc-fcf443b622c5",
+   "name": "돈내코힐리조트",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "돈내코힐 리조트",
+     "돈내코힐리조트"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 돈내코로 178 (상효동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d4b11d45-6242-4ff3-b9f3-80860410818d",
+   "name": "엠버퓨어힐 호텔&리조트",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "엠버퓨어힐 호텔앤리조트",
+     "엠버퓨어힐호텔앤리조트"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 1100로 2671-30 (노형동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "24392d76-d2f5-45c6-a76e-0013618350d6",
+   "name": "엠버퓨어힐호텔앤리조트제주",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "엠버퓨어힐 호텔앤리조트",
+     "엠버퓨어힐호텔앤리조트"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 1100로 2671-30 (노형동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4264d151-8699-4463-bfa2-0c6bc62471aa",
+   "name": "웨스티하우스",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "웨스티하우스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 안덕면 일주서로1488번길 9"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "62388ef1-ddb4-4f7d-92b7-9982505577d7",
+   "name": "테라스힐",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "테라스힐"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 아봉로 346 (월평동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e019dc6f-174d-47cd-ae65-0a4809b301be",
+   "name": "한화리조트 제주",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "한화리조트제주"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 명림로 575-107, 한화리조트 (회천동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4b383dde-3ba4-4fb0-97e7-662035faf50b",
+   "name": "왈도그케어플레이스",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왈도그케어센터",
+    "match_step": 0,
+    "address": "제주특별자치도 서귀포시 대정읍 중산간서로 ****",
+    "licensed_on": "2026-11-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.27946,
+    "lon": 126.293047,
+    "nearest_vet": {
+     "name": "정직한 동물병원",
+     "distance_m": 1383
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "폐업 이틀 뒤 같은 대정읍 중산간서로에 \"왈도그케어센터\"로 다시 등록해 영업 중이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "c011284e-3ef0-4f33-843a-528fd9c6b7ec",
+   "name": "야크마을",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "야크마을"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 색달중앙로 162 (색달동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "32b9ac56-62f0-4b29-8d85-c8c628f2c6b7",
+   "name": "오멍가멍 애견카페",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오멍가멍 애견카페&호텔",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 어영길 **-** (용담삼동)",
+    "licensed_on": "2019-01-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.517512,
+    "lon": 126.498252,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 2520
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "36d26955-20f0-4a6b-821a-2040137067d7",
+   "name": "제주오션블루호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "오션블루민박"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한림읍 월령3길 39"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b014640f-2f35-4878-b803-b81fa077053a",
+   "name": "제주헤르멘하우스",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "헤르멘하우스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 대정읍 평화로 85, 3동 (대정 헤르멘하우스)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "중대형견을 데려간다면 후보로 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "b90506e0-b58a-4d62-87da-11874a7c943d",
+   "name": "통나무파크펜션",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "통나무파크"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 도치돌길 293"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a33c6ad8-74c9-4af2-9cd4-60d9f44d3b45",
+   "name": "호야별 애견유치원",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호야별 애견유치원",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 원남*길 ** (도남동)",
+    "licensed_on": "2023-12-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.484897,
+    "lon": 126.522026,
+    "nearest_vet": {
+     "name": "힘찬동물메디컬센터",
+     "distance_m": 1593
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b861e3a0-7d26-4c66-9818-e045cafff203",
+   "name": "그루밍 제주",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f5a00a1c-1d6e-4c14-8fff-45dec6184e91",
+   "name": "달담애월",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "달담애월"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 유수암로1길 41-2, 41-4호"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dd422588-7ad5-49cf-8588-bdee8bc78b2f",
+   "name": "라임오렌지빌",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "라임오렌지빌"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 칠십리로 310-41 (토평동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "abf26c51-4b36-4fc0-af65-334934f777bd",
+   "name": "마루호텔앤카페",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견은 문의 후 가능하다고 합니다."
+    }
+   ]
+  },
+  {
+   "id": "938ac738-65fa-42b9-ab6c-99997b992288",
+   "name": "산방산애리조트",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c0fcaf7-550f-4526-98f0-b0934776f414",
+   "name": "스테이달담",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이 달담"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한림읍 중산간서로 3803"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4e8d6909-0ae1-4a7e-8d5c-6d442bb3c3b6",
+   "name": "스파벨리스",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스파벨리스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 조천읍 종인내길 133"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b3c6fccf-6f59-4f89-b867-ece613bdbe86",
+   "name": "오션브릭독채풀빌라",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13db8430-2dff-467d-b19a-f9ce8fb5bf56",
+   "name": "제주애견동반 솔펜션",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "af0671db-23e4-4cd4-8d9d-4faf2a0729ed",
+   "name": "크리스마스리조트",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업",
+     "숙박업"
+    ],
+    "names": [
+     "크리스마스",
+     "크리스마스게스트하우스",
+     "크리스마스애월 민박"
+    ],
+    "matches": 3,
+    "address": "제주특별자치도 서귀포시 중정로 19-6 (서귀동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "44499b74-8f70-4620-93a9-5f5799de24f8",
+   "name": "플레이스캠프 제주",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0b0b6e71-2d8b-48d3-8d3b-62bded6f6a33",
+   "name": "호텔 핀코",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "호텔핀코"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 구좌읍 해맞이해안로 2428-2"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "185fa9a5-1377-4428-983e-f294fbaaafa5",
+   "name": "Booking.com",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6ef540ab-48b9-45ba-a43c-db4dceac3a29",
+   "name": "기린빌라리조트 제주",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "62cb2e50-67e6-4698-b260-71327519b866",
+   "name": "꽃머채펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "꽃머채 민박"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 소길남길 202-4"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cd53014d-78c7-4f33-a6e9-9c9ee75ca17f",
+   "name": "나미브풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c884e7c6-6aac-43c3-8f8a-3e3cf8641f54",
+   "name": "나비스호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "나비스 호스텔",
+     "나비스호스텔"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 애월해안로 885"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c5ff343-c016-404e-986b-07b68ef2b213",
+   "name": "놀멍애견유치원&호텔 미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀멍",
+    "match_step": 2,
+    "address": "제주특별자치도 제주시 도령로**길 **, *층 (연동)",
+    "licensed_on": "2025-05-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0647480045",
+    "work_type": null,
+    "lat": 33.492568,
+    "lon": 126.488012,
+    "nearest_vet": {
+     "name": "제주동물메디컬센터",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "364c57b8-5b6b-473b-b2a4-0110ca008b87",
+   "name": "다인리조트",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "다인호텔앤리조트"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 애월해안로 400-9"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "애월읍에 \"다인호텔앤리조트\"가 영업 중이다. 상호 가운데 낀 말만 다르다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "de1daafc-7e33-47ee-9e82-d24f7bb0153f",
+   "name": "달빛명월펜션",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "달빛명월"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한림읍 명월성로 132"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "daaa3538-cf04-4131-b024-ec0a3f04c0bc",
+   "name": "댕댕놀이터 본점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f707efc9-13a8-4e48-b8af-21dc6121a5b8",
+   "name": "댕댕놀이터 아라점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕놀이터 아라점",
+    "match_step": 1,
+    "address": "제주특별자치도 제주시 아봉로 ***, *층 (월평동)",
+    "licensed_on": "2022-07-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.470246,
+    "lon": 126.576258,
+    "nearest_vet": {
+     "name": "제주특별자치도 동물위생시험소 (동물보호센터) 동물병원",
+     "distance_m": 2033
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8f96e988-c110-4f75-81fb-35b9e7d44de9",
+   "name": "라마다 제주 꾸르시",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e4b6915d-40b6-4acc-9dbb-7794f1d012b9",
+   "name": "모나코풀펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "모나코풀펜션"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 일주서로 166-56 (강정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cfdbe389-fae0-4813-b0cb-f8695a4e60fe",
+   "name": "브라운캐빈",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "브라운캐빈2 민박",
+     "브라운캐빈6 민박"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 소길남길 190-40, 제2동"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2e244551-2c82-4e43-b0fe-b904e6d72718",
+   "name": "서귀포 오션뷰 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "cut",
+    "reason": "제주시의 \"오션뷰\"와 대정읍의 \"대정오션뷰풀빌라\"에 이어졌다. 흔한 말 \"오션뷰\"만 겹쳤다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "17b1bd95-5348-49c9-a37f-76b53d07264d",
+   "name": "소노벨 제주",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d946c95-9cd8-4756-8a99-33eb45bfd5ad",
+   "name": "신성의숲 리조트",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주식회사신성의숲"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 광령평화8길 47-7"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3b23ec06-123c-496e-b508-cc31bc8fe1ad",
+   "name": "씨사이드 아덴",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "씨사이드아덴",
+     "씨사이드아덴(색달해변리조트)"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 서귀포시 중문관광로 124 (색달동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "946419bb-e2ab-4efe-9e56-881d9d4016e2",
+   "name": "아꼬미 제주강아지유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아꼬미 제주 강아지유치원 & 미용케어",
+    "match_step": 4,
+    "address": "제주특별자치도 제주시 서사로 **, 삼성리빙프라자 제주삼도점 *층 (삼도일동)",
+    "licensed_on": "2026-07-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.509876,
+    "lon": 126.519536,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70cdc441-619e-47cc-a5e0-31d5c1488fcc",
+   "name": "아롬타롬하우스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "아롬타롬 하우스"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 조천읍 조함해안로 142-44, 가동"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4589059d-72db-4270-8321-d33bf75a8718",
+   "name": "애월코스트34",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d76f05e-fcd2-4802-9853-a5c60db594fb",
+   "name": "오형제 독채 풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4006f5fc-6c62-410a-b373-93c0b730242c",
+   "name": "우프 (WOOF)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우프",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 남원읍 하신로 ***",
+    "licensed_on": "2025-02-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.280407,
+    "lon": 126.631654,
+    "nearest_vet": {
+     "name": "AVC반려동물메디컬센터",
+     "distance_m": 1901
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ffe694d-608d-4957-9ca7-bea169fc8873",
+   "name": "월정가옥",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "월정가옥"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 구좌읍 월정중길 39"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f581295c-b249-4785-9378-0656ef63889c",
+   "name": "제주 애월 신성의숲",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주식회사신성의숲"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 애월읍 광령평화8길 47-7"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a7092fe1-8ae7-4c85-8973-123757ceeba8",
+   "name": "제주 에코스위츠",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "제주에코스위츠"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 서귀포시 중문상로 207-13 (중문동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "01d1e4fa-428b-432d-8f1b-e04b6b0e4513",
+   "name": "제주 통나무파크",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "통나무파크"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 도치돌길 293"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "da4c029c-e2ee-4e70-aca2-19fbdc4ef950",
+   "name": "제주 하얏트 리젠시",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8be39ff2-d2a5-4272-a321-3a0de177dc3b",
+   "name": "제주애물들다펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "제주서쪽감성숙소 제주애물들다"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한경면 고조로 492-8"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fee30b1f-a3a3-4721-8fac-2ce8c3856bac",
+   "name": "제주중문 오션블루 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "오션블루민박"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 한림읍 월령3길 39"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f91974f6-ede7-4cc3-b4e2-0578ef4c5b1c",
+   "name": "제주펫스쿨",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "제주펫스쿨",
+    "match_step": 1,
+    "address": "제주특별자치도 서귀포시 대정읍 칠전로 ***",
+    "licensed_on": "2020-10-18",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.286427,
+    "lon": 126.223154,
+    "nearest_vet": {
+     "name": "한빛동물병원",
+     "distance_m": 3908
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c2701a0-cab3-4cd1-8792-686ec40e76f8",
+   "name": "조이호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "조이호텔"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 중앙로14길 30-1 (삼도이동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b7692e50-15d8-42d3-a354-b0e38ad0d3ab",
+   "name": "조이호텔(구 알앤티호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "조이호텔"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 중앙로14길 30-1 (삼도이동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "882519c6-a191-43bc-95a5-3bf6ea330985",
+   "name": "지금애월",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업",
+     "숙박업"
+    ],
+    "names": [
+     "지금",
+     "지금애월"
+    ],
+    "matches": 2,
+    "address": "제주특별자치도 제주시 애월읍 광령평화10길 65-9, 103동 303호"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d3b2a073-bc11-47c7-9461-fcbe0bd3a08a",
+   "name": "포썸도그 센터",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "제주 포썸도그센터",
+    "match_step": 4,
+    "address": "제주특별자치도 서귀포시 대정읍 영어도시로 **",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 33.280428,
+    "lon": 126.280079,
+    "nearest_vet": {
+     "name": "정직한 동물병원",
+     "distance_m": 171
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4583a5b3-6cb7-4fac-9b1c-b1c7b0cffce9",
+   "name": "힐스테이트 제주",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "힐스테이트제주"
+    ],
+    "matches": 1,
+    "address": "제주특별자치도 제주시 연동6길 5, 제주1번가 더테라스 (연동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

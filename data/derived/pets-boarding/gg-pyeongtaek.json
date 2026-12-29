@@ -1,0 +1,2938 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gg-pyeongtaek",
+  "name": "평택시",
+  "address_prefixes": [
+   "경기도 평택시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gg-pyeongtaek",
+  "text": "평택 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 47,
+  "registered_open": 32,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 14,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 5,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 9
+  },
+  "partial": {
+   "registered_open": 6,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 1,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 1,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 25,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 4,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 32,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 5,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 0
+ },
+ "places": [
+  {
+   "id": "96ca3dc4-3eda-41b3-9961-887138b2062b",
+   "name": "Groomi pet(그루미펫)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "96ca3dc4-3eda-41b3-9961-887138b2062b"
+   ],
+   "names": [
+    "Groomi pet(그루미펫)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "그루미펫(Groomi Pet)",
+    "match_step": 4,
+    "address": "경기도 평택시 팽성읍 신흥북로**번길 **, 엠에스타워 *층 ***호",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.964311,
+    "lon": 127.049191,
+    "nearest_vet": {
+     "name": "미래동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "50f1897b-5a01-4f30-b1f1-3075ab948fab",
+   "name": "개떼월드 애견유치원호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "50f1897b-5a01-4f30-b1f1-3075ab948fab"
+   ],
+   "names": [
+    "개떼월드 애견유치원호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개떼월드",
+    "match_step": 2,
+    "address": "경기도 평택시 우곡길 **-**, *층 (지산동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073605,
+    "lon": 127.079467,
+    "nearest_vet": {
+     "name": "맑은숲동물병원",
+     "distance_m": 1514
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "620ca0cd-71cb-465a-8684-9fbff13a7440",
+   "name": "골드독 (GOLDDOG)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "620ca0cd-71cb-465a-8684-9fbff13a7440",
+    "ff578a43-a73b-4758-a268-3ebb9a1a63fb"
+   ],
+   "names": [
+    "골드독 (GOLDDOG)",
+    "골드독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "골드독",
+    "match_step": 1,
+    "address": "경기도 평택시 평택로 **, *층 (평택동)",
+    "licensed_on": "2018-06-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.993184,
+    "lon": 127.085713,
+    "nearest_vet": {
+     "name": "PET25시동물병원",
+     "distance_m": 46
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "55abdbe1-681b-4a89-ae92-03b28a4d5e33",
+   "name": "네발클로버 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "55abdbe1-681b-4a89-ae92-03b28a4d5e33",
+    "251d9e49-0789-4c7e-befc-0e29ea24203b"
+   ],
+   "names": [
+    "네발클로버 애견유치원",
+    "네발클로버"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "네발클로버 애견유치원",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **-**, 와이제이타워 *층 ***호 (비전동)",
+    "licensed_on": "2026-09-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999347,
+    "lon": 127.114624,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 79
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0ad1bf68-6ac3-42ed-9872-231784846184",
+   "name": "다둥 반려견 호텔 유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0ad1bf68-6ac3-42ed-9872-231784846184"
+   ],
+   "names": [
+    "다둥 반려견 호텔 유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다둥 반려견 호텔 유치원",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 동서촌로 **, *층",
+    "licensed_on": "2023-09-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.964762,
+    "lon": 127.060394,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 751
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5cdf6464-0d05-4b18-a8bc-f6211e7be31e",
+   "name": "디어디케이드 애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5cdf6464-0d05-4b18-a8bc-f6211e7be31e"
+   ],
+   "names": [
+    "디어디케이드 애견유치원 애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "디어디케이드",
+    "match_step": 2,
+    "address": "경기도 평택시 유천*길 ** (유천동)",
+    "licensed_on": "2026-08-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.97787,
+    "lon": 127.110717,
+    "nearest_vet": {
+     "name": "쿨펫동물병원",
+     "distance_m": 1172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f929b164-d90c-440d-ac2d-66128b982077",
+   "name": "딩굴댕굴 송탄점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f929b164-d90c-440d-ac2d-66128b982077"
+   ],
+   "names": [
+    "딩굴댕굴 송탄점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩굴댕굴 애견호텔&유치원 송탄점",
+    "match_step": 2,
+    "address": "경기도 평택시 탄현로 ***-*, *층 (신장동)",
+    "licensed_on": "2018-12-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073793,
+    "lon": 127.055699,
+    "nearest_vet": {
+     "name": "안창선동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d6a273d2-f665-4bfb-9325-91edd8bc8439",
+   "name": "멍땅내사랑 애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d6a273d2-f665-4bfb-9325-91edd8bc8439"
+   ],
+   "names": [
+    "멍땅내사랑 애견유치원 애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍땅내사랑 애견유치원 애견호텔",
+    "match_step": 1,
+    "address": "경기도 평택시 점촌로**번길 **, *, *층 (서정동)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.062014,
+    "lon": 127.057831,
+    "nearest_vet": {
+     "name": "한호동물병원",
+     "distance_m": 82
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "98ccf487-1014-4141-820c-4328757ab319",
+   "name": "멍풀하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "98ccf487-1014-4141-820c-4328757ab319"
+   ],
+   "names": [
+    "멍풀하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍풀하우스",
+    "match_step": 1,
+    "address": "경기도 평택시 모산영신*길 **, *층 (동삭동)",
+    "licensed_on": "2024-11-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3fe6d9a0-ad7f-4f3b-9e0d-126a9494f431",
+   "name": "메종드멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3fe6d9a0-ad7f-4f3b-9e0d-126a9494f431",
+    "cea40680-6a49-4a6b-a07f-ef16231453cf"
+   ],
+   "names": [
+    "메종드멍",
+    "메종드멍 애견유치원 애견호텔"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "메종드멍",
+    "match_step": 1,
+    "address": "경기도 평택시 서정역로**번길 **, *층 (이충동)",
+    "licensed_on": "2026-04-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.05788,
+    "lon": 127.061515,
+    "nearest_vet": {
+     "name": "김대일동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "84f6b2c9-1606-43e4-8851-10d498882974",
+   "name": "몽글몽글",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "84f6b2c9-1606-43e4-8851-10d498882974"
+   ],
+   "names": [
+    "몽글몽글"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽글몽글 애견호텔&놀이방",
+    "match_step": 2,
+    "address": "경기도 평택시 영신*길 **, *층 (세교동)",
+    "licensed_on": "2025-07-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "58370c57-db48-4fb9-8155-4d9222797814",
+   "name": "뭉뭉이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "58370c57-db48-4fb9-8155-4d9222797814"
+   ],
+   "names": [
+    "뭉뭉이네"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뭉뭉이네",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **-* (비전동)",
+    "licensed_on": "2019-12-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.006132,
+    "lon": 127.101528,
+    "nearest_vet": {
+     "name": "봄날동물의료센터",
+     "distance_m": 213
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0858673e-d67d-4ff0-a3ff-5860051d7a83",
+   "name": "뽀글뽀글 반려견유치원&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "0858673e-d67d-4ff0-a3ff-5860051d7a83"
+   ],
+   "names": [
+    "뽀글뽀글 반려견유치원&호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀글뽀글 반려견 유치원 앤 호텔",
+    "match_step": 4,
+    "address": "경기도 평택시 송탄로 ***, *층 (이충동)",
+    "licensed_on": "2023-08-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.056908,
+    "lon": 127.058978,
+    "nearest_vet": {
+     "name": "마음가득동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2bcab08a-e091-4826-b9f8-30ff12344402",
+   "name": "쉐이크테일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2bcab08a-e091-4826-b9f8-30ff12344402"
+   ],
+   "names": [
+    "쉐이크테일"
+   ],
+   "mentions_4w": 17,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쉐이크테일 강아지 애견 유치원 호텔 미용",
+    "match_step": 2,
+    "address": "경기도 평택시 비전*로 **, 트러스트원 빌딩 ***호 (비전동)",
+    "licensed_on": "2020-11-13",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.000558,
+    "lon": 127.114271,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6448ebd4-44b1-45b9-b7fa-272a5a1df2e3",
+   "name": "싱글댕글애견유치원 & 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "6448ebd4-44b1-45b9-b7fa-272a5a1df2e3",
+    "f3819d5a-980d-4380-9dcf-adb80c7d4d32",
+    "f0f484e5-75e8-4a7d-b2c1-31cc9264254e"
+   ],
+   "names": [
+    "싱글댕글애견유치원 & 호텔",
+    "싱글댕글",
+    "싱글댕글 애견유치원&애견호텔"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "싱글댕글 애견유치원앤호텔",
+    "match_step": 4,
+    "address": "경기도 평택시 고평로 **, *층 (통복동)",
+    "licensed_on": "2023-05-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.99447,
+    "lon": 127.078738,
+    "nearest_vet": {
+     "name": "김기혁 동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17eb5d3f-6949-44c8-8205-3446e3f64053",
+   "name": "아이러브독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17eb5d3f-6949-44c8-8205-3446e3f64053"
+   ],
+   "names": [
+    "아이러브독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아이러브 독",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 안정순환로 ***, *층",
+    "licensed_on": "2018-08-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.960793,
+    "lon": 127.049918,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3d1ff55c-76d7-4994-9f85-53f9658e88d7",
+   "name": "업투독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d1ff55c-76d7-4994-9f85-53f9658e88d7"
+   ],
+   "names": [
+    "업투독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "업투독",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 계양로 ***",
+    "licensed_on": "2022-03-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.945363,
+    "lon": 127.022881,
+    "nearest_vet": {
+     "name": "건국동물병원(출장진료전문)",
+     "distance_m": 1986
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "26288fc2-465f-4d6e-8898-546f3f8336b7",
+   "name": "오렌지선셋",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "26288fc2-465f-4d6e-8898-546f3f8336b7"
+   ],
+   "names": [
+    "오렌지선셋"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오렌지선셋",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 근내길 *-*",
+    "licensed_on": "2026-02-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.968442,
+    "lon": 127.058471,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 798
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8c9b2ff6-eb02-46ac-8c3a-8918b8a41b58",
+   "name": "왓썹독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8c9b2ff6-eb02-46ac-8c3a-8918b8a41b58"
+   ],
+   "names": [
+    "왓썹독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왓썹독",
+    "match_step": 1,
+    "address": "경기도 평택시 오리곡길 **, *층 ***호 (독곡동)",
+    "licensed_on": "2020-06-09",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.085458,
+    "lon": 127.072315,
+    "nearest_vet": {
+     "name": "필립동물병원",
+     "distance_m": 1411
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "316215bf-1ef0-4ede-bc19-85194d44780b",
+   "name": "유폴 평택지제역점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "316215bf-1ef0-4ede-bc19-85194d44780b"
+   ],
+   "names": [
+    "유폴 평택지제역점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "유폴 평택지제역점",
+    "match_step": 1,
+    "address": "경기도 평택시 지제동삭*로 ***, e편한세상지제역 상가동 B***호 (동삭동, e편한세상지제역)",
+    "licensed_on": "2024-08-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.015622,
+    "lon": 127.088354,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 844
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2d6c3322-54c5-44c6-bac3-031e64484d7c",
+   "name": "코코모모",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2d6c3322-54c5-44c6-bac3-031e64484d7c"
+   ],
+   "names": [
+    "코코모모"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코모모",
+    "match_step": 1,
+    "address": "경기도 평택시 고덕면 방시천길 **, *~*층",
+    "licensed_on": "2023-07-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.020776,
+    "lon": 127.021356,
+    "nearest_vet": {
+     "name": "에쿠스종합동물병원(출장진료 전문)",
+     "distance_m": 918
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "225ea8d2-a908-4a08-a2ae-57912f738ddc",
+   "name": "킹스독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "225ea8d2-a908-4a08-a2ae-57912f738ddc"
+   ],
+   "names": [
+    "킹스독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹스독",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 서동대로 ****, *층",
+    "licensed_on": "2021-05-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.989856,
+    "lon": 126.913293,
+    "nearest_vet": {
+     "name": "현화동물병원",
+     "distance_m": 1194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0c3076f1-cd11-4780-97d8-95a60ebc1eb6",
+   "name": "펫스칼라",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0c3076f1-cd11-4780-97d8-95a60ebc1eb6",
+    "7a9f3361-7e17-41e9-a658-150cf5b9c4ea"
+   ],
+   "names": [
+    "펫스칼라",
+    "펫스칼라 애견호텔&유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스칼라(Pet Scholar)",
+    "match_step": 1,
+    "address": "경기도 평택시 진위면 동천*길 ***, *층",
+    "licensed_on": "2024-05-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.140317,
+    "lon": 127.116756,
+    "nearest_vet": {
+     "name": "경기도 야생동물 구조관리센터",
+     "distance_m": 947
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7ab3c232-8bfc-45ea-bf90-094b6064ef22",
+   "name": "하푸하푸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7ab3c232-8bfc-45ea-bf90-094b6064ef22",
+    "38850dc3-818c-4005-9743-f1900bbdc376"
+   ],
+   "names": [
+    "하푸하푸",
+    "하푸하푸 애견유치원·애견호텔·애견훈련"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하푸 하푸",
+    "match_step": 1,
+    "address": "경기도 평택시 서재로 *, *층 (동삭동)",
+    "licensed_on": "2025-07-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.010414,
+    "lon": 127.098573,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 352
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "83095994-e88f-4054-8d42-77968de7881d",
+   "name": "호텔 델루멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "83095994-e88f-4054-8d42-77968de7881d"
+   ],
+   "names": [
+    "호텔 델루멍"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호텔 델루멍",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 팽성송화로 **, *층",
+    "licensed_on": "2023-04-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.953481,
+    "lon": 127.053455,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 1100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e89fc564-75c1-41ee-a04b-7569524acf27",
+   "name": "우리집강아지",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e89fc564-75c1-41ee-a04b-7569524acf27"
+   ],
+   "names": [
+    "우리집강아지"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리집 강아지",
+    "match_step": 1,
+    "address": "경기도 평택시 정암로 **, *층 (이충동)",
+    "licensed_on": "2018-07-12",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2020-07-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.056956,
+    "lon": 127.058193,
+    "nearest_vet": {
+     "name": "마음가득동물병원",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "13c5e77d-7d44-47a0-9c94-1ee73026e750",
+   "name": "아늑호텔 앤 스파",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "13c5e77d-7d44-47a0-9c94-1ee73026e750",
+    "1530959b-a28b-4be2-9063-22be3787efdf"
+   ],
+   "names": [
+    "아늑호텔 앤 스파",
+    "아늑호텔 앤 스파 평택점"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑호텔앤스파 평택점"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 송탄로 446 (지산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2bc3ed11-fa08-454d-8dc9-1558807e8493",
+   "name": "평택 고요 펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2bc3ed11-fa08-454d-8dc9-1558807e8493"
+   ],
+   "names": [
+    "평택 고요 펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "고요"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 현덕면 권관길 122"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "092773a2-326b-4bc1-b639-2caec81e470f",
+   "name": "평택호 그랜드관광호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "092773a2-326b-4bc1-b639-2caec81e470f"
+   ],
+   "names": [
+    "평택호 그랜드관광호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "평택호그랜드관광호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 현덕면 평택호길 39-15"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ad6b8cde-d989-4b6d-97e3-463e40b928ad",
+   "name": "호텔 조이",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "ad6b8cde-d989-4b6d-97e3-463e40b928ad"
+   ],
+   "names": [
+    "호텔 조이"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "HOTEL 조이"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 팽성읍 안정로45번길 11-6"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "2bcab08a-e091-4826-b9f8-30ff12344402",
+   "name": "쉐이크테일",
+   "mentions_4w": 17,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쉐이크테일 강아지 애견 유치원 호텔 미용",
+    "match_step": 2,
+    "address": "경기도 평택시 비전*로 **, 트러스트원 빌딩 ***호 (비전동)",
+    "licensed_on": "2020-11-13",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.000558,
+    "lon": 127.114271,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "- 특징: 1견1실 운영, 호텔 전용 야외테라스, 훈련사 상주 및 미끄럼 방지·소독 관리 언급"
+    }
+   ]
+  },
+  {
+   "id": "83095994-e88f-4054-8d42-77968de7881d",
+   "name": "호텔 델루멍",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호텔 델루멍",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 팽성송화로 **, *층",
+    "licensed_on": "2023-04-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.953481,
+    "lon": 127.053455,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 1100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6448ebd4-44b1-45b9-b7fa-272a5a1df2e3",
+   "name": "싱글댕글애견유치원 & 호텔",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "싱글댕글 애견유치원앤호텔",
+    "match_step": 4,
+    "address": "경기도 평택시 고평로 **, *층 (통복동)",
+    "licensed_on": "2023-05-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.99447,
+    "lon": 127.078738,
+    "nearest_vet": {
+     "name": "김기혁 동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13c5e77d-7d44-47a0-9c94-1ee73026e750",
+   "name": "아늑호텔 앤 스파",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑호텔앤스파 평택점"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 송탄로 446 (지산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70dae735-bdb9-4691-89a1-52b9cf2e97ae",
+   "name": "매너멍라이프",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3fe6d9a0-ad7f-4f3b-9e0d-126a9494f431",
+   "name": "메종드멍",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "메종드멍",
+    "match_step": 1,
+    "address": "경기도 평택시 서정역로**번길 **, *층 (이충동)",
+    "licensed_on": "2026-04-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.05788,
+    "lon": 127.061515,
+    "nearest_vet": {
+     "name": "김대일동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f3819d5a-980d-4380-9dcf-adb80c7d4d32",
+   "name": "싱글댕글",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "싱글댕글 애견유치원앤호텔",
+    "match_step": 4,
+    "address": "경기도 평택시 고평로 **, *층 (통복동)",
+    "licensed_on": "2023-05-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.99447,
+    "lon": 127.078738,
+    "nearest_vet": {
+     "name": "김기혁 동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "픽업·드롭과 성향별 케어를 안내하고 있고, 후기에는 사진을 자주 받아 안심했다는 내용이 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "d6a273d2-f665-4bfb-9325-91edd8bc8439",
+   "name": "멍땅내사랑 애견유치원 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍땅내사랑 애견유치원 애견호텔",
+    "match_step": 1,
+    "address": "경기도 평택시 점촌로**번길 **, *, *층 (서정동)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.062014,
+    "lon": 127.057831,
+    "nearest_vet": {
+     "name": "한호동물병원",
+     "distance_m": 82
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0858673e-d67d-4ff0-a3ff-5860051d7a83",
+   "name": "뽀글뽀글 반려견유치원&호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀글뽀글 반려견 유치원 앤 호텔",
+    "match_step": 4,
+    "address": "경기도 평택시 송탄로 ***, *층 (이충동)",
+    "licensed_on": "2023-08-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.056908,
+    "lon": 127.058978,
+    "nearest_vet": {
+     "name": "마음가득동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f0f484e5-75e8-4a7d-b2c1-31cc9264254e",
+   "name": "싱글댕글 애견유치원&애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "싱글댕글 애견유치원앤호텔",
+    "match_step": 4,
+    "address": "경기도 평택시 고평로 **, *층 (통복동)",
+    "licensed_on": "2023-05-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.99447,
+    "lon": 127.078738,
+    "nearest_vet": {
+     "name": "김기혁 동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e89fc564-75c1-41ee-a04b-7569524acf27",
+   "name": "우리집강아지",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리집 강아지",
+    "match_step": 1,
+    "address": "경기도 평택시 정암로 **, *층 (이충동)",
+    "licensed_on": "2018-07-12",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2020-07-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.056956,
+    "lon": 127.058193,
+    "nearest_vet": {
+     "name": "마음가득동물병원",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "b41826df-640e-4e83-93e7-d346e713922b",
+   "name": "제이독(J.DOG)",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2d6c3322-54c5-44c6-bac3-031e64484d7c",
+   "name": "코코모모",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코모모",
+    "match_step": 1,
+    "address": "경기도 평택시 고덕면 방시천길 **, *~*층",
+    "licensed_on": "2023-07-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.020776,
+    "lon": 127.021356,
+    "nearest_vet": {
+     "name": "에쿠스종합동물병원(출장진료 전문)",
+     "distance_m": 918
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "563f5fcf-4c99-4b0a-8ef6-f5ae9724b9d1",
+   "name": "가든189",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "이 곳은 한 호 실당 대형견 1마리 혹은 소형견 2마리까지 제한하고 있다고 합니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "원하시는 조건(대형견 여부, 날짜, 호텔 형태 등)을 알려주시면 더 맞춤형으로 추천해 드릴 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "316215bf-1ef0-4ede-bc19-85194d44780b",
+   "name": "유폴 평택지제역점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "유폴 평택지제역점",
+    "match_step": 1,
+    "address": "경기도 평택시 지제동삭*로 ***, e편한세상지제역 상가동 B***호 (동삭동, e편한세상지제역)",
+    "licensed_on": "2024-08-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.015622,
+    "lon": 127.088354,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 844
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ad6b8cde-d989-4b6d-97e3-463e40b928ad",
+   "name": "호텔 조이",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "HOTEL 조이"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 팽성읍 안정로45번길 11-6"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "32f75f98-caf9-4d98-b53e-8ee012a7461b",
+   "name": "도기너스",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f929b164-d90c-440d-ac2d-66128b982077",
+   "name": "딩굴댕굴 송탄점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩굴댕굴 애견호텔&유치원 송탄점",
+    "match_step": 2,
+    "address": "경기도 평택시 탄현로 ***-*, *층 (신장동)",
+    "licensed_on": "2018-12-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073793,
+    "lon": 127.055699,
+    "nearest_vet": {
+     "name": "안창선동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3d1ff55c-76d7-4994-9f85-53f9658e88d7",
+   "name": "업투독",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "업투독",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 계양로 ***",
+    "licensed_on": "2022-03-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.945363,
+    "lon": 127.022881,
+    "nearest_vet": {
+     "name": "건국동물병원(출장진료전문)",
+     "distance_m": 1986
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dacfb454-ee5e-4bf4-ac0c-3e35651f7797",
+   "name": "J.DOG 용이동 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "소형 중형 대형견 운동장 따로 갖춘 800평 규모라는 점이 특징입니다."
+    }
+   ]
+  },
+  {
+   "id": "620ca0cd-71cb-465a-8684-9fbff13a7440",
+   "name": "골드독 (GOLDDOG)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "골드독",
+    "match_step": 1,
+    "address": "경기도 평택시 평택로 **, *층 (평택동)",
+    "licensed_on": "2018-06-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.993184,
+    "lon": 127.085713,
+    "nearest_vet": {
+     "name": "PET25시동물병원",
+     "distance_m": 46
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "55abdbe1-681b-4a89-ae92-03b28a4d5e33",
+   "name": "네발클로버 애견유치원",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "네발클로버 애견유치원",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **-**, 와이제이타워 *층 ***호 (비전동)",
+    "licensed_on": "2026-09-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999347,
+    "lon": 127.114624,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 79
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5cdf6464-0d05-4b18-a8bc-f6211e7be31e",
+   "name": "디어디케이드 애견유치원 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "디어디케이드",
+    "match_step": 2,
+    "address": "경기도 평택시 유천*길 ** (유천동)",
+    "licensed_on": "2026-08-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.97787,
+    "lon": 127.110717,
+    "nearest_vet": {
+     "name": "쿨펫동물병원",
+     "distance_m": 1172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cea40680-6a49-4a6b-a07f-ef16231453cf",
+   "name": "메종드멍 애견유치원 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "메종드멍",
+    "match_step": 2,
+    "address": "경기도 평택시 서정역로**번길 **, *층 (이충동)",
+    "licensed_on": "2026-04-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.05788,
+    "lon": 127.061515,
+    "nearest_vet": {
+     "name": "김대일동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "84f6b2c9-1606-43e4-8851-10d498882974",
+   "name": "몽글몽글",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽글몽글 애견호텔&놀이방",
+    "match_step": 2,
+    "address": "경기도 평택시 영신*길 **, *층 (세교동)",
+    "licensed_on": "2025-07-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0c3076f1-cd11-4780-97d8-95a60ebc1eb6",
+   "name": "펫스칼라",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스칼라(Pet Scholar)",
+    "match_step": 1,
+    "address": "경기도 평택시 진위면 동천*길 ***, *층",
+    "licensed_on": "2024-05-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.140317,
+    "lon": 127.116756,
+    "nearest_vet": {
+     "name": "경기도 야생동물 구조관리센터",
+     "distance_m": 947
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "264d8acb-9bd0-4806-85ca-88ebc81cf07a",
+   "name": "펫플래닛",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7ab3c232-8bfc-45ea-bf90-094b6064ef22",
+   "name": "하푸하푸",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하푸 하푸",
+    "match_step": 1,
+    "address": "경기도 평택시 서재로 *, *층 (동삭동)",
+    "licensed_on": "2025-07-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.010414,
+    "lon": 127.098573,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 352
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "96ca3dc4-3eda-41b3-9961-887138b2062b",
+   "name": "Groomi pet(그루미펫)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "그루미펫(Groomi Pet)",
+    "match_step": 4,
+    "address": "경기도 평택시 팽성읍 신흥북로**번길 **, 엠에스타워 *층 ***호",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.964311,
+    "lon": 127.049191,
+    "nearest_vet": {
+     "name": "미래동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- Groomi pet(그루미펫) — 미용·호텔·스파를 함께 다루며 대형견과 고양이도 환영한다고 안내하는 곳입니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "Groomi pet(그루미펫) | 4.9 (37) | 대형견·묘 수용, 스파·미용 | 월·목·금·토·일 10:00~19:00"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 특징: 무료 주차, 카드 결제 지원, 리뷰에서 대형견 돌봄 만족도가 높음"
+    }
+   ]
+  },
+  {
+   "id": "50f1897b-5a01-4f30-b1f1-3075ab948fab",
+   "name": "개떼월드 애견유치원호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개떼월드",
+    "match_step": 2,
+    "address": "경기도 평택시 우곡길 **-**, *층 (지산동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073605,
+    "lon": 127.079467,
+    "nearest_vet": {
+     "name": "맑은숲동물병원",
+     "distance_m": 1514
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ff578a43-a73b-4758-a268-3ebb9a1a63fb",
+   "name": "골드독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "골드독",
+    "match_step": 1,
+    "address": "경기도 평택시 평택로 **, *층 (평택동)",
+    "licensed_on": "2018-06-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.993184,
+    "lon": 127.085713,
+    "nearest_vet": {
+     "name": "PET25시동물병원",
+     "distance_m": 46
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "픽업"
+     ],
+     "text": "- 골드독 GOLDDOG: 24시간 운영 및 픽업 안내가 있는 매장으로, 장기 투숙 리뷰가 확인됩니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "픽업"
+     ],
+     "text": "골드독 GOLDDOG | 4.8 (43) | 24시간 운영·픽업 안내 | 24시간"
+    }
+   ]
+  },
+  {
+   "id": "251d9e49-0789-4c7e-befc-0e29ea24203b",
+   "name": "네발클로버",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "네발클로버 애견유치원",
+    "match_step": 2,
+    "address": "경기도 평택시 비전*로 **-**, 와이제이타워 *층 ***호 (비전동)",
+    "licensed_on": "2026-09-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999347,
+    "lon": 127.114624,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 79
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ad1bf68-6ac3-42ed-9872-231784846184",
+   "name": "다둥 반려견 호텔 유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다둥 반려견 호텔 유치원",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 동서촌로 **, *층",
+    "licensed_on": "2023-09-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.964762,
+    "lon": 127.060394,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 751
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "26f95d53-30a6-4889-89f2-eb9f240e72eb",
+   "name": "더포힐스 평택 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "98ccf487-1014-4141-820c-4328757ab319",
+   "name": "멍풀하우스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍풀하우스",
+    "match_step": 1,
+    "address": "경기도 평택시 모산영신*길 **, *층 (동삭동)",
+    "licensed_on": "2024-11-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "58370c57-db48-4fb9-8155-4d9222797814",
+   "name": "뭉뭉이네",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뭉뭉이네",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **-* (비전동)",
+    "licensed_on": "2019-12-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.006132,
+    "lon": 127.101528,
+    "nearest_vet": {
+     "name": "봄날동물의료센터",
+     "distance_m": 213
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1530959b-a28b-4be2-9063-22be3787efdf",
+   "name": "아늑호텔 앤 스파 평택점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑호텔앤스파 평택점"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 송탄로 446 (지산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17eb5d3f-6949-44c8-8205-3446e3f64053",
+   "name": "아이러브독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아이러브 독",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 안정순환로 ***, *층",
+    "licensed_on": "2018-08-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.960793,
+    "lon": 127.049918,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "26288fc2-465f-4d6e-8898-546f3f8336b7",
+   "name": "오렌지선셋",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오렌지선셋",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 근내길 *-*",
+    "licensed_on": "2026-02-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.968442,
+    "lon": 127.058471,
+    "nearest_vet": {
+     "name": "존스홉킨스 동물병원",
+     "distance_m": 798
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c9b2ff6-eb02-46ac-8c3a-8918b8a41b58",
+   "name": "왓썹독",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왓썹독",
+    "match_step": 1,
+    "address": "경기도 평택시 오리곡길 **, *층 ***호 (독곡동)",
+    "licensed_on": "2020-06-09",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.085458,
+    "lon": 127.072315,
+    "nearest_vet": {
+     "name": "필립동물병원",
+     "distance_m": 1411
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "225ea8d2-a908-4a08-a2ae-57912f738ddc",
+   "name": "킹스독",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹스독",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 서동대로 ****, *층",
+    "licensed_on": "2021-05-21",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.989856,
+    "lon": 126.913293,
+    "nearest_vet": {
+     "name": "현화동물병원",
+     "distance_m": 1194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a9f3361-7e17-41e9-a658-150cf5b9c4ea",
+   "name": "펫스칼라 애견호텔&유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스칼라(Pet Scholar)",
+    "match_step": 2,
+    "address": "경기도 평택시 진위면 동천*길 ***, *층",
+    "licensed_on": "2024-05-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.140317,
+    "lon": 127.116756,
+    "nearest_vet": {
+     "name": "경기도 야생동물 구조관리센터",
+     "distance_m": 947
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b3b8a4a-17b8-4771-abb1-5fd63aa23d81",
+   "name": "펫스토리카페&유치원호텔링",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2bc3ed11-fa08-454d-8dc9-1558807e8493",
+   "name": "평택 고요 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "고요"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 현덕면 권관길 122"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "092773a2-326b-4bc1-b639-2caec81e470f",
+   "name": "평택호 그랜드관광호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "평택호그랜드관광호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 평택시 현덕면 평택호길 39-15"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "38850dc3-818c-4005-9743-f1900bbdc376",
+   "name": "하푸하푸 애견유치원·애견호텔·애견훈련",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하푸 하푸",
+    "match_step": 4,
+    "address": "경기도 평택시 서재로 *, *층 (동삭동)",
+    "licensed_on": "2025-07-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.010414,
+    "lon": 127.098573,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 352
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "976535f9-0ec4-4d4b-ac14-0f2446637796",
+   "name": "험프리즈",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "소형견부터 대형견까지 호텔을 운영한다고 안내하며, 천연잔디 운동장도 있어 **대형견이거나 넓은 야외 공간을 선호한다면** 문의해 볼 만해요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "예약 전에 **밤에도 직원이 상주하는지, 낯선 개와 분리 가능한지, 투약·식사 관리 방식, 응급 시 병원 연계**를 확인해 보세요."
+    }
+   ]
+  }
+ ]
+}

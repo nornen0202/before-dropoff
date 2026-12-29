@@ -1,0 +1,2385 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gg-ilsan",
+  "name": "고양시",
+  "address_prefixes": [
+   "경기도 고양시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gg-ilsan",
+  "text": "일산 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 42,
+  "registered_open": 19,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "not_in_ledger": 16,
+  "ambiguous": 3,
+  "not_in_ledger_detail": {
+   "human_lodging": 4,
+   "other_region": 0,
+   "not_business": 3,
+   "unverified": 9
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 17,
+  "registered_not_open": 3,
+  "other_pet_license": 0,
+  "human_lodging": 3,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 19,
+   "registered_not_open": 4,
+   "other_pet_license": 0,
+   "human_lodging": 4,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "c0f95271-d3fd-4d4a-b93d-8ddccb3bc2d4",
+   "name": "개와 집사의 시간 일산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c0f95271-d3fd-4d4a-b93d-8ddccb3bc2d4"
+   ],
+   "names": [
+    "개와 집사의 시간 일산점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개와 집사의 시간 애견유치원&애견호텔",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 숲속마을*로 **-*, *층 ***호 (풍동)",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.663354,
+    "lon": 126.799544,
+    "nearest_vet": {
+     "name": "풍동동물병원",
+     "distance_m": 477
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "816c31ab-c0a7-4c03-a9a5-6a6b2f99e51e",
+   "name": "내 강아지의 봄 일산애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "816c31ab-c0a7-4c03-a9a5-6a6b2f99e51e"
+   ],
+   "names": [
+    "내 강아지의 봄 일산애견유치원 애견호텔"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "내 강아지의 봄 일산애견유치원&애견호텔",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 하임빌로데오빌딩 *층 ***호 (장항동)",
+    "licensed_on": "2022-05-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661305,
+    "lon": 126.76731,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b6f4098d-e749-4093-8cba-a050ef6d9241",
+   "name": "놀러오개 일산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b6f4098d-e749-4093-8cba-a050ef6d9241"
+   ],
+   "names": [
+    "놀러오개 일산점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 일산점",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 고풍로 ***, *, *층 ***, ***호 (풍동)",
+    "licensed_on": "2024-08-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.675443,
+    "lon": 126.796151,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 458
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "407f4617-07bb-4572-be72-d4009219ad76",
+   "name": "멍스컨테이너 일산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "407f4617-07bb-4572-be72-d4009219ad76"
+   ],
+   "names": [
+    "멍스컨테이너 일산점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스 컨테이너",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 지영로 **-** (문봉동)",
+    "licensed_on": "2023-06-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.707055,
+    "lon": 126.820427,
+    "nearest_vet": {
+     "name": "위케어동물의료센터",
+     "distance_m": 2730
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bf8c58b4-f322-4a7b-8231-14b7863d4fab",
+   "name": "멍스테이 애견미용&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bf8c58b4-f322-4a7b-8231-14b7863d4fab",
+    "fb270585-e33b-435c-ac6e-cb537467c6b2"
+   ],
+   "names": [
+    "멍스테이 애견미용&애견호텔",
+    "멍스테이"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 백마로 ***, *층 (풍동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662487,
+    "lon": 126.802225,
+    "nearest_vet": {
+     "name": "풍동 라파엘 동물병원",
+     "distance_m": 653
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7ecd4543-292b-4dec-ae61-f87e485b068e",
+   "name": "밍글몽글 (반려동물호텔)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7ecd4543-292b-4dec-ae61-f87e485b068e"
+   ],
+   "names": [
+    "밍글몽글 (반려동물호텔)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "밍글몽글",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 고양대로 ***, ***호 (일산동)",
+    "licensed_on": "2026-06-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.682707,
+    "lon": 126.777197,
+    "nearest_vet": {
+     "name": "더독",
+     "distance_m": 128
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ec9da22d-99fc-43a5-ba31-43bec1ab32a9",
+   "name": "소노캄 고양 소노펫 보딩",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "ec9da22d-99fc-43a5-ba31-43bec1ab32a9"
+   ],
+   "names": [
+    "소노캄 고양 소노펫 보딩"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소노펫 스쿨",
+    "match_step": 0,
+    "address": "경기도 고양시 일산동구 태극로 **, 소노캄고양웨스트타워 *층 (장항동)",
+    "licensed_on": "2020-07-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319277601",
+    "work_type": null,
+    "lat": 37.662601,
+    "lon": 126.750306,
+    "nearest_vet": {
+     "name": "소노펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c237777a-4797-4040-86b8-003498590cdd",
+   "name": "소담펫애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c237777a-4797-4040-86b8-003498590cdd"
+   ],
+   "names": [
+    "소담펫애견유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소담펫",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 송산로 ***, 다민빌딩 *층 (가좌동)",
+    "licensed_on": "2025-12-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.684721,
+    "lon": 126.721236,
+    "nearest_vet": {
+     "name": "벳케어 동물병원",
+     "distance_m": 323
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0d031679-59cc-412e-8ceb-bc162dac98b7",
+   "name": "안녕아가",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0d031679-59cc-412e-8ceb-bc162dac98b7"
+   ],
+   "names": [
+    "안녕아가"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안녕아가",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 호수로 ***, 브라운스톤 ***호 (백석동)",
+    "licensed_on": "2020-04-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.637515,
+    "lon": 126.787787,
+    "nearest_vet": {
+     "name": "새로이동물병원",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f7ee8d52-a52e-4d7f-8d32-476627121eb8",
+   "name": "애견호텔 맘바이 일산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f7ee8d52-a52e-4d7f-8d32-476627121eb8"
+   ],
+   "names": [
+    "애견호텔 맘바이 일산점"
+   ],
+   "mentions_4w": 14,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "일산애견호텔 애견유치원 맘바이 일산점",
+    "match_step": 4,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 메탈릭타워 ***호 (장항동)",
+    "licensed_on": "2023-12-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662023,
+    "lon": 126.769433,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "69367b76-ca8d-4941-9995-6a69023e67f0",
+   "name": "오렌지 개치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "69367b76-ca8d-4941-9995-6a69023e67f0"
+   ],
+   "names": [
+    "오렌지 개치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오렌지 개치원",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 지영로***번길 ** (지영동)",
+    "licensed_on": "2026-05-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.711916,
+    "lon": 126.827005,
+    "nearest_vet": {
+     "name": "위케어동물의료센터",
+     "distance_m": 3381
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "48fafdd6-3d17-48f2-87ed-f55cdd55b2a9",
+   "name": "올라도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "48fafdd6-3d17-48f2-87ed-f55cdd55b2a9"
+   ],
+   "names": [
+    "올라도그"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올라도그",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 강촌로**번길 **, *층 (백석동)",
+    "licensed_on": "2026-04-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.64569,
+    "lon": 126.780345,
+    "nearest_vet": {
+     "name": "아이콘 동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8500bec9-0c54-4f59-8108-19d167e75a1a",
+   "name": "펫스티벌 (풍동 애니골 반려동물 복합 시설)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8500bec9-0c54-4f59-8108-19d167e75a1a",
+    "fdca172a-2d33-41ca-998d-7024d70a0860"
+   ],
+   "names": [
+    "펫스티벌 (풍동 애니골 반려동물 복합 시설)",
+    "펫스티벌 동물병원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스티벌",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 고양대로 *** (풍동)",
+    "licensed_on": "2018-05-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319778551",
+    "work_type": null,
+    "lat": 37.679092,
+    "lon": 126.793729,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0ce66d54-0416-40ec-af19-fdbfed502597",
+   "name": "포근 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0ce66d54-0416-40ec-af19-fdbfed502597"
+   ],
+   "names": [
+    "포근 애견유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포근(FOGN)",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 원일로 **, 메이저프라자 *층 ***호 (일산동)",
+    "licensed_on": "2026-01-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.687096,
+    "lon": 126.767898,
+    "nearest_vet": {
+     "name": "더오래 동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "59b6c492-c2a9-49d0-9882-84e55731cc23",
+   "name": "프롬몽쥬",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "59b6c492-c2a9-49d0-9882-84e55731cc23"
+   ],
+   "names": [
+    "프롬몽쥬"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프롬몽쥬",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **-*, *층 (정발산동)",
+    "licensed_on": "2022-05-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.672888,
+    "lon": 126.777043,
+    "nearest_vet": {
+     "name": "토베스트 동물병원",
+     "distance_m": 106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "47b6771b-412f-4fd0-ab1e-c2e1d81c5305",
+   "name": "피스테일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "47b6771b-412f-4fd0-ab1e-c2e1d81c5305"
+   ],
+   "names": [
+    "피스테일"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "피스테일",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 성석로 **-* (성석동)",
+    "licensed_on": "2019-01-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319771208",
+    "work_type": null,
+    "lat": 37.687309,
+    "lon": 126.793728,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 912
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0c7b1a7c-4a6d-4bbc-b7d9-3787fe971c43",
+   "name": "하이멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0c7b1a7c-4a6d-4bbc-b7d9-3787fe971c43"
+   ],
+   "names": [
+    "하이멍"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이멍 애견미용",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 중앙로****번길 **-**, 트루엘 파크스테이 *층 ***호 (장항동)",
+    "licensed_on": "2023-09-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.659415,
+    "lon": 126.768095,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 326
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7306e092-7134-46ca-8fd9-b5cd82a0cd0b",
+   "name": "일산애견스쿨",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7306e092-7134-46ca-8fd9-b5cd82a0cd0b",
+    "dee4a85e-60dd-43de-8251-72ff3f1da046"
+   ],
+   "names": [
+    "일산애견스쿨",
+    "일산애견스쿨 강아지 호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "일산애견스쿨",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 한류월드로 ***, 고양 원마운트 *층 ****호 (대화동)",
+    "licensed_on": "2019-04-03",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-04-29",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.664458,
+    "lon": 126.754483,
+    "nearest_vet": {
+     "name": "오엠동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "ceb75fdd-669a-493f-9ecc-effe39fd0bb5",
+   "name": "착한퍼피",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ceb75fdd-669a-493f-9ecc-effe39fd0bb5"
+   ],
+   "names": [
+    "착한퍼피"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "착한퍼피",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 라페스타E ***호 (장항동)",
+    "licensed_on": "2018-05-23",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-07-01",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662346,
+    "lon": 126.767821,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "35e2bb6f-17ce-4920-a018-19dece9b0a4c",
+   "name": "페로페라 애견카페",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "35e2bb6f-17ce-4920-a018-19dece9b0a4c"
+   ],
+   "names": [
+    "페로페라 애견카페"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "페로페라 동물병원",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 위시티*로**번길 **, 글라스플라자 ***호 (식사동)",
+    "licensed_on": "2020-03-12",
+    "years": 6,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2025-05-14",
+    "phone": "0319698586",
+    "work_type": null,
+    "lat": 37.677328,
+    "lon": 126.812569,
+    "nearest_vet": {
+     "name": "페로페라동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "other_open_ledgers": [
+    "동물병원"
+   ],
+   "location_check": "answer"
+  },
+  {
+   "id": "16e603ec-a5a5-4dee-b9c9-04c1ae0a511b",
+   "name": "글로스터호텔 킨텍스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "16e603ec-a5a5-4dee-b9c9-04c1ae0a511b"
+   ],
+   "names": [
+    "글로스터호텔 킨텍스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "글로스터호텔 킨텍스"
+    ],
+    "matches": 1,
+    "address": "경기도 고양시 일산서구 킨텍스로 255-3 (대화동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9feb84b8-1df8-485b-b761-cf90bc3a9c6a",
+   "name": "소노캄고양",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "9feb84b8-1df8-485b-b761-cf90bc3a9c6a",
+    "12320eb0-afee-4abe-93b4-db838ab45d6c"
+   ],
+   "names": [
+    "소노캄고양",
+    "소노캄 고양 (호텔)"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "소노캄 고양"
+    ],
+    "matches": 2,
+    "address": "경기도 고양시 일산동구 태극로 20, 지하4~지상20층 (장항동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d426b9a9-1fdb-4e13-8512-2bfca69f9d95",
+   "name": "호텔 밀레니엄",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "d426b9a9-1fdb-4e13-8512-2bfca69f9d95"
+   ],
+   "names": [
+    "호텔 밀레니엄"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔밀레니엄"
+    ],
+    "matches": 1,
+    "address": "경기도 고양시 일산서구 주화로 190 (대화동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "816c31ab-c0a7-4c03-a9a5-6a6b2f99e51e",
+   "name": "내 강아지의 봄 일산애견유치원 애견호텔",
+   "mentions_4w": 12,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "내 강아지의 봄 일산애견유치원&애견호텔",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 하임빌로데오빌딩 *층 ***호 (장항동)",
+    "licensed_on": "2022-05-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661305,
+    "lon": 126.76731,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f7ee8d52-a52e-4d7f-8d32-476627121eb8",
+   "name": "애견호텔 맘바이 일산점",
+   "mentions_4w": 14,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "일산애견호텔 애견유치원 맘바이 일산점",
+    "match_step": 4,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 메탈릭타워 ***호 (장항동)",
+    "licensed_on": "2023-12-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662023,
+    "lon": 126.769433,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "48fafdd6-3d17-48f2-87ed-f55cdd55b2a9",
+   "name": "올라도그",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올라도그",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 강촌로**번길 **, *층 (백석동)",
+    "licensed_on": "2026-04-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.64569,
+    "lon": 126.780345,
+    "nearest_vet": {
+     "name": "아이콘 동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "**우선 추천을 하나만 꼽자면:** 3~4박 이내이고 24시간 상주를 원하면 *내 강아지의 봄*, 백석 쪽이 편하고 20kg 미만이라면 *올라도그*부터 상담해 보세요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "첫 이용 전에는 가능하면 사전 방문해서 **분리 공간, 야간 담당자, CCTV·사진 전송, 응급 시 동물병원 연계, 예방접종·성향 기준**을 확인하고, 짧은 데이케어나 1박부터 맡겨보는 걸 권해요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "훈련사 대표가 케어하고, 호텔견이 있을 때 **24시간 상주**한다고 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "b6f4098d-e749-4093-8cba-a050ef6d9241",
+   "name": "놀러오개 일산점",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 일산점",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 고풍로 ***, *, *층 ***, ***호 (풍동)",
+    "licensed_on": "2024-08-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.675443,
+    "lon": 126.796151,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 458
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9feb84b8-1df8-485b-b761-cf90bc3a9c6a",
+   "name": "소노캄고양",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "소노캄 고양"
+    ],
+    "matches": 2,
+    "address": "경기도 고양시 일산동구 태극로 20, 지하4~지상20층 (장항동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c0f95271-d3fd-4d4a-b93d-8ddccb3bc2d4",
+   "name": "개와 집사의 시간 일산점",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개와 집사의 시간 애견유치원&애견호텔",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 숲속마을*로 **-*, *층 ***호 (풍동)",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.663354,
+    "lon": 126.799544,
+    "nearest_vet": {
+     "name": "풍동동물병원",
+     "distance_m": 477
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0c7b1a7c-4a6d-4bbc-b7d9-3787fe971c43",
+   "name": "하이멍",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이멍 애견미용",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 중앙로****번길 **-**, 트루엘 파크스테이 *층 ***호 (장항동)",
+    "licensed_on": "2023-09-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.659415,
+    "lon": 126.768095,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 326
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "407f4617-07bb-4572-be72-d4009219ad76",
+   "name": "멍스컨테이너 일산점",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스 컨테이너",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 지영로 **-** (문봉동)",
+    "licensed_on": "2023-06-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.707055,
+    "lon": 126.820427,
+    "nearest_vet": {
+     "name": "위케어동물의료센터",
+     "distance_m": 2730
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bf8c58b4-f322-4a7b-8231-14b7863d4fab",
+   "name": "멍스테이 애견미용&애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 백마로 ***, *층 (풍동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662487,
+    "lon": 126.802225,
+    "nearest_vet": {
+     "name": "풍동 라파엘 동물병원",
+     "distance_m": 653
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "12320eb0-afee-4abe-93b4-db838ab45d6c",
+   "name": "소노캄 고양 (호텔)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "소노캄 고양"
+    ],
+    "matches": 2,
+    "address": "경기도 고양시 일산동구 태극로 20, 지하4~지상20층 (장항동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0d031679-59cc-412e-8ceb-bc162dac98b7",
+   "name": "안녕아가",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안녕아가",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 호수로 ***, 브라운스톤 ***호 (백석동)",
+    "licensed_on": "2020-04-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.637515,
+    "lon": 126.787787,
+    "nearest_vet": {
+     "name": "새로이동물병원",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7306e092-7134-46ca-8fd9-b5cd82a0cd0b",
+   "name": "일산애견스쿨",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "일산애견스쿨",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 한류월드로 ***, 고양 원마운트 *층 ****호 (대화동)",
+    "licensed_on": "2019-04-03",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-04-29",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.664458,
+    "lon": 126.754483,
+    "nearest_vet": {
+     "name": "오엠동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주",
+      "CCTV"
+     ],
+     "text": "고양시 일산권에서 돌봄 스타일(24시간 상주, 대형 규모·병원 연계, 야외 운동장, 1견 1실·CCTV 등)에 따라 고를 수 있는 애견호텔은 내강아지의봄 일산애견유치원&애견호텔, 펫스티벌, 놀러오개 애견유치원 애견호텔 일산점, 일산애견스쿨 등이 대표적이에요."
+    }
+   ],
+   "location_check": "answer"
+  },
+  {
+   "id": "47b6771b-412f-4fd0-ab1e-c2e1d81c5305",
+   "name": "피스테일",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "피스테일",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 성석로 **-* (성석동)",
+    "licensed_on": "2019-01-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319771208",
+    "work_type": null,
+    "lat": 37.687309,
+    "lon": 126.793728,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 912
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e8b2dcfe-0b1e-466c-ab9e-12a3cf7c0039",
+   "name": "댕봄 본점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "댕봄 유치원 애견스쿨",
+     "address": "경기도 고양시 일산서구 송산로 ***-**, *동 (덕이동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "애견유치원 애견호텔 댕봄 소수케어센터",
+     "address": "경기도 고양시 일산서구 가좌*로 **, 가좌마을*단지 상가동 *층 ***호 (가좌동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "네이버 플레이스에는 24시간 운영으로 표시되지만, 예약 가능 여부는 확인되지 않아 방문 전에 문의하는 편이 좋아요."
+    }
+   ]
+  },
+  {
+   "id": "7ecd4543-292b-4dec-ae61-f87e485b068e",
+   "name": "밍글몽글 (반려동물호텔)",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "밍글몽글",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 고양대로 ***, ***호 (일산동)",
+    "licensed_on": "2026-06-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.682707,
+    "lon": 126.777197,
+    "nearest_vet": {
+     "name": "더독",
+     "distance_m": 128
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d426b9a9-1fdb-4e13-8512-2bfca69f9d95",
+   "name": "호텔 밀레니엄",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔밀레니엄"
+    ],
+    "matches": 1,
+    "address": "경기도 고양시 일산서구 주화로 190 (대화동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "408de4bd-360c-4975-a750-93aa540ae903",
+   "name": "견이랑",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 견이랑 | 애견동반 숙소 | 대형견 동반 가능하며 야외 공간과 전망이 특징 |"
+    }
+   ]
+  },
+  {
+   "id": "1e31e9cd-6619-4e5d-b27b-9c3f59d2de38",
+   "name": "견학당 애견유치원&애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dc7322d4-cdb5-4c67-9622-edacf6973da1",
+   "name": "소노펫클럽&리조트 고양",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec9da22d-99fc-43a5-ba31-43bec1ab32a9",
+   "name": "소노캄 고양 소노펫 보딩",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소노펫 스쿨",
+    "match_step": 0,
+    "address": "경기도 고양시 일산동구 태극로 **, 소노캄고양웨스트타워 *층 (장항동)",
+    "licensed_on": "2020-07-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319277601",
+    "work_type": null,
+    "lat": 37.662601,
+    "lon": 126.750306,
+    "nearest_vet": {
+     "name": "소노펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "이름에 든 소노캄 고양과 등록 주소(소노캄고양웨스트타워, 장항동)가 맞다. 그 건물의 위탁관리업은 \"소노펫 스쿨\" 하나다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "5fc5fd8c-d578-4330-be5f-f6c9495760ef",
+   "name": "왈왈이 애견카페 일산점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "exact",
+   "record": null,
+   "candidates": [
+    {
+     "name": "왈왈이 애견카페",
+     "address": "경기도 고양시 일산동구 무궁화로 **-**, 라페스타E ***, ***호 (장항동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2024-12-10"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dee4a85e-60dd-43de-8251-72ff3f1da046",
+   "name": "일산애견스쿨 강아지 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "일산애견스쿨",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 한류월드로 ***, 고양 원마운트 *층 ****호 (대화동)",
+    "licensed_on": "2019-04-03",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-04-29",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.664458,
+    "lon": 126.754483,
+    "nearest_vet": {
+     "name": "오엠동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "* **추천 이유:** 에너지가 넘쳐서 답답한 실내보다는 탁 트인 야외에서 뛰어노는 것을 좋아하는 대형견이나 활동량 많은 반려견들에게 적합합니다."
+    }
+   ],
+   "location_check": "answer"
+  },
+  {
+   "id": "ceb75fdd-669a-493f-9ecc-effe39fd0bb5",
+   "name": "착한퍼피",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "착한퍼피",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 라페스타E ***호 (장항동)",
+    "licensed_on": "2018-05-23",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-07-01",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662346,
+    "lon": 126.767821,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "59b6c492-c2a9-49d0-9882-84e55731cc23",
+   "name": "프롬몽쥬",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프롬몽쥬",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **-*, *층 (정발산동)",
+    "licensed_on": "2022-05-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.672888,
+    "lon": 126.777043,
+    "nearest_vet": {
+     "name": "토베스트 동물병원",
+     "distance_m": 106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ca9c77e2-e5c4-48ec-9099-9b243a583f2e",
+   "name": "고양 HOTEL THE WYNN",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "16e603ec-a5a5-4dee-b9c9-04c1ae0a511b",
+   "name": "글로스터호텔 킨텍스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "글로스터호텔 킨텍스"
+    ],
+    "matches": 1,
+    "address": "경기도 고양시 일산서구 킨텍스로 255-3 (대화동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a32219b9-0de0-4360-9a48-c914ea57deb8",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "014144f4-aa0d-4bcd-a853-fc791dc9da6e",
+   "name": "네이버 지도",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cfc1ae63-5319-48a8-ace3-5e9b55ca6430",
+   "name": "띵킹 독 (소노펫클럽&리조트 고양 전용 카페)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb270585-e33b-435c-ac6e-cb537467c6b2",
+   "name": "멍스테이",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 백마로 ***, *층 (풍동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662487,
+    "lon": 126.802225,
+    "nearest_vet": {
+     "name": "풍동 라파엘 동물병원",
+     "distance_m": 653
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b2248e69-f904-4b4e-bcec-889ff7d2960b",
+   "name": "메인독(MAINDOG)미용호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c237777a-4797-4040-86b8-003498590cdd",
+   "name": "소담펫애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소담펫",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 송산로 ***, 다민빌딩 *층 (가좌동)",
+    "licensed_on": "2025-12-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.684721,
+    "lon": 126.721236,
+    "nearest_vet": {
+     "name": "벳케어 동물병원",
+     "distance_m": 323
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69367b76-ca8d-4941-9995-6a69023e67f0",
+   "name": "오렌지 개치원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오렌지 개치원",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 지영로***번길 ** (지영동)",
+    "licensed_on": "2026-05-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.711916,
+    "lon": 126.827005,
+    "nearest_vet": {
+     "name": "위케어동물의료센터",
+     "distance_m": 3381
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "128186b2-fdda-4409-bb72-88966631a027",
+   "name": "왈왈이 (웨스턴돔점)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f4809bdb-5e98-4725-85da-7fafa3d51306",
+   "name": "위드온애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "위드온 반려견 교육센터",
+     "address": "경기도 고양시 일산서구 대수길 ***-* (대화동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "대화동에 \"위드온 반려견 교육센터\"가 영업 중이다. 이름이 일부만 맞고 답에 위치가 없어 같은 곳인지 정할 수 없다. 덕이동 \"위드온\"은 2024-04-01에 폐업했다. 업종 말을 떼어야 같은 이름이고 위치도 확인하지 못해 후보에서 뺐다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "2796bebd-9ccc-4b62-9c1c-14b2735ee9eb",
+   "name": "일산 호텔 MIRABEL",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e3350071-d431-4916-94b9-e756650be8a2",
+   "name": "카카오맵",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "73459856-971e-4f70-a8f3-d0c1da1d26c5",
+   "name": "클럽 알럽멍 일산반려견센터",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "35e2bb6f-17ce-4920-a018-19dece9b0a4c",
+   "name": "페로페라 애견카페",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "페로페라 동물병원",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 위시티*로**번길 **, 글라스플라자 ***호 (식사동)",
+    "licensed_on": "2020-03-12",
+    "years": 6,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2025-05-14",
+    "phone": "0319698586",
+    "work_type": null,
+    "lat": 37.677328,
+    "lon": 126.812569,
+    "nearest_vet": {
+     "name": "페로페라동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "8500bec9-0c54-4f59-8108-19d167e75a1a",
+   "name": "펫스티벌 (풍동 애니골 반려동물 복합 시설)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스티벌",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 고양대로 *** (풍동)",
+    "licensed_on": "2018-05-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319778551",
+    "work_type": null,
+    "lat": 37.679092,
+    "lon": 126.793729,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fdca172a-2d33-41ca-998d-7024d70a0860",
+   "name": "펫스티벌 동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스티벌",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 고양대로 *** (풍동)",
+    "licensed_on": "2018-05-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319778551",
+    "work_type": null,
+    "lat": 37.679092,
+    "lon": 126.793729,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ce66d54-0416-40ec-af19-fdbfed502597",
+   "name": "포근 애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포근(FOGN)",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 원일로 **, 메이저프라자 *층 ***호 (일산동)",
+    "licensed_on": "2026-01-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.687096,
+    "lon": 126.767898,
+    "nearest_vet": {
+     "name": "더오래 동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

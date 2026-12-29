@@ -1,0 +1,324 @@
+---
+import { SITE } from '../../../site.config.ts';
+import KindTabs from '../../components/KindTabs.astro';
+import Base from '../../layouts/Base.astro';
+import { CHECKLISTS } from '../../lib/checklist.ts';
+import { KIND_LIST, KINDS, loadRegions, type Kind } from '../../lib/data.ts';
+import { to } from '../../lib/url.ts';
+import { regionLabel } from '../../lib/view.ts';
+
+export const getStaticPaths = () => KIND_LIST.map((kind) => ({ params: { kind: KINDS[kind].slug }, props: { kind } }));
+
+interface Props { kind: Kind }
+const { kind } = Astro.props;
+const list = CHECKLISTS[kind];
+const tabs = KIND_LIST.map((k) => ({ kind: k, href: to(`/checklist/${KINDS[k].slug}/`) }));
+
+const regions = Object.fromEntries(loadRegions(kind).map((r) => [r.region.slug, regionLabel(r.question.text)]));
+const lists = [
+  { id: 'ask', title: '전화로 물어볼 다섯 가지', items: list.questions, ordered: true },
+  { id: 'day', title: list.dayTitle, items: list.onTheDay, ordered: false },
+];
+---
+<Base kind={kind} title={`${list.title} | ${SITE.name}`} description={list.description}>
+  <div class="wrap page" data-kind={kind} data-regions={JSON.stringify(regions)} id="checklist">
+    <KindTabs links={tabs} now={kind} />
+    <h1>{KINDS[kind].choice} 전 확인 목록</h1>
+    <p class="intro">전화하면서 하나씩 체크하세요. 후보를 둘 이상 담으면 나란히 놓고 볼 수 있어요. 체크는 이 기기에만 저장돼요.</p>
+    <p id="storage" class="notice" role="status" hidden>이 브라우저에서는 체크를 저장할 수 없어요. 화면을 닫으면 사라지니 공유하거나 일정에 담아 두세요.</p>
+
+    <section class="who" aria-labelledby="who">
+      <h2 id="who" tabindex="-1">담은 후보</h2>
+      <p id="nobody">아직 담은 후보가 없어요. <a href={to(`/#${kind}`)}>지역 화면</a>에서 담거나 아래에 이름을 적으세요. 이름 없이 체크해도 돼요.</p>
+      <ul id="candidates"></ul>
+      <form id="add">
+        <label for="place">다른 곳 이름 적기</label>
+        <div class="add-row">
+          <input id="place" type="text" maxlength="60" autocomplete="off" />
+          <button class="button solid" type="submit">담기</button>
+        </div>
+      </form>
+    </section>
+
+    <div class="lists">
+      {lists.map((l) => {
+        const List = l.ordered ? 'ol' : 'ul';
+        return (
+          <section aria-labelledby={l.id}>
+            <h2 id={l.id}>{l.title}</h2>
+            <List class="items" role="list">
+              {l.items.map((item, i) => (
+                <li data-item={item.id}>
+                  <input type="checkbox" id={`c-${item.id}`} data-check={item.id} aria-describedby={`w-${item.id}`} />
+                  <div>
+                    <label for={`c-${item.id}`} id={`c-${item.id}-label`}>{l.ordered && `${i + 1}. `}{item.text}</label>
+                    <p id={`w-${item.id}`}>{item.why} <span class="law">{item.law}</span></p>
+                    <div class="cells" role="group" aria-labelledby={`c-${item.id}-label`} hidden></div>
+                  </div>
+                </li>
+              ))}
+            </List>
+          </section>
+        );
+      })}
+    </div>
+
+    {list.note && (
+      <section class="note" aria-labelledby="note">
+        <h2 id="note">{list.note.title}</h2>
+        <p>{list.note.text} <span class="law">{list.note.law}</span></p>
+      </section>
+    )}
+
+    <section class="take" aria-labelledby="take">
+      <h2 id="take">챙겨 가기</h2>
+      <div class="row">
+        <div>
+          <label for="date">{list.dateLabel}</label>
+          <input id="date" type="date" />
+        </div>
+        <button class="button solid" type="button" id="ics">일정 파일 내려받기</button>
+        <button class="button" type="button" id="share">공유하기</button>
+      </div>
+      <p id="said" role="status"></p>
+      <div id="manual" hidden>
+        <label for="link">이 주소를 길게 눌러 복사하세요</label>
+        <input id="link" type="text" readonly />
+      </div>
+      <p class="small soft">일정 파일을 열면 달력에 그날 일정이 생기고, 설명에 이 목록이 들어 있어요.</p>
+    </section>
+    <p class="back"><a id="back" href={to(`/#${kind}`)}>지역 고르기</a></p>
+    <noscript><p class="notice">체크 저장, 공유, 일정 파일은 자바스크립트를 켜야 쓸 수 있어요. 목록은 그대로 읽을 수 있어요.</p></noscript>
+  </div>
+</Base>
+
+<script>
+  import { CHECKLISTS, checklistText } from '../../lib/checklist.ts';
+  import type { Kind } from '../../lib/data.ts';
+  import { to } from '../../lib/url.ts';
+  import { makeIcs } from '../../lib/ics.ts';
+  import { candidatesFrom, candidatesTo, openStore, same, type Candidate } from '../../lib/picks.ts';
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const make = <K extends keyof HTMLElementTagNameMap>(tag: K, text = '', className = '') => {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    el.className = className;
+    return el;
+  };
+  const root = $('checklist');
+  const kind = root.dataset.kind as Kind;
+  const words = CHECKLISTS[kind];
+  const date = $<HTMLInputElement>('date');
+  const said = $('said');
+  const items = [...root.querySelectorAll<HTMLElement>('[data-item]')].map((el) => ({
+    id: el.dataset.item!, el, box: el.querySelector<HTMLInputElement>('[data-check]')!, cells: el.querySelector<HTMLElement>('.cells')!,
+  }));
+  const regions: Record<string, string> = JSON.parse(root.dataset.regions!);
+  const regionName = (slug: string) => (Object.hasOwn(regions, slug) ? regions[slug] : '');
+  const params = new URLSearchParams(location.search);
+  const store = openStore(kind, () => localStorage);
+  const unnamed: Candidate = { name: '', region: '' };
+
+  // 주소로 받은 곳은 담지 않고 보여 주기만 한다. 담은 후보는 그 뒤에 이어진다.
+  const guests = candidatesFrom(params);
+  const all = (): Candidate[] => {
+    const picks = store.picks();
+    return [...guests.filter((g) => !picks.some((p) => same(p, g))), ...picks];
+  };
+
+  const setCheck = (c: Candidate, id: string, on: boolean) => {
+    store.setChecks(c, [...store.checks(c).filter((x) => x !== id), ...(on ? [id] : [])]);
+    progress();
+  };
+  const progress = () => {
+    $('storage').hidden = store.saving;
+    all().forEach((c, i) => {
+      const n = store.checks(c).filter((id) => items.some((x) => x.id === id)).length;
+      const el = $('candidates').children[i]?.querySelector('.progress');
+      if (el) el.textContent = `${items.length}개 중 ${n}개 확인`;
+    });
+  };
+
+  const draw = () => {
+    const list = all();
+    $('nobody').hidden = list.length > 0;
+    $('who').textContent = list.length ? `${words.who} ${list.length}곳` : '담은 후보';
+    $('candidates').replaceChildren(...list.map((c) => {
+      const li = make('li');
+      const about = make('div');
+      const title = make('b', c.name);
+      about.append(title, make('span', '', 'progress'));
+      if (regionName(c.region)) about.append(make('span', regionName(c.region)));
+      const picked = store.has(c);
+      const button = make('button', picked ? '빼기' : '후보에 담기');
+      button.type = 'button';
+      button.append(make('span', `: ${c.name}`, 'sr'));
+      button.addEventListener('click', () => {
+        if (picked) {
+          store.remove(c);
+          const guest = guests.findIndex((g) => same(g, c));
+          if (guest >= 0) guests.splice(guest, 1);
+        } else store.add(c);
+        draw();
+        $('who').focus();
+      });
+      li.append(about, button);
+      return li;
+    }));
+
+    const one = list.length < 2;
+    root.classList.toggle('side-by-side', !one);
+    for (const item of items) {
+      item.box.hidden = item.box.disabled = !one; // 숨긴 칸이 질문을 눌렀을 때 몰래 켜지지 않게 한다
+      item.cells.hidden = one;
+      item.box.checked = store.checks(list[0] ?? unnamed).includes(item.id);
+      item.cells.replaceChildren(...(one ? [] : list.map((c) => {
+        const cell = make('label', '', 'cell');
+        const box = make('input');
+        box.type = 'checkbox';
+        box.checked = store.checks(c).includes(item.id);
+        box.addEventListener('change', () => setCheck(c, item.id, box.checked));
+        cell.append(box, make('span', c.name));
+        return cell;
+      })));
+    }
+    progress();
+  };
+  for (const item of items) item.box.addEventListener('change', () => setCheck(all()[0] ?? unnamed, item.id, item.box.checked));
+
+  $('add').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const input = $<HTMLInputElement>('place');
+    const name = input.value.trim();
+    if (!name) return input.focus();
+    const c = { name, region: '' };
+    // 이름 없이 체크하다가 첫 이름을 적으면 그 체크를 이어 간다.
+    const loose = store.checks(unnamed);
+    if (!all().length && loose.length && !store.checks(c).length) {
+      store.setChecks(c, loose);
+      store.setChecks(unnamed, []);
+    }
+    store.add(c);
+    input.value = '';
+    draw();
+  });
+
+  date.value = store.date();
+  date.addEventListener('change', () => { store.setDate(date.value); progress(); });
+  const region = params.getAll('region').find(regionName) ?? store.picks().map((c) => c.region).find(regionName);
+  if (region) {
+    const back = $<HTMLAnchorElement>('back');
+    back.href = to(`/${kind}/${region}/`);
+    back.textContent = `${regions[region]} 목록으로 돌아가기`;
+  }
+  draw();
+
+  const names = () => all().map((c) => c.name);
+  const link = () => new URL(to(`/checklist/${kind}/${candidatesTo(all())}`), location.href).href;
+
+  $('share').addEventListener('click', async () => {
+    $('manual').hidden = true;
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, text: checklistText(kind, names()), url: link() });
+        said.textContent = '공유했어요.';
+        return;
+      } catch (error) {
+        if ((error as DOMException).name === 'AbortError') {
+          said.textContent = '';
+          return;
+        }
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(link());
+      said.textContent = '이 기기는 공유 창이 없어 링크를 복사했어요. 붙여 넣어 보내세요.';
+    } catch {
+      said.textContent = '이 브라우저에서는 공유와 복사를 할 수 없어요.';
+      const box = $<HTMLInputElement>('link');
+      box.value = link();
+      $('manual').hidden = false;
+      box.focus();
+      box.select();
+    }
+  });
+
+  $('ics').addEventListener('click', () => {
+    if (!date.value) {
+      said.textContent = words.noDate;
+      date.focus();
+      return;
+    }
+    const list = names();
+    const file = makeIcs({
+      date: date.value,
+      title: words.event(list.length === 1 ? list[0] : null),
+      description: checklistText(kind, list),
+      url: link(),
+      stamp: new Date(),
+      uid: `${Date.now()}-${Math.random().toString(36).slice(2)}@before-boarding`,
+    });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([file], { type: 'text/calendar;charset=utf-8' }));
+    a.download = `${words.fileName}-${date.value}.ics`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+    said.textContent = '일정 파일을 내려받았어요. 열면 달력에 담겨요.';
+  });
+</script>
+
+<style>
+  .page { padding-top: 14px; }
+  .intro { margin-top: .7rem; font-size: 1.08rem; }
+  .notice { margin-top: 1rem; padding: .7em 1em; background: var(--tongue-soft); border-radius: 10px; }
+  .who { margin-top: 1.6rem; padding: 20px 22px 20px; background: var(--tongue); border-radius: 30px 30px 14px 14px; max-width: 40rem; }
+  .who h2 { font-size: 1.4rem; }
+  .who h2:focus { outline: none; }
+  .who p { margin-top: .4rem; }
+  /* 후보 줄은 스크립트가 만든다 */
+  #candidates :global(li) { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; border-bottom: 1.5px solid #e58f9e; }
+  #candidates :global(b) { display: block; line-height: 1.4; }
+  #candidates :global(div span) { font-size: .92rem; }
+  #candidates :global(.progress + span::before) { content: ', '; }
+  #candidates :global(button) { flex: none; min-height: 44px; padding: 0 .3rem; background: none; border: 0; color: var(--strap-deep); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+  #add { margin-top: 1rem; }
+  #add label { font-weight: 700; }
+  input[type='text'], input[type='date'] { width: 100%; min-height: 48px; padding: .5em .8em; background: var(--paper); border: 1.5px solid var(--strap); border-radius: 10px; }
+  .add-row { display: flex; gap: .5rem; margin-top: .3rem; }
+  .add-row .button { flex: none; }
+  .cells { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: .5rem; margin-top: .6rem; }
+  .cells :global(.cell) { display: flex; align-items: center; gap: .55rem; min-height: 48px; padding: .35rem .6rem; background: var(--paper); border-radius: 10px; font-size: .93rem; font-weight: 700; line-height: 1.3; cursor: pointer; }
+  .cells :global(.cell:has(:checked)) { background: #cfe3d9; }
+  .cells :global(input) { flex: none; }
+  .lists { display: grid; gap: 44px; margin-top: 44px; }
+  .items { margin-top: .8rem; }
+  .items li { display: grid; grid-template-columns: 30px 1fr; gap: 14px; padding-block: 1rem; border-top: 1.5px solid var(--line); }
+  .side-by-side .items li { grid-template-columns: 1fr; }
+  .items label[for] { display: block; font-size: 1.14rem; font-weight: 700; line-height: 1.45; cursor: pointer; }
+  .items p { margin-top: .25rem; color: var(--ink-soft); font-size: .97rem; }
+  .law { display: block; font-size: .85rem; }
+  .items :global(input[type='checkbox']) {
+    appearance: none; width: 30px; height: 30px; margin: 0; background: var(--paper);
+    border: 2px solid var(--strap); border-radius: 8px; cursor: pointer;
+  }
+  .items :global(input[type='checkbox']:checked) { background: var(--strap) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 13 5 5L19 7'/%3E%3C/svg%3E") center/22px no-repeat; }
+  .note { margin-top: 44px; padding-top: 1.2rem; border-top: 1.5px solid var(--line); max-width: 42rem; }
+  .note h2 { font-size: 1.4rem; }
+  .note p { margin-top: .5rem; }
+  .note .law { color: var(--ink-soft); }
+  .take { margin-top: 48px; }
+  .row { display: flex; flex-wrap: wrap; align-items: end; gap: .8rem; margin-block: 1rem .8rem; }
+  .row > * { flex: 1 1 100%; }
+  .row label, #manual label { font-weight: 700; }
+  #said:not(:empty) { margin-bottom: .6rem; padding: .7em 1em; background: var(--paper); border-radius: 10px; }
+  #manual { margin-bottom: .8rem; }
+  .back { margin-top: 2rem; font-weight: 700; }
+  .back a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (min-width: 800px) {
+    .page { padding-top: 32px; }
+    .lists { grid-template-columns: 1.15fr 1fr; gap: 56px; }
+    .row > * { flex: 0 1 auto; }
+    .row > div { flex-basis: 15rem; }
+  }
+</style>

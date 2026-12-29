@@ -1,0 +1,2421 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "yeosu",
+  "name": "여수시",
+  "address_prefixes": [
+   "전남광주통합특별시 여수시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--yeosu",
+  "text": "여수 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 43,
+  "registered_open": 15,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 28,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 18,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 9
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 3,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 3,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 12,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 18,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 3,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 15,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 18,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 1
+ },
+ "places": [
+  {
+   "id": "aba3d65e-4375-4f7c-9026-f1ad20b51a6b",
+   "name": "개린이의하루",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aba3d65e-4375-4f7c-9026-f1ad20b51a6b"
+   ],
+   "names": [
+    "개린이의하루"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린이의 하루",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 충무로 **, *층 (충무동)",
+    "licensed_on": "2025-09-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.742928,
+    "lon": 127.730424,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7b934974-7ccb-42c0-a495-5959b52cd5a4",
+   "name": "개편한세상",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b934974-7ccb-42c0-a495-5959b52cd5a4"
+   ],
+   "names": [
+    "개편한세상"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한세상",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 남산로 **, *층 (남산동)",
+    "licensed_on": "2024-10-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.734195,
+    "lon": 127.73113,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 1033
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "20ae7baa-7945-4061-a624-466a90fd9904",
+   "name": "놀고가개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "20ae7baa-7945-4061-a624-466a90fd9904",
+    "d44353b0-159e-4a97-a41b-945b3c659063"
+   ],
+   "names": [
+    "놀고가개",
+    "놀고가개 애견유치원&애견놀이방&애견호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀고가개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 새터로 **, *층 (신기동)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.7618,
+    "lon": 127.673924,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1059
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ab197138-2ccc-447c-87ba-ee0dd4f44e86",
+   "name": "뚱강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ab197138-2ccc-447c-87ba-ee0dd4f44e86"
+   ],
+   "names": [
+    "뚱강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뚱강아지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 도원로 ***, *층 (안산동)",
+    "licensed_on": "2020-02-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616829514",
+    "work_type": null,
+    "lat": 34.76071,
+    "lon": 127.650339,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 868
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7d848540-a53c-4d39-97c5-ee39d7ce3ca0",
+   "name": "멍토피아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7d848540-a53c-4d39-97c5-ee39d7ce3ca0"
+   ],
+   "names": [
+    "멍토피아"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍토피아",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 선소로 **, *층 (학동)",
+    "licensed_on": "2023-04-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.757095,
+    "lon": 127.666279,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8d59b3ab-7660-4919-8e6d-9314936ffd13",
+   "name": "빵꾸네 애견유치원&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8d59b3ab-7660-4919-8e6d-9314936ffd13"
+   ],
+   "names": [
+    "빵꾸네 애견유치원&호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "빵꾸네 애견유치원&호텔",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 소호**길 **-** (소호동)",
+    "licensed_on": "2025-08-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.731596,
+    "lon": 127.640292,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 3320
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "25f1f771-b582-45c3-b545-6cbb942c33d1",
+   "name": "삼멍삼냥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "25f1f771-b582-45c3-b545-6cbb942c33d1"
+   ],
+   "names": [
+    "삼멍삼냥"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "삼멍삼냥",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 만성로 **, *층 (둔덕동)",
+    "licensed_on": "2023-11-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.769334,
+    "lon": 127.699136,
+    "nearest_vet": {
+     "name": "닥터수동물병원",
+     "distance_m": 1934
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a3b8446d-c553-42b8-95de-5ae3dff67662",
+   "name": "소소하개 애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a3b8446d-c553-42b8-95de-5ae3dff67662",
+    "01a8d0a7-0159-4ed9-81d2-38b1dda0faba"
+   ],
+   "names": [
+    "소소하개 애견유치원 애견호텔",
+    "소소하개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소소하개",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 선소로 **, *층 (학동)",
+    "licensed_on": "2023-01-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.757437,
+    "lon": 127.666575,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 746
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "69197cc6-685d-448c-b969-bd95ea7a0e07",
+   "name": "스토리멍 여수애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "69197cc6-685d-448c-b969-bd95ea7a0e07"
+   ],
+   "names": [
+    "스토리멍 여수애견호텔"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스토리멍 여수애견호텔 애견유치원",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 덕양로 ***-** (화장동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.772333,
+    "lon": 127.635638,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 1224
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a98e92ed-a3ad-47ea-bf15-4d742e450421",
+   "name": "텐빌멍하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a98e92ed-a3ad-47ea-bf15-4d742e450421"
+   ],
+   "names": [
+    "텐빌멍하우스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "텐빌멍하우스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 화양면 새터큰길 *",
+    "licensed_on": "2024-09-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616862961",
+    "work_type": null,
+    "lat": 34.717677,
+    "lon": 127.576571,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 7280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "866b2e03-5426-4139-9849-6790ece18ae6",
+   "name": "퍼피케어",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "866b2e03-5426-4139-9849-6790ece18ae6",
+    "0a1054e6-4c85-4ded-a595-a88523b1cc5f"
+   ],
+   "names": [
+    "퍼피케어",
+    "퍼피케어유치원& 호텔&주말놀이방"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피케어",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 여문문화길 **, *층 (여서동)",
+    "licensed_on": "2023-08-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.75224,
+    "lon": 127.702325,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "76ce5b40-e56e-4151-aa52-97d39c1e1147",
+   "name": "포근하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "76ce5b40-e56e-4151-aa52-97d39c1e1147"
+   ],
+   "names": [
+    "포근하개"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포근하개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 장성*길 ** (안산동)",
+    "licensed_on": "2025-11-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754688,
+    "lon": 127.654428,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 881
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "67903583-47cb-4166-97d9-23d91d8eff29",
+   "name": "MJ 관광호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "67903583-47cb-4166-97d9-23d91d8eff29"
+   ],
+   "names": [
+    "MJ 관광호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "MJ관광호텔"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 오동도로 86 (수정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "552d4f52-5ee5-4b98-9a84-afa0157b552f",
+   "name": "노블 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "552d4f52-5ee5-4b98-9a84-afa0157b552f"
+   ],
+   "names": [
+    "노블 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "여수노블호텔"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 돌산읍 강남해안로 93"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "54403583-418c-4077-9221-d44ad35db258",
+   "name": "도그펄슨",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "54403583-418c-4077-9221-d44ad35db258"
+   ],
+   "names": [
+    "도그펄슨"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "여수 도그펄슨 애견수영장펜션"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 마상포길 39-2"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "df533fb5-33c6-4136-978c-d5406a19cc6f",
+   "name": "복자펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "df533fb5-33c6-4136-978c-d5406a19cc6f"
+   ],
+   "names": [
+    "복자펜션"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "여수 돌산 복자 애견동반 스파"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 평사로 331"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0f690638-7dbe-4b2c-88dc-11e2f4ad2ce3",
+   "name": "소노캄 여수",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "0f690638-7dbe-4b2c-88dc-11e2f4ad2ce3"
+   ],
+   "names": [
+    "소노캄 여수"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "소노캄 여수"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 오동도로 111, 1~25층 (수정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a9c9fc11-d6a4-4dd2-958d-6b1df31d1fe4",
+   "name": "슈가몽펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a9c9fc11-d6a4-4dd2-958d-6b1df31d1fe4"
+   ],
+   "names": [
+    "슈가몽펜션"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광펜션업"
+    ],
+    "names": [
+     "여수 슈가몽펜션"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 월전길 162"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6ffca75d-97b1-4ab5-8ef0-0563c7e8a3aa",
+   "name": "엘리스테이 여수",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "6ffca75d-97b1-4ab5-8ef0-0563c7e8a3aa"
+   ],
+   "names": [
+    "엘리스테이 여수"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "유한회사 엘리스테이여수"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 돌산읍 백초길 28-58"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a7b9e781-4268-4402-8d63-4a74f66f3ca9",
+   "name": "여수 깔라까따 호텔 & 리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "a7b9e781-4268-4402-8d63-4a74f66f3ca9"
+   ],
+   "names": [
+    "여수 깔라까따 호텔 & 리조트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "(주)깔라까따 웰니스 호텔 앤 리조트"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 진모1길 29-26"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b6fbe676-d908-469f-adde-6e545778dc4b",
+   "name": "여수 느낌 풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b6fbe676-d908-469f-adde-6e545778dc4b"
+   ],
+   "names": [
+    "여수 느낌 풀빌라"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "느낌 풀빌라"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 계동로 426"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0284cd25-b0e9-403d-9600-a25b40b9df98",
+   "name": "여수 더포근펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "0284cd25-b0e9-403d-9600-a25b40b9df98"
+   ],
+   "names": [
+    "여수 더포근펜션"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "더포근민박"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 향일암로 35"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a87c9278-2d5c-4db3-831d-741166f08ea3",
+   "name": "여수 스테이하코",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a87c9278-2d5c-4db3-831d-741166f08ea3"
+   ],
+   "names": [
+    "여수 스테이하코"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이하코"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 화양면 용주길 121-35"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "959cd87c-b212-4add-b4f1-4537efc29c84",
+   "name": "여수 카르페디엠 펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "959cd87c-b212-4add-b4f1-4537efc29c84"
+   ],
+   "names": [
+    "여수 카르페디엠 펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "카르페디엠"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 돌산로 673"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cd413518-514b-4071-b96a-35b14256cbf5",
+   "name": "유탑마리나호텔&리조트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "cd413518-514b-4071-b96a-35b14256cbf5"
+   ],
+   "names": [
+    "유탑마리나호텔&리조트"
+   ],
+   "mentions_4w": 17,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "유탑마리나 호텔&리조트"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 오동도로 61-15 (수정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0e466494-e163-4e6e-8b5c-e3a7c2bee574",
+   "name": "한옥호텔 오동재",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "0e466494-e163-4e6e-8b5c-e3a7c2bee574"
+   ],
+   "names": [
+    "한옥호텔 오동재"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "한옥호텔 오동재"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 박람회길 99 (덕충동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "334ebdf8-5ca4-4ebf-a120-d0f1e81ff101",
+   "name": "호야스테이",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "334ebdf8-5ca4-4ebf-a120-d0f1e81ff101"
+   ],
+   "names": [
+    "호야스테이"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호야스테이"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 국동남6길 49-10 (국동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e6874148-9436-4f21-b55b-1f6141bfe85c",
+   "name": "호텔 더클래식",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e6874148-9436-4f21-b55b-1f6141bfe85c"
+   ],
+   "names": [
+    "호텔 더클래식"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 더클래식"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 시청동3길 30-5 (학동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7673387c-9a3c-4af4-b0a0-434da0c1ce4a",
+   "name": "호텔 케니 여수",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "7673387c-9a3c-4af4-b0a0-434da0c1ce4a"
+   ],
+   "names": [
+    "호텔 케니 여수"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 케니 여수"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 충무로 54-2 (충무동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c1bfbb7c-feda-4490-bc92-2abdde12418a",
+   "name": "호텔얌 여수학동점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c1bfbb7c-feda-4490-bc92-2abdde12418a"
+   ],
+   "names": [
+    "호텔얌 여수학동점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 얌 여수학동점"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 거북선공원2길 19 (학동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "cd413518-514b-4071-b96a-35b14256cbf5",
+   "name": "유탑마리나호텔&리조트",
+   "mentions_4w": 17,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "유탑마리나 호텔&리조트"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 오동도로 61-15 (수정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69197cc6-685d-448c-b969-bd95ea7a0e07",
+   "name": "스토리멍 여수애견호텔",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스토리멍 여수애견호텔 애견유치원",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 덕양로 ***-** (화장동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.772333,
+    "lon": 127.635638,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 1224
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "02e96aa1-8240-4350-8ee7-612e442c7f14",
+   "name": "스테이멍 애견펜션",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "334ebdf8-5ca4-4ebf-a120-d0f1e81ff101",
+   "name": "호야스테이",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호야스테이"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 국동남6길 49-10 (국동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7efe0ab1-8157-436c-b069-704330f5fe74",
+   "name": "우두리포펫",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f690638-7dbe-4b2c-88dc-11e2f4ad2ce3",
+   "name": "소노캄 여수",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "소노캄 여수"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 오동도로 111, 1~25층 (수정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- 여행 중 객실 동반이 아니라 맡기는 애견호텔(데이케어·위탁)을 찾으신다면, 지점별 수용 견종·예방접종 서류·픽업 여부가 다르므로 예약 전 전화로 별도 확인하는 편이 안전합니다."
+    }
+   ]
+  },
+  {
+   "id": "b6fbe676-d908-469f-adde-6e545778dc4b",
+   "name": "여수 느낌 풀빌라",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "느낌 풀빌라"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 계동로 426"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aba3d65e-4375-4f7c-9026-f1ad20b51a6b",
+   "name": "개린이의하루",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린이의 하루",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 충무로 **, *층 (충무동)",
+    "licensed_on": "2025-09-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.742928,
+    "lon": 127.730424,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4ccd6a31-a07f-4178-8e77-8fada0401c64",
+   "name": "여수 다시봄 애견동반 펜션",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "76ce5b40-e56e-4151-aa52-97d39c1e1147",
+   "name": "포근하개",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포근하개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 장성*길 ** (안산동)",
+    "licensed_on": "2025-11-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754688,
+    "lon": 127.654428,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 881
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "**처음 맡기는 거라면** 예약 전에 하루 맡김이나 짧은 적응 시간을 받아주는지, 밤에 관리자가 상주하는지, CCTV·사진 소식을 제공하는지 물어보세요."
+    }
+   ]
+  },
+  {
+   "id": "a9c9fc11-d6a4-4dd2-958d-6b1df31d1fe4",
+   "name": "슈가몽펜션",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광펜션업"
+    ],
+    "names": [
+     "여수 슈가몽펜션"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 월전길 162"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e05f423-ea20-47fc-88cb-21f574aee8ba",
+   "name": "라테라스 리조트",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a1054e6-4c85-4ded-a595-a88523b1cc5f",
+   "name": "퍼피케어유치원& 호텔&주말놀이방",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피케어",
+    "match_step": 4,
+    "address": "전남광주통합특별시 여수시 여문문화길 **, *층 (여서동)",
+    "licensed_on": "2023-08-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.75224,
+    "lon": 127.702325,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6ffca75d-97b1-4ab5-8ef0-0563c7e8a3aa",
+   "name": "엘리스테이 여수",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "유한회사 엘리스테이여수"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 돌산읍 백초길 28-58"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e6874148-9436-4f21-b55b-1f6141bfe85c",
+   "name": "호텔 더클래식",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 더클래식"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 시청동3길 30-5 (학동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a98e92ed-a3ad-47ea-bf15-4d742e450421",
+   "name": "텐빌멍하우스",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "텐빌멍하우스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 화양면 새터큰길 *",
+    "licensed_on": "2024-09-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616862961",
+    "work_type": null,
+    "lat": 34.717677,
+    "lon": 127.576571,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 7280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7673387c-9a3c-4af4-b0a0-434da0c1ce4a",
+   "name": "호텔 케니 여수",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 케니 여수"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 충무로 54-2 (충무동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3b8446d-c553-42b8-95de-5ae3dff67662",
+   "name": "소소하개 애견유치원 애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소소하개",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 선소로 **, *층 (학동)",
+    "licensed_on": "2023-01-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.757437,
+    "lon": 127.666575,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 746
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "df533fb5-33c6-4136-978c-d5406a19cc6f",
+   "name": "복자펜션",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "여수 돌산 복자 애견동반 스파"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 평사로 331"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b934974-7ccb-42c0-a495-5959b52cd5a4",
+   "name": "개편한세상",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한세상",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 남산로 **, *층 (남산동)",
+    "licensed_on": "2024-10-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.734195,
+    "lon": 127.73113,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 1033
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "16b0c2a9-ecc6-4c7f-b851-7044dcaa8ca6",
+   "name": "네이버 예약",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "20ae7baa-7945-4061-a624-466a90fd9904",
+   "name": "놀고가개",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀고가개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 새터로 **, *층 (신기동)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.7618,
+    "lon": 127.673924,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1059
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "54403583-418c-4077-9221-d44ad35db258",
+   "name": "도그펄슨",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "여수 도그펄슨 애견수영장펜션"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 마상포길 39-2"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d59b3ab-7660-4919-8e6d-9314936ffd13",
+   "name": "빵꾸네 애견유치원&호텔",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "빵꾸네 애견유치원&호텔",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 소호**길 **-** (소호동)",
+    "licensed_on": "2025-08-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.731596,
+    "lon": 127.640292,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 3320
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "25f1f771-b582-45c3-b545-6cbb942c33d1",
+   "name": "삼멍삼냥",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "삼멍삼냥",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 만성로 **, *층 (둔덕동)",
+    "licensed_on": "2023-11-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.769334,
+    "lon": 127.699136,
+    "nearest_vet": {
+     "name": "닥터수동물병원",
+     "distance_m": 1934
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e19aaa78-4a7f-44fa-ab9c-02cbac2cfb27",
+   "name": "여수 그리다 리조트",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a380a1fc-f4af-4e4f-8f39-e282385a4c50",
+   "name": "여수 다옴 애견동반펜션",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0284cd25-b0e9-403d-9600-a25b40b9df98",
+   "name": "여수 더포근펜션",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "더포근민박"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 향일암로 35"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "866b2e03-5426-4139-9849-6790ece18ae6",
+   "name": "퍼피케어",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피케어",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 여문문화길 **, *층 (여서동)",
+    "licensed_on": "2023-08-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.75224,
+    "lon": 127.702325,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "67903583-47cb-4166-97d9-23d91d8eff29",
+   "name": "MJ 관광호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "MJ관광호텔"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 오동도로 86 (수정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "552d4f52-5ee5-4b98-9a84-afa0157b552f",
+   "name": "노블 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "여수노블호텔"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 돌산읍 강남해안로 93"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d44353b0-159e-4a97-a41b-945b3c659063",
+   "name": "놀고가개 애견유치원&애견놀이방&애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀고가개",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 새터로 **, *층 (신기동)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.7618,
+    "lon": 127.673924,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1059
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ab197138-2ccc-447c-87ba-ee0dd4f44e86",
+   "name": "뚱강아지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뚱강아지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 도원로 ***, *층 (안산동)",
+    "licensed_on": "2020-02-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616829514",
+    "work_type": null,
+    "lat": 34.76071,
+    "lon": 127.650339,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 868
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1f28cdc1-ebcf-49f9-a8e5-e662c5fbc0ac",
+   "name": "라 테라스 부티크 리조트 & 스파",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d848540-a53c-4d39-97c5-ee39d7ce3ca0",
+   "name": "멍토피아",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍토피아",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 선소로 **, *층 (학동)",
+    "licensed_on": "2023-04-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.757095,
+    "lon": 127.666279,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "01a8d0a7-0159-4ed9-81d2-38b1dda0faba",
+   "name": "소소하개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소소하개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 선소로 **, *층 (학동)",
+    "licensed_on": "2023-01-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.757437,
+    "lon": 127.666575,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 746
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a7b9e781-4268-4402-8d63-4a74f66f3ca9",
+   "name": "여수 깔라까따 호텔 & 리조트",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "(주)깔라까따 웰니스 호텔 앤 리조트"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 진모1길 29-26"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "돌산읍에 \"(주)깔라까따 웰니스 호텔 앤 리조트\"가 영업 중이다. 상호 가운데 낀 말만 다르다. 옆의 \"라테라스 깔라까따 풀빌라 앤 리조트\"는 앞에 다른 상호가 붙어 고르지 않았다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "a87c9278-2d5c-4db3-831d-741166f08ea3",
+   "name": "여수 스테이하코",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이하코"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 화양면 용주길 121-35"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3b66c6cb-828c-464c-a893-88cbb7f1b185",
+   "name": "여수 시로풀빌라 & 리조트",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8ca9142c-253a-44d1-9238-42909c9a2cb4",
+   "name": "여수 유탑유블레스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "959cd87c-b212-4add-b4f1-4537efc29c84",
+   "name": "여수 카르페디엠 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "카르페디엠"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 돌산읍 돌산로 673"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0e466494-e163-4e6e-8b5c-e3a7c2bee574",
+   "name": "한옥호텔 오동재",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "한옥호텔 오동재"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 여수시 박람회길 99 (덕충동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c1bfbb7c-feda-4490-bc92-2abdde12418a",
+   "name": "호텔얌 여수학동점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔 얌 여수학동점"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 여수시 거북선공원2길 19 (학동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

@@ -1,0 +1,3532 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "cheonan",
+  "name": "천안시",
+  "address_prefixes": [
+   "충청남도 천안시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--cheonan",
+  "text": "천안 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 51,
+  "registered_open": 43,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 7,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 7
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 39,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 43,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "7935154c-5c02-41c4-aab4-b2ce3a6b5ba7",
+   "name": "FLUFF 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7935154c-5c02-41c4-aab4-b2ce3a6b5ba7"
+   ],
+   "names": [
+    "FLUFF 애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "FLUFF",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, *층 ***호 (성정동, 에프엠**)",
+    "licensed_on": "2025-09-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.828372,
+    "lon": 127.137996,
+    "nearest_vet": {
+     "name": "펫가든동물병원",
+     "distance_m": 316
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ce9eaa70-ac5a-447c-acef-e079fb7f31e8",
+   "name": "개이뻐애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ce9eaa70-ac5a-447c-acef-e079fb7f31e8",
+    "471250f3-a9db-4ac4-9269-f2cb6bf1fb84"
+   ],
+   "names": [
+    "개이뻐애견미용실",
+    "개이뻐"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개이뻐",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 원거리**길 **(원성동)",
+    "licensed_on": "2023-02-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.801038,
+    "lon": 127.157612,
+    "nearest_vet": {
+     "name": "장원동물병원(출장진료전문 동물병원)",
+     "distance_m": 241
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8de82a98-a3c4-4164-82ba-7bb8c210e1e6",
+   "name": "그루밍블라썸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8de82a98-a3c4-4164-82ba-7bb8c210e1e6"
+   ],
+   "names": [
+    "그루밍블라썸"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "grooming blossom (그루밍 블라썸)",
+    "match_step": 4,
+    "address": "충청남도 천안시 동남구 양지*길 *-*, *층 (봉명동)",
+    "licensed_on": "2018-09-10",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.807141,
+    "lon": 127.138215,
+    "nearest_vet": {
+     "name": "유일비전동물병원[출장진료전문]",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d73c0c4c-0ba4-4bf3-80c3-4f3307c14c20",
+   "name": "그루밍스튜디오",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "d73c0c4c-0ba4-4bf3-80c3-4f3307c14c20"
+   ],
+   "names": [
+    "그루밍스튜디오"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 스튜디오",
+    "match_step": 0,
+    "address": "충청남도 천안시 서북구 오성로 ***, ***호 (두정동, 프라지움*차)",
+    "licensed_on": "2020-04-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.830604,
+    "lon": 127.140197,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 298
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6b07dcac-9c9c-49ae-8a19-15a9ae59e5a7",
+   "name": "그리다펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b07dcac-9c9c-49ae-8a19-15a9ae59e5a7"
+   ],
+   "names": [
+    "그리다펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그리다 펫살롱",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 한들*로 **-**, ***호 (백석동)",
+    "licensed_on": "2022-05-18",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.827196,
+    "lon": 127.120773,
+    "nearest_vet": {
+     "name": "다함동물병원",
+     "distance_m": 434
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3d2f7b23-c648-435c-8f4b-f144de0c87b1",
+   "name": "까까몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d2f7b23-c648-435c-8f4b-f144de0c87b1"
+   ],
+   "names": [
+    "까까몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까까몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 월봉*로 **, 농협 ***호 (쌍용동)",
+    "licensed_on": "2018-09-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075514955",
+    "work_type": null,
+    "lat": 36.790328,
+    "lon": 127.116445,
+    "nearest_vet": {
+     "name": "중부벳동물병원",
+     "distance_m": 572
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "50f45ed0-f9f3-407c-bcf8-fedfb0358b6a",
+   "name": "까까유",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "50f45ed0-f9f3-407c-bcf8-fedfb0358b6a"
+   ],
+   "names": [
+    "까까유"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까까유",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 광풍로 ****, *동 ***호 (청당동, 청당 코오롱 하늘채)",
+    "licensed_on": "2026-08-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.779767,
+    "lon": 127.146823,
+    "nearest_vet": {
+     "name": "청당동물의료센터",
+     "distance_m": 529
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d69659a1-a689-4af2-a661-217c26d1ba0a",
+   "name": "꽃길만걷개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d69659a1-a689-4af2-a661-217c26d1ba0a"
+   ],
+   "names": [
+    "꽃길만걷개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃길만걷개",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 서부*길 ** (성정동)",
+    "licensed_on": "2019-02-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415760505",
+    "work_type": null,
+    "lat": 36.82182,
+    "lon": 127.140141,
+    "nearest_vet": {
+     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
+     "distance_m": 162
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "56a2a0be-204f-430e-83e3-99f0db28de0e",
+   "name": "꽃분이네 애견카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "56a2a0be-204f-430e-83e3-99f0db28de0e"
+   ],
+   "names": [
+    "꽃분이네 애견카페"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃분이네",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 통정*로 **-**, *층 (신방동)",
+    "licensed_on": "2018-07-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07088416984",
+    "work_type": null,
+    "lat": 36.775254,
+    "lon": 127.133323,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "c2f1a389-8138-4861-a105-a46ede7e747f",
+   "name": "넘버원트리머",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c2f1a389-8138-4861-a105-a46ede7e747f"
+   ],
+   "names": [
+    "넘버원트리머"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "넘버원트리머",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 두정상가*길 **, ***호 (두정동)",
+    "licensed_on": "2018-12-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.832685,
+    "lon": 127.139247,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7722b812-1a80-445c-b3ba-5773169d62d3",
+   "name": "도그미",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7722b812-1a80-445c-b3ba-5773169d62d3"
+   ],
+   "names": [
+    "도그미"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그미",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당*길 **-*, *층 (불당동)",
+    "licensed_on": "2019-12-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.803169,
+    "lon": 127.107478,
+    "nearest_vet": {
+     "name": "동물병원닥터스",
+     "distance_m": 407
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8210ae8b-3c8c-40d2-b786-a553700e8595",
+   "name": "디어몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8210ae8b-3c8c-40d2-b786-a553700e8595"
+   ],
+   "names": [
+    "디어몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디어몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**길 **, *층 ***호 (불당동)",
+    "licensed_on": "2021-11-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810834,
+    "lon": 127.10151,
+    "nearest_vet": {
+     "name": "처음동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "de5b521d-2b40-4344-9592-96862b6dff26",
+   "name": "띠아몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "de5b521d-2b40-4344-9592-96862b6dff26"
+   ],
+   "names": [
+    "띠아몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "띠아몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청당*로 **, ***동 ***호 (청당동, 행정타운 센트럴 두산위브)",
+    "licensed_on": "2026-06-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a97ee0e8-704d-497d-9e8c-6e639ecd4ca7",
+   "name": "러비 (LOVEY)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "a97ee0e8-704d-497d-9e8c-6e639ecd4ca7"
+   ],
+   "names": [
+    "러비 (LOVEY)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "LOVEY",
+    "match_step": 4,
+    "address": "충청남도 천안시 서북구 불당**로 **, 풍림아이원상가 ***호 (불당동)",
+    "licensed_on": "2018-08-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415558787",
+    "work_type": null,
+    "lat": 36.800882,
+    "lon": 127.109112,
+    "nearest_vet": {
+     "name": "동물병원닥터스",
+     "distance_m": 362
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "eef234ae-31d7-4f77-a7da-dc859c34be3d",
+   "name": "마벨펫 천안점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eef234ae-31d7-4f77-a7da-dc859c34be3d"
+   ],
+   "names": [
+    "마벨펫 천안점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마벨펫 천안점",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 ***, 율곡스퀘어더에이스 *동 *층 ***호 (불당동)",
+    "licensed_on": "2018-10-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415690866",
+    "work_type": null,
+    "lat": 36.816219,
+    "lon": 127.109116,
+    "nearest_vet": {
+     "name": "나우동물메디컬센터 신불당본원",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6b5e3ece-7c6e-4986-bfac-21f6c49b7618",
+   "name": "멍냥살롱 천안불당점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b5e3ece-7c6e-4986-bfac-21f6c49b7618",
+    "5775a113-98b3-48cb-8cc6-d9dd8aafaec9"
+   ],
+   "names": [
+    "멍냥살롱 천안불당점",
+    "멍냥살롱"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍냥살롱 천안불당점",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**길 **-*, *동 *층 ***호 (불당동)",
+    "licensed_on": "2024-11-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.809011,
+    "lon": 127.101952,
+    "nearest_vet": {
+     "name": "처음동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "fcf1743e-08d4-4ac2-a4b7-3822e74b7474",
+   "name": "멍띠끄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fcf1743e-08d4-4ac2-a4b7-3822e74b7474"
+   ],
+   "names": [
+    "멍띠끄"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍띠끄",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, 영현빌딩 *층 ***호 (성정동)",
+    "licensed_on": "2022-01-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.825409,
+    "lon": 127.137644,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 59
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6152af60-e277-44e2-9e33-bdf6a433028c",
+   "name": "메리몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6152af60-e277-44e2-9e33-bdf6a433028c",
+    "ec7f5bd6-a5d7-4de4-9621-a53f6dffbf58"
+   ],
+   "names": [
+    "메리몽",
+    "메리몽 반려동물미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메리몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 천중*길 **-*, ***호 (원성동)",
+    "licensed_on": "2026-03-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810241,
+    "lon": 127.156044,
+    "nearest_vet": {
+     "name": "참좋은동물병원(출장진료전문 동물병원)",
+     "distance_m": 523
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f6f9ade9-8750-4348-a2f5-5ba3bb6a3737",
+   "name": "목욕의정석",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f6f9ade9-8750-4348-a2f5-5ba3bb6a3737"
+   ],
+   "names": [
+    "목욕의정석"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "목욕의 정석",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성정공원*길 *-**, ***호 (성정동)",
+    "licensed_on": "2020-10-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.829939,
+    "lon": 127.138195,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "edecacaf-8394-4262-a0c5-a30d7ab6949e",
+   "name": "몽데이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "edecacaf-8394-4262-a0c5-a30d7ab6949e"
+   ],
+   "names": [
+    "몽데이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽데이",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 **, 상가동 지*층 상가*호 (불당동, 지웰푸르지오)",
+    "licensed_on": "2026-02-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.821444,
+    "lon": 127.106216,
+    "nearest_vet": {
+     "name": "아리스타동물의료센터",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aaebc6af-7b15-47fd-b43a-a7866062f829",
+   "name": "뽀르몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aaebc6af-7b15-47fd-b43a-a7866062f829"
+   ],
+   "names": [
+    "뽀르몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀르몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 서부*길 **, *층 ***호 (성정동)",
+    "licensed_on": "2023-09-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.823952,
+    "lon": 127.137653,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aa98e413-d98e-489b-9272-aefcd2c164da",
+   "name": "쁘띠멍살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aa98e413-d98e-489b-9272-aefcd2c164da"
+   ],
+   "names": [
+    "쁘띠멍살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍살롱",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청수로 ** (청수동, 경남아너스빌아파트)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.789128,
+    "lon": 127.149198,
+    "nearest_vet": {
+     "name": "서현동물병원",
+     "distance_m": 670
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1aa091d5-2ae6-4817-8c5e-c2459a0882d8",
+   "name": "쁘띠메리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1aa091d5-2ae6-4817-8c5e-c2459a0882d8"
+   ],
+   "names": [
+    "쁘띠메리"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠메리",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 두정상가*길 **, ***호 (두정동, 에프엠**)",
+    "licensed_on": "2023-05-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.831022,
+    "lon": 127.139969,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 255
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ef89befd-af5d-4325-8b67-4258d8b99f98",
+   "name": "소울독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "ef89befd-af5d-4325-8b67-4258d8b99f98"
+   ],
+   "names": [
+    "소울독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "소울독 Soul Dog",
+    "match_step": 4,
+    "address": "충청남도 천안시 서북구 두정상가*길 **, *층 ***호 (두정동)",
+    "licensed_on": "2026-03-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.832835,
+    "lon": 127.138837,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 128
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "00ba76bc-7cc9-4efb-ba7b-90d66999802f",
+   "name": "야옹아멍멍해봐 원성점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "00ba76bc-7cc9-4efb-ba7b-90d66999802f"
+   ],
+   "names": [
+    "야옹아멍멍해봐 원성점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "야옹아멍멍해봐(원성점)",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 충절로 ***, *층 (원성동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415620049",
+    "work_type": null,
+    "lat": 36.799739,
+    "lon": 127.158919,
+    "nearest_vet": {
+     "name": "장원동물병원(출장진료전문 동물병원)",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b416370c-9c59-4f42-891a-1719fa43646a",
+   "name": "어서오시개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b416370c-9c59-4f42-891a-1719fa43646a"
+   ],
+   "names": [
+    "어서오시개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "어서오시개",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 목천읍 목천안터*길 *",
+    "licensed_on": "2023-11-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.773179,
+    "lon": 127.208842,
+    "nearest_vet": {
+     "name": "이지웰 동물병원(산업동물 출장진료전문동물병원)",
+     "distance_m": 2137
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d6078b0d-7d08-409d-b2c1-3023d0bf1288",
+   "name": "우리댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d6078b0d-7d08-409d-b2c1-3023d0bf1288"
+   ],
+   "names": [
+    "우리댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우리댕",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 봉서산*길 **-*, 경희 음악학원 ***호 (쌍용동)",
+    "licensed_on": "2024-07-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.807463,
+    "lon": 127.118567,
+    "nearest_vet": {
+     "name": "동물병원닥터스",
+     "distance_m": 755
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "579fc17c-4258-466b-aebb-2f5ba1d01c9f",
+   "name": "위풍댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "579fc17c-4258-466b-aebb-2f5ba1d01c9f"
+   ],
+   "names": [
+    "위풍댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "위풍댕댕",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 통정**로 **, ***호 (신방동)",
+    "licensed_on": "2023-07-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.775658,
+    "lon": 127.136278,
+    "nearest_vet": {
+     "name": "한가람 동물병원(출장진료전문병원)",
+     "distance_m": 291
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b75a4e4c-3088-4614-83be-0b7a658034b7",
+   "name": "지퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b75a4e4c-3088-4614-83be-0b7a658034b7"
+   ],
+   "names": [
+    "지퍼피"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "지퍼피",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 천안대로 ***-*, 근린생활시설-*동 *층 ***호 (두정동, 이안더센트럴)",
+    "licensed_on": "2026-11-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.82982,
+    "lon": 127.151012,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 718
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0a9af161-4b3e-473a-bf7d-d794b26268ed",
+   "name": "진심이닿다",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0a9af161-4b3e-473a-bf7d-d794b26268ed"
+   ],
+   "names": [
+    "진심이닿다"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "진심이 닿다",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 동서대로 *** (성정동)",
+    "licensed_on": "2021-01-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.826502,
+    "lon": 127.134945,
+    "nearest_vet": {
+     "name": "페트로 동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "32df14ab-c432-4461-be4d-42fc5ef11018",
+   "name": "츄블리펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "32df14ab-c432-4461-be4d-42fc5ef11018"
+   ],
+   "names": [
+    "츄블리펫살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "츄블리 펫 살롱",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청수**로 ** (삼룡동)",
+    "licensed_on": "2021-02-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.782916,
+    "lon": 127.16331,
+    "nearest_vet": {
+     "name": "힐로동물의료센터",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f28308b2-6198-49ef-8b14-8b3c7894078c",
+   "name": "테디펫애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f28308b2-6198-49ef-8b14-8b3c7894078c",
+    "2ac54ca3-8c4d-4cec-b89b-e218e4b1d94f"
+   ],
+   "names": [
+    "테디펫애견미용실",
+    "테디펫"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "테디펫",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 불당*길 **, 불당독서실 ***-*호 (불당동)",
+    "licensed_on": "2021-12-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.804203,
+    "lon": 127.107901,
+    "nearest_vet": {
+     "name": "천안모아동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9a0a95b5-2179-4c2f-b320-1d79c00e8056",
+   "name": "퍼피랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9a0a95b5-2179-4c2f-b320-1d79c00e8056"
+   ],
+   "names": [
+    "퍼피랑"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피랑",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청수**로 *-** (청당동)",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.783948,
+    "lon": 127.160231,
+    "nearest_vet": {
+     "name": "힐로동물의료센터",
+     "distance_m": 412
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1826175f-b668-43bf-b50b-a940a4f1a5dd",
+   "name": "퍼피썬",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1826175f-b668-43bf-b50b-a940a4f1a5dd"
+   ],
+   "names": [
+    "퍼피썬"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피썬",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성성*로 **-** (성성동)",
+    "licensed_on": "2023-06-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.840577,
+    "lon": 127.123497,
+    "nearest_vet": {
+     "name": "웰니스동물병원",
+     "distance_m": 255
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5e337c38-f04b-4ab2-b137-a66e77e071ad",
+   "name": "퍼피하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5e337c38-f04b-4ab2-b137-a66e77e071ad"
+   ],
+   "names": [
+    "퍼피하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피하우스",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 동서대로 ***-* (성정동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415783929",
+    "work_type": null,
+    "lat": 36.825273,
+    "lon": 127.141768,
+    "nearest_vet": {
+     "name": "천안24시스카이동물메디컬센터",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "20c62173-b2dd-41e0-8a97-d5f32ad173fd",
+   "name": "펫살롱 테리루이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "20c62173-b2dd-41e0-8a97-d5f32ad173fd"
+   ],
+   "names": [
+    "펫살롱 테리루이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫살롱 테리루이",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성정공원*길 *-*, 시떼베르 오피스텔 *층 ***호 (성정동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.829001,
+    "lon": 127.13808,
+    "nearest_vet": {
+     "name": "펫가든동물병원",
+     "distance_m": 361
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "47c58a50-83dd-47ca-bb0c-e91672bd77b7",
+   "name": "프리티파우",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "47c58a50-83dd-47ca-bb0c-e91672bd77b7"
+   ],
+   "names": [
+    "프리티파우"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "프리티파우",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 백석*길 *, 목화주택 ***호 (백석동)",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415610321",
+    "work_type": null,
+    "lat": 36.821656,
+    "lon": 127.12728,
+    "nearest_vet": {
+     "name": "백석동물병원",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d7af59b5-7377-4cd8-9322-784d33f16d09",
+   "name": "피크몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d7af59b5-7377-4cd8-9322-784d33f16d09"
+   ],
+   "names": [
+    "피크몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "피크몽(Peak mong)",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 봉정로 ***, 에이동 ***호 (두정동, 두정역 효성해링턴 플레이스)",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.83029,
+    "lon": 127.147958,
+    "nearest_vet": {
+     "name": "천안24시스카이동물메디컬센터",
+     "distance_m": 740
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8a122533-0fc0-40db-8efd-479d8723e534",
+   "name": "희망애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8a122533-0fc0-40db-8efd-479d8723e534"
+   ],
+   "names": [
+    "희망애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "희망애견미용실",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 봉서*길 ** (쌍용동)",
+    "licensed_on": "2018-05-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.808586,
+    "lon": 127.131987,
+    "nearest_vet": {
+     "name": "유일비전동물병원[출장진료전문]",
+     "distance_m": 375
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  }
+ ],
+ "names": [
+  {
+   "id": "1826175f-b668-43bf-b50b-a940a4f1a5dd",
+   "name": "퍼피썬",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피썬",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성성*로 **-** (성성동)",
+    "licensed_on": "2023-06-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.840577,
+    "lon": 127.123497,
+    "nearest_vet": {
+     "name": "웰니스동물병원",
+     "distance_m": 255
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "가위컷 전문이고, 미용 전 피부·모질 상태를 확인하며 예약제로 운영한다고 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "6b5e3ece-7c6e-4986-bfac-21f6c49b7618",
+   "name": "멍냥살롱 천안불당점",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍냥살롱 천안불당점",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**길 **-*, *동 *층 ***호 (불당동)",
+    "licensed_on": "2024-11-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.809011,
+    "lon": 127.101952,
+    "nearest_vet": {
+     "name": "처음동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "1:1 예약제와 미용 스타일 사전 상담을 안내하고 있어요."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "고양이"
+     ],
+     "text": "- **멍냥살롱 천안불당점 (불당동)**: 강아지와 고양이 미용을 함께 하는 곳입니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **1:1 맞춤 미용을 원하면 — 멍냥살롱 천안불당점**"
+    }
+   ]
+  },
+  {
+   "id": "f28308b2-6198-49ef-8b14-8b3c7894078c",
+   "name": "테디펫애견미용실",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "테디펫",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 불당*길 **, 불당독서실 ***-*호 (불당동)",
+    "licensed_on": "2021-12-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.804203,
+    "lon": 127.107901,
+    "nearest_vet": {
+     "name": "천안모아동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "50f45ed0-f9f3-407c-bcf8-fedfb0358b6a",
+   "name": "까까유",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까까유",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 광풍로 ****, *동 ***호 (청당동, 청당 코오롱 하늘채)",
+    "licensed_on": "2026-08-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.779767,
+    "lon": 127.146823,
+    "nearest_vet": {
+     "name": "청당동물의료센터",
+     "distance_m": 529
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "| 까까유 | 펫미용과 테라피 케어 병행, 천연/저자극 제품 사용 | 청당동 위치, 1:1 맞춤 케어 제공 |"
+    }
+   ]
+  },
+  {
+   "id": "7722b812-1a80-445c-b3ba-5773169d62d3",
+   "name": "도그미",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그미",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당*길 **-*, *층 (불당동)",
+    "licensed_on": "2019-12-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.803169,
+    "lon": 127.107478,
+    "nearest_vet": {
+     "name": "동물병원닥터스",
+     "distance_m": 407
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d73c0c4c-0ba4-4bf3-80c3-4f3307c14c20",
+   "name": "그루밍스튜디오",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 스튜디오",
+    "match_step": 0,
+    "address": "충청남도 천안시 서북구 오성로 ***, ***호 (두정동, 프라지움*차)",
+    "licensed_on": "2020-04-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.830604,
+    "lon": 127.140197,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 298
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 두정동 프라지움9차와 건물이 같은 \"그루밍 스튜디오\"가 영업 중이다. 띄어쓰기만 다르다",
+    "date": "2026-12-27"
+   },
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "100% 예약제로 운영되는 가위컷 전문샵입니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "오후 10시까지 운영하여 직장인 보호자도 퇴근 후 픽업이나 방문 일정을 맞추기 수월합니다."
+    }
+   ]
+  },
+  {
+   "id": "a97ee0e8-704d-497d-9e8c-6e639ecd4ca7",
+   "name": "러비 (LOVEY)",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "LOVEY",
+    "match_step": 4,
+    "address": "충청남도 천안시 서북구 불당**로 **, 풍림아이원상가 ***호 (불당동)",
+    "licensed_on": "2018-08-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415558787",
+    "work_type": null,
+    "lat": 36.800882,
+    "lon": 127.109112,
+    "nearest_vet": {
+     "name": "동물병원닥터스",
+     "distance_m": 362
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b75a4e4c-3088-4614-83be-0b7a658034b7",
+   "name": "지퍼피",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "지퍼피",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 천안대로 ***-*, 근린생활시설-*동 *층 ***호 (두정동, 이안더센트럴)",
+    "licensed_on": "2026-11-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.82982,
+    "lon": 127.151012,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 718
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "| 지퍼피 | 1:1 맞춤 케어, 아이의 성격과 컨디션 고려, 수의사와 연계 | 두정동 위치, 스트레스 최소화 케어 지향 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "*   지퍼피는 두정동에 위치하며, 아이의 성향을 고려한 1:1 맞춤 케어를 통해 스트레스를 줄이는 데 중점을 둡니다.[10]"
+    }
+   ]
+  },
+  {
+   "id": "32df14ab-c432-4461-be4d-42fc5ef11018",
+   "name": "츄블리펫살롱",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "츄블리 펫 살롱",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청수**로 ** (삼룡동)",
+    "licensed_on": "2021-02-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.782916,
+    "lon": 127.16331,
+    "nearest_vet": {
+     "name": "힐로동물의료센터",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aa98e413-d98e-489b-9272-aefcd2c164da",
+   "name": "쁘띠멍살롱",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍살롱",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청수로 ** (청수동, 경남아너스빌아파트)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.789128,
+    "lon": 127.149198,
+    "nearest_vet": {
+     "name": "서현동물병원",
+     "distance_m": 670
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce9eaa70-ac5a-447c-acef-e079fb7f31e8",
+   "name": "개이뻐애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개이뻐",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 원거리**길 **(원성동)",
+    "licensed_on": "2023-02-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.801038,
+    "lon": 127.157612,
+    "nearest_vet": {
+     "name": "장원동물병원(출장진료전문 동물병원)",
+     "distance_m": 241
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "후기에서는 강쥐들이 스트레스를 안 받는다는 평이 있었고, 동남구 지역 픽업 서비스도 안내하고 있습니다(동남구지역 픽업해드립니다)."
+    }
+   ]
+  },
+  {
+   "id": "56a2a0be-204f-430e-83e3-99f0db28de0e",
+   "name": "꽃분이네 애견카페",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃분이네",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 통정*로 **-**, *층 (신방동)",
+    "licensed_on": "2018-07-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07088416984",
+    "work_type": null,
+    "lat": 36.775254,
+    "lon": 127.133323,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de5b521d-2b40-4344-9592-96862b6dff26",
+   "name": "띠아몽",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "띠아몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청당*로 **, ***동 ***호 (청당동, 행정타운 센트럴 두산위브)",
+    "licensed_on": "2026-06-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eef234ae-31d7-4f77-a7da-dc859c34be3d",
+   "name": "마벨펫 천안점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마벨펫 천안점",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 ***, 율곡스퀘어더에이스 *동 *층 ***호 (불당동)",
+    "licensed_on": "2018-10-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415690866",
+    "work_type": null,
+    "lat": 36.816219,
+    "lon": 127.109116,
+    "nearest_vet": {
+     "name": "나우동물메디컬센터 신불당본원",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fcf1743e-08d4-4ac2-a4b7-3822e74b7474",
+   "name": "멍띠끄",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍띠끄",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, 영현빌딩 *층 ***호 (성정동)",
+    "licensed_on": "2022-01-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.825409,
+    "lon": 127.137644,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 59
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aaebc6af-7b15-47fd-b43a-a7866062f829",
+   "name": "뽀르몽",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀르몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 서부*길 **, *층 ***호 (성정동)",
+    "licensed_on": "2023-09-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.823952,
+    "lon": 127.137653,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1aa091d5-2ae6-4817-8c5e-c2459a0882d8",
+   "name": "쁘띠메리",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠메리",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 두정상가*길 **, ***호 (두정동, 에프엠**)",
+    "licensed_on": "2023-05-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.831022,
+    "lon": 127.139969,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 255
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c86129cf-755d-4f37-ae85-802e8ca03626",
+   "name": "코코그루밍",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7935154c-5c02-41c4-aab4-b2ce3a6b5ba7",
+   "name": "FLUFF 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "FLUFF",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, *층 ***호 (성정동, 에프엠**)",
+    "licensed_on": "2025-09-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.828372,
+    "lon": 127.137996,
+    "nearest_vet": {
+     "name": "펫가든동물병원",
+     "distance_m": 316
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b07dcac-9c9c-49ae-8a19-15a9ae59e5a7",
+   "name": "그리다펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그리다 펫살롱",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 한들*로 **-**, ***호 (백석동)",
+    "licensed_on": "2022-05-18",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.827196,
+    "lon": 127.120773,
+    "nearest_vet": {
+     "name": "다함동물병원",
+     "distance_m": 434
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3d2f7b23-c648-435c-8f4b-f144de0c87b1",
+   "name": "까까몽",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까까몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 월봉*로 **, 농협 ***호 (쌍용동)",
+    "licensed_on": "2018-09-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075514955",
+    "work_type": null,
+    "lat": 36.790328,
+    "lon": 127.116445,
+    "nearest_vet": {
+     "name": "중부벳동물병원",
+     "distance_m": 572
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d69659a1-a689-4af2-a661-217c26d1ba0a",
+   "name": "꽃길만걷개",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃길만걷개",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 서부*길 ** (성정동)",
+    "licensed_on": "2019-02-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415760505",
+    "work_type": null,
+    "lat": 36.82182,
+    "lon": 127.140141,
+    "nearest_vet": {
+     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
+     "distance_m": 162
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6152af60-e277-44e2-9e33-bdf6a433028c",
+   "name": "메리몽",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 천중*길 **-*, ***호 (원성동)",
+    "licensed_on": "2026-03-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810241,
+    "lon": 127.156044,
+    "nearest_vet": {
+     "name": "참좋은동물병원(출장진료전문 동물병원)",
+     "distance_m": 523
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ef89befd-af5d-4325-8b67-4258d8b99f98",
+   "name": "소울독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "소울독 Soul Dog",
+    "match_step": 4,
+    "address": "충청남도 천안시 서북구 두정상가*길 **, *층 ***호 (두정동)",
+    "licensed_on": "2026-03-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.832835,
+    "lon": 127.138837,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 128
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85d21d83-edc3-4498-a034-ceab29d24f29",
+   "name": "이바우펫 애견미용 천안점",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a9af161-4b3e-473a-bf7d-d794b26268ed",
+   "name": "진심이닿다",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "진심이 닿다",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 동서대로 *** (성정동)",
+    "licensed_on": "2021-01-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.826502,
+    "lon": 127.134945,
+    "nearest_vet": {
+     "name": "페트로 동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2ac54ca3-8c4d-4cec-b89b-e218e4b1d94f",
+   "name": "테디펫",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "테디펫",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당*길 **, 불당독서실 ***-*호 (불당동)",
+    "licensed_on": "2021-12-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.804203,
+    "lon": 127.107901,
+    "nearest_vet": {
+     "name": "천안모아동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d7af59b5-7377-4cd8-9322-784d33f16d09",
+   "name": "피크몽",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "피크몽(Peak mong)",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 봉정로 ***, 에이동 ***호 (두정동, 두정역 효성해링턴 플레이스)",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.83029,
+    "lon": 127.147958,
+    "nearest_vet": {
+     "name": "천안24시스카이동물메디컬센터",
+     "distance_m": 740
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "471250f3-a9db-4ac4-9269-f2cb6bf1fb84",
+   "name": "개이뻐",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개이뻐",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 원거리**길 **(원성동)",
+    "licensed_on": "2023-02-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.801038,
+    "lon": 127.157612,
+    "nearest_vet": {
+     "name": "장원동물병원(출장진료전문 동물병원)",
+     "distance_m": 241
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8de82a98-a3c4-4164-82ba-7bb8c210e1e6",
+   "name": "그루밍블라썸",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "grooming blossom (그루밍 블라썸)",
+    "match_step": 4,
+    "address": "충청남도 천안시 동남구 양지*길 *-*, *층 (봉명동)",
+    "licensed_on": "2018-09-10",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.807141,
+    "lon": 127.138215,
+    "nearest_vet": {
+     "name": "유일비전동물병원[출장진료전문]",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c2f1a389-8138-4861-a105-a46ede7e747f",
+   "name": "넘버원트리머",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "넘버원트리머",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 두정상가*길 **, ***호 (두정동)",
+    "licensed_on": "2018-12-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.832685,
+    "lon": 127.139247,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8210ae8b-3c8c-40d2-b786-a553700e8595",
+   "name": "디어몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어몽",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**길 **, *층 ***호 (불당동)",
+    "licensed_on": "2021-11-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810834,
+    "lon": 127.10151,
+    "nearest_vet": {
+     "name": "처음동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3ede6e65-f4ff-4288-b6ab-6f10f01c4b75",
+   "name": "띠끄",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "998a4f8b-277b-4e1e-8403-2fded337f4f4",
+   "name": "럭셔리펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5775a113-98b3-48cb-8cc6-d9dd8aafaec9",
+   "name": "멍냥살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍냥살롱 천안불당점",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**길 **-*, *동 *층 ***호 (불당동)",
+    "licensed_on": "2024-11-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.809011,
+    "lon": 127.101952,
+    "nearest_vet": {
+     "name": "처음동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec7f5bd6-a5d7-4de4-9621-a53f6dffbf58",
+   "name": "메리몽 반려동물미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리몽",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 천중*길 **-*, ***호 (원성동)",
+    "licensed_on": "2026-03-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810241,
+    "lon": 127.156044,
+    "nearest_vet": {
+     "name": "참좋은동물병원(출장진료전문 동물병원)",
+     "distance_m": 523
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f6f9ade9-8750-4348-a2f5-5ba3bb6a3737",
+   "name": "목욕의정석",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "목욕의 정석",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성정공원*길 *-**, ***호 (성정동)",
+    "licensed_on": "2020-10-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.829939,
+    "lon": 127.138195,
+    "nearest_vet": {
+     "name": "천안베베동물병원",
+     "distance_m": 265
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "edecacaf-8394-4262-a0c5-a30d7ab6949e",
+   "name": "몽데이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽데이",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 **, 상가동 지*층 상가*호 (불당동, 지웰푸르지오)",
+    "licensed_on": "2026-02-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.821444,
+    "lon": 127.106216,
+    "nearest_vet": {
+     "name": "아리스타동물의료센터",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b4623370-9d45-4d53-8017-cf1d77e5ae95",
+   "name": "미니몽 쌀롱",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "00ba76bc-7cc9-4efb-ba7b-90d66999802f",
+   "name": "야옹아멍멍해봐 원성점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "야옹아멍멍해봐(원성점)",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 충절로 ***, *층 (원성동)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415620049",
+    "work_type": null,
+    "lat": 36.799739,
+    "lon": 127.158919,
+    "nearest_vet": {
+     "name": "장원동물병원(출장진료전문 동물병원)",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b416370c-9c59-4f42-891a-1719fa43646a",
+   "name": "어서오시개",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "어서오시개",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 목천읍 목천안터*길 *",
+    "licensed_on": "2023-11-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.773179,
+    "lon": 127.208842,
+    "nearest_vet": {
+     "name": "이지웰 동물병원(산업동물 출장진료전문동물병원)",
+     "distance_m": 2137
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d6078b0d-7d08-409d-b2c1-3023d0bf1288",
+   "name": "우리댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "우리댕",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 봉서산*길 **-*, 경희 음악학원 ***호 (쌍용동)",
+    "licensed_on": "2024-07-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.807463,
+    "lon": 127.118567,
+    "nearest_vet": {
+     "name": "동물병원닥터스",
+     "distance_m": 755
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "579fc17c-4258-466b-aebb-2f5ba1d01c9f",
+   "name": "위풍댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "위풍댕댕",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 통정**로 **, ***호 (신방동)",
+    "licensed_on": "2023-07-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.775658,
+    "lon": 127.136278,
+    "nearest_vet": {
+     "name": "한가람 동물병원(출장진료전문병원)",
+     "distance_m": 291
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9a0a95b5-2179-4c2f-b320-1d79c00e8056",
+   "name": "퍼피랑",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피랑",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 청수**로 *-** (청당동)",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.783948,
+    "lon": 127.160231,
+    "nearest_vet": {
+     "name": "힐로동물의료센터",
+     "distance_m": 412
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "92fc0b12-4a40-43a2-952e-0ec1f623eab7",
+   "name": "퍼피썬해피쌤",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5e337c38-f04b-4ab2-b137-a66e77e071ad",
+   "name": "퍼피하우스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피하우스",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 동서대로 ***-* (성정동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415783929",
+    "work_type": null,
+    "lat": 36.825273,
+    "lon": 127.141768,
+    "nearest_vet": {
+     "name": "천안24시스카이동물메디컬센터",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "20c62173-b2dd-41e0-8a97-d5f32ad173fd",
+   "name": "펫살롱 테리루이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫살롱 테리루이",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성정공원*길 *-*, 시떼베르 오피스텔 *층 ***호 (성정동)",
+    "licensed_on": "2018-10-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.829001,
+    "lon": 127.13808,
+    "nearest_vet": {
+     "name": "펫가든동물병원",
+     "distance_m": 361
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "47c58a50-83dd-47ca-bb0c-e91672bd77b7",
+   "name": "프리티파우",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "프리티파우",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 백석*길 *, 목화주택 ***호 (백석동)",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415610321",
+    "work_type": null,
+    "lat": 36.821656,
+    "lon": 127.12728,
+    "nearest_vet": {
+     "name": "백석동물병원",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3b4333d-38e5-405b-bcac-924527d0aa9b",
+   "name": "플러쉬퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de5e65e3-4e0e-41c2-8c3d-3b2634188d87",
+   "name": "헬로퍼피바스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a122533-0fc0-40db-8efd-479d8723e534",
+   "name": "희망애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "희망애견미용실",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 봉서*길 ** (쌍용동)",
+    "licensed_on": "2018-05-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.808586,
+    "lon": 127.131987,
+    "nearest_vet": {
+     "name": "유일비전동물병원[출장진료전문]",
+     "distance_m": 375
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

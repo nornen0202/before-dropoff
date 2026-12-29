@@ -1,0 +1,4176 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gimhae",
+  "name": "김해시",
+  "address_prefixes": [
+   "경상남도 김해시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gimhae",
+  "text": "김해 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 63,
+  "registered_open": 42,
+  "registered_not_open": 4,
+  "other_pet_license": 2,
+  "not_in_ledger": 11,
+  "ambiguous": 4,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 11
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 2,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 41,
+  "registered_not_open": 4,
+  "other_pet_license": 2,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 42,
+   "registered_not_open": 4,
+   "other_pet_license": 2,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 1,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "6809af64-fd2a-49f1-a48b-cef8c8e4e844",
+   "name": "MOUNE(모우네)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "6809af64-fd2a-49f1-a48b-cef8c8e4e844"
+   ],
+   "names": [
+    "MOUNE(모우네)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모우네(MOUNE)",
+    "match_step": 4,
+    "address": "경상남도 김해시 분성로**번길 **, ***호 (외동)",
+    "licensed_on": "2026-08-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.231516,
+    "lon": 128.853049,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 611
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "64107c5d-cb05-4455-b447-9a7bdd436d54",
+   "name": "강아지풀 강아지미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "64107c5d-cb05-4455-b447-9a7bdd436d54"
+   ],
+   "names": [
+    "강아지풀 강아지미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지풀",
+    "match_step": 2,
+    "address": "경상남도 김해시 김해대로 ****-**, 동신아파트 ***(상가)동 ***호 (삼계동)",
+    "licensed_on": "2024-06-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.267319,
+    "lon": 128.860887,
+    "nearest_vet": {
+     "name": "성모동물병원",
+     "distance_m": 341
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d28a9288-48a1-4c50-95a6-1320a529ce71",
+   "name": "개쌀롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d28a9288-48a1-4c50-95a6-1320a529ce71"
+   ],
+   "names": [
+    "개쌀롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개쌀롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 장유로***번길 **, ***호 (삼문동)",
+    "licensed_on": "2019-03-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.191548,
+    "lon": 128.810461,
+    "nearest_vet": {
+     "name": "아쿠아 종합동물병원",
+     "distance_m": 514
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "84420623-ad29-4cd8-be1f-c8dd793b193d",
+   "name": "개털깍는강산이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "84420623-ad29-4cd8-be1f-c8dd793b193d"
+   ],
+   "names": [
+    "개털깍는강산이네"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개털 깍는 강산이네",
+    "match_step": 1,
+    "address": "경상남도 김해시 가야로 ***, 롯데캐슬가야*단지 상가 *층 B***호 (동상동)",
+    "licensed_on": "2019-10-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.242212,
+    "lon": 128.884479,
+    "nearest_vet": {
+     "name": "박성식동물병원",
+     "distance_m": 902
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "431a6789-603b-4069-be55-698b33fb0e28",
+   "name": "구산동강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "431a6789-603b-4069-be55-698b33fb0e28"
+   ],
+   "names": [
+    "구산동강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "구산동강아지",
+    "match_step": 1,
+    "address": "경상남도 김해시 김해대로 **** (구산동)",
+    "licensed_on": "2025-02-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.253278,
+    "lon": 128.86724,
+    "nearest_vet": {
+     "name": "연지동물병원",
+     "distance_m": 225
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "439fa412-6ee9-41b1-b3e0-5aabcc854de8",
+   "name": "까끄숑 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "439fa412-6ee9-41b1-b3e0-5aabcc854de8"
+   ],
+   "names": [
+    "까끄숑 애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까끄숑",
+    "match_step": 2,
+    "address": "경상남도 김해시 진영읍 장등로*번길 **, *층",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.308851,
+    "lon": 128.735887,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b1ed5ec4-65d0-42d3-8718-007e5f192635",
+   "name": "깨비네목욕탕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1ed5ec4-65d0-42d3-8718-007e5f192635"
+   ],
+   "names": [
+    "깨비네목욕탕"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "깨비네 목욕탕",
+    "match_step": 1,
+    "address": "경상남도 김해시 평전로**번길 *-* (외동)",
+    "licensed_on": "2026-01-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.238855,
+    "lon": 128.856074,
+    "nearest_vet": {
+     "name": "리옹동물병원",
+     "distance_m": 512
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1546d0f0-953f-45ed-bcbd-b93aa5de9801",
+   "name": "꼬몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1546d0f0-953f-45ed-bcbd-b93aa5de9801"
+   ],
+   "names": [
+    "꼬몽"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬몽",
+    "match_step": 1,
+    "address": "경상남도 김해시 주촌면 천곡로**번길 **, *층",
+    "licensed_on": "2022-01-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.23117,
+    "lon": 128.837948,
+    "nearest_vet": {
+     "name": "김해온드림동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6b247bab-1b17-4114-8e3e-a77202b67492",
+   "name": "달강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b247bab-1b17-4114-8e3e-a77202b67492"
+   ],
+   "names": [
+    "달강아지"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "달강아지",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 ***, ***호 (율하동)",
+    "licensed_on": "2024-08-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169294,
+    "lon": 128.813858,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f70203f6-f2d2-4892-bb16-afeb7aaa7d94",
+   "name": "댕댕모아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f70203f6-f2d2-4892-bb16-afeb7aaa7d94"
+   ],
+   "names": [
+    "댕댕모아"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕모아",
+    "match_step": 1,
+    "address": "경상남도 김해시 가야로***번길 **-* (삼계동)",
+    "licensed_on": "2025-09-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.264456,
+    "lon": 128.873018,
+    "nearest_vet": {
+     "name": "김해동물병원",
+     "distance_m": 360
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6acf69ed-6d5f-42d3-bb75-445d77eab306",
+   "name": "도그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6acf69ed-6d5f-42d3-bb75-445d77eab306"
+   ],
+   "names": [
+    "도그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그루밍",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, ***호 (율하동)",
+    "licensed_on": "2021-04-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.17209,
+    "lon": 128.814897,
+    "nearest_vet": {
+     "name": "그랜드 동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8185cd18-32ca-423f-bed4-2d67a66c833d",
+   "name": "도톨그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8185cd18-32ca-423f-bed4-2d67a66c833d"
+   ],
+   "names": [
+    "도톨그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도톨그루밍",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, 푸르지오*차 ***-*호 (율하동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.173359,
+    "lon": 128.809298,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 440
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b65f5fd2-2917-4e59-8ae1-6174fc14e907",
+   "name": "또도독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b65f5fd2-2917-4e59-8ae1-6174fc14e907"
+   ],
+   "names": [
+    "또도독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또도독",
+    "match_step": 1,
+    "address": "경상남도 김해시 관동로 ***, ***호 (관동동)",
+    "licensed_on": "2025-09-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178859,
+    "lon": 128.819326,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 564
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1acbba7c-e33f-4a0a-9199-b32e78b232a1",
+   "name": "라라도그 (애견미용실)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1acbba7c-e33f-4a0a-9199-b32e78b232a1"
+   ],
+   "names": [
+    "라라도그 (애견미용실)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "라라도그",
+    "match_step": 1,
+    "address": "경상남도 김해시 활천로***번길 *, ***호 (삼방동)",
+    "licensed_on": "2024-08-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.243546,
+    "lon": 128.908664,
+    "nearest_vet": {
+     "name": "자연은동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d76f9499-dd38-4e87-aa55-9366343b2612",
+   "name": "러브모어댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d76f9499-dd38-4e87-aa55-9366343b2612"
+   ],
+   "names": [
+    "러브모어댕"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러브모어댕",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, ***동 ***호 (율하동, 율상마을푸르지오*단지)",
+    "licensed_on": "2025-04-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.17456,
+    "lon": 128.810828,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c6a78c21-2c1f-4060-a375-83ab2c6a04e7",
+   "name": "러블리 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c6a78c21-2c1f-4060-a375-83ab2c6a04e7"
+   ],
+   "names": [
+    "러블리 애견미용실"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러블리애견미용실",
+    "match_step": 1,
+    "address": "경상남도 김해시 함박로***번길 **, 대동아파트 주상가 *층 ***호 (외동)",
+    "licensed_on": "2021-09-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.233607,
+    "lon": 128.864209,
+    "nearest_vet": {
+     "name": "세계로종합동물병원",
+     "distance_m": 423
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8c3cc95c-f1e3-4af0-8b35-628038d045d1",
+   "name": "루나독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8c3cc95c-f1e3-4af0-8b35-628038d045d1"
+   ],
+   "names": [
+    "루나독"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루나독",
+    "match_step": 1,
+    "address": "경상남도 김해시 계동로 **, 부영아파트 상가 ***호 (대청동)",
+    "licensed_on": "2026-02-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.183774,
+    "lon": 128.795879,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 434
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3d47f22f-749a-40fd-a268-812f0264b371",
+   "name": "룩앳독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3d47f22f-749a-40fd-a268-812f0264b371"
+   ],
+   "names": [
+    "룩앳독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "룩앳독",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로***번길 **, ***호 (율하동)",
+    "licensed_on": "2024-11-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169156,
+    "lon": 128.818005,
+    "nearest_vet": {
+     "name": "그랜드 동물병원",
+     "distance_m": 458
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "06de0b8c-13a1-4f1c-a846-66c152da3f4e",
+   "name": "멍멍이뻐질고양",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "06de0b8c-13a1-4f1c-a846-66c152da3f4e"
+   ],
+   "names": [
+    "멍멍이뻐질고양"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이뻐질고양",
+    "match_step": 1,
+    "address": "경상남도 김해시 진영읍 장등로**번길 **, ***호",
+    "licensed_on": "2021-06-25",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.308453,
+    "lon": 128.729148,
+    "nearest_vet": {
+     "name": "라임동물병원",
+     "distance_m": 122
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "188b1b47-f795-4d1c-adda-8abe05cdba5d",
+   "name": "멍칫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "188b1b47-f795-4d1c-adda-8abe05cdba5d"
+   ],
+   "names": [
+    "멍칫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍칫(mungchit)",
+    "match_step": 1,
+    "address": "경상남도 김해시 구산로*번길 **-** (구산동)",
+    "licensed_on": "2025-09-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.250161,
+    "lon": 128.868746,
+    "nearest_vet": {
+     "name": "연지동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "13931734-d5ee-4f35-ba0b-4250dc285a5d",
+   "name": "멍클리프",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "13931734-d5ee-4f35-ba0b-4250dc285a5d"
+   ],
+   "names": [
+    "멍클리프"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍클리프",
+    "match_step": 1,
+    "address": "경상남도 김해시 호계로***번길 *, *층 (부원동)",
+    "licensed_on": "2026-09-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.228351,
+    "lon": 128.885693,
+    "nearest_vet": {
+     "name": "農和동물병원(산업동물출장진료전문)",
+     "distance_m": 476
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d1ffbd4b-6122-4bdd-9c78-54aaf62fbd51",
+   "name": "몽실댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d1ffbd4b-6122-4bdd-9c78-54aaf62fbd51"
+   ],
+   "names": [
+    "몽실댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실댕댕",
+    "match_step": 1,
+    "address": "경상남도 김해시 평전로 ** (외동)",
+    "licensed_on": "2025-08-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.234404,
+    "lon": 128.851849,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 833
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "609915d4-2ad1-4dfa-8738-4b95986f28cb",
+   "name": "반짝반짝내작은개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "609915d4-2ad1-4dfa-8738-4b95986f28cb"
+   ],
+   "names": [
+    "반짝반짝내작은개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "반짝반짝내작은개",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하카페길 **-**, *층 (관동동)",
+    "licensed_on": "2022-05-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.176314,
+    "lon": 128.81431,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 249
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f302ac2f-08e7-4229-a1e1-bff9e2f8f304",
+   "name": "뷰티풀 독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f302ac2f-08e7-4229-a1e1-bff9e2f8f304"
+   ],
+   "names": [
+    "뷰티풀 독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티풀독",
+    "match_step": 1,
+    "address": "경상남도 김해시 함박로**번길 **-*, *층 (외동)",
+    "licensed_on": "2019-09-16",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.23501,
+    "lon": 128.857652,
+    "nearest_vet": {
+     "name": "리옹동물병원",
+     "distance_m": 342
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6ac65726-dbbf-4f98-a522-ac8e9cfffdd4",
+   "name": "살롱드몽몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6ac65726-dbbf-4f98-a522-ac8e9cfffdd4"
+   ],
+   "names": [
+    "살롱드몽몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드몽몽",
+    "match_step": 1,
+    "address": "경상남도 김해시 관동로 **, *층 (관동동)",
+    "licensed_on": "2020-11-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177436,
+    "lon": 128.812356,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 462
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a7c6f109-8a1e-4d32-a6f8-01d2da29538a",
+   "name": "샵독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a7c6f109-8a1e-4d32-a6f8-01d2da29538a"
+   ],
+   "names": [
+    "샵독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샵독",
+    "match_step": 1,
+    "address": "경상남도 김해시 번화*로**번길 **-* (대청동)",
+    "licensed_on": "2024-03-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.190221,
+    "lon": 128.803167,
+    "nearest_vet": {
+     "name": "다독다독동물병원",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b07733cf-d2cd-4b75-8c64-a306bbd057cc",
+   "name": "싹독싹독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b07733cf-d2cd-4b75-8c64-a306bbd057cc"
+   ],
+   "names": [
+    "싹독싹독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "싹독싹독",
+    "match_step": 1,
+    "address": "경상남도 김해시 덕정로 ***, 팔판마을*단지부영이그린타운아파트 상가동 ***호 (관동동)",
+    "licensed_on": "2025-12-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178498,
+    "lon": 128.797076,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 275
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6cfd4440-f926-47e2-a88e-8d8f9fb8b85c",
+   "name": "아로하반려동물케어센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6cfd4440-f926-47e2-a88e-8d8f9fb8b85c"
+   ],
+   "names": [
+    "아로하반려동물케어센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아로하 반려동물 케어 센터",
+    "match_step": 1,
+    "address": "경상남도 김해시 가야로***번길 **, ***동 ***호 (동상동, 동상동 베스티움 아파트)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.241313,
+    "lon": 128.886682,
+    "nearest_vet": {
+     "name": "박성식동물병원",
+     "distance_m": 803
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f1ea9f25-bf30-41ea-85c0-69495450ae4f",
+   "name": "애견팡팡",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f1ea9f25-bf30-41ea-85c0-69495450ae4f"
+   ],
+   "names": [
+    "애견팡팡"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애견팡팡",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼계중앙로 ** (삼계동)",
+    "licensed_on": "2025-05-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.260144,
+    "lon": 128.867549,
+    "nearest_vet": {
+     "name": "탑스동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aa0cc8fc-ec8a-4d95-b9a0-837e44fe266e",
+   "name": "오늘도믓지개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aa0cc8fc-ec8a-4d95-b9a0-837e44fe266e"
+   ],
+   "names": [
+    "오늘도믓지개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도 믓지개",
+    "match_step": 1,
+    "address": "경상남도 김해시 번화*로**번길 *, ***호 (삼문동)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.191841,
+    "lon": 128.805836,
+    "nearest_vet": {
+     "name": "아쿠아 종합동물병원",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4a619dd7-6675-4dea-8047-eba8370c1511",
+   "name": "오로라애견미용샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "4a619dd7-6675-4dea-8047-eba8370c1511"
+   ],
+   "names": [
+    "오로라애견미용샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오로라 애견미용샾",
+    "match_step": 4,
+    "address": "경상남도 김해시 삼안로**번길 ** (안동)",
+    "licensed_on": "2024-07-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.23673,
+    "lon": 128.915166,
+    "nearest_vet": {
+     "name": "해밀동물의료센터",
+     "distance_m": 1024
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b88f067a-cf7a-4892-8bac-e9dff96bf993",
+   "name": "우아한개 냥이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "b88f067a-cf7a-4892-8bac-e9dff96bf993"
+   ],
+   "names": [
+    "우아한개 냥이"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우아한개",
+    "match_step": 4,
+    "address": "경상남도 김해시 활천로***번길 ** (어방동)",
+    "licensed_on": "2018-09-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.237152,
+    "lon": 128.900153,
+    "nearest_vet": {
+     "name": "해밀동물의료센터",
+     "distance_m": 585
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "44da68a2-8843-43b9-a52f-639bffd3bca0",
+   "name": "우프",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "44da68a2-8843-43b9-a52f-639bffd3bca0"
+   ],
+   "names": [
+    "우프"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우프",
+    "match_step": 1,
+    "address": "경상남도 김해시 금관대로***번길 **, *층 (내덕동)",
+    "licensed_on": "2021-05-04",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.203897,
+    "lon": 128.81431,
+    "nearest_vet": {
+     "name": "페츠비동물병원",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7cf9c792-c4d1-40fd-8893-3b7a3b082a8d",
+   "name": "이쁘개 귀엽개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7cf9c792-c4d1-40fd-8893-3b7a3b082a8d"
+   ],
+   "names": [
+    "이쁘개 귀엽개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘개 귀엽개",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 ***, 율현마을주공**단지아파트상가 ***호 (율하동)",
+    "licensed_on": "2021-06-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.167838,
+    "lon": 128.81932,
+    "nearest_vet": {
+     "name": "율하 다나동물병원",
+     "distance_m": 513
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4445f87b-7df7-46bb-8321-74eb02447818",
+   "name": "퍼스트독&캣",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4445f87b-7df7-46bb-8321-74eb02447818"
+   ],
+   "names": [
+    "퍼스트독&캣"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼스트독&캣",
+    "match_step": 1,
+    "address": "경상남도 김해시 김해대로****번길 ** (삼정동)",
+    "licensed_on": "2025-09-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.231301,
+    "lon": 128.898354,
+    "nearest_vet": {
+     "name": "서울 애니 동물병원",
+     "distance_m": 597
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "4b8a28a3-4752-4e9d-801e-9ee36eaa3e03",
+   "name": "펫브릿지 김해점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4b8a28a3-4752-4e9d-801e-9ee36eaa3e03"
+   ],
+   "names": [
+    "펫브릿지 김해점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫브릿지 김해점",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼계로**번길 **, *층 (삼계동)",
+    "licensed_on": "2019-01-01",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.258886,
+    "lon": 128.871074,
+    "nearest_vet": {
+     "name": "다봄 동물의료센터",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3f411814-185e-4bdf-a7e2-2179d29d9e02",
+   "name": "펫블랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3f411814-185e-4bdf-a7e2-2179d29d9e02"
+   ],
+   "names": [
+    "펫블랑"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫블랑",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로**번길 ** (율하동)",
+    "licensed_on": "2025-09-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172637,
+    "lon": 128.80765,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 514
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "fb60d169-8234-4f6f-bd8f-f13057c6acff",
+   "name": "피터펫 반려견 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fb60d169-8234-4f6f-bd8f-f13057c6acff"
+   ],
+   "names": [
+    "피터펫 반려견 미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "피터펫",
+    "match_step": 2,
+    "address": "경상남도 김해시 가야로***번길 *-** (삼계동)",
+    "licensed_on": "2019-06-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.264281,
+    "lon": 128.872422,
+    "nearest_vet": {
+     "name": "김해동물병원",
+     "distance_m": 334
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f37febac-a3d6-4de8-ba2f-bc7752834652",
+   "name": "하이댕댕펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f37febac-a3d6-4de8-ba2f-bc7752834652"
+   ],
+   "names": [
+    "하이댕댕펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이댕댕 펫살롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 계동로***번길 *, *층 (대청동)",
+    "licensed_on": "2021-03-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.188154,
+    "lon": 128.793742,
+    "nearest_vet": {
+     "name": "다독다독동물병원",
+     "distance_m": 650
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7d30f903-2d6d-457f-ac8b-d299c92a1424",
+   "name": "해피멍데이 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7d30f903-2d6d-457f-ac8b-d299c92a1424",
+    "ecd3f2b5-8da2-4fd1-903a-da6f1e7c6e27"
+   ],
+   "names": [
+    "해피멍데이 애견미용",
+    "해피멍데이 애견호텔"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "해피멍데이",
+    "match_step": 2,
+    "address": "경상남도 김해시 금관대로****번길 **-*, A동 *층 (내동)",
+    "licensed_on": "2022-08-05",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.240781,
+    "lon": 128.860348,
+    "nearest_vet": {
+     "name": "리옹동물병원",
+     "distance_m": 476
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9be2de2c-f3bf-43b0-b2fe-7c34784f2868",
+   "name": "헤어멍펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9be2de2c-f3bf-43b0-b2fe-7c34784f2868"
+   ],
+   "names": [
+    "헤어멍펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "헤어멍펫살롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼계중앙로*번길 * (삼계동)",
+    "licensed_on": "2018-08-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.259914,
+    "lon": 128.865668,
+    "nearest_vet": {
+     "name": "탑스동물병원",
+     "distance_m": 79
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "528b1ab6-5d64-44c0-a06b-bf1aaacaa31a",
+   "name": "단골가개",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "528b1ab6-5d64-44c0-a06b-bf1aaacaa31a"
+   ],
+   "names": [
+    "단골가개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "단골가개",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하카페길 ***-*, ***호 (관동동)",
+    "licensed_on": "2022-11-22",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-05-10",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.176149,
+    "lon": 128.815336,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "5269f5ce-f695-45d8-bbfb-c037ffb5d932",
+   "name": "도그어바웃 (Dog about)",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5269f5ce-f695-45d8-bbfb-c037ffb5d932"
+   ],
+   "names": [
+    "도그어바웃 (Dog about)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그어바웃",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼안로 *** (삼방동)",
+    "licensed_on": "2019-06-04",
+    "years": 7,
+    "open": false,
+    "status": "휴업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.246087,
+    "lon": 128.912035,
+    "nearest_vet": {
+     "name": "자연은동물병원",
+     "distance_m": 341
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "654af584-fbe4-4931-9745-e034efcc6dd2",
+   "name": "율하베스트펫살롱",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "654af584-fbe4-4931-9745-e034efcc6dd2"
+   ],
+   "names": [
+    "율하베스트펫살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "율하 베스트 펫살롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, 율하메디칼 (율하동)",
+    "licensed_on": "2022-07-20",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-10-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170505,
+    "lon": 128.812658,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "cdb2ab4b-89ba-4581-bb04-13a94ab426af",
+   "name": "코코애견미용",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cdb2ab4b-89ba-4581-bb04-13a94ab426af"
+   ],
+   "names": [
+    "코코애견미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "코코애견미용",
+    "match_step": 1,
+    "address": "경상남도 김해시 금관대로****번길 **-**, *층 (외동)",
+    "licensed_on": "2018-09-27",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-03-20",
+    "phone": "0553140028",
+    "work_type": null,
+    "lat": 35.233109,
+    "lon": 128.85472,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "dcc0a0fb-f09c-462e-b0cf-abdfeba2fdda",
+   "name": "강아지똥",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dcc0a0fb-f09c-462e-b0cf-abdfeba2fdda"
+   ],
+   "names": [
+    "강아지똥"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "판매업",
+    "name": "강아지똥",
+    "match_step": 1,
+    "address": "경상남도 김해시 외동 ****-**",
+    "licensed_on": "2009-07-13",
+    "years": 17,
+    "open": false,
+    "status": "폐업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.233241,
+    "lon": 128.85859,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 323
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a486159f-e7c5-4cc3-975c-b213fa510e8f",
+   "name": "퍼스트동물병원",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a486159f-e7c5-4cc3-975c-b213fa510e8f"
+   ],
+   "names": [
+    "퍼스트동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "동물병원",
+    "name": "퍼스트 동물병원",
+    "match_step": 1,
+    "address": "경상남도 김해시 분성로 290, 2층 (서상동)",
+    "licensed_on": "2015-04-06",
+    "years": 11,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2015-09-30",
+    "phone": "0553264512",
+    "work_type": null,
+    "lat": 35.232783,
+    "lon": 128.877749,
+    "nearest_vet": {
+     "name": "로드동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "1546d0f0-953f-45ed-bcbd-b93aa5de9801",
+   "name": "꼬몽",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬몽",
+    "match_step": 1,
+    "address": "경상남도 김해시 주촌면 천곡로**번길 **, *층",
+    "licensed_on": "2022-01-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.23117,
+    "lon": 128.837948,
+    "nearest_vet": {
+     "name": "김해온드림동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e4aba586-122c-452a-b25c-a0c18959dda1",
+   "name": "꿈꾸는강아지",
+   "mentions_4w": 7,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c6a78c21-2c1f-4060-a375-83ab2c6a04e7",
+   "name": "러블리 애견미용실",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러블리애견미용실",
+    "match_step": 1,
+    "address": "경상남도 김해시 함박로***번길 **, 대동아파트 주상가 *층 ***호 (외동)",
+    "licensed_on": "2021-09-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.233607,
+    "lon": 128.864209,
+    "nearest_vet": {
+     "name": "세계로종합동물병원",
+     "distance_m": 423
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4b8a28a3-4752-4e9d-801e-9ee36eaa3e03",
+   "name": "펫브릿지 김해점",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫브릿지 김해점",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼계로**번길 **, *층 (삼계동)",
+    "licensed_on": "2019-01-01",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.258886,
+    "lon": 128.871074,
+    "nearest_vet": {
+     "name": "다봄 동물의료센터",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 유치원, 호텔, 대형견 미용까지 한 곳에서 해결할 수 있는 곳입니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "애견미용 픽업무료입니다 대표 40,000원~라고 소개되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "7d30f903-2d6d-457f-ac8b-d299c92a1424",
+   "name": "해피멍데이 애견미용",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "해피멍데이",
+    "match_step": 2,
+    "address": "경상남도 김해시 금관대로****번길 **-*, A동 *층 (내동)",
+    "licensed_on": "2022-08-05",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.240781,
+    "lon": 128.860348,
+    "nearest_vet": {
+     "name": "리옹동물병원",
+     "distance_m": 476
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13931734-d5ee-4f35-ba0b-4250dc285a5d",
+   "name": "멍클리프",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍클리프",
+    "match_step": 1,
+    "address": "경상남도 김해시 호계로***번길 *, *층 (부원동)",
+    "licensed_on": "2026-09-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.228351,
+    "lon": 128.885693,
+    "nearest_vet": {
+     "name": "農和동물병원(산업동물출장진료전문)",
+     "distance_m": 476
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c3cc95c-f1e3-4af0-8b35-628038d045d1",
+   "name": "루나독",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루나독",
+    "match_step": 1,
+    "address": "경상남도 김해시 계동로 **, 부영아파트 상가 ***호 (대청동)",
+    "licensed_on": "2026-02-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.183774,
+    "lon": 128.795879,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 434
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1acbba7c-e33f-4a0a-9199-b32e78b232a1",
+   "name": "라라도그 (애견미용실)",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "라라도그",
+    "match_step": 1,
+    "address": "경상남도 김해시 활천로***번길 *, ***호 (삼방동)",
+    "licensed_on": "2024-08-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.243546,
+    "lon": 128.908664,
+    "nearest_vet": {
+     "name": "자연은동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d76f9499-dd38-4e87-aa55-9366343b2612",
+   "name": "러브모어댕",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러브모어댕",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, ***동 ***호 (율하동, 율상마을푸르지오*단지)",
+    "licensed_on": "2025-04-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.17456,
+    "lon": 128.810828,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d28a9288-48a1-4c50-95a6-1320a529ce71",
+   "name": "개쌀롱",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개쌀롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 장유로***번길 **, ***호 (삼문동)",
+    "licensed_on": "2019-03-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.191548,
+    "lon": 128.810461,
+    "nearest_vet": {
+     "name": "아쿠아 종합동물병원",
+     "distance_m": 514
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "33b80b21-539e-4212-b5eb-f1bff43a43ae",
+   "name": "우아한개by냥이",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "same_sentence",
+     "terms": [
+      "고양이"
+     ],
+     "text": "* **우아한개by냥이**: 어방동에 위치한 곳으로, 강아지 미용뿐만 아니라 고양이 무마취 미용도 전문으로 하는 곳입니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "고양이"
+     ],
+     "text": "불안해하는 아이들의 행동에 맞춰 보정하고 편한 자세로 배려하며 케어하는 곳으로, 강아지뿐만 아니라 고양이 무마취 미용까지 전문으로 다룹니다."
+    }
+   ]
+  },
+  {
+   "id": "44da68a2-8843-43b9-a52f-639bffd3bca0",
+   "name": "우프",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "우프",
+    "match_step": 1,
+    "address": "경상남도 김해시 금관대로***번길 **, *층 (내덕동)",
+    "licensed_on": "2021-05-04",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.203897,
+    "lon": 128.81431,
+    "nearest_vet": {
+     "name": "페츠비동물병원",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 우프 | 최소한의 스트레스로 미용, 청결하고 위생적인 환경, 스타일 추천 및 관리법 안내 | 김해시, 예약제 운영 |"
+    }
+   ]
+  },
+  {
+   "id": "ecd3f2b5-8da2-4fd1-903a-da6f1e7c6e27",
+   "name": "해피멍데이 애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "해피멍데이",
+    "match_step": 2,
+    "address": "경상남도 김해시 금관대로****번길 **-*, A동 *층 (내동)",
+    "licensed_on": "2022-08-05",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.240781,
+    "lon": 128.860348,
+    "nearest_vet": {
+     "name": "리옹동물병원",
+     "distance_m": 476
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8185cd18-32ca-423f-bed4-2d67a66c833d",
+   "name": "도톨그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도톨그루밍",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, 푸르지오*차 ***-*호 (율하동)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.173359,
+    "lon": 128.809298,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 440
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b07733cf-d2cd-4b75-8c64-a306bbd057cc",
+   "name": "싹독싹독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "싹독싹독",
+    "match_step": 1,
+    "address": "경상남도 김해시 덕정로 ***, 팔판마을*단지부영이그린타운아파트 상가동 ***호 (관동동)",
+    "licensed_on": "2025-12-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178498,
+    "lon": 128.797076,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 275
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b88f067a-cf7a-4892-8bac-e9dff96bf993",
+   "name": "우아한개 냥이",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "우아한개",
+    "match_step": 4,
+    "address": "경상남도 김해시 활천로***번길 ** (어방동)",
+    "licensed_on": "2018-09-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.237152,
+    "lon": 128.900153,
+    "nearest_vet": {
+     "name": "해밀동물의료센터",
+     "distance_m": 585
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7cf9c792-c4d1-40fd-8893-3b7a3b082a8d",
+   "name": "이쁘개 귀엽개",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘개 귀엽개",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 ***, 율현마을주공**단지아파트상가 ***호 (율하동)",
+    "licensed_on": "2021-06-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.167838,
+    "lon": 128.81932,
+    "nearest_vet": {
+     "name": "율하 다나동물병원",
+     "distance_m": 513
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b1ed5ec4-65d0-42d3-8718-007e5f192635",
+   "name": "깨비네목욕탕",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "깨비네 목욕탕",
+    "match_step": 1,
+    "address": "경상남도 김해시 평전로**번길 *-* (외동)",
+    "licensed_on": "2026-01-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.238855,
+    "lon": 128.856074,
+    "nearest_vet": {
+     "name": "리옹동물병원",
+     "distance_m": 512
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f1ea9f25-bf30-41ea-85c0-69495450ae4f",
+   "name": "애견팡팡",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애견팡팡",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼계중앙로 ** (삼계동)",
+    "licensed_on": "2025-05-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.260144,
+    "lon": 128.867549,
+    "nearest_vet": {
+     "name": "탑스동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "| 애견팡팡 | 보호자와의 충분한 소통, 아이의 편안함 고려, 픽업/드롭 서비스 제공 | 김해 지역, 맞춤 스타일링 컨설팅 |"
+    }
+   ]
+  },
+  {
+   "id": "654af584-fbe4-4931-9745-e034efcc6dd2",
+   "name": "율하베스트펫살롱",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "율하 베스트 펫살롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, 율하메디칼 (율하동)",
+    "licensed_on": "2022-07-20",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-10-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170505,
+    "lon": 128.812658,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "cdb2ab4b-89ba-4581-bb04-13a94ab426af",
+   "name": "코코애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "코코애견미용",
+    "match_step": 1,
+    "address": "경상남도 김해시 금관대로****번길 **-**, *층 (외동)",
+    "licensed_on": "2018-09-27",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-03-20",
+    "phone": "0553140028",
+    "work_type": null,
+    "lat": 35.233109,
+    "lon": 128.85472,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 535
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "3f411814-185e-4bdf-a7e2-2179d29d9e02",
+   "name": "펫블랑",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫블랑",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로**번길 ** (율하동)",
+    "licensed_on": "2025-09-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172637,
+    "lon": 128.80765,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 514
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb60d169-8234-4f6f-bd8f-f13057c6acff",
+   "name": "피터펫 반려견 미용실",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "피터펫",
+    "match_step": 2,
+    "address": "경상남도 김해시 가야로***번길 *-** (삼계동)",
+    "licensed_on": "2019-06-05",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.264281,
+    "lon": 128.872422,
+    "nearest_vet": {
+     "name": "김해동물병원",
+     "distance_m": 334
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 100% 예약제로 운영되는 반려견 미용실이라서 방문 전 예약이 필요합니다."
+    }
+   ]
+  },
+  {
+   "id": "64107c5d-cb05-4455-b447-9a7bdd436d54",
+   "name": "강아지풀 강아지미용실",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지풀",
+    "match_step": 2,
+    "address": "경상남도 김해시 김해대로 ****-**, 동신아파트 ***(상가)동 ***호 (삼계동)",
+    "licensed_on": "2024-06-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.267319,
+    "lon": 128.860887,
+    "nearest_vet": {
+     "name": "성모동물병원",
+     "distance_m": 341
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "439fa412-6ee9-41b1-b3e0-5aabcc854de8",
+   "name": "까끄숑 애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까끄숑",
+    "match_step": 2,
+    "address": "경상남도 김해시 진영읍 장등로*번길 **, *층",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.308851,
+    "lon": 128.735887,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 150
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "* 신도시 지역인 장유·율하 일대에는 아파트 단지를 중심으로 1인 예약제 미용실이나 동물원 병원 내 연계 미용실들이 많습니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "아이가 평소 겁이 많다면 **100% 예약제로 한 마리씩 집중 케어**해주는 소규모 샵을 찾는 것이 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "f70203f6-f2d2-4892-bb16-afeb7aaa7d94",
+   "name": "댕댕모아",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕모아",
+    "match_step": 1,
+    "address": "경상남도 김해시 가야로***번길 **-* (삼계동)",
+    "licensed_on": "2025-09-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.264456,
+    "lon": 128.873018,
+    "nearest_vet": {
+     "name": "김해동물병원",
+     "distance_m": 360
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b247bab-1b17-4114-8e3e-a77202b67492",
+   "name": "달강아지",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "달강아지",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 ***, ***호 (율하동)",
+    "licensed_on": "2024-08-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169294,
+    "lon": 128.813858,
+    "nearest_vet": {
+     "name": "율하 베스트 동물메디컬센터",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4e3d35b0-fe58-4374-b85a-a7ea09e56c05",
+   "name": "도그플러스 김해점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b65f5fd2-2917-4e59-8ae1-6174fc14e907",
+   "name": "또도독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또도독",
+    "match_step": 1,
+    "address": "경상남도 김해시 관동로 ***, ***호 (관동동)",
+    "licensed_on": "2025-09-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178859,
+    "lon": 128.819326,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 564
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a7c6f109-8a1e-4d32-a6f8-01d2da29538a",
+   "name": "샵독",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샵독",
+    "match_step": 1,
+    "address": "경상남도 김해시 번화*로**번길 **-* (대청동)",
+    "licensed_on": "2024-03-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.190221,
+    "lon": 128.803167,
+    "nearest_vet": {
+     "name": "다독다독동물병원",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0b094f5-63b5-4636-b475-3f701dc6e0cb",
+   "name": "정애견미용학원 김해점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4445f87b-7df7-46bb-8321-74eb02447818",
+   "name": "퍼스트독&캣",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼스트독&캣",
+    "match_step": 1,
+    "address": "경상남도 김해시 김해대로****번길 ** (삼정동)",
+    "licensed_on": "2025-09-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.231301,
+    "lon": 128.898354,
+    "nearest_vet": {
+     "name": "서울 애니 동물병원",
+     "distance_m": 597
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "32818ad5-7859-436c-b011-a8100ae69908",
+   "name": "펫그룸",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c6d2058a-7681-45ab-bb56-106de51027e5",
+   "name": "펫샵 개스트하우스",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6809af64-fd2a-49f1-a48b-cef8c8e4e844",
+   "name": "MOUNE(모우네)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "모우네(MOUNE)",
+    "match_step": 4,
+    "address": "경상남도 김해시 분성로**번길 **, ***호 (외동)",
+    "licensed_on": "2026-08-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.231516,
+    "lon": 128.853049,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 611
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dcc0a0fb-f09c-462e-b0cf-abdfeba2fdda",
+   "name": "강아지똥",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "판매업",
+    "name": "강아지똥",
+    "match_step": 1,
+    "address": "경상남도 김해시 외동 ****-**",
+    "licensed_on": "2009-07-13",
+    "years": 17,
+    "open": false,
+    "status": "폐업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.233241,
+    "lon": 128.85859,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 323
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "84420623-ad29-4cd8-be1f-c8dd793b193d",
+   "name": "개털깍는강산이네",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개털 깍는 강산이네",
+    "match_step": 1,
+    "address": "경상남도 김해시 가야로 ***, 롯데캐슬가야*단지 상가 *층 B***호 (동상동)",
+    "licensed_on": "2019-10-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.242212,
+    "lon": 128.884479,
+    "nearest_vet": {
+     "name": "박성식동물병원",
+     "distance_m": 902
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "431a6789-603b-4069-be55-698b33fb0e28",
+   "name": "구산동강아지",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "구산동강아지",
+    "match_step": 1,
+    "address": "경상남도 김해시 김해대로 **** (구산동)",
+    "licensed_on": "2025-02-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.253278,
+    "lon": 128.86724,
+    "nearest_vet": {
+     "name": "연지동물병원",
+     "distance_m": 225
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "44e1a855-dd64-4e2f-af4f-470fa2768ed6",
+   "name": "귀염귀염애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0833517b-73ca-495c-b9ea-2970bfd1eb06",
+   "name": "그루밍카페 1987",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "미용과 카페 공간이 결합된 곳으로, 사전 예약제로 운영되어 대기 혼잡 없이 이용할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "528b1ab6-5d64-44c0-a06b-bf1aaacaa31a",
+   "name": "단골가개",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "단골가개",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하카페길 ***-*, ***호 (관동동)",
+    "licensed_on": "2022-11-22",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-05-10",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.176149,
+    "lon": 128.815336,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 187
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "6acf69ed-6d5f-42d3-bb75-445d77eab306",
+   "name": "도그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그루밍",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로 **, ***호 (율하동)",
+    "licensed_on": "2021-04-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.17209,
+    "lon": 128.814897,
+    "nearest_vet": {
+     "name": "그랜드 동물병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86b06ba8-a623-426b-82d5-16dd42c1e120",
+   "name": "도그비니",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "DOG BINI(도그비니)",
+     "address": "경상남도 김해시 반룡로*번길 **-* (대청동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2023-05-17"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5269f5ce-f695-45d8-bbfb-c037ffb5d932",
+   "name": "도그어바웃 (Dog about)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그어바웃",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼안로 *** (삼방동)",
+    "licensed_on": "2019-06-04",
+    "years": 7,
+    "open": false,
+    "status": "휴업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.246087,
+    "lon": 128.912035,
+    "nearest_vet": {
+     "name": "자연은동물병원",
+     "distance_m": 341
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "5f7c16dc-e93c-4e5c-940f-6705e5e82757",
+   "name": "독스애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3d47f22f-749a-40fd-a268-812f0264b371",
+   "name": "룩앳독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "룩앳독",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하*로***번길 **, ***호 (율하동)",
+    "licensed_on": "2024-11-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.169156,
+    "lon": 128.818005,
+    "nearest_vet": {
+     "name": "그랜드 동물병원",
+     "distance_m": 458
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "06de0b8c-13a1-4f1c-a846-66c152da3f4e",
+   "name": "멍멍이뻐질고양",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이뻐질고양",
+    "match_step": 1,
+    "address": "경상남도 김해시 진영읍 장등로**번길 **, ***호",
+    "licensed_on": "2021-06-25",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.308453,
+    "lon": 128.729148,
+    "nearest_vet": {
+     "name": "라임동물병원",
+     "distance_m": 122
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "188b1b47-f795-4d1c-adda-8abe05cdba5d",
+   "name": "멍칫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍칫(mungchit)",
+    "match_step": 1,
+    "address": "경상남도 김해시 구산로*번길 **-** (구산동)",
+    "licensed_on": "2025-09-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.250161,
+    "lon": 128.868746,
+    "nearest_vet": {
+     "name": "연지동물병원",
+     "distance_m": 164
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19056601-3f17-4d5a-a3a9-3b076b3cebcd",
+   "name": "메리몰펫샵 3호점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d1ffbd4b-6122-4bdd-9c78-54aaf62fbd51",
+   "name": "몽실댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실댕댕",
+    "match_step": 1,
+    "address": "경상남도 김해시 평전로 ** (외동)",
+    "licensed_on": "2025-08-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.234404,
+    "lon": 128.851849,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 833
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "609915d4-2ad1-4dfa-8738-4b95986f28cb",
+   "name": "반짝반짝내작은개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "반짝반짝내작은개",
+    "match_step": 1,
+    "address": "경상남도 김해시 율하카페길 **-**, *층 (관동동)",
+    "licensed_on": "2022-05-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.176314,
+    "lon": 128.81431,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 249
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f302ac2f-08e7-4229-a1e1-bff9e2f8f304",
+   "name": "뷰티풀 독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뷰티풀독",
+    "match_step": 1,
+    "address": "경상남도 김해시 함박로**번길 **-*, *층 (외동)",
+    "licensed_on": "2019-09-16",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.23501,
+    "lon": 128.857652,
+    "nearest_vet": {
+     "name": "리옹동물병원",
+     "distance_m": 342
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6ac65726-dbbf-4f98-a522-ac8e9cfffdd4",
+   "name": "살롱드몽몽",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드몽몽",
+    "match_step": 1,
+    "address": "경상남도 김해시 관동로 **, *층 (관동동)",
+    "licensed_on": "2020-11-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177436,
+    "lon": 128.812356,
+    "nearest_vet": {
+     "name": "율하시티동물병원",
+     "distance_m": 462
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3aeac63e-c2e1-4867-8d69-4833e0d7999d",
+   "name": "스타트독스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "START DOGS(스타트독스)",
+     "address": "경상남도 김해시 해반천로***번길 **, 코아루센텀 오피스텔 *층 ***호 (삼계동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2024-01-29"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6cfd4440-f926-47e2-a88e-8d8f9fb8b85c",
+   "name": "아로하반려동물케어센터",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아로하 반려동물 케어 센터",
+    "match_step": 1,
+    "address": "경상남도 김해시 가야로***번길 **, ***동 ***호 (동상동, 동상동 베스티움 아파트)",
+    "licensed_on": "2025-01-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.241313,
+    "lon": 128.886682,
+    "nearest_vet": {
+     "name": "박성식동물병원",
+     "distance_m": 803
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aa0cc8fc-ec8a-4d95-b9a0-837e44fe266e",
+   "name": "오늘도믓지개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘도 믓지개",
+    "match_step": 1,
+    "address": "경상남도 김해시 번화*로**번길 *, ***호 (삼문동)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.191841,
+    "lon": 128.805836,
+    "nearest_vet": {
+     "name": "아쿠아 종합동물병원",
+     "distance_m": 124
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4a619dd7-6675-4dea-8047-eba8370c1511",
+   "name": "오로라애견미용샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "오로라 애견미용샾",
+    "match_step": 4,
+    "address": "경상남도 김해시 삼안로**번길 ** (안동)",
+    "licensed_on": "2024-07-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.23673,
+    "lon": 128.915166,
+    "nearest_vet": {
+     "name": "해밀동물의료센터",
+     "distance_m": 1024
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0e7522e-58c2-43e8-a7dd-4308e06ab9d9",
+   "name": "줌마펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a486159f-e7c5-4cc3-975c-b213fa510e8f",
+   "name": "퍼스트동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "동물병원",
+    "name": "퍼스트 동물병원",
+    "match_step": 1,
+    "address": "경상남도 김해시 분성로 290, 2층 (서상동)",
+    "licensed_on": "2015-04-06",
+    "years": 11,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2015-09-30",
+    "phone": "0553264512",
+    "work_type": null,
+    "lat": 35.232783,
+    "lon": 128.877749,
+    "nearest_vet": {
+     "name": "로드동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f37febac-a3d6-4de8-ba2f-bc7752834652",
+   "name": "하이댕댕펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이댕댕 펫살롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 계동로***번길 *, *층 (대청동)",
+    "licensed_on": "2021-03-22",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.188154,
+    "lon": 128.793742,
+    "nearest_vet": {
+     "name": "다독다독동물병원",
+     "distance_m": 650
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "016d8689-9551-4e04-b053-ddd79d319492",
+   "name": "핫독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9be2de2c-f3bf-43b0-b2fe-7c34784f2868",
+   "name": "헤어멍펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "헤어멍펫살롱",
+    "match_step": 1,
+    "address": "경상남도 김해시 삼계중앙로*번길 * (삼계동)",
+    "licensed_on": "2018-08-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.259914,
+    "lon": 128.865668,
+    "nearest_vet": {
+     "name": "탑스동물병원",
+     "distance_m": 79
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

@@ -1,0 +1,2623 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "seoul-gangnam",
+  "name": "강남구",
+  "address_prefixes": [
+   "서울특별시 강남구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--seoul-gangnam",
+  "text": "강남 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 41,
+  "registered_open": 28,
+  "registered_not_open": 2,
+  "other_pet_license": 1,
+  "not_in_ledger": 9,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 2,
+   "other_region": 1,
+   "not_business": 1,
+   "unverified": 5
+  },
+  "partial": {
+   "registered_open": 6,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 1,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 1,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 21,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "human_lodging": 2,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 28,
+   "registered_not_open": 2,
+   "other_pet_license": 1,
+   "human_lodging": 2,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "d6a1868f-041c-40d8-ab1d-7a10f494ac9e",
+   "name": "24시 청담우리 동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d6a1868f-041c-40d8-ab1d-7a10f494ac9e"
+   ],
+   "names": [
+    "24시 청담우리 동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "24시청담우리동물병원",
+    "match_step": 1,
+    "address": "서울특별시 강남구 삼성로 ***, *층 (삼성동)",
+    "licensed_on": "2019-04-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025417515",
+    "work_type": null,
+    "lat": 37.514489,
+    "lon": 127.052856,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8ba288ba-ec34-4ef1-b2fd-b276ad70b4e3",
+   "name": "개랑놀아주는남자",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8ba288ba-ec34-4ef1-b2fd-b276ad70b4e3"
+   ],
+   "names": [
+    "개랑놀아주는남자"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개랑 놀아주는 남자",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로*길 **, 지하*층 (논현동)",
+    "licensed_on": "2026-05-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0234818080",
+    "work_type": null,
+    "lat": 37.505811,
+    "lon": 127.026246,
+    "nearest_vet": {
+     "name": "논현동물병원",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1e13b59b-b82b-4dfe-b181-c1f8f0508a7f",
+   "name": "개러리아 강남",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1e13b59b-b82b-4dfe-b181-c1f8f0508a7f"
+   ],
+   "names": [
+    "개러리아 강남"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개러리아",
+    "match_step": 1,
+    "address": "서울특별시 강남구 선릉로***길 *(삼성동)",
+    "licensed_on": "2018-09-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07089873000",
+    "work_type": null,
+    "lat": 37.514462,
+    "lon": 127.042901,
+    "nearest_vet": {
+     "name": "혜민동물병원",
+     "distance_m": 75
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "824a96c2-b751-46ad-af85-bd1d91418c8d",
+   "name": "나나리펫하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "824a96c2-b751-46ad-af85-bd1d91418c8d"
+   ],
+   "names": [
+    "나나리펫하우스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "나나리펫하우스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로 **, 동성빌딩 *층 (개포동)",
+    "licensed_on": "2021-10-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "024481108",
+    "work_type": null,
+    "lat": 37.476443,
+    "lon": 127.046319,
+    "nearest_vet": {
+     "name": "개포별빛동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7699dcf0-edcc-4c19-b5f1-30dcbf00587c",
+   "name": "놀러오개 애견유치원 애견호텔 강남점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7699dcf0-edcc-4c19-b5f1-30dcbf00587c",
+    "ebc1cdf5-2e73-4eec-bcd8-5e8567aabb8a"
+   ],
+   "names": [
+    "놀러오개 애견유치원 애견호텔 강남점",
+    "놀러오개 강남점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 강남점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로 ***, 은하수빌딩 *층 (도곡동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.484623,
+    "lon": 127.04204,
+    "nearest_vet": {
+     "name": "레스펫동물병원",
+     "distance_m": 76
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "36b1af09-b5e4-4e4a-92fb-dc9ded1a3b75",
+   "name": "도그어스플래닛 삼성점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "36b1af09-b5e4-4e4a-92fb-dc9ded1a3b75",
+    "bc0b714a-34fb-4faa-b380-633fa0fd027c"
+   ],
+   "names": [
+    "도그어스플래닛 삼성점",
+    "도그어스플래닛 논현점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그어스 플래닛",
+    "match_step": 1,
+    "address": "서울특별시 강남구 삼성로 ***, 코배가든 *층 (삼성동)",
+    "licensed_on": "2022-08-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0262033050",
+    "work_type": null,
+    "lat": 37.510852,
+    "lon": 127.054809,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 439
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "98b08c0c-44f9-42d6-a3da-2fdd3861a39b",
+   "name": "도그인더하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "98b08c0c-44f9-42d6-a3da-2fdd3861a39b"
+   ],
+   "names": [
+    "도그인더하우스"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그인더하우스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로**길 **, 제이케이빌딩 *층 (역삼동)",
+    "licensed_on": "2026-06-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.495099,
+    "lon": 127.044884,
+    "nearest_vet": {
+     "name": "24시 온숲 동물의료센터",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e8db9a08-9f11-444c-a307-69da8e38861f",
+   "name": "독핏 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "e8db9a08-9f11-444c-a307-69da8e38861f"
+   ],
+   "names": [
+    "독핏 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독핏코리아",
+    "match_step": 4,
+    "address": "서울특별시 강남구 삼성로***길 *, 베디베로스퀘어 B*층 (청담동)",
+    "licensed_on": "2019-07-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025128723",
+    "work_type": null,
+    "lat": 37.51944,
+    "lon": 127.04903,
+    "nearest_vet": {
+     "name": "VIP동물한방재활의학센터by.Dr.신사경",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17a6d343-871f-40a9-9c52-428607ac6877",
+   "name": "멍돌핀",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17a6d343-871f-40a9-9c52-428607ac6877"
+   ],
+   "names": [
+    "멍돌핀"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍돌핀",
+    "match_step": 1,
+    "address": "서울특별시 강남구 강남대로***길 **, *층 (논현동)",
+    "licensed_on": "2022-04-26",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507964,
+    "lon": 127.027242,
+    "nearest_vet": {
+     "name": "논현동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d2ac6c5a-0005-42c7-9f71-bfc79d080c60",
+   "name": "멍투게더 강아지유치원호텔 강남본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d2ac6c5a-0005-42c7-9f71-bfc79d080c60",
+    "8327ff78-eebe-4584-b4ad-edbcbe6d163a"
+   ],
+   "names": [
+    "멍투게더 강아지유치원호텔 강남본점",
+    "멍투게더 강남점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍투게더",
+    "match_step": 2,
+    "address": "서울특별시 강남구 역삼로**길 **, *층 (역삼동)",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493628,
+    "lon": 127.035468,
+    "nearest_vet": {
+     "name": "하나카동물병원",
+     "distance_m": 94
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2d53c7ff-f832-4a07-85eb-b2744e1ced4e",
+   "name": "멍투게더 선릉직영점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2d53c7ff-f832-4a07-85eb-b2744e1ced4e",
+    "4b0691bd-bcf2-4f9d-be18-d699a23ab9bd"
+   ],
+   "names": [
+    "멍투게더 선릉직영점",
+    "멍투게더 강아지유치원호텔 선릉직영점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍투게더 선릉점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 테헤란로**길 **, *층 (역삼동)",
+    "licensed_on": "2023-08-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504863,
+    "lon": 127.044159,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 186
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3c134d29-96bb-4b1e-8a8e-afd9175d661b",
+   "name": "멍파 강아지유치원&애견호텔&애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "3c134d29-96bb-4b1e-8a8e-afd9175d661b",
+    "e65e6094-ee43-463d-9f83-52bcd02da47b"
+   ],
+   "names": [
+    "멍파 강아지유치원&애견호텔&애견미용",
+    "멍파"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍.파(멍멍이들의 파라다이스)Mung. Pa",
+    "match_step": 4,
+    "address": "서울특별시 강남구 도산대로**길 **-* (논현동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.518134,
+    "lon": 127.030607,
+    "nearest_vet": {
+     "name": "신사동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "de50bdeb-99c1-41b7-b2a4-f9fb83cca83a",
+   "name": "바우라움 메인캠퍼스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "de50bdeb-99c1-41b7-b2a4-f9fb83cca83a",
+    "85996424-bd79-47f5-97e5-ec7c5e93021d",
+    "14e0fccb-0ef5-43ac-b828-26b2822f8c5b"
+   ],
+   "names": [
+    "바우라움 메인캠퍼스",
+    "바우라움",
+    "바우라움 (강남 메인캠퍼스)"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바우라움 메인캠퍼스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로***길 ** (논현동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15664508",
+    "work_type": null,
+    "lat": 37.515753,
+    "lon": 127.033422,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "36ade742-0896-4aca-aa18-c12b973a582a",
+   "name": "반려문화 강아지유치원 & 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "36ade742-0896-4aca-aa18-c12b973a582a"
+   ],
+   "names": [
+    "반려문화 강아지유치원 & 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "반려문화",
+    "match_step": 2,
+    "address": "서울특별시 강남구 언주로***길 **, *-*층 (논현동)",
+    "licensed_on": "2019-03-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0220883375",
+    "work_type": null,
+    "lat": 37.515938,
+    "lon": 127.033303,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 23
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cec2afcf-003c-4ce7-846d-03bd4919b536",
+   "name": "빈스애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "cec2afcf-003c-4ce7-846d-03bd4919b536"
+   ],
+   "names": [
+    "빈스애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "빈스바이크 빈스애견호텔",
+    "match_step": 4,
+    "address": "서울특별시 강남구 논현로 ***, 덕흥빌딩 *층 ***호 (개포동)",
+    "licensed_on": "2023-04-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479066,
+    "lon": 127.04458,
+    "nearest_vet": {
+     "name": "개포별빛동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4012ef43-ef2b-435b-85d5-5d94773af068",
+   "name": "신세개애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4012ef43-ef2b-435b-85d5-5d94773af068"
+   ],
+   "names": [
+    "신세개애견유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "신세개반려견유치원",
+    "match_step": 2,
+    "address": "서울특별시 강남구 학동로*길 **, *층 (논현동)",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510336,
+    "lon": 127.025133,
+    "nearest_vet": {
+     "name": "와이즈24시 동물병원",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ee23d56f-36e9-48a3-8a85-5fa87d807ae5",
+   "name": "아틀리에 독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ee23d56f-36e9-48a3-8a85-5fa87d807ae5"
+   ],
+   "names": [
+    "아틀리에 독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아틀리에 독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 학동로**길 **, *층 (논현동, 서진빌딩)",
+    "licensed_on": "2026-09-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0220883375",
+    "work_type": null,
+    "lat": 37.514798,
+    "lon": 127.040332,
+    "nearest_vet": {
+     "name": "강남예치과동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4ab4c411-5a68-4f11-b0f7-3fa1949005ff",
+   "name": "조이그라운드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4ab4c411-5a68-4f11-b0f7-3fa1949005ff"
+   ],
+   "names": [
+    "조이그라운드"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "조이그라운드",
+    "match_step": 1,
+    "address": "서울특별시 강남구 학동로**길 **, 소연빌딩 지하*, 지상*,*층 (청담동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.521846,
+    "lon": 127.048069,
+    "nearest_vet": {
+     "name": "020동물의료센터",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d6ba4a17-2a9c-4526-b6f3-b03606c3fb63",
+   "name": "킹독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d6ba4a17-2a9c-4526-b6f3-b03606c3fb63"
+   ],
+   "names": [
+    "킹독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로**길 **, 지하층 (역삼동)",
+    "licensed_on": "2020-08-19",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025685111",
+    "work_type": null,
+    "lat": 37.504436,
+    "lon": 127.038318,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 391
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "891a1d90-703f-41d8-a573-c59d70686452",
+   "name": "편안하개 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "891a1d90-703f-41d8-a573-c59d70686452"
+   ],
+   "names": [
+    "편안하개 애견호텔"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "편안하개",
+    "match_step": 2,
+    "address": "서울특별시 강남구 언주로***길 **, *층 (논현동)",
+    "licensed_on": "2019-07-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512851,
+    "lon": 127.03438,
+    "nearest_vet": {
+     "name": "펫코도니아 동물의료센터",
+     "distance_m": 76
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "32b1ce47-6811-4156-a54c-17029ff0f5e7",
+   "name": "해피퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "32b1ce47-6811-4156-a54c-17029ff0f5e7"
+   ],
+   "names": [
+    "해피퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해피퍼피 강아지 유치원",
+    "match_step": 2,
+    "address": "서울특별시 강남구 봉은사로**길 ** (논현동)",
+    "licensed_on": "2020-11-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025440522",
+    "work_type": null,
+    "lat": 37.513602,
+    "lon": 127.039784,
+    "nearest_vet": {
+     "name": "퍼피즌동물병원",
+     "distance_m": 290
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "67cfe8e5-4b00-4fd0-8ee0-70c279bb184b",
+   "name": "8코기네 강남 애견호텔",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "67cfe8e5-4b00-4fd0-8ee0-70c279bb184b",
+    "370e7949-8f50-4978-a09e-36e259ed9980"
+   ],
+   "names": [
+    "8코기네 강남 애견호텔",
+    "8코기네 카페"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "8코기네",
+    "match_step": 2,
+    "address": "서울특별시 강남구 남부순환로 ****, 북청 (도곡동)",
+    "licensed_on": "2024-07-23",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.487297,
+    "lon": 127.046785,
+    "nearest_vet": {
+     "name": "우리집동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "ec6275f4-b8e6-4454-9901-ab14590a5ce8",
+   "name": "일원더독",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ec6275f4-b8e6-4454-9901-ab14590a5ce8"
+   ],
+   "names": [
+    "일원더독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "일원더독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 일원로*길 **, 지하*층 (일원동)",
+    "licensed_on": "2026-05-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "024453693",
+    "work_type": null,
+    "lat": 37.491383,
+    "lon": 127.082293,
+    "nearest_vet": {
+     "name": "서경석동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ee78bfa4-4ad3-4e18-a528-8bdb71aa2d50",
+   "name": "알로프트 서울 강남",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "ee78bfa4-4ad3-4e18-a528-8bdb71aa2d50"
+   ],
+   "names": [
+    "알로프트 서울 강남"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "알로프트 서울 강남 호텔",
+     "알로프트서울강남호텔(Aloft Seoul Gangnam Hotel)"
+    ],
+    "matches": 2,
+    "address": "서울특별시 강남구 영동대로 736, 지상3~15층 (청담동, aloft HOTELS)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ea5c8957-7b1f-474f-b550-f0ff478ae1ec",
+   "name": "호텔 카푸치노",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ea5c8957-7b1f-474f-b550-f0ff478ae1ec"
+   ],
+   "names": [
+    "호텔 카푸치노"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "호텔 카푸치노",
+     "호텔카푸치노(Hotel Cappuccino)"
+    ],
+    "matches": 2,
+    "address": "서울특별시 강남구 봉은사로 155, 3~16층 (논현동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2546b30a-b9b1-4958-9ebf-031e8a3344e9",
+   "name": "켈리 독",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "manual",
+   "name_ids": [
+    "2546b30a-b9b1-4958-9ebf-031e8a3344e9"
+   ],
+   "names": [
+    "켈리 독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "켈리 독, 강남 애견호텔 애견유치원",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 사평대로**길 **, *층 (반포동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "891a1d90-703f-41d8-a573-c59d70686452",
+   "name": "편안하개 애견호텔",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "편안하개",
+    "match_step": 2,
+    "address": "서울특별시 강남구 언주로***길 **, *층 (논현동)",
+    "licensed_on": "2019-07-11",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512851,
+    "lon": 127.03438,
+    "nearest_vet": {
+     "name": "펫코도니아 동물의료센터",
+     "distance_m": 76
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7f9bbf9c-be9f-4bfd-9eee-084777ccd297",
+   "name": "서초·강남 애견호텔 (스타몽)",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ea5c8957-7b1f-474f-b550-f0ff478ae1ec",
+   "name": "호텔 카푸치노",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "호텔 카푸치노",
+     "호텔카푸치노(Hotel Cappuccino)"
+    ],
+    "matches": 2,
+    "address": "서울특별시 강남구 봉은사로 155, 3~16층 (논현동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "67cfe8e5-4b00-4fd0-8ee0-70c279bb184b",
+   "name": "8코기네 강남 애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "8코기네",
+    "match_step": 2,
+    "address": "서울특별시 강남구 남부순환로 ****, 북청 (도곡동)",
+    "licensed_on": "2024-07-23",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.487297,
+    "lon": 127.046785,
+    "nearest_vet": {
+     "name": "우리집동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "98b08c0c-44f9-42d6-a3da-2fdd3861a39b",
+   "name": "도그인더하우스",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그인더하우스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 언주로**길 **, 제이케이빌딩 *층 (역삼동)",
+    "licensed_on": "2026-06-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.495099,
+    "lon": 127.044884,
+    "nearest_vet": {
+     "name": "24시 온숲 동물의료센터",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "36b1af09-b5e4-4e4a-92fb-dc9ded1a3b75",
+   "name": "도그어스플래닛 삼성점",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그어스 플래닛",
+    "match_step": 1,
+    "address": "서울특별시 강남구 삼성로 ***, 코배가든 *층 (삼성동)",
+    "licensed_on": "2022-08-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0262033050",
+    "work_type": null,
+    "lat": 37.510852,
+    "lon": 127.054809,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 439
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85996424-bd79-47f5-97e5-ec7c5e93021d",
+   "name": "바우라움",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바우라움 메인캠퍼스",
+    "match_step": 4,
+    "address": "서울특별시 강남구 논현로***길 ** (논현동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15664508",
+    "work_type": null,
+    "lat": 37.515753,
+    "lon": 127.033422,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f19ad340-7374-45e1-8ced-6effac6bb67e",
+   "name": "멍투게더",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "멍투게더",
+     "address": "서울특별시 강남구 역삼로**길 **, *층 (역삼동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "멍투게더 선릉점",
+     "address": "서울특별시 강남구 테헤란로**길 **, *층 (역삼동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "역삼동에 위탁관리업 \"멍투게더\"(역삼로)와 \"멍투게더 선릉점\"(테헤란로)이 모두 영업 중이다. 이 이름을 적은 답은 강남점과 선릉점을 함께 말해 어느 곳인지 정할 수 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주",
+      "CCTV"
+     ],
+     "text": "**한 곳만 먼저 고른다면:** 7kg 이하이고 24시간 상주가 중요하면 멍투게더, 독립된 방과 CCTV가 중요하면 개러리아부터 문의해 보세요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "8코기네 강남애견호텔 | 도곡동 (매봉역 인근) | 소·중·대형견 안내 | 데이케어 1일 60,000원~80,000원 | 도곡근린공원 산책, 단시간·데이케어 중심 안내"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "상주"
+     ],
+     "text": "강남권에서 많이 거론되는 애견호텔은 스타몽, 멍투게더, 8코기네 강남애견호텔, 빈스애견호텔 등이 있으며, 체급 제한과 산책·상주 방식이 다르니 아이 성향에 맞춰 고르는 게 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "d2ac6c5a-0005-42c7-9f71-bfc79d080c60",
+   "name": "멍투게더 강아지유치원호텔 강남본점",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍투게더",
+    "match_step": 2,
+    "address": "서울특별시 강남구 역삼로**길 **, *층 (역삼동)",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493628,
+    "lon": 127.035468,
+    "nearest_vet": {
+     "name": "하나카동물병원",
+     "distance_m": 94
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2d53c7ff-f832-4a07-85eb-b2744e1ced4e",
+   "name": "멍투게더 선릉직영점",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍투게더 선릉점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 테헤란로**길 **, *층 (역삼동)",
+    "licensed_on": "2023-08-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504863,
+    "lon": 127.044159,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 186
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e65e6094-ee43-463d-9f83-52bcd02da47b",
+   "name": "멍파",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍.파(멍멍이들의 파라다이스)Mung. Pa",
+    "match_step": 4,
+    "address": "서울특별시 강남구 도산대로**길 **-* (논현동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.518134,
+    "lon": 127.030607,
+    "nearest_vet": {
+     "name": "신사동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "824a96c2-b751-46ad-af85-bd1d91418c8d",
+   "name": "나나리펫하우스",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "나나리펫하우스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로 **, 동성빌딩 *층 (개포동)",
+    "licensed_on": "2021-10-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "024481108",
+    "work_type": null,
+    "lat": 37.476443,
+    "lon": 127.046319,
+    "nearest_vet": {
+     "name": "개포별빛동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4b0691bd-bcf2-4f9d-be18-d699a23ab9bd",
+   "name": "멍투게더 강아지유치원호텔 선릉직영점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍투게더 선릉점",
+    "match_step": 2,
+    "address": "서울특별시 강남구 테헤란로**길 **, *층 (역삼동)",
+    "licensed_on": "2023-08-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504863,
+    "lon": 127.044159,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 186
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cec2afcf-003c-4ce7-846d-03bd4919b536",
+   "name": "빈스애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "빈스바이크 빈스애견호텔",
+    "match_step": 4,
+    "address": "서울특별시 강남구 논현로 ***, 덕흥빌딩 *층 ***호 (개포동)",
+    "licensed_on": "2023-04-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479066,
+    "lon": 127.04458,
+    "nearest_vet": {
+     "name": "개포별빛동물병원",
+     "distance_m": 329
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주",
+      "대형견"
+     ],
+     "text": "빈스애견호텔 | 개포동·논현로 일대 기록 | 소·중형 및 상담 시 대형견 | 과거 기록 기준 30,000원~40,000원대(대형 별도) | 24시간 상주·그룹 놀이 기록(현재 요금 확인 필요)"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "상주"
+     ],
+     "text": "강남권에서 많이 거론되는 애견호텔은 스타몽, 멍투게더, 8코기네 강남애견호텔, 빈스애견호텔 등이 있으며, 체급 제한과 산책·상주 방식이 다르니 아이 성향에 맞춰 고르는 게 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "f7c6be34-618d-4a11-9f24-67d779512639",
+   "name": "독핏 웰니스센터",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "청담동에서 **24시간 운영**하는 곳을 찾는다면 독핏이 적합해요."
+    }
+   ]
+  },
+  {
+   "id": "3c134d29-96bb-4b1e-8a8e-afd9175d661b",
+   "name": "멍파 강아지유치원&애견호텔&애견미용",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍.파(멍멍이들의 파라다이스)Mung. Pa",
+    "match_step": 4,
+    "address": "서울특별시 강남구 도산대로**길 **-* (논현동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.518134,
+    "lon": 127.030607,
+    "nearest_vet": {
+     "name": "신사동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ee78bfa4-4ad3-4e18-a528-8bdb71aa2d50",
+   "name": "알로프트 서울 강남",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "알로프트 서울 강남 호텔",
+     "알로프트서울강남호텔(Aloft Seoul Gangnam Hotel)"
+    ],
+    "matches": 2,
+    "address": "서울특별시 강남구 영동대로 736, 지상3~15층 (청담동, aloft HOTELS)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cbc17fff-0b23-42a6-b2ce-d6e32a8c6522",
+   "name": "오크우드 프리미어 코엑스 센터",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1e13b59b-b82b-4dfe-b181-c1f8f0508a7f",
+   "name": "개러리아 강남",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개러리아",
+    "match_step": 1,
+    "address": "서울특별시 강남구 선릉로***길 *(삼성동)",
+    "licensed_on": "2018-09-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07089873000",
+    "work_type": null,
+    "lat": 37.514462,
+    "lon": 127.042901,
+    "nearest_vet": {
+     "name": "혜민동물병원",
+     "distance_m": 75
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7699dcf0-edcc-4c19-b5f1-30dcbf00587c",
+   "name": "놀러오개 애견유치원 애견호텔 강남점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 강남점",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로 ***, 은하수빌딩 *층 (도곡동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.484623,
+    "lon": 127.04204,
+    "nearest_vet": {
+     "name": "레스펫동물병원",
+     "distance_m": 76
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e8db9a08-9f11-444c-a307-69da8e38861f",
+   "name": "독핏 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독핏코리아",
+    "match_step": 4,
+    "address": "서울특별시 강남구 삼성로***길 *, 베디베로스퀘어 B*층 (청담동)",
+    "licensed_on": "2019-07-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025128723",
+    "work_type": null,
+    "lat": 37.51944,
+    "lon": 127.04903,
+    "nearest_vet": {
+     "name": "VIP동물한방재활의학센터by.Dr.신사경",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "| 독핏 호텔 | 놀이와 휴식의 리듬을 맞춤, 루프탑 잔디 산책 | 유료 프로그램 선택 가능, 24시간 동물병원 연계 |"
+    }
+   ]
+  },
+  {
+   "id": "4012ef43-ef2b-435b-85d5-5d94773af068",
+   "name": "신세개애견유치원",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "신세개반려견유치원",
+    "match_step": 2,
+    "address": "서울특별시 강남구 학동로*길 **, *층 (논현동)",
+    "licensed_on": "2026-10-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.510336,
+    "lon": 127.025133,
+    "nearest_vet": {
+     "name": "와이즈24시 동물병원",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8cf6c277-6710-460c-aee2-238cff476233",
+   "name": "조선 팰리스 서울 강남",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de50bdeb-99c1-41b7-b2a4-f9fb83cca83a",
+   "name": "바우라움 메인캠퍼스",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바우라움 메인캠퍼스",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로***길 ** (논현동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15664508",
+    "work_type": null,
+    "lat": 37.515753,
+    "lon": 127.033422,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d6ba4a17-2a9c-4526-b6f3-b03606c3fb63",
+   "name": "킹독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 논현로**길 **, 지하층 (역삼동)",
+    "licensed_on": "2020-08-19",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025685111",
+    "work_type": null,
+    "lat": 37.504436,
+    "lon": 127.038318,
+    "nearest_vet": {
+     "name": "반려담동물병원",
+     "distance_m": 391
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d6a1868f-041c-40d8-ab1d-7a10f494ac9e",
+   "name": "24시 청담우리 동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "24시청담우리동물병원",
+    "match_step": 1,
+    "address": "서울특별시 강남구 삼성로 ***, *층 (삼성동)",
+    "licensed_on": "2019-04-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025417515",
+    "work_type": null,
+    "lat": 37.514489,
+    "lon": 127.052856,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "370e7949-8f50-4978-a09e-36e259ed9980",
+   "name": "8코기네 카페",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "8코기네",
+    "match_step": 2,
+    "address": "서울특별시 강남구 남부순환로 ****, 북청 (도곡동)",
+    "licensed_on": "2024-07-23",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.487297,
+    "lon": 127.046785,
+    "nearest_vet": {
+     "name": "우리집동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "8ba288ba-ec34-4ef1-b2fd-b276ad70b4e3",
+   "name": "개랑놀아주는남자",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개랑 놀아주는 남자",
+    "match_step": 1,
+    "address": "서울특별시 강남구 봉은사로*길 **, 지하*층 (논현동)",
+    "licensed_on": "2026-05-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0234818080",
+    "work_type": null,
+    "lat": 37.505811,
+    "lon": 127.026246,
+    "nearest_vet": {
+     "name": "논현동물병원",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "872b5d38-ac40-40a1-a674-9a0aa2fb61fb",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ebc1cdf5-2e73-4eec-bcd8-5e8567aabb8a",
+   "name": "놀러오개 강남점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 강남점",
+    "match_step": 2,
+    "address": "서울특별시 강남구 논현로 ***, 은하수빌딩 *층 (도곡동)",
+    "licensed_on": "2024-08-06",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.484623,
+    "lon": 127.04204,
+    "nearest_vet": {
+     "name": "레스펫동물병원",
+     "distance_m": 76
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bc0b714a-34fb-4faa-b380-633fa0fd027c",
+   "name": "도그어스플래닛 논현점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그어스 플래닛",
+    "match_step": 1,
+    "address": "서울특별시 강남구 삼성로 ***, 코배가든 *층 (삼성동)",
+    "licensed_on": "2022-08-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0262033050",
+    "work_type": null,
+    "lat": 37.510852,
+    "lon": 127.054809,
+    "nearest_vet": {
+     "name": "24시 청담우리 동물병원",
+     "distance_m": 439
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17a6d343-871f-40a9-9c52-428607ac6877",
+   "name": "멍돌핀",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍돌핀",
+    "match_step": 1,
+    "address": "서울특별시 강남구 강남대로***길 **, *층 (논현동)",
+    "licensed_on": "2022-04-26",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507964,
+    "lon": 127.027242,
+    "nearest_vet": {
+     "name": "논현동물병원",
+     "distance_m": 64
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8327ff78-eebe-4584-b4ad-edbcbe6d163a",
+   "name": "멍투게더 강남점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍투게더",
+    "match_step": 1,
+    "address": "서울특별시 강남구 역삼로**길 **, *층 (역삼동)",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493628,
+    "lon": 127.035468,
+    "nearest_vet": {
+     "name": "하나카동물병원",
+     "distance_m": 94
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14e0fccb-0ef5-43ac-b828-26b2822f8c5b",
+   "name": "바우라움 (강남 메인캠퍼스)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바우라움 메인캠퍼스",
+    "match_step": 4,
+    "address": "서울특별시 강남구 논현로***길 ** (논현동)",
+    "licensed_on": "2024-11-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15664508",
+    "work_type": null,
+    "lat": 37.515753,
+    "lon": 127.033422,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "*   **특징:** 강남의 대표적인 대규모 프리미엄 반려견 공간으로, 24시간 전문 스태프가 상주하며 안전한 돌봄 서비스를 제공합니다."
+    }
+   ]
+  },
+  {
+   "id": "36ade742-0896-4aca-aa18-c12b973a582a",
+   "name": "반려문화 강아지유치원 & 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "반려문화",
+    "match_step": 2,
+    "address": "서울특별시 강남구 언주로***길 **, *-*층 (논현동)",
+    "licensed_on": "2019-03-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0220883375",
+    "work_type": null,
+    "lat": 37.515938,
+    "lon": 127.033303,
+    "nearest_vet": {
+     "name": "오즈동물병원",
+     "distance_m": 23
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ee23d56f-36e9-48a3-8a85-5fa87d807ae5",
+   "name": "아틀리에 독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아틀리에 독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 학동로**길 **, *층 (논현동, 서진빌딩)",
+    "licensed_on": "2026-09-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0220883375",
+    "work_type": null,
+    "lat": 37.514798,
+    "lon": 127.040332,
+    "nearest_vet": {
+     "name": "강남예치과동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b3c85c4c-46dd-4831-bda9-41489a0ce0fe",
+   "name": "윤앤퍼피 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec6275f4-b8e6-4454-9901-ab14590a5ce8",
+   "name": "일원더독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "일원더독",
+    "match_step": 1,
+    "address": "서울특별시 강남구 일원로*길 **, 지하*층 (일원동)",
+    "licensed_on": "2026-05-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "024453693",
+    "work_type": null,
+    "lat": 37.491383,
+    "lon": 127.082293,
+    "nearest_vet": {
+     "name": "서경석동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4ab4c411-5a68-4f11-b0f7-3fa1949005ff",
+   "name": "조이그라운드",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "조이그라운드",
+    "match_step": 1,
+    "address": "서울특별시 강남구 학동로**길 **, 소연빌딩 지하*, 지상*,*층 (청담동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.521846,
+    "lon": 127.048069,
+    "nearest_vet": {
+     "name": "020동물의료센터",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2546b30a-b9b1-4958-9ebf-031e8a3344e9",
+   "name": "켈리 독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "서초구",
+    "name": "켈리 독, 강남 애견호텔 애견유치원",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 서초구 사평대로**길 **, *층 (반포동)"
+   },
+   "override": {
+    "action": "link",
+    "reason": "반포동에 \"켈리 독, 강남 애견호텔 애견유치원\"이 위탁관리업으로 영업 중이다. 등록 이름의 앞부분이 이 이름과 같고 뒤에 강남 애견호텔이라고 적혀 있다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "32b1ce47-6811-4156-a54c-17029ff0f5e7",
+   "name": "해피퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "해피퍼피 강아지 유치원",
+    "match_step": 2,
+    "address": "서울특별시 강남구 봉은사로**길 ** (논현동)",
+    "licensed_on": "2020-11-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "025440522",
+    "work_type": null,
+    "lat": 37.513602,
+    "lon": 127.039784,
+    "nearest_vet": {
+     "name": "퍼피즌동물병원",
+     "distance_m": 290
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

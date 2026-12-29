@@ -1,0 +1,2757 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "incheon-songdo",
+  "name": "연수구",
+  "address_prefixes": [
+   "인천광역시 연수구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--incheon-songdo",
+  "text": "송도 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 37,
+  "registered_open": 32,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 4,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 1,
+   "not_business": 0,
+   "unverified": 3
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 29,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 32,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "CCTV": 0,
+  "요금표": 1,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "381f7a43-e964-41b5-9470-e48e473c5cc3",
+   "name": "고마워강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "381f7a43-e964-41b5-9470-e48e473c5cc3"
+   ],
+   "names": [
+    "고마워강아지"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "고마워 강아지",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, E동 **호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2022-12-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "24effd0b-f418-49a8-9b97-79e115b3a8ed",
+   "name": "귀여워강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "24effd0b-f418-49a8-9b97-79e115b3a8ed"
+   ],
+   "names": [
+    "귀여워강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "귀여워 강아지",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, G동 **호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2022-04-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6e10eef8-3c92-4726-813c-c4a4a4462658",
+   "name": "그루머솔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6e10eef8-3c92-4726-813c-c4a4a4462658"
+   ],
+   "names": [
+    "그루머솔"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루머솔",
+    "match_step": 1,
+    "address": "인천광역시 연수구 센트럴로 ***, C동 ***호 (송도동, 송도센트럴파크푸르지오)",
+    "licensed_on": "2021-07-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.392575,
+    "lon": 126.644005,
+    "nearest_vet": {
+     "name": "ACE동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3849f61f-7289-45c9-b318-555c091d1674",
+   "name": "그루밍가든 (송도)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3849f61f-7289-45c9-b318-555c091d1674"
+   ],
+   "names": [
+    "그루밍가든 (송도)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍가든",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, 송도 아트포레 푸르지오 시티 C동 ***호 (송도동)",
+    "licensed_on": "2025-05-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.393653,
+    "lon": 126.632402,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4bb9bac5-f353-4f46-8b27-e53dd2404262",
+   "name": "그루밍무무",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4bb9bac5-f353-4f46-8b27-e53dd2404262"
+   ],
+   "names": [
+    "그루밍무무"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍무무",
+    "match_step": 1,
+    "address": "인천광역시 연수구 아트센터대로 ***, 송도 센트럴파크 푸르지오시티 A동 ***호 (송도동)",
+    "licensed_on": "2023-12-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.395228,
+    "lon": 126.631311,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3518ad84-a372-44bb-a73a-6d103056f93f",
+   "name": "꼼꼼애견미용실 (송도)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3518ad84-a372-44bb-a73a-6d103056f93f"
+   ],
+   "names": [
+    "꼼꼼애견미용실 (송도)"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼼꼼 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 연수구 아트센터대로 ***, 커낼워크D* SUMMER ***동 *층 ***호 (송도동)",
+    "licensed_on": "2020-05-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.399275,
+    "lon": 126.637059,
+    "nearest_vet": {
+     "name": "토비동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1c22313d-7ff1-46f3-8373-db2628a86aa0",
+   "name": "댕디샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1c22313d-7ff1-46f3-8373-db2628a86aa0"
+   ],
+   "names": [
+    "댕디샵"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕디샵",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, ***동상가동 D-***호 (송도동, 디에트르 송도 시그니처뷰)",
+    "licensed_on": "2025-03-07",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.403709,
+    "lon": 126.626909,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 318
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "41655247-fd9e-4183-89df-bf9df4968ac5",
+   "name": "더힐그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "41655247-fd9e-4183-89df-bf9df4968ac5",
+    "80685d63-39c5-4e63-953e-e074bc0e8e1b"
+   ],
+   "names": [
+    "더힐그루밍",
+    "더힐그루밍 송도점"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더 힐 그루밍",
+    "match_step": 1,
+    "address": "인천광역시 연수구 컨벤시아대로 ***, ***동 ***호 (송도동, 현대힐스테이트)",
+    "licensed_on": "2026-03-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.394235,
+    "lon": 126.647387,
+    "nearest_vet": {
+     "name": "미라클 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ba0e1102-a0c0-43ad-8e3a-244ada174ded",
+   "name": "도그 아틀리에",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ba0e1102-a0c0-43ad-8e3a-244ada174ded"
+   ],
+   "names": [
+    "도그 아틀리에"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그 아틀리에",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 **, 송도북일프라자 ***, ***호 (송도동)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.378768,
+    "lon": 126.645416,
+    "nearest_vet": {
+     "name": "송도 클로버동물병원",
+     "distance_m": 627
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "69b489ea-d8d4-4e4d-9473-40aadd53aac6",
+   "name": "도그트리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "69b489ea-d8d4-4e4d-9473-40aadd53aac6"
+   ],
+   "names": [
+    "도그트리"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그트리",
+    "match_step": 1,
+    "address": "인천광역시 연수구 한나루로 ***, *층 *호 (옥련동)",
+    "licensed_on": "2020-07-03",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.423875,
+    "lon": 126.655327,
+    "nearest_vet": {
+     "name": "송도종합동물병원",
+     "distance_m": 258
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8f867cfd-52aa-4aab-a7cb-afb9bea328d4",
+   "name": "러블리댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8f867cfd-52aa-4aab-a7cb-afb9bea328d4"
+   ],
+   "names": [
+    "러블리댕댕"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러블리 댕댕",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해송로 ***, ***동 *층 *-*호 (송도동, 송도웰카운티*단지)",
+    "licensed_on": "2022-07-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328325004",
+    "work_type": null,
+    "lat": 37.377572,
+    "lon": 126.648332,
+    "nearest_vet": {
+     "name": "호랑이 동물병원",
+     "distance_m": 496
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c643f058-0d14-442f-b567-00cd30fbb1c5",
+   "name": "리즈퍼피 (송도)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c643f058-0d14-442f-b567-00cd30fbb1c5"
+   ],
+   "names": [
+    "리즈퍼피 (송도)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "리즈퍼피",
+    "match_step": 1,
+    "address": "인천광역시 연수구 컨벤시아대로***번길 **, ***호 (송도동, 더샵 송도센터니얼)",
+    "licensed_on": "2024-02-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.386626,
+    "lon": 126.630685,
+    "nearest_vet": {
+     "name": "닥터정 동물병원",
+     "distance_m": 406
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ed138ca6-7261-48fb-aa34-c48a1f617d68",
+   "name": "릴리리독 (송도)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ed138ca6-7261-48fb-aa34-c48a1f617d68"
+   ],
+   "names": [
+    "릴리리독 (송도)"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "릴리리독",
+    "match_step": 1,
+    "address": "인천광역시 연수구 아트센터대로 ***, 송도 센트럴파크 푸르지오시티 B동 ***호 (송도동)",
+    "licensed_on": "2023-12-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.395228,
+    "lon": 126.631311,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "27448098-9a4d-48e9-a6f8-f55b9dd8db9b",
+   "name": "마타타비",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "27448098-9a4d-48e9-a6f8-f55b9dd8db9b"
+   ],
+   "names": [
+    "마타타비"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마타타비",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, ***호 (송도동)",
+    "licensed_on": "2023-03-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.389088,
+    "lon": 126.635269,
+    "nearest_vet": {
+     "name": "투게더 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "70dc8662-6240-465e-9dc7-87aa25908738",
+   "name": "메종드그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "70dc8662-6240-465e-9dc7-87aa25908738"
+   ],
+   "names": [
+    "메종드그루밍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Maisonde그루밍(메종드그루밍)",
+    "match_step": 4,
+    "address": "인천광역시 연수구 신송로 ***-**, 더 파라곤 ***호 (송도동)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.39739,
+    "lon": 126.647328,
+    "nearest_vet": {
+     "name": "라파엘 동물병원",
+     "distance_m": 88
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7b8ba0ed-b99d-493a-b750-158246a807e0",
+   "name": "몽실 반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b8ba0ed-b99d-493a-b750-158246a807e0"
+   ],
+   "names": [
+    "몽실 반려견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실",
+    "match_step": 2,
+    "address": "인천광역시 연수구 컨벤시아대로 **, *동 ***호 (송도동, 푸르지오월드마크)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.397347,
+    "lon": 126.650708,
+    "nearest_vet": {
+     "name": "24시 송도힐 동물메디컬센터",
+     "distance_m": 137
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d50385b1-c07a-4c6f-9465-ed4715accdb9",
+   "name": "몽쥬르펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d50385b1-c07a-4c6f-9465-ed4715accdb9"
+   ],
+   "names": [
+    "몽쥬르펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬르",
+    "match_step": 3,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, *층 ***호 (송도동)",
+    "licensed_on": "2022-08-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.389088,
+    "lon": 126.635269,
+    "nearest_vet": {
+     "name": "투게더 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "13aba211-7f72-4f60-9d17-f2d12f80975e",
+   "name": "묘브",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "13aba211-7f72-4f60-9d17-f2d12f80975e"
+   ],
+   "names": [
+    "묘브"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "송도 고양이 미용 호텔 묘브",
+    "match_step": 4,
+    "address": "인천광역시 연수구 센트럴로 ***, 송도씨워크인테라스한라 B동 ***호 (송도동)",
+    "licensed_on": "2025-12-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.401639,
+    "lon": 126.631551,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 287
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "12aec11f-a1b4-4d64-a667-d200f10b19b5",
+   "name": "미쓰박 쌀롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "12aec11f-a1b4-4d64-a667-d200f10b19b5"
+   ],
+   "names": [
+    "미쓰박 쌀롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미쓰박 펫 살롱",
+    "match_step": 2,
+    "address": "인천광역시 연수구 해돋이로 ***, G동 *층 **호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2018-04-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b6fa23cc-7d35-4fcd-84ab-5b91aa37d79b",
+   "name": "복슬강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b6fa23cc-7d35-4fcd-84ab-5b91aa37d79b"
+   ],
+   "names": [
+    "복슬강아지"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "복슬강아지",
+    "match_step": 1,
+    "address": "인천광역시 연수구 신송로**번길 *, 상가동 ***호 (송도동, 송도풍림아이원*단지아파트)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.393314,
+    "lon": 126.657407,
+    "nearest_vet": {
+     "name": "프라자 동물병원",
+     "distance_m": 523
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "930f05f7-42f5-4cd5-97cc-38c249a76a52",
+   "name": "쁘띠멍 (기관·단체)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "930f05f7-42f5-4cd5-97cc-38c249a76a52"
+   ],
+   "names": [
+    "쁘띠멍 (기관·단체)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, A동 ***호 (송도동, 더샵송도센트럴파크Ⅲ)",
+    "licensed_on": "2023-09-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.38915,
+    "lon": 126.63863,
+    "nearest_vet": {
+     "name": "24시 송도 온 동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "273affbe-d589-4424-a809-d4b0fa970985",
+   "name": "소뮤",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "273affbe-d589-4424-a809-d4b0fa970985"
+   ],
+   "names": [
+    "소뮤"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "소뮤",
+    "match_step": 1,
+    "address": "인천광역시 연수구 센트럴로 ***, E동 ***호 (송도동, 더샵센트럴파크*)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.396734,
+    "lon": 126.637692,
+    "nearest_vet": {
+     "name": "토비동물병원",
+     "distance_m": 287
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9f1fae5e-c16e-4599-bc8e-db6073079cdf",
+   "name": "송도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9f1fae5e-c16e-4599-bc8e-db6073079cdf"
+   ],
+   "names": [
+    "송도그"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "송도그",
+    "match_step": 1,
+    "address": "인천광역시 연수구 센트럴로 ***, A동 ***호 (송도동, 더샵센트럴파크*)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.396734,
+    "lon": 126.637692,
+    "nearest_vet": {
+     "name": "토비동물병원",
+     "distance_m": 287
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "23d448a0-9d45-47f1-b284-58742bfb3a61",
+   "name": "숑숑 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "23d448a0-9d45-47f1-b284-58742bfb3a61",
+    "cd7cc145-b3e6-46c9-b90d-9d19d01e9cfd"
+   ],
+   "names": [
+    "숑숑 그루밍",
+    "숑숑"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "숑숑 그루밍",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, 아트포레 C동 ***호 (송도동)",
+    "licensed_on": "2018-11-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.393653,
+    "lon": 126.632402,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "be09279a-820f-4af3-8c47-0ab4751553b5",
+   "name": "쓰리빈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "be09279a-820f-4af3-8c47-0ab4751553b5"
+   ],
+   "names": [
+    "쓰리빈"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쓰리빈",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, C동 ***호 (송도동, 힐스테이트 송도 더스카이)",
+    "licensed_on": "2025-03-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.401094,
+    "lon": 126.628384,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7abfc5c6-bcc2-45b4-b8cd-257e74ef46a2",
+   "name": "아띠숑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7abfc5c6-bcc2-45b4-b8cd-257e74ef46a2",
+    "1f23154b-f8fe-4896-8d66-b690863d2bec"
+   ],
+   "names": [
+    "아띠숑",
+    "송도애견미용 아띠숑"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아띠숑",
+    "match_step": 1,
+    "address": "인천광역시 연수구 송도문화로**번길 **, ***동 ***호 (송도동, 송도글로벌캠퍼스푸르지오)",
+    "licensed_on": "2020-05-19",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.376694,
+    "lon": 126.653825,
+    "nearest_vet": {
+     "name": "호랑이 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d699b480-f556-406d-a9bb-e2e792406f08",
+   "name": "안녕,멍냥 (송도)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d699b480-f556-406d-a9bb-e2e792406f08"
+   ],
+   "names": [
+    "안녕,멍냥 (송도)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "안녕, 멍냥",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, I동 지하*층 *,*호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328347042",
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d3e1ee28-4bb9-454b-9306-788148ad9a01",
+   "name": "애플몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "d3e1ee28-4bb9-454b-9306-788148ad9a01"
+   ],
+   "names": [
+    "애플몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애플몽 송도",
+    "match_step": 4,
+    "address": "인천광역시 연수구 신송로 ***-**, ***호 (송도동)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.396618,
+    "lon": 126.647125,
+    "nearest_vet": {
+     "name": "라파엘 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "951c3516-7be5-492a-8b49-2400c7afe69f",
+   "name": "허그인 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "951c3516-7be5-492a-8b49-2400c7afe69f"
+   ],
+   "names": [
+    "허그인 애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "허그인 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, B동 ***호 (송도동, 힐스테이트 송도 더스카이)",
+    "licensed_on": "2024-08-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.401094,
+    "lon": 126.628384,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ae56c8d8-3d7e-4717-bed7-f8a6a4445fc9",
+   "name": "도그묭실",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ae56c8d8-3d7e-4717-bed7-f8a6a4445fc9"
+   ],
+   "names": [
+    "도그묭실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그묭실",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, 휴먼빌파크 ***호 (송도동)",
+    "licensed_on": "2020-07-21",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-08-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.385971,
+    "lon": 126.643553,
+    "nearest_vet": {
+     "name": "아롬동물암센터",
+     "distance_m": 141
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "eaa05c28-cddf-4708-9151-fde3ea518824",
+   "name": "강생이네 반려동물미용",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "manual",
+   "name_ids": [
+    "eaa05c28-cddf-4708-9151-fde3ea518824"
+   ],
+   "names": [
+    "강생이네 반려동물미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "남동구",
+    "name": "강생이네",
+    "open": true,
+    "status": "정상",
+    "address": "인천광역시 남동구 에코중앙로**번길 **, ***동 ***호 (논현동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "ba0e1102-a0c0-43ad-8e3a-244ada174ded",
+   "name": "도그 아틀리에",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그 아틀리에",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 **, 송도북일프라자 ***, ***호 (송도동)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.378768,
+    "lon": 126.645416,
+    "nearest_vet": {
+     "name": "송도 클로버동물병원",
+     "distance_m": 627
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 도그 아틀리에 | 실내 환경(습도, 바닥재, 냉난방)을 고려한 클리핑, 맞춤 케어, 대형견 미용 가능 |"
+    }
+   ]
+  },
+  {
+   "id": "9f1fae5e-c16e-4599-bc8e-db6073079cdf",
+   "name": "송도그",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "송도그",
+    "match_step": 1,
+    "address": "인천광역시 연수구 센트럴로 ***, A동 ***호 (송도동, 더샵센트럴파크*)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.396734,
+    "lon": 126.637692,
+    "nearest_vet": {
+     "name": "토비동물병원",
+     "distance_m": 287
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6e10eef8-3c92-4726-813c-c4a4a4462658",
+   "name": "그루머솔",
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루머솔",
+    "match_step": 1,
+    "address": "인천광역시 연수구 센트럴로 ***, C동 ***호 (송도동, 송도센트럴파크푸르지오)",
+    "licensed_on": "2021-07-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.392575,
+    "lon": 126.644005,
+    "nearest_vet": {
+     "name": "ACE동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4bb9bac5-f353-4f46-8b27-e53dd2404262",
+   "name": "그루밍무무",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍무무",
+    "match_step": 1,
+    "address": "인천광역시 연수구 아트센터대로 ***, 송도 센트럴파크 푸르지오시티 A동 ***호 (송도동)",
+    "licensed_on": "2023-12-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.395228,
+    "lon": 126.631311,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1c22313d-7ff1-46f3-8373-db2628a86aa0",
+   "name": "댕디샵",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕디샵",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, ***동상가동 D-***호 (송도동, 디에트르 송도 시그니처뷰)",
+    "licensed_on": "2025-03-07",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.403709,
+    "lon": 126.626909,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 318
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "41655247-fd9e-4183-89df-bf9df4968ac5",
+   "name": "더힐그루밍",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더 힐 그루밍",
+    "match_step": 1,
+    "address": "인천광역시 연수구 컨벤시아대로 ***, ***동 ***호 (송도동, 현대힐스테이트)",
+    "licensed_on": "2026-03-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.394235,
+    "lon": 126.647387,
+    "nearest_vet": {
+     "name": "미라클 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be09279a-820f-4af3-8c47-0ab4751553b5",
+   "name": "쓰리빈",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쓰리빈",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, C동 ***호 (송도동, 힐스테이트 송도 더스카이)",
+    "licensed_on": "2025-03-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.401094,
+    "lon": 126.628384,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "예약 전에는 견종·모질(가위컷·배넷미용 여부), 엉킴 정도, 100% 예약제 여부, 현재 영업 위치를 한 번에 문의해 두시면 헛걸음을 줄일 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "3518ad84-a372-44bb-a73a-6d103056f93f",
+   "name": "꼼꼼애견미용실 (송도)",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼼꼼 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 연수구 아트센터대로 ***, 커낼워크D* SUMMER ***동 *층 ***호 (송도동)",
+    "licensed_on": "2020-05-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.399275,
+    "lon": 126.637059,
+    "nearest_vet": {
+     "name": "토비동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b6fa23cc-7d35-4fcd-84ab-5b91aa37d79b",
+   "name": "복슬강아지",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "복슬강아지",
+    "match_step": 1,
+    "address": "인천광역시 연수구 신송로**번길 *, 상가동 ***호 (송도동, 송도풍림아이원*단지아파트)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.393314,
+    "lon": 126.657407,
+    "nearest_vet": {
+     "name": "프라자 동물병원",
+     "distance_m": 523
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ed138ca6-7261-48fb-aa34-c48a1f617d68",
+   "name": "릴리리독 (송도)",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "릴리리독",
+    "match_step": 1,
+    "address": "인천광역시 연수구 아트센터대로 ***, 송도 센트럴파크 푸르지오시티 B동 ***호 (송도동)",
+    "licensed_on": "2023-12-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.395228,
+    "lon": 126.631311,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70dc8662-6240-465e-9dc7-87aa25908738",
+   "name": "메종드그루밍",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "Maisonde그루밍(메종드그루밍)",
+    "match_step": 4,
+    "address": "인천광역시 연수구 신송로 ***-**, 더 파라곤 ***호 (송도동)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.39739,
+    "lon": 126.647328,
+    "nearest_vet": {
+     "name": "라파엘 동물병원",
+     "distance_m": 88
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- 메종드그루밍: 가위컷과 배넷미용을 다루는 곳으로 소개되며, 1:1 케어와 미용 과정 타임랩스 제공 등이 안내되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "7abfc5c6-bcc2-45b4-b8cd-257e74ef46a2",
+   "name": "아띠숑",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아띠숑",
+    "match_step": 1,
+    "address": "인천광역시 연수구 송도문화로**번길 **, ***동 ***호 (송도동, 송도글로벌캠퍼스푸르지오)",
+    "licensed_on": "2020-05-19",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.376694,
+    "lon": 126.653825,
+    "nearest_vet": {
+     "name": "호랑이 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "381f7a43-e964-41b5-9470-e48e473c5cc3",
+   "name": "고마워강아지",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "고마워 강아지",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, E동 **호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2022-12-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c643f058-0d14-442f-b567-00cd30fbb1c5",
+   "name": "리즈퍼피 (송도)",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "리즈퍼피",
+    "match_step": 1,
+    "address": "인천광역시 연수구 컨벤시아대로***번길 **, ***호 (송도동, 더샵 송도센터니얼)",
+    "licensed_on": "2024-02-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.386626,
+    "lon": 126.630685,
+    "nearest_vet": {
+     "name": "닥터정 동물병원",
+     "distance_m": 406
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b8ba0ed-b99d-493a-b750-158246a807e0",
+   "name": "몽실 반려견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실",
+    "match_step": 2,
+    "address": "인천광역시 연수구 컨벤시아대로 **, *동 ***호 (송도동, 푸르지오월드마크)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.397347,
+    "lon": 126.650708,
+    "nearest_vet": {
+     "name": "24시 송도힐 동물메디컬센터",
+     "distance_m": 137
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "23d448a0-9d45-47f1-b284-58742bfb3a61",
+   "name": "숑숑 그루밍",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "숑숑 그루밍",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, 아트포레 C동 ***호 (송도동)",
+    "licensed_on": "2018-11-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.393653,
+    "lon": 126.632402,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "951c3516-7be5-492a-8b49-2400c7afe69f",
+   "name": "허그인 애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "허그인 애견미용실",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, B동 ***호 (송도동, 힐스테이트 송도 더스카이)",
+    "licensed_on": "2024-08-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.401094,
+    "lon": 126.628384,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "80685d63-39c5-4e63-953e-e074bc0e8e1b",
+   "name": "더힐그루밍 송도점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더 힐 그루밍",
+    "match_step": 1,
+    "address": "인천광역시 연수구 컨벤시아대로 ***, ***동 ***호 (송도동, 현대힐스테이트)",
+    "licensed_on": "2026-03-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.394235,
+    "lon": 126.647387,
+    "nearest_vet": {
+     "name": "미라클 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 더힐그루밍 송도점 | 13년 이상 경력, 강제 미용 지양, 프리미엄 스파 시스템, 대형견 미용 가능 |"
+    }
+   ]
+  },
+  {
+   "id": "27448098-9a4d-48e9-a6f8-f55b9dd8db9b",
+   "name": "마타타비",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마타타비",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, ***호 (송도동)",
+    "licensed_on": "2023-03-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.389088,
+    "lon": 126.635269,
+    "nearest_vet": {
+     "name": "투게더 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "12aec11f-a1b4-4d64-a667-d200f10b19b5",
+   "name": "미쓰박 쌀롱",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미쓰박 펫 살롱",
+    "match_step": 2,
+    "address": "인천광역시 연수구 해돋이로 ***, G동 *층 **호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2018-04-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3a090a9c-a76f-4885-8d33-e77c36e906dd",
+   "name": "포시즌",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ae56c8d8-3d7e-4717-bed7-f8a6a4445fc9",
+   "name": "도그묭실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그묭실",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, 휴먼빌파크 ***호 (송도동)",
+    "licensed_on": "2020-07-21",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-08-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.385971,
+    "lon": 126.643553,
+    "nearest_vet": {
+     "name": "아롬동물암센터",
+     "distance_m": 141
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "8f867cfd-52aa-4aab-a7cb-afb9bea328d4",
+   "name": "러블리댕댕",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러블리 댕댕",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해송로 ***, ***동 *층 *-*호 (송도동, 송도웰카운티*단지)",
+    "licensed_on": "2022-07-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328325004",
+    "work_type": null,
+    "lat": 37.377572,
+    "lon": 126.648332,
+    "nearest_vet": {
+     "name": "호랑이 동물병원",
+     "distance_m": 496
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1b43e6e2-4558-4b16-911b-496cdf35a8fc",
+   "name": "버블독스 송도점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "273affbe-d589-4424-a809-d4b0fa970985",
+   "name": "소뮤",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "소뮤",
+    "match_step": 1,
+    "address": "인천광역시 연수구 센트럴로 ***, E동 ***호 (송도동, 더샵센트럴파크*)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.396734,
+    "lon": 126.637692,
+    "nearest_vet": {
+     "name": "토비동물병원",
+     "distance_m": 287
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1f23154b-f8fe-4896-8d66-b690863d2bec",
+   "name": "송도애견미용 아띠숑",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "아띠숑",
+    "match_step": 4,
+    "address": "인천광역시 연수구 송도문화로**번길 **, ***동 ***호 (송도동, 송도글로벌캠퍼스푸르지오)",
+    "licensed_on": "2020-05-19",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.376694,
+    "lon": 126.653825,
+    "nearest_vet": {
+     "name": "호랑이 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "원장이 일본 JPMA 펫마사지를 수료했고, 100% 예약제로 운영한다고 소개되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "d699b480-f556-406d-a9bb-e2e792406f08",
+   "name": "안녕,멍냥 (송도)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "안녕, 멍냥",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, I동 지하*층 *,*호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2025-01-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0328347042",
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eaa05c28-cddf-4708-9151-fde3ea518824",
+   "name": "강생이네 반려동물미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "남동구",
+    "name": "강생이네",
+    "open": true,
+    "status": "정상",
+    "address": "인천광역시 남동구 에코중앙로**번길 **, ***동 ***호 (논현동)"
+   },
+   "override": {
+    "action": "link",
+    "reason": "답은 논현동이고, 남동구 논현동에 \"강생이네\"가 미용업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "24effd0b-f418-49a8-9b97-79e115b3a8ed",
+   "name": "귀여워강아지",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "귀여워 강아지",
+    "match_step": 1,
+    "address": "인천광역시 연수구 해돋이로 ***, G동 **호 (송도동, 송도 더샵 퍼스트월드)",
+    "licensed_on": "2022-04-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391076,
+    "lon": 126.64824,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3849f61f-7289-45c9-b318-555c091d1674",
+   "name": "그루밍가든 (송도)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍가든",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로 ***, 송도 아트포레 푸르지오 시티 C동 ***호 (송도동)",
+    "licensed_on": "2025-05-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.393653,
+    "lon": 126.632402,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69b489ea-d8d4-4e4d-9473-40aadd53aac6",
+   "name": "도그트리",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그트리",
+    "match_step": 1,
+    "address": "인천광역시 연수구 한나루로 ***, *층 *호 (옥련동)",
+    "licensed_on": "2020-07-03",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.423875,
+    "lon": 126.655327,
+    "nearest_vet": {
+     "name": "송도종합동물병원",
+     "distance_m": 258
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d50385b1-c07a-4c6f-9465-ed4715accdb9",
+   "name": "몽쥬르펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬르",
+    "match_step": 3,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, *층 ***호 (송도동)",
+    "licensed_on": "2022-08-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.389088,
+    "lon": 126.635269,
+    "nearest_vet": {
+     "name": "투게더 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "**1:1 맞춤 케어와 가위컷 전문**을 내세우고, 예약 페이지에 체중별 가격도 공개돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "13aba211-7f72-4f60-9d17-f2d12f80975e",
+   "name": "묘브",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "송도 고양이 미용 호텔 묘브",
+    "match_step": 4,
+    "address": "인천광역시 연수구 센트럴로 ***, 송도씨워크인테라스한라 B동 ***호 (송도동)",
+    "licensed_on": "2025-12-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.401639,
+    "lon": 126.631551,
+    "nearest_vet": {
+     "name": "우리아이동물병원",
+     "distance_m": 287
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1",
+      "고양이"
+     ],
+     "text": "- 고양이 미용을 찾는다면 10년 이상 경력의 그루머가 운영하는 1:1 프라이빗 고양이 미용 및 호텔 공간인 묘브도 있습니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "대형견"
+     ],
+     "text": "- 애견미용실을 고를 때는 예약제 여부, 대형견 가능 여부, 가격표, 최근 후기를 함께 보시는 것을 추천합니다."
+    }
+   ]
+  },
+  {
+   "id": "930f05f7-42f5-4cd5-97cc-38c249a76a52",
+   "name": "쁘띠멍 (기관·단체)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠멍",
+    "match_step": 1,
+    "address": "인천광역시 연수구 인천타워대로***번길 **, A동 ***호 (송도동, 더샵송도센트럴파크Ⅲ)",
+    "licensed_on": "2023-09-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.38915,
+    "lon": 126.63863,
+    "nearest_vet": {
+     "name": "24시 송도 온 동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cd7cc145-b3e6-46c9-b90d-9d19d01e9cfd",
+   "name": "숑숑",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "숑숑 그루밍",
+    "match_step": 2,
+    "address": "인천광역시 연수구 인천타워대로 ***, 아트포레 C동 ***호 (송도동)",
+    "licensed_on": "2018-11-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.393653,
+    "lon": 126.632402,
+    "nearest_vet": {
+     "name": "포시즌 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d3e1ee28-4bb9-454b-9306-788148ad9a01",
+   "name": "애플몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "애플몽 송도",
+    "match_step": 4,
+    "address": "인천광역시 연수구 신송로 ***-**, ***호 (송도동)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.396618,
+    "lon": 126.647125,
+    "nearest_vet": {
+     "name": "라파엘 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a5d37a1-2dcc-4324-adac-db5b0b0d74be",
+   "name": "젤리펫살롱with아로마 인천송도점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

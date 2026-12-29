@@ -1,0 +1,2593 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "daejeon",
+  "name": "대전광역시",
+  "address_prefixes": [
+   "대전광역시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--daejeon",
+  "text": "대전 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 41,
+  "registered_open": 26,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 11,
+  "ambiguous": 3,
+  "not_in_ledger_detail": {
+   "human_lodging": 5,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 5
+  },
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 1,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 1,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 21,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 5,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 26,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 5,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "6ac5093f-7488-45ef-95b1-4521b7fc52c9",
+   "name": "강아지왈츠",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6ac5093f-7488-45ef-95b1-4521b7fc52c9",
+    "a2ad20c6-a6e1-483f-bc50-aec4ea5a087a"
+   ],
+   "names": [
+    "강아지왈츠",
+    "강아지왈츠 애견유치원·호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지왈츠",
+    "match_step": 1,
+    "address": "대전광역시 서구 계룡로***번길 **, *층 (둔산동)",
+    "licensed_on": "2018-11-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.348721,
+    "lon": 127.382186,
+    "nearest_vet": {
+     "name": "타임동물메디컬센터",
+     "distance_m": 360
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5ec6ae39-f514-4dad-bf14-6c02aae093f1",
+   "name": "공간페로",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5ec6ae39-f514-4dad-bf14-6c02aae093f1"
+   ],
+   "names": [
+    "공간페로"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "공간 페로",
+    "match_step": 1,
+    "address": "대전광역시 유성구 학하복용로 **, *층 ***, ***호 (복용동)",
+    "licensed_on": "2024-02-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0427197798",
+    "work_type": null,
+    "lat": 36.342529,
+    "lon": 127.313835,
+    "nearest_vet": {
+     "name": "베스트 동물병원",
+     "distance_m": 1876
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9277dfea-d0ba-45eb-bdb4-23364ef07b8b",
+   "name": "놀러오개 애견유치원 애견호텔 대전 문지점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9277dfea-d0ba-45eb-bdb4-23364ef07b8b"
+   ],
+   "names": [
+    "놀러오개 애견유치원 애견호텔 대전 문지점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 대전문지점",
+    "match_step": 1,
+    "address": "대전광역시 유성구 엑스포로***번길 **, *층 (문지동)",
+    "licensed_on": "2026-03-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.395838,
+    "lon": 127.406106,
+    "nearest_vet": {
+     "name": "아이케어 동물병원",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a7accdc7-e34a-46f2-a913-6cf13572e10f",
+   "name": "놀루오숑애견유치원호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a7accdc7-e34a-46f2-a913-6cf13572e10f",
+    "47453f60-1816-4fb4-b88a-72032d3da090"
+   ],
+   "names": [
+    "놀루오숑애견유치원호텔",
+    "놀루오숑"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀루오숑",
+    "match_step": 2,
+    "address": "대전광역시 중구 문화로 ***, *층 (문화동)",
+    "licensed_on": "2025-01-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.31277,
+    "lon": 127.400017,
+    "nearest_vet": {
+     "name": "마이펫 동물병원",
+     "distance_m": 643
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "762a70f7-d162-431b-ac03-cd02bbf9f2ac",
+   "name": "댕댕회관",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "762a70f7-d162-431b-ac03-cd02bbf9f2ac"
+   ],
+   "names": [
+    "댕댕회관"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕회관",
+    "match_step": 1,
+    "address": "대전광역시 중구 계백로****번길 ** (유천동)",
+    "licensed_on": "2026-07-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.315348,
+    "lon": 127.400838,
+    "nearest_vet": {
+     "name": "마이펫 동물병원",
+     "distance_m": 392
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ff467872-d40a-4705-a41c-591e5306e5a0",
+   "name": "댕타운",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ff467872-d40a-4705-a41c-591e5306e5a0"
+   ],
+   "names": [
+    "댕타운"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕타운",
+    "match_step": 1,
+    "address": "대전광역시 동구 옥천로 ***, *층 ***호 (판암동)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.318079,
+    "lon": 127.4608,
+    "nearest_vet": {
+     "name": "가람 동물병원",
+     "distance_m": 56
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "81ab3a7e-c92b-435f-9729-dea9d1e0d073",
+   "name": "돌봄애견카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "81ab3a7e-c92b-435f-9729-dea9d1e0d073"
+   ],
+   "names": [
+    "돌봄애견카페"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봄",
+    "match_step": 2,
+    "address": "대전광역시 서구 관저중로**번길 **, *층 (관저동)",
+    "licensed_on": "2019-06-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0425427515",
+    "work_type": null,
+    "lat": 36.297377,
+    "lon": 127.338378,
+    "nearest_vet": {
+     "name": "관저종합동물병원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "48edb3e5-1414-48cf-834c-131754b98d3b",
+   "name": "르라움 애견호텔&돌봄 유성점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "48edb3e5-1414-48cf-834c-131754b98d3b"
+   ],
+   "names": [
+    "르라움 애견호텔&돌봄 유성점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "르라움 애견호텔&돌봄",
+    "match_step": 1,
+    "address": "대전광역시 유성구 원신흥로**번길 **-**, 코너빌 ***호 (원신흥동)",
+    "licensed_on": "2025-03-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.339508,
+    "lon": 127.34376,
+    "nearest_vet": {
+     "name": "예담동물병원",
+     "distance_m": 168
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5a39c8a3-d6a9-41fc-ac2d-2358a067b3bb",
+   "name": "멍뜰",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5a39c8a3-d6a9-41fc-ac2d-2358a067b3bb"
+   ],
+   "names": [
+    "멍뜰"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍뜰",
+    "match_step": 1,
+    "address": "대전광역시 동구 대전로 *** (인동)",
+    "licensed_on": "2025-09-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.321453,
+    "lon": 127.438212,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "629a624e-2331-4b9f-ba06-61d4410b5277",
+   "name": "몽개몽개 애견호텔&애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "629a624e-2331-4b9f-ba06-61d4410b5277",
+    "50405b13-6414-4181-9b18-f9d99eb6a2a3"
+   ],
+   "names": [
+    "몽개몽개 애견호텔&애견유치원",
+    "몽개몽개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽개몽개",
+    "match_step": 2,
+    "address": "대전광역시 유성구 학하중앙로 ***, *층 (계산동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.341769,
+    "lon": 127.304928,
+    "nearest_vet": {
+     "name": "대전양한방동물병원",
+     "distance_m": 2048
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5c4ff039-7d97-4aeb-a5cc-b817d2c5cd5a",
+   "name": "베이비댕 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5c4ff039-7d97-4aeb-a5cc-b817d2c5cd5a"
+   ],
+   "names": [
+    "베이비댕 애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "베이비댕",
+    "match_step": 2,
+    "address": "대전광역시 서구 구봉산북로*번길 **-*, *~*층 (관저동)",
+    "licensed_on": "2022-09-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.296463,
+    "lon": 127.322734,
+    "nearest_vet": {
+     "name": "도드람양돈협동조합동물병원",
+     "distance_m": 182
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "702d9463-2ece-49dc-9841-8db4e4f854be",
+   "name": "숲멍 애견유치원&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "702d9463-2ece-49dc-9841-8db4e4f854be"
+   ],
+   "names": [
+    "숲멍 애견유치원&호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "숲멍",
+    "match_step": 2,
+    "address": "대전광역시 유성구 상대동로 **, *층 (상대동)",
+    "licensed_on": "2023-04-11",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.347314,
+    "lon": 127.339157,
+    "nearest_vet": {
+     "name": "슈슈 동물병원",
+     "distance_m": 342
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "543c586c-02e2-4821-9ea8-3d51df4eda2f",
+   "name": "옐레드 대전선화점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "543c586c-02e2-4821-9ea8-3d51df4eda2f"
+   ],
+   "names": [
+    "옐레드 대전선화점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 대전선화점",
+    "match_step": 2,
+    "address": "대전광역시 중구 동서대로 ****, *, *층 (선화동)",
+    "licensed_on": "2026-08-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.334959,
+    "lon": 127.414242,
+    "nearest_vet": {
+     "name": "푸우동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "403bf5a5-8426-41a1-b74a-ab4abb83db98",
+   "name": "옐레드 애견유치원&애견호텔 대전노은점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "403bf5a5-8426-41a1-b74a-ab4abb83db98"
+   ],
+   "names": [
+    "옐레드 애견유치원&애견호텔 대전노은점"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원 & 애견호텔 대전노은점",
+    "match_step": 1,
+    "address": "대전광역시 유성구 지족동로 ***, *층 (지족동)",
+    "licensed_on": "2024-11-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.388942,
+    "lon": 127.307681,
+    "nearest_vet": {
+     "name": "행복드림 동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8d05099b-60f0-4015-a6a5-bfdf97cf9a74",
+   "name": "우다다댕산 애견유치원&호텔 대전점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8d05099b-60f0-4015-a6a5-bfdf97cf9a74",
+    "216b4f07-2933-48bf-a661-a942b61874a2"
+   ],
+   "names": [
+    "우다다댕산 애견유치원&호텔 대전점",
+    "우다다댕산"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우다다댕산 애견유치원&호텔",
+    "match_step": 1,
+    "address": "대전광역시 서구 용소로**번길 **, *층 (도안동)",
+    "licensed_on": "2022-04-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.30769,
+    "lon": 127.352774,
+    "nearest_vet": {
+     "name": "24시도안동물메디컬센터",
+     "distance_m": 284
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "808476d4-3ec0-4fac-9ffa-c4146ed6a55e",
+   "name": "코코펫살롱&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "808476d4-3ec0-4fac-9ffa-c4146ed6a55e"
+   ],
+   "names": [
+    "코코펫살롱&호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코펫살롱&호텔",
+    "match_step": 1,
+    "address": "대전광역시 유성구 복용동로 ***-** (복용동)",
+    "licensed_on": "2024-01-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.338934,
+    "lon": 127.328583,
+    "nearest_vet": {
+     "name": "온솔 양한방 동물병원",
+     "distance_m": 866
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "90e0aef7-ac64-4a10-aeef-f136278d2a79",
+   "name": "클라우드 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "90e0aef7-ac64-4a10-aeef-f136278d2a79"
+   ],
+   "names": [
+    "클라우드 애견호텔"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "클라우드 펫 호텔",
+    "match_step": 2,
+    "address": "대전광역시 유성구 은구비로***번안길 **-**, *층 (죽동)",
+    "licensed_on": "2025-03-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.380475,
+    "lon": 127.3264,
+    "nearest_vet": {
+     "name": "노은동물병원",
+     "distance_m": 771
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7bc6bb5d-2ed6-4519-82d6-71dcf176daae",
+   "name": "퍼피루스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7bc6bb5d-2ed6-4519-82d6-71dcf176daae"
+   ],
+   "names": [
+    "퍼피루스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피루스",
+    "match_step": 1,
+    "address": "대전광역시 동구 새울로 ** (용운동)",
+    "licensed_on": "2020-10-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.326134,
+    "lon": 127.461493,
+    "nearest_vet": {
+     "name": "미래동물병원",
+     "distance_m": 592
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f3fa8a00-626a-4a63-9bcd-1e46e3a5e69a",
+   "name": "피터펫 애견호텔 & 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f3fa8a00-626a-4a63-9bcd-1e46e3a5e69a",
+    "ceaf485b-b95f-441e-bac6-d01765030a47"
+   ],
+   "names": [
+    "피터펫 애견호텔 & 애견유치원",
+    "피터펫"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "피터펫",
+    "match_step": 2,
+    "address": "대전광역시 서구 유등로 ***, *층 (탄방동)",
+    "licensed_on": "2019-09-03",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07087370707",
+    "work_type": null,
+    "lat": 36.345775,
+    "lon": 127.401397,
+    "nearest_vet": {
+     "name": "케나인동물병원",
+     "distance_m": 366
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "567f4747-5353-4c9d-9058-c18b2e710807",
+   "name": "허그댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "567f4747-5353-4c9d-9058-c18b2e710807"
+   ],
+   "names": [
+    "허그댕"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "허그댕 반려견유치원&호텔",
+    "match_step": 2,
+    "address": "대전광역시 중구 계백로****번길 **, *층 (유천동)",
+    "licensed_on": "2026-04-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.320898,
+    "lon": 127.398629,
+    "nearest_vet": {
+     "name": "마이펫 동물병원",
+     "distance_m": 269
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3a763f91-3894-4552-a03d-d97185399a82",
+   "name": "후추하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3a763f91-3894-4552-a03d-d97185399a82"
+   ],
+   "names": [
+    "후추하우스"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "후추하우스",
+    "match_step": 1,
+    "address": "대전광역시 유성구 문화원로*번길 **, ***호 (장대동)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.357924,
+    "lon": 127.337731,
+    "nearest_vet": {
+     "name": "대한동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8fdb52c7-9642-4981-be1c-c39fe50f4e54",
+   "name": "쿠쿠펫",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8fdb52c7-9642-4981-be1c-c39fe50f4e54"
+   ],
+   "names": [
+    "쿠쿠펫"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿠쿠펫(KOOKOOPET)",
+    "match_step": 1,
+    "address": "대전광역시 유성구 봉명로 **-*, *층 (원신흥동)",
+    "licensed_on": "2019-07-29",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-12-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.342387,
+    "lon": 127.342726,
+    "nearest_vet": {
+     "name": "도안 ECO 종합동물병원",
+     "distance_m": 245
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "8f142055-146f-4877-9817-6b664bd68d34",
+   "name": "대전 용전 엑스와이엠",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "8f142055-146f-4877-9817-6b664bd68d34"
+   ],
+   "names": [
+    "대전 용전 엑스와이엠"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "엑스와이엠"
+    ],
+    "matches": 1,
+    "address": "대전광역시 동구 한밭대로1314번길 5 (용전동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "19cbb0e0-f0ce-48b2-adf8-66765b036e1a",
+   "name": "대흥 스타호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "19cbb0e0-f0ce-48b2-adf8-66765b036e1a"
+   ],
+   "names": [
+    "대흥 스타호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스타호텔"
+    ],
+    "matches": 1,
+    "address": "대전광역시 중구 대흥로158번길 46 (대흥동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a5318d8a-c257-43fd-a747-f3231ffd3f39",
+   "name": "아늑호텔 대전 유성 2호점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "a5318d8a-c257-43fd-a747-f3231ffd3f39"
+   ],
+   "names": [
+    "아늑호텔 대전 유성 2호점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더휴식아늑 유성2호점"
+    ],
+    "matches": 1,
+    "address": "대전광역시 유성구 계룡로123번길 36, 지상1~6층 (봉명동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4ac278f8-96bf-41ed-9027-15b178539640",
+   "name": "아늑호텔 대전 유성점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "4ac278f8-96bf-41ed-9027-15b178539640"
+   ],
+   "names": [
+    "아늑호텔 대전 유성점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "대전 아늑호텔 유성온천역점"
+    ],
+    "matches": 1,
+    "address": "대전광역시 유성구 계룡로74번길 13-6 (봉명동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "de57566c-5b78-4f6d-ba41-e2e2bf6fd757",
+   "name": "호텔더에이치",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "de57566c-5b78-4f6d-ba41-e2e2bf6fd757"
+   ],
+   "names": [
+    "호텔더에이치"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더에이치"
+    ],
+    "matches": 1,
+    "address": "대전광역시 대덕구 신탄진동로23번길 58 (신탄진동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "5d70b046-b4a2-4bcd-bfdd-15e6ef601330",
+   "name": "망고쿠로 애견호텔",
+   "mentions_4w": 13,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "망고쿠로 애견호텔 | 대덕구 오정동 | 24시간 상주·케이지 프리, 화식 기본 제공 | 1박 25,000원~ (6kg 미만 기준)"
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "낮에는 물론 밤에도 같은 건물에 직원이 상주하며, 케이지에 가두지 않고 돌보는 것을 강조합니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "* **24시간 상주 및 케이지 프리(Cage-Free)**: 대전에서 오래 운영된 곳으로, 아이들을 좁은 호텔장에 가두지 않고 편안하게 풀어놓고 지내게 합니다."
+    }
+   ]
+  },
+  {
+   "id": "403bf5a5-8426-41a1-b74a-ab4abb83db98",
+   "name": "옐레드 애견유치원&애견호텔 대전노은점",
+   "mentions_4w": 13,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원 & 애견호텔 대전노은점",
+    "match_step": 1,
+    "address": "대전광역시 유성구 지족동로 ***, *층 (지족동)",
+    "licensed_on": "2024-11-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.388942,
+    "lon": 127.307681,
+    "nearest_vet": {
+     "name": "행복드림 동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "(참고: 대전 일반 기준 소형견 1박은 대체로 3만~5만 원 선이 흔하지만, 연휴·체중·픽업/목욕 옵션에 따라 차이가 큽니다."
+    }
+   ]
+  },
+  {
+   "id": "5ec6ae39-f514-4dad-bf14-6c02aae093f1",
+   "name": "공간페로",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "공간 페로",
+    "match_step": 1,
+    "address": "대전광역시 유성구 학하복용로 **, *층 ***, ***호 (복용동)",
+    "licensed_on": "2024-02-15",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0427197798",
+    "work_type": null,
+    "lat": 36.342529,
+    "lon": 127.313835,
+    "nearest_vet": {
+     "name": "베스트 동물병원",
+     "distance_m": 1876
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "* **프리미엄 반려동물 복합문화공간**: 전문 반려복지 전문가들이 24시간 상주하며 체계적으로 케어해 주는 프리미엄 호텔입니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "* 거리에 따른 비용 발생 여부에 따라 **호텔링 픽업 서비스**도 지원하여 이동이 편리합니다."
+    }
+   ]
+  },
+  {
+   "id": "90e0aef7-ac64-4a10-aeef-f136278d2a79",
+   "name": "클라우드 애견호텔",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "클라우드 펫 호텔",
+    "match_step": 2,
+    "address": "대전광역시 유성구 은구비로***번안길 **-**, *층 (죽동)",
+    "licensed_on": "2025-03-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.380475,
+    "lon": 127.3264,
+    "nearest_vet": {
+     "name": "노은동물병원",
+     "distance_m": 771
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19cbb0e0-f0ce-48b2-adf8-66765b036e1a",
+   "name": "대흥 스타호텔",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스타호텔"
+    ],
+    "matches": 1,
+    "address": "대전광역시 중구 대흥로158번길 46 (대흥동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "808476d4-3ec0-4fac-9ffa-c4146ed6a55e",
+   "name": "코코펫살롱&호텔",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코펫살롱&호텔",
+    "match_step": 1,
+    "address": "대전광역시 유성구 복용동로 ***-** (복용동)",
+    "licensed_on": "2024-01-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.338934,
+    "lon": 127.328583,
+    "nearest_vet": {
+     "name": "온솔 양한방 동물병원",
+     "distance_m": 866
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "567f4747-5353-4c9d-9058-c18b2e710807",
+   "name": "허그댕",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "허그댕 반려견유치원&호텔",
+    "match_step": 2,
+    "address": "대전광역시 중구 계백로****번길 **, *층 (유천동)",
+    "licensed_on": "2026-04-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.320898,
+    "lon": 127.398629,
+    "nearest_vet": {
+     "name": "마이펫 동물병원",
+     "distance_m": 269
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3a763f91-3894-4552-a03d-d97185399a82",
+   "name": "후추하우스",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "후추하우스",
+    "match_step": 1,
+    "address": "대전광역시 유성구 문화원로*번길 **, ***호 (장대동)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.357924,
+    "lon": 127.337731,
+    "nearest_vet": {
+     "name": "대한동물병원",
+     "distance_m": 382
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "| 후추하우스 | 소수 전문 케어, 24시간 상주하며 자유로운 생활 보장 | 중·소형견 전용, 최대 4마리 이하 소수 케어 |"
+    }
+   ]
+  },
+  {
+   "id": "a7accdc7-e34a-46f2-a913-6cf13572e10f",
+   "name": "놀루오숑애견유치원호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀루오숑",
+    "match_step": 2,
+    "address": "대전광역시 중구 문화로 ***, *층 (문화동)",
+    "licensed_on": "2025-01-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.31277,
+    "lon": 127.400017,
+    "nearest_vet": {
+     "name": "마이펫 동물병원",
+     "distance_m": 643
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9277dfea-d0ba-45eb-bdb4-23364ef07b8b",
+   "name": "놀러오개 애견유치원 애견호텔 대전 문지점",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 대전문지점",
+    "match_step": 1,
+    "address": "대전광역시 유성구 엑스포로***번길 **, *층 (문지동)",
+    "licensed_on": "2026-03-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.395838,
+    "lon": 127.406106,
+    "nearest_vet": {
+     "name": "아이케어 동물병원",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "543c586c-02e2-4821-9ea8-3d51df4eda2f",
+   "name": "옐레드 대전선화점",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원&애견호텔 대전선화점",
+    "match_step": 2,
+    "address": "대전광역시 중구 동서대로 ****, *, *층 (선화동)",
+    "licensed_on": "2026-08-24",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.334959,
+    "lon": 127.414242,
+    "nearest_vet": {
+     "name": "푸우동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "81ab3a7e-c92b-435f-9729-dea9d1e0d073",
+   "name": "돌봄애견카페",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "돌봄",
+    "match_step": 2,
+    "address": "대전광역시 서구 관저중로**번길 **, *층 (관저동)",
+    "licensed_on": "2019-06-07",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0425427515",
+    "work_type": null,
+    "lat": 36.297377,
+    "lon": 127.338378,
+    "nearest_vet": {
+     "name": "관저종합동물병원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "48edb3e5-1414-48cf-834c-131754b98d3b",
+   "name": "르라움 애견호텔&돌봄 유성점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "르라움 애견호텔&돌봄",
+    "match_step": 1,
+    "address": "대전광역시 유성구 원신흥로**번길 **-**, 코너빌 ***호 (원신흥동)",
+    "licensed_on": "2025-03-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.339508,
+    "lon": 127.34376,
+    "nearest_vet": {
+     "name": "예담동물병원",
+     "distance_m": 168
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be063021-c8c1-4d15-8cf8-23f0d4c34af0",
+   "name": "헤이독 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8f142055-146f-4877-9817-6b664bd68d34",
+   "name": "대전 용전 엑스와이엠",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "엑스와이엠"
+    ],
+    "matches": 1,
+    "address": "대전광역시 동구 한밭대로1314번길 5 (용전동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e9c4437e-867f-439f-9c70-f913f5d9de0f",
+   "name": "대전 파파지붕&마마펜션",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ff467872-d40a-4705-a41c-591e5306e5a0",
+   "name": "댕타운",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕타운",
+    "match_step": 1,
+    "address": "대전광역시 동구 옥천로 ***, *층 ***호 (판암동)",
+    "licensed_on": "2024-07-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.318079,
+    "lon": 127.4608,
+    "nearest_vet": {
+     "name": "가람 동물병원",
+     "distance_m": 56
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5318d8a-c257-43fd-a747-f3231ffd3f39",
+   "name": "아늑호텔 대전 유성 2호점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더휴식아늑 유성2호점"
+    ],
+    "matches": 1,
+    "address": "대전광역시 유성구 계룡로123번길 36, 지상1~6층 (봉명동)"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "유성온천역점에 이어졌으나 지점 이름이 글자까지 같은 더휴식아늑 유성2호점이 같은 유성구 봉명동에서 영업 중이다. 답에는 유성구라고만 있어 주소는 대조하지 못했다",
+    "date": "2026-12-26"
+   },
+   "quotes": []
+  },
+  {
+   "id": "8d05099b-60f0-4015-a6a5-bfdf97cf9a74",
+   "name": "우다다댕산 애견유치원&호텔 대전점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우다다댕산 애견유치원&호텔",
+    "match_step": 1,
+    "address": "대전광역시 서구 용소로**번길 **, *층 (도안동)",
+    "licensed_on": "2022-04-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.30769,
+    "lon": 127.352774,
+    "nearest_vet": {
+     "name": "24시도안동물메디컬센터",
+     "distance_m": 284
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a6c7d59b-26fb-4099-9b45-ccf85de86d21",
+   "name": "대전 에클레시아대전 (호텔)",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "762a70f7-d162-431b-ac03-cd02bbf9f2ac",
+   "name": "댕댕회관",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕회관",
+    "match_step": 1,
+    "address": "대전광역시 중구 계백로****번길 ** (유천동)",
+    "licensed_on": "2026-07-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.315348,
+    "lon": 127.400838,
+    "nearest_vet": {
+     "name": "마이펫 동물병원",
+     "distance_m": 392
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "상주"
+     ],
+     "text": "| 댕댕회관 | 넓고 쾌적한 공간, 유치원 프로그램 연계, 전문가 상주 | 다양한 크기의 견종 이용 가능, 활동량 많은 아이 추천 |"
+    }
+   ]
+  },
+  {
+   "id": "6c2f4f49-b7fd-4345-a419-b3bb1f2a11e8",
+   "name": "옐레드 애견유치원 & 애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f3fa8a00-626a-4a63-9bcd-1e46e3a5e69a",
+   "name": "피터펫 애견호텔 & 애견유치원",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "피터펫",
+    "match_step": 2,
+    "address": "대전광역시 서구 유등로 ***, *층 (탄방동)",
+    "licensed_on": "2019-09-03",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07087370707",
+    "work_type": null,
+    "lat": 36.345775,
+    "lon": 127.401397,
+    "nearest_vet": {
+     "name": "케나인동물병원",
+     "distance_m": 366
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "629a624e-2331-4b9f-ba06-61d4410b5277",
+   "name": "몽개몽개 애견호텔&애견유치원",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽개몽개",
+    "match_step": 2,
+    "address": "대전광역시 유성구 학하중앙로 ***, *층 (계산동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.341769,
+    "lon": 127.304928,
+    "nearest_vet": {
+     "name": "대전양한방동물병원",
+     "distance_m": 2048
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "216b4f07-2933-48bf-a661-a942b61874a2",
+   "name": "우다다댕산",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우다다댕산 애견유치원&호텔",
+    "match_step": 2,
+    "address": "대전광역시 서구 용소로**번길 **, *층 (도안동)",
+    "licensed_on": "2022-04-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.30769,
+    "lon": 127.352774,
+    "nearest_vet": {
+     "name": "24시도안동물메디컬센터",
+     "distance_m": 284
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8fdb52c7-9642-4981-be1c-c39fe50f4e54",
+   "name": "쿠쿠펫",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿠쿠펫(KOOKOOPET)",
+    "match_step": 1,
+    "address": "대전광역시 유성구 봉명로 **-*, *층 (원신흥동)",
+    "licensed_on": "2019-07-29",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-12-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.342387,
+    "lon": 127.342726,
+    "nearest_vet": {
+     "name": "도안 ECO 종합동물병원",
+     "distance_m": 245
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "7bc6bb5d-2ed6-4519-82d6-71dcf176daae",
+   "name": "퍼피루스",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼피루스",
+    "match_step": 1,
+    "address": "대전광역시 동구 새울로 ** (용운동)",
+    "licensed_on": "2020-10-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.326134,
+    "lon": 127.461493,
+    "nearest_vet": {
+     "name": "미래동물병원",
+     "distance_m": 592
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6ac5093f-7488-45ef-95b1-4521b7fc52c9",
+   "name": "강아지왈츠",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지왈츠",
+    "match_step": 1,
+    "address": "대전광역시 서구 계룡로***번길 **, *층 (둔산동)",
+    "licensed_on": "2018-11-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.348721,
+    "lon": 127.382186,
+    "nearest_vet": {
+     "name": "타임동물메디컬센터",
+     "distance_m": 360
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a2ad20c6-a6e1-483f-bc50-aec4ea5a087a",
+   "name": "강아지왈츠 애견유치원·호텔",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지왈츠",
+    "match_step": 2,
+    "address": "대전광역시 서구 계룡로***번길 **, *층 (둔산동)",
+    "licensed_on": "2018-11-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.348721,
+    "lon": 127.382186,
+    "nearest_vet": {
+     "name": "타임동물메디컬센터",
+     "distance_m": 360
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "36a4aed1-0a1b-45a7-8a48-41c343aa6038",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "47453f60-1816-4fb4-b88a-72032d3da090",
+   "name": "놀루오숑",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀루오숑",
+    "match_step": 1,
+    "address": "대전광역시 중구 문화로 ***, *층 (문화동)",
+    "licensed_on": "2025-01-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.31277,
+    "lon": 127.400017,
+    "nearest_vet": {
+     "name": "마이펫 동물병원",
+     "distance_m": 643
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "실내 공간과 루프탑을 운영하고, **24시 상주 호텔**이라고 안내돼 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "다만 게시된 운영시간과 24시 상주 안내가 함께 있으니, **밤샘 상주 방식과 실제 요금은 예약 전에 확인**하세요."
+    }
+   ]
+  },
+  {
+   "id": "5a39c8a3-d6a9-41fc-ac2d-2358a067b3bb",
+   "name": "멍뜰",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍뜰",
+    "match_step": 1,
+    "address": "대전광역시 동구 대전로 *** (인동)",
+    "licensed_on": "2025-09-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.321453,
+    "lon": 127.438212,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "50405b13-6414-4181-9b18-f9d99eb6a2a3",
+   "name": "몽개몽개",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽개몽개",
+    "match_step": 1,
+    "address": "대전광역시 유성구 학하중앙로 ***, *층 (계산동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.341769,
+    "lon": 127.304928,
+    "nearest_vet": {
+     "name": "대전양한방동물병원",
+     "distance_m": 2048
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "02b658b5-ed40-46b7-826a-60042b83df0c",
+   "name": "발리애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5c4ff039-7d97-4aeb-a5cc-b817d2c5cd5a",
+   "name": "베이비댕 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "베이비댕",
+    "match_step": 2,
+    "address": "대전광역시 서구 구봉산북로*번길 **-*, *~*층 (관저동)",
+    "licensed_on": "2022-09-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.296463,
+    "lon": 127.322734,
+    "nearest_vet": {
+     "name": "도드람양돈협동조합동물병원",
+     "distance_m": 182
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "702d9463-2ece-49dc-9841-8db4e4f854be",
+   "name": "숲멍 애견유치원&호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "숲멍",
+    "match_step": 2,
+    "address": "대전광역시 유성구 상대동로 **, *층 (상대동)",
+    "licensed_on": "2023-04-11",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.347314,
+    "lon": 127.339157,
+    "nearest_vet": {
+     "name": "슈슈 동물병원",
+     "distance_m": 342
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4ac278f8-96bf-41ed-9027-15b178539640",
+   "name": "아늑호텔 대전 유성점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "대전 아늑호텔 유성온천역점"
+    ],
+    "matches": 1,
+    "address": "대전광역시 유성구 계룡로74번길 13-6 (봉명동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aeabcdf5-276f-41aa-8bc8-a8d6a22545a3",
+   "name": "쥬쥬애견",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ceaf485b-b95f-441e-bac6-d01765030a47",
+   "name": "피터펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "피터펫",
+    "match_step": 1,
+    "address": "대전광역시 서구 유등로 ***, *층 (탄방동)",
+    "licensed_on": "2019-09-03",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07087370707",
+    "work_type": null,
+    "lat": 36.345775,
+    "lon": 127.401397,
+    "nearest_vet": {
+     "name": "케나인동물병원",
+     "distance_m": 366
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bbe82a7b-15bf-4da7-af64-f5a842104858",
+   "name": "헤이독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "예약 전에는 **야간 상주 여부, 혼자 쉬는 공간, CCTV 확인 방법, 응급 시 병원 이동, 예방접종·체중·성향 제한, 추가 시간 요금**을 물어보세요."
+    }
+   ]
+  },
+  {
+   "id": "de57566c-5b78-4f6d-ba41-e2e2bf6fd757",
+   "name": "호텔더에이치",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더에이치"
+    ],
+    "matches": 1,
+    "address": "대전광역시 대덕구 신탄진동로23번길 58 (신탄진동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "*   호텔더에이치 대덕구는 대형견 동반이 가능하며, 개인 마당, 애견 운동장, 수영장 등의 시설을 갖춘 애견동반 숙소입니다.[4]"
+    }
+   ]
+  }
+ ]
+}

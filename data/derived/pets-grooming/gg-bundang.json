@@ -1,0 +1,2725 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-bundang",
+  "name": "성남시 분당구",
+  "address_prefixes": [
+   "경기도 성남시 분당구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-bundang",
+  "text": "분당 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 37,
+  "registered_open": 31,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 6,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 3,
+   "not_business": 1,
+   "unverified": 2
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 29,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 3,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 31,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 3
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 2,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "68b8fc5e-8cab-4e8f-b93b-2ccb5dd7a931",
+   "name": "개운한댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68b8fc5e-8cab-4e8f-b93b-2ccb5dd7a931"
+   ],
+   "names": [
+    "개운한댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개운한댕",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교대장로*길 **, ***동 지*층 ***호 (대장동, 힐스테이트 판교 엘포레 A*BL)",
+    "licensed_on": "2026-03-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "45751934-9644-4e10-84c2-d5f43ea11e50",
+   "name": "그루밍 루니",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "45751934-9644-4e10-84c2-d5f43ea11e50"
+   ],
+   "names": [
+    "그루밍 루니"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 루니",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 미금로 ***, *층 ***호 (금곡동, 청솔마을)",
+    "licensed_on": "2023-05-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.352441,
+    "lon": 127.110134,
+    "nearest_vet": {
+     "name": "미금리즌동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "63580db4-a105-4951-9b94-3bf058995510",
+   "name": "나비살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "63580db4-a105-4951-9b94-3bf058995510"
+   ],
+   "names": [
+    "나비살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "나비살롱",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 내정로***번길 **-**, *층 (정자동)",
+    "licensed_on": "2024-01-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.373414,
+    "lon": 127.11266,
+    "nearest_vet": {
+     "name": "빌리브동물병원",
+     "distance_m": 260
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "650f0928-6a4e-4c16-bd15-79f9c584e605",
+   "name": "다듬다듬",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "650f0928-6a4e-4c16-bd15-79f9c584e605"
+   ],
+   "names": [
+    "다듬다듬"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다듬다듬",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 성남대로***번길 **, 동산쇼핑몰 ***호 (이매동)",
+    "licensed_on": "2024-05-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.399502,
+    "lon": 127.12257,
+    "nearest_vet": {
+     "name": "아름동물병원",
+     "distance_m": 21
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e37aefe-2046-427f-aecb-0569b4b4d146",
+   "name": "더스타일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3e37aefe-2046-427f-aecb-0569b4b4d146"
+   ],
+   "names": [
+    "더스타일"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더스타일",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 동판교로**번길 * (백현동)",
+    "licensed_on": "2018-05-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180162079",
+    "work_type": null,
+    "lat": 37.387347,
+    "lon": 127.114573,
+    "nearest_vet": {
+     "name": "백현 동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d4b9e436-18eb-478c-99ef-9d1b90103b45",
+   "name": "랩독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d4b9e436-18eb-478c-99ef-9d1b90103b45"
+   ],
+   "names": [
+    "랩독"
+   ],
+   "mentions_4w": 15,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "랩독",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 미금일로**번길 **, ***호 (구미동)",
+    "licensed_on": "2018-07-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317130542",
+    "work_type": null,
+    "lat": 37.347402,
+    "lon": 127.110064,
+    "nearest_vet": {
+     "name": "365동물병원 분당점",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "50b22b16-09ee-4ab8-9f86-6b373fbc0c43",
+   "name": "루체펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "50b22b16-09ee-4ab8-9f86-6b373fbc0c43"
+   ],
+   "names": [
+    "루체펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루체펫",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 내정로***번길 **, 금산프라자빌딩 *층 ***호 (수내동)",
+    "licensed_on": "2025-03-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370374,
+    "lon": 127.12261,
+    "nearest_vet": {
+     "name": "분당헤르쯔 동물병원",
+     "distance_m": 102
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3a340789-7349-4480-87e6-3e8e02fd1c41",
+   "name": "몽글몽글",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3a340789-7349-4480-87e6-3e8e02fd1c41"
+   ],
+   "names": [
+    "몽글몽글"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글몽글",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 장미로 ***, *동 ****호 (야탑동, 장미마을)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.415571,
+    "lon": 127.13,
+    "nearest_vet": {
+     "name": "아이펫동물병원",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2887aded-fb08-4dc7-9afc-b3d1ec0a9266",
+   "name": "몽트라슈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2887aded-fb08-4dc7-9afc-b3d1ec0a9266"
+   ],
+   "names": [
+    "몽트라슈"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽트라슈",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 느티로**번길 **, ***호 (정자동)",
+    "licensed_on": "2026-01-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370713,
+    "lon": 127.111813,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6bc52c29-efea-4eff-bbf4-b0f9b7cc7d90",
+   "name": "버블버블",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6bc52c29-efea-4eff-bbf4-b0f9b7cc7d90",
+    "4ff17b70-054d-44c6-ac59-ab1b181a36cf"
+   ],
+   "names": [
+    "버블버블",
+    "버블버블애견샵"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블버블 애견샵",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 동판교로**번길 *-*, *층 (백현동)",
+    "licensed_on": "2019-03-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316055382",
+    "work_type": null,
+    "lat": 37.387325,
+    "lon": 127.115196,
+    "nearest_vet": {
+     "name": "힐링힐스 동물 치과병원",
+     "distance_m": 25
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b039cfc5-5b40-486a-a9be-7d2e825c47d7",
+   "name": "뽀독뽀독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b039cfc5-5b40-486a-a9be-7d2e825c47d7"
+   ],
+   "names": [
+    "뽀독뽀독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀독뽀독",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 구미로 ***, 건우스포츠프라자 B**-*호 (구미동)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339746,
+    "lon": 127.122118,
+    "nearest_vet": {
+     "name": "나라 동물병원",
+     "distance_m": 538
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ee38618a-1ba9-4692-90f9-d2682bae09c4",
+   "name": "뽀벨그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ee38618a-1ba9-4692-90f9-d2682bae09c4"
+   ],
+   "names": [
+    "뽀벨그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀벨그루밍",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 중앙공원로**번길 **, 서현파크플라자 *층 ***호 (서현동)",
+    "licensed_on": "2023-12-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.38309,
+    "lon": 127.125488,
+    "nearest_vet": {
+     "name": "서현동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6f287ac7-563f-478a-9b07-fd9025b48b68",
+   "name": "살랑살랑 펫미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6f287ac7-563f-478a-9b07-fd9025b48b68"
+   ],
+   "names": [
+    "살랑살랑 펫미용"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살랑살랑 펫미용",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 정자로**번길 **, 한라프라자 *층 ***호 (정자동)",
+    "licensed_on": "2025-05-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.362467,
+    "lon": 127.113508,
+    "nearest_vet": {
+     "name": "상록 동물병원",
+     "distance_m": 76
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3925dc51-3db4-4386-93c4-9f7607a61f4e",
+   "name": "살롱드보떼",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3925dc51-3db4-4386-93c4-9f7607a61f4e"
+   ],
+   "names": [
+    "살롱드보떼"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드보떼",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교역로*번길 * (백현동)",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.38414,
+    "lon": 127.112758,
+    "nearest_vet": {
+     "name": "365동판교동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bcdd6325-4fe3-4c87-845f-3fdeba756aa6",
+   "name": "셀린펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bcdd6325-4fe3-4c87-845f-3fdeba756aa6"
+   ],
+   "names": [
+    "셀린펫살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "셀린 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교역로*번길 *-*, *층 ***호 (백현동)",
+    "licensed_on": "2023-10-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.384354,
+    "lon": 127.11244,
+    "nearest_vet": {
+     "name": "365동판교동물병원",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ef38672c-a201-4e70-b0ce-4999647955c9",
+   "name": "아띠아띠",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ef38672c-a201-4e70-b0ce-4999647955c9"
+   ],
+   "names": [
+    "아띠아띠"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아띠아띠",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 양현로 ***, ***호 (야탑동, 매화마을 아파트)",
+    "licensed_on": "2023-04-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.415173,
+    "lon": 127.1385,
+    "nearest_vet": {
+     "name": "젠(Gen)동물병원",
+     "distance_m": 318
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2000fe4b-e1b5-46ba-84bb-01d4c44973dc",
+   "name": "아로메리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2000fe4b-e1b5-46ba-84bb-01d4c44973dc"
+   ],
+   "names": [
+    "아로메리"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아로메리",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 불정로***번길 *, *층 (서현동)",
+    "licensed_on": "2020-07-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.376107,
+    "lon": 127.140457,
+    "nearest_vet": {
+     "name": "서울종합동물병원",
+     "distance_m": 372
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9228e9ac-55d4-4e6d-86b5-0db8f156893e",
+   "name": "아리카 펫 살롱 분당점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9228e9ac-55d4-4e6d-86b5-0db8f156893e"
+   ],
+   "names": [
+    "아리카 펫 살롱 분당점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아리카 펫 살롱 분당점",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 대왕판교로***번길 **, 판교푸르지오월드마크 *층 **호 (삼평동)",
+    "licensed_on": "2021-07-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.395522,
+    "lon": 127.113649,
+    "nearest_vet": {
+     "name": "정자현대동물병원",
+     "distance_m": 440
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6d63f1e1-57d6-400a-aec9-14452595abf2",
+   "name": "애니테티카",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6d63f1e1-57d6-400a-aec9-14452595abf2"
+   ],
+   "names": [
+    "애니테티카"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "애니테티카",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 궁내로 ** (궁내동)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.369806,
+    "lon": 127.096256,
+    "nearest_vet": {
+     "name": "한별피그크리닉",
+     "distance_m": 769
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5d061f70-ef45-4f2d-a73f-d949287ac280",
+   "name": "율무네 강아지 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5d061f70-ef45-4f2d-a73f-d949287ac280"
+   ],
+   "names": [
+    "율무네 강아지 미용실"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "율무네",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 양현로**번길 *, 대명프라자 *층 ***호 (이매동)",
+    "licensed_on": "2023-03-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391868,
+    "lon": 127.125424,
+    "nearest_vet": {
+     "name": "분당우리동물의료센터",
+     "distance_m": 105
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "741a0aa3-786f-4185-9603-2d477bc40bca",
+   "name": "쵸코네묭실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "741a0aa3-786f-4185-9603-2d477bc40bca"
+   ],
+   "names": [
+    "쵸코네묭실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쵸코네묭실",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교로 ***, 삼성코아 *층 *호 (야탑동)",
+    "licensed_on": "2022-07-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.405762,
+    "lon": 127.121958,
+    "nearest_vet": {
+     "name": "수아동물병원",
+     "distance_m": 143
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cfd54d4d-c4af-42e7-aa59-a5985d1fff98",
+   "name": "페이보릿",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "cfd54d4d-c4af-42e7-aa59-a5985d1fff98"
+   ],
+   "names": [
+    "페이보릿"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 뷰티샵 페이보릿",
+    "match_step": 4,
+    "address": "경기도 성남시 분당구 분당로***번길 *, *층 (분당동)",
+    "licensed_on": "2026-04-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.367232,
+    "lon": 127.141346,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e397ce05-1425-4fe9-91ed-03667f7815f2",
+   "name": "펫그루밍샵 몽슈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e397ce05-1425-4fe9-91ed-03667f7815f2"
+   ],
+   "names": [
+    "펫그루밍샵 몽슈"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽슈 펫그루밍샵",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 서현로***번길 *, *층 (분당동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317061331",
+    "work_type": null,
+    "lat": 37.374592,
+    "lon": 127.145604,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 544
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "00b4a79b-0067-48dd-82c8-6f656633a622",
+   "name": "펫사랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "00b4a79b-0067-48dd-82c8-6f656633a622"
+   ],
+   "names": [
+    "펫사랑"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫사랑",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 벌말로**번길 **-*, ***호 (야탑동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.412428,
+    "lon": 127.136455,
+    "nearest_vet": {
+     "name": "야탑서울동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "63024cda-3f78-4be2-8d4b-1385ae0355c8",
+   "name": "펫살롱모우",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "63024cda-3f78-4be2-8d4b-1385ae0355c8"
+   ],
+   "names": [
+    "펫살롱모우"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫살롱모우",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 서판교로**번길 *-*, ***호 (판교동)",
+    "licensed_on": "2018-04-09",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316269975",
+    "work_type": null,
+    "lat": 37.391231,
+    "lon": 127.098406,
+    "nearest_vet": {
+     "name": "판교 P&P 동물병원",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "14c0ef32-1d95-4e80-9758-70048251055c",
+   "name": "포푸치",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "14c0ef32-1d95-4e80-9758-70048251055c"
+   ],
+   "names": [
+    "포푸치"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포푸치(POPUCHEE)",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교로**번길 *-*, ***호 (운중동)",
+    "licensed_on": "2026-04-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.390149,
+    "lon": 127.084305,
+    "nearest_vet": {
+     "name": "정원 양한방동물병원",
+     "distance_m": 412
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c08e0257-c481-4edc-ac87-848e598d9cf3",
+   "name": "하울팟 케어클럽 (분당서현점)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c08e0257-c481-4edc-ac87-848e598d9cf3",
+    "18c764a8-b08b-4c91-afdf-9218bf953449"
+   ],
+   "names": [
+    "하울팟 케어클럽 (분당서현점)",
+    "하울팟 케어클럽"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하울팟 케어클럽(분당서현점)",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 서현로 ***, 지층 (서현동)",
+    "licensed_on": "2023-05-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316041106",
+    "work_type": null,
+    "lat": 37.384532,
+    "lon": 127.129418,
+    "nearest_vet": {
+     "name": "미래동물의료센터",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "c7e5aee6-69be-4834-b4c2-382a8f009edb",
+   "name": "한결강아지미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c7e5aee6-69be-4834-b4c2-382a8f009edb"
+   ],
+   "names": [
+    "한결강아지미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "한결강아지미용실",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 운중로 ***, 경창빌딩 ***호 (운중동)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391868,
+    "lon": 127.078936,
+    "nearest_vet": {
+     "name": "수 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "952d2336-250e-4928-94eb-3f913e5e6c89",
+   "name": "헬로우버디 분당점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "952d2336-250e-4928-94eb-3f913e5e6c89"
+   ],
+   "names": [
+    "헬로우버디 분당점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "헬로우버디 그루밍센터 분당점",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 돌마로***번길 *-*, *층 (서현동)",
+    "licensed_on": "2024-06-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.379432,
+    "lon": 127.137401,
+    "nearest_vet": {
+     "name": "우성동물병원",
+     "distance_m": 443
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "54ebe586-7568-4ccc-93ee-2b7c8a583298",
+   "name": "꼬숲내",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "54ebe586-7568-4ccc-93ee-2b7c8a583298"
+   ],
+   "names": [
+    "꼬숲내"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "성남시 수정구",
+    "name": "꼬숲내",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 성남시 수정구 위례광장로 ***, 위례 한화 오벨리스크 센트럴스퀘어 *층 ****호 (창곡동)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "ea4d3497-e761-4ced-9e5b-023d7b469292",
+   "name": "소미살롱",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "ea4d3497-e761-4ced-9e5b-023d7b469292"
+   ],
+   "names": [
+    "소미살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "성남시 수정구",
+    "name": "소미살롱",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 성남시 수정구 시민로***번길 **-*, ***호 (태평동)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "2b59c8c7-3513-42b3-a426-8cac5c9f5e04",
+   "name": "장독",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "2b59c8c7-3513-42b3-a426-8cac5c9f5e04"
+   ],
+   "names": [
+    "장독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "성남시 수정구",
+    "name": "장독",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 성남시 수정구 위례광장로 ***, 위례 한화 오벨리스크 센트럴스퀘어 *층 ****호 (창곡동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "d4b9e436-18eb-478c-99ef-9d1b90103b45",
+   "name": "랩독",
+   "mentions_4w": 15,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "랩독",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 미금일로**번길 **, ***호 (구미동)",
+    "licensed_on": "2018-07-03",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317130542",
+    "work_type": null,
+    "lat": 37.347402,
+    "lon": 127.110064,
+    "nearest_vet": {
+     "name": "365동물병원 분당점",
+     "distance_m": 173
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견",
+      "픽업"
+     ],
+     "text": "- 제공 서비스로 가위컷전문, 탄산스파, 대형견목욕, 월관리프로그램, 픽업서비스 등이 소개되어 있습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "미용샵을 고를 때는 오픈형/CCTV 여부, 대기 케이지 대신 분리 케어·단독 예약 여부, 털 엉킴·피부 민감도에 따른 추가금 기준을 먼저 확인해 보시면 실패 확률을 줄일 수 있어요."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견",
+      "픽업"
+     ],
+     "text": "대형견 목욕이나 픽업이 필요하면 참고할 만합니다."
+    }
+   ]
+  },
+  {
+   "id": "6f287ac7-563f-478a-9b07-fd9025b48b68",
+   "name": "살랑살랑 펫미용",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살랑살랑 펫미용",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 정자로**번길 **, 한라프라자 *층 ***호 (정자동)",
+    "licensed_on": "2025-05-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.362467,
+    "lon": 127.113508,
+    "nearest_vet": {
+     "name": "상록 동물병원",
+     "distance_m": 76
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "affde97c-d982-4685-ad5c-946fc9a87229",
+   "name": "이바우펫 분당애견미용학원",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5d061f70-ef45-4f2d-a73f-d949287ac280",
+   "name": "율무네 강아지 미용실",
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "율무네",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 양현로**번길 *, 대명프라자 *층 ***호 (이매동)",
+    "licensed_on": "2023-03-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391868,
+    "lon": 127.125424,
+    "nearest_vet": {
+     "name": "분당우리동물의료센터",
+     "distance_m": 105
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6bc52c29-efea-4eff-bbf4-b0f9b7cc7d90",
+   "name": "버블버블",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블버블 애견샵",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 동판교로**번길 *-*, *층 (백현동)",
+    "licensed_on": "2019-03-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316055382",
+    "work_type": null,
+    "lat": 37.387325,
+    "lon": 127.115196,
+    "nearest_vet": {
+     "name": "힐링힐스 동물 치과병원",
+     "distance_m": 25
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2000fe4b-e1b5-46ba-84bb-01d4c44973dc",
+   "name": "아로메리",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아로메리",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 불정로***번길 *, *층 (서현동)",
+    "licensed_on": "2020-07-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.376107,
+    "lon": 127.140457,
+    "nearest_vet": {
+     "name": "서울종합동물병원",
+     "distance_m": 372
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63580db4-a105-4951-9b94-3bf058995510",
+   "name": "나비살롱",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "나비살롱",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 내정로***번길 **-**, *층 (정자동)",
+    "licensed_on": "2024-01-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.373414,
+    "lon": 127.11266,
+    "nearest_vet": {
+     "name": "빌리브동물병원",
+     "distance_m": 260
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bcdd6325-4fe3-4c87-845f-3fdeba756aa6",
+   "name": "셀린펫살롱",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "셀린 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교역로*번길 *-*, *층 ***호 (백현동)",
+    "licensed_on": "2023-10-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.384354,
+    "lon": 127.11244,
+    "nearest_vet": {
+     "name": "365동판교동물병원",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "* **셀린펫살롱** (판교 백현동): 100% 사전 예약제로 한 타임에 한 아이만 집중 케어하는 프라이빗 가위컷 전문 샵으로 알려져 있습니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "* *이외에도 분당 각 동(정자동, 서현동 등)마다 아이들의 스트레스를 줄여주는 **1인 미용실**이나 **오픈형 유리창 구조의 샵**들이 많으므로, 거주하시는 동네 근처의 '1인 예약제 미용실' 위주로 네이버 리뷰를 살펴보시는 것을 추천합니다.*"
+    }
+   ]
+  },
+  {
+   "id": "22934f7f-cd27-40a1-8048-b2daaacfa922",
+   "name": "프랑소와펫 판교점",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c08e0257-c481-4edc-ac87-848e598d9cf3",
+   "name": "하울팟 케어클럽 (분당서현점)",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하울팟 케어클럽(분당서현점)",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 서현로 ***, 지층 (서현동)",
+    "licensed_on": "2023-05-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316041106",
+    "work_type": null,
+    "lat": 37.384532,
+    "lon": 127.129418,
+    "nearest_vet": {
+     "name": "미래동물의료센터",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e37aefe-2046-427f-aecb-0569b4b4d146",
+   "name": "더스타일",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더스타일",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 동판교로**번길 * (백현동)",
+    "licensed_on": "2018-05-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180162079",
+    "work_type": null,
+    "lat": 37.387347,
+    "lon": 127.114573,
+    "nearest_vet": {
+     "name": "백현 동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **더스타일 — 백현동**: 가위컷 중심으로 소개되어 있고 대형견 미용도 안내해요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "**후기 수를 우선 보면 율무네**, 판교 쪽에서 찾거나 주차가 중요하면 **포푸치**, **가위컷·대형견 미용**을 원하면 **더스타일**부터 문의해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "3a340789-7349-4480-87e6-3e8e02fd1c41",
+   "name": "몽글몽글",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글몽글",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 장미로 ***, *동 ****호 (야탑동, 장미마을)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.415571,
+    "lon": 127.13,
+    "nearest_vet": {
+     "name": "아이펫동물병원",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ef38672c-a201-4e70-b0ce-4999647955c9",
+   "name": "아띠아띠",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아띠아띠",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 양현로 ***, ***호 (야탑동, 매화마을 아파트)",
+    "licensed_on": "2023-04-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.415173,
+    "lon": 127.1385,
+    "nearest_vet": {
+     "name": "젠(Gen)동물병원",
+     "distance_m": 318
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4ff17b70-054d-44c6-ac59-ab1b181a36cf",
+   "name": "버블버블애견샵",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블버블 애견샵",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 동판교로**번길 *-*, *층 (백현동)",
+    "licensed_on": "2019-03-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316055382",
+    "work_type": null,
+    "lat": 37.387325,
+    "lon": 127.115196,
+    "nearest_vet": {
+     "name": "힐링힐스 동물 치과병원",
+     "distance_m": 25
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9228e9ac-55d4-4e6d-86b5-0db8f156893e",
+   "name": "아리카 펫 살롱 분당점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아리카 펫 살롱 분당점",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 대왕판교로***번길 **, 판교푸르지오월드마크 *층 **호 (삼평동)",
+    "licensed_on": "2021-07-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.395522,
+    "lon": 127.113649,
+    "nearest_vet": {
+     "name": "정자현대동물병원",
+     "distance_m": 440
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14c0ef32-1d95-4e80-9758-70048251055c",
+   "name": "포푸치",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포푸치(POPUCHEE)",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교로**번길 *-*, ***호 (운중동)",
+    "licensed_on": "2026-04-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.390149,
+    "lon": 127.084305,
+    "nearest_vet": {
+     "name": "정원 양한방동물병원",
+     "distance_m": 412
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "**후기 수를 우선 보면 율무네**, 판교 쪽에서 찾거나 주차가 중요하면 **포푸치**, **가위컷·대형견 미용**을 원하면 **더스타일**부터 문의해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "45751934-9644-4e10-84c2-d5f43ea11e50",
+   "name": "그루밍 루니",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 루니",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 미금로 ***, *층 ***호 (금곡동, 청솔마을)",
+    "licensed_on": "2023-05-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.352441,
+    "lon": 127.110134,
+    "nearest_vet": {
+     "name": "미금리즌동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2887aded-fb08-4dc7-9afc-b3d1ec0a9266",
+   "name": "몽트라슈",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽트라슈",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 느티로**번길 **, ***호 (정자동)",
+    "licensed_on": "2026-01-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370713,
+    "lon": 127.111813,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 202
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ee38618a-1ba9-4692-90f9-d2682bae09c4",
+   "name": "뽀벨그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀벨그루밍",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 중앙공원로**번길 **, 서현파크플라자 *층 ***호 (서현동)",
+    "licensed_on": "2023-12-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.38309,
+    "lon": 127.125488,
+    "nearest_vet": {
+     "name": "서현동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cfd54d4d-c4af-42e7-aa59-a5985d1fff98",
+   "name": "페이보릿",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 뷰티샵 페이보릿",
+    "match_step": 4,
+    "address": "경기도 성남시 분당구 분당로***번길 *, *층 (분당동)",
+    "licensed_on": "2026-04-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.367232,
+    "lon": 127.141346,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e397ce05-1425-4fe9-91ed-03667f7815f2",
+   "name": "펫그루밍샵 몽슈",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽슈 펫그루밍샵",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 서현로***번길 *, *층 (분당동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317061331",
+    "work_type": null,
+    "lat": 37.374592,
+    "lon": 127.145604,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 544
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63024cda-3f78-4be2-8d4b-1385ae0355c8",
+   "name": "펫살롱모우",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫살롱모우",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 서판교로**번길 *-*, ***호 (판교동)",
+    "licensed_on": "2018-04-09",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316269975",
+    "work_type": null,
+    "lat": 37.391231,
+    "lon": 127.098406,
+    "nearest_vet": {
+     "name": "판교 P&P 동물병원",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c7e5aee6-69be-4834-b4c2-382a8f009edb",
+   "name": "한결강아지미용실",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "한결강아지미용실",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 운중로 ***, 경창빌딩 ***호 (운중동)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.391868,
+    "lon": 127.078936,
+    "nearest_vet": {
+     "name": "수 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68b8fc5e-8cab-4e8f-b93b-2ccb5dd7a931",
+   "name": "개운한댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개운한댕",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교대장로*길 **, ***동 지*층 ***호 (대장동, 힐스테이트 판교 엘포레 A*BL)",
+    "licensed_on": "2026-03-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "54ebe586-7568-4ccc-93ee-2b7c8a583298",
+   "name": "꼬숲내",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "성남시 수정구",
+    "name": "꼬숲내",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 성남시 수정구 위례광장로 ***, 위례 한화 오벨리스크 센트럴스퀘어 *층 ****호 (창곡동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "650f0928-6a4e-4c16-bd15-79f9c584e605",
+   "name": "다듬다듬",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다듬다듬",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 성남대로***번길 **, 동산쇼핑몰 ***호 (이매동)",
+    "licensed_on": "2024-05-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.399502,
+    "lon": 127.12257,
+    "nearest_vet": {
+     "name": "아름동물병원",
+     "distance_m": 21
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "50b22b16-09ee-4ab8-9f86-6b373fbc0c43",
+   "name": "루체펫",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루체펫",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 내정로***번길 **, 금산프라자빌딩 *층 ***호 (수내동)",
+    "licensed_on": "2025-03-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370374,
+    "lon": 127.12261,
+    "nearest_vet": {
+     "name": "분당헤르쯔 동물병원",
+     "distance_m": 102
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b039cfc5-5b40-486a-a9be-7d2e825c47d7",
+   "name": "뽀독뽀독",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀독뽀독",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 구미로 ***, 건우스포츠프라자 B**-*호 (구미동)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339746,
+    "lon": 127.122118,
+    "nearest_vet": {
+     "name": "나라 동물병원",
+     "distance_m": 538
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3925dc51-3db4-4386-93c4-9f7607a61f4e",
+   "name": "살롱드보떼",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드보떼",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교역로*번길 * (백현동)",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.38414,
+    "lon": 127.112758,
+    "nearest_vet": {
+     "name": "365동판교동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ea4d3497-e761-4ced-9e5b-023d7b469292",
+   "name": "소미살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "성남시 수정구",
+    "name": "소미살롱",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 성남시 수정구 시민로***번길 **-*, ***호 (태평동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6d63f1e1-57d6-400a-aec9-14452595abf2",
+   "name": "애니테티카",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "애니테티카",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 궁내로 ** (궁내동)",
+    "licensed_on": "2024-05-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.369806,
+    "lon": 127.096256,
+    "nearest_vet": {
+     "name": "한별피그크리닉",
+     "distance_m": 769
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2b59c8c7-3513-42b3-a426-8cac5c9f5e04",
+   "name": "장독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "성남시 수정구",
+    "name": "장독",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 성남시 수정구 위례광장로 ***, 위례 한화 오벨리스크 센트럴스퀘어 *층 ****호 (창곡동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "741a0aa3-786f-4185-9603-2d477bc40bca",
+   "name": "쵸코네묭실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쵸코네묭실",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 판교로 ***, 삼성코아 *층 *호 (야탑동)",
+    "licensed_on": "2022-07-07",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.405762,
+    "lon": 127.121958,
+    "nearest_vet": {
+     "name": "수아동물병원",
+     "distance_m": 143
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "00b4a79b-0067-48dd-82c8-6f656633a622",
+   "name": "펫사랑",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫사랑",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 벌말로**번길 **-*, ***호 (야탑동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.412428,
+    "lon": 127.136455,
+    "nearest_vet": {
+     "name": "야탑서울동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "18c764a8-b08b-4c91-afdf-9218bf953449",
+   "name": "하울팟 케어클럽",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하울팟 케어클럽(분당서현점)",
+    "match_step": 1,
+    "address": "경기도 성남시 분당구 서현로 ***, 지층 (서현동)",
+    "licensed_on": "2023-05-02",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0316041106",
+    "work_type": null,
+    "lat": 37.384532,
+    "lon": 127.129418,
+    "nearest_vet": {
+     "name": "미래동물의료센터",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "952d2336-250e-4928-94eb-3f913e5e6c89",
+   "name": "헬로우버디 분당점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "헬로우버디 그루밍센터 분당점",
+    "match_step": 2,
+    "address": "경기도 성남시 분당구 돌마로***번길 *-*, *층 (서현동)",
+    "licensed_on": "2024-06-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.379432,
+    "lon": 127.137401,
+    "nearest_vet": {
+     "name": "우성동물병원",
+     "distance_m": 443
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

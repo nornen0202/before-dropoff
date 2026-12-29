@@ -1,0 +1,18 @@
+---
+// 두 업종을 오가는 작은 이름표. 갈 곳이 있는 업종만 넘긴다.
+import { KINDS, type Kind } from '../lib/data.ts';
+
+interface Props { links: { kind: Kind; href: string }[]; now?: Kind }
+const { links, now } = Astro.props;
+---
+<nav aria-label="맡기는 일">
+  {links.map(({ kind, href }) => <a class={kind} href={href} aria-current={kind === now ? 'page' : undefined}>{KINDS[kind].choice}</a>)}
+</nav>
+
+<style>
+  nav { display: flex; gap: .5rem; margin-bottom: .4rem; }
+  a { display: inline-flex; align-items: center; min-height: 46px; padding: .3em 1.1em; background: var(--tongue-soft); border-radius: 20px 20px 8px 8px; color: var(--strap-deep); font-weight: 700; }
+  .grooming { padding-bottom: 10px; border-radius: 20px 20px 0 0; mask: linear-gradient(#000 0 0) top / 100% calc(100% - 7px) no-repeat, linear-gradient(90deg, transparent 22%, #000 22% 78%, transparent 78%) bottom / 9px 8px round no-repeat; }
+  .grooming:focus-visible { mask: none; }
+  a[aria-current] { background: var(--tongue); color: var(--ink); text-decoration: none; }
+</style>

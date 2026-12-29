@@ -1,0 +1,3217 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "wonju",
+  "name": "원주시",
+  "address_prefixes": [
+   "강원특별자치도 원주시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--wonju",
+  "text": "원주 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 54,
+  "registered_open": 30,
+  "registered_not_open": 3,
+  "other_pet_license": 1,
+  "not_in_ledger": 20,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 5,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 14
+  },
+  "partial": {
+   "registered_open": 6,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 1,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 1,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 25,
+  "registered_not_open": 3,
+  "other_pet_license": 1,
+  "human_lodging": 5,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 30,
+   "registered_not_open": 3,
+   "other_pet_license": 1,
+   "human_lodging": 5,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 1
+ },
+ "places": [
+  {
+   "id": "f49bbb52-17d2-4472-bdea-cceefd2f744c",
+   "name": "감자국댕치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f49bbb52-17d2-4472-bdea-cceefd2f744c",
+    "7b35480f-955d-4a21-97c2-982f7e295dfc"
+   ],
+   "names": [
+    "감자국댕치원",
+    "감자국댕치원 강아지유치원 애견유치원 강아지호텔 애견호텔"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "감자국댕치원",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 배울로 **, 팰렉스골드 *층 ***호 (반곡동)",
+    "licensed_on": "2023-07-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.324619,
+    "lon": 127.97826,
+    "nearest_vet": {
+     "name": "패밀리동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b5ffc0cf-318f-499a-8663-f924653f6ad9",
+   "name": "강아지집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b5ffc0cf-318f-499a-8663-f924653f6ad9"
+   ],
+   "names": [
+    "강아지집"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지집",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 천사로 ***(일산동)",
+    "licensed_on": "2021-12-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337456685",
+    "work_type": null,
+    "lat": 37.348888,
+    "lon": 127.941121,
+    "nearest_vet": {
+     "name": "원주동물병원",
+     "distance_m": 683
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "439a26c9-a350-4347-bb29-d94e8e76220b",
+   "name": "김구백이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "439a26c9-a350-4347-bb29-d94e8e76220b",
+    "05fe5dd8-4ebf-4141-9668-fb57132a76b0"
+   ],
+   "names": [
+    "김구백이",
+    "김구백이 애견유치원·호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "김구백이",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 봉화로 *** (단계동)",
+    "licensed_on": "2020-09-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.358056,
+    "lon": 127.92869,
+    "nearest_vet": {
+     "name": "닥터윤 산업동물병원 (출장진료전문병원)",
+     "distance_m": 1141
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "49f9805b-5544-4411-ae07-7bfe5411b1c6",
+   "name": "나와놀개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "49f9805b-5544-4411-ae07-7bfe5411b1c6"
+   ],
+   "names": [
+    "나와놀개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "나와놀개",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 문막읍 건등로 **-**, *층",
+    "licensed_on": "2023-09-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.311716,
+    "lon": 127.819241,
+    "nearest_vet": {
+     "name": "원주축협동물병원",
+     "distance_m": 537
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3a4901e2-fc14-492b-9af4-56428ddaab0f",
+   "name": "놀다올개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "3a4901e2-fc14-492b-9af4-56428ddaab0f"
+   ],
+   "names": [
+    "놀다올개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀미네 놀다올개",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 향교길 **, 대성현대아파트 ***호 (명륜동)",
+    "licensed_on": "2024-07-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339544,
+    "lon": 127.950191,
+    "nearest_vet": {
+     "name": "로얄종합동물병원",
+     "distance_m": 349
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "94404c3a-5b0c-47a6-96e0-e83b206ac830",
+   "name": "라라펍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "94404c3a-5b0c-47a6-96e0-e83b206ac830"
+   ],
+   "names": [
+    "라라펍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라라펍",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 양지로 **, 오썸파크 ***호 (반곡동)",
+    "licensed_on": "2021-11-04",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337482662",
+    "work_type": null,
+    "lat": 37.324452,
+    "lon": 127.981027,
+    "nearest_vet": {
+     "name": "패밀리동물병원",
+     "distance_m": 122
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "61caf5b0-0f8b-488d-bd8f-433b1889a596",
+   "name": "멍스테이션",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "61caf5b0-0f8b-488d-bd8f-433b1889a596"
+   ],
+   "names": [
+    "멍스테이션"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이션",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 호저면 상만종길 *, *층",
+    "licensed_on": "2020-12-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.362913,
+    "lon": 127.913951,
+    "nearest_vet": {
+     "name": "닥터윤 산업동물병원 (출장진료전문병원)",
+     "distance_m": 997
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6f3c7963-175b-4792-807b-aec7e9e72eb3",
+   "name": "멍품애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "6f3c7963-175b-4792-807b-aec7e9e72eb3"
+   ],
+   "names": [
+    "멍품애견유치원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍품 애견교육센터",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 지정면 작압길 **-**",
+    "licensed_on": "2022-03-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.344683,
+    "lon": 127.867429,
+    "nearest_vet": {
+     "name": "현대종합동물병원",
+     "distance_m": 3408
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2dfcc8b2-7594-4a65-8f76-d53e9f9493b4",
+   "name": "바나개 애견유치원 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2dfcc8b2-7594-4a65-8f76-d53e9f9493b4"
+   ],
+   "names": [
+    "바나개 애견유치원 호텔"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바나개 애견유치원 호텔",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 서원대로 ***, 상가동 ***호 (명륜동, 더샵원주센트럴파크*단지)",
+    "licensed_on": "2025-03-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.337187,
+    "lon": 127.938933,
+    "nearest_vet": {
+     "name": "마루종합동물병원",
+     "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "79ac12e0-cb24-4d80-9ca6-3ca79b66329a",
+   "name": "보드리 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "79ac12e0-cb24-4d80-9ca6-3ca79b66329a"
+   ],
+   "names": [
+    "보드리 애견유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "보드리",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 구곡길 *-** (단구동)",
+    "licensed_on": "2020-05-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.321954,
+    "lon": 127.949195,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 478
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f0f08174-ab77-4b4d-967b-e5052fdf07cf",
+   "name": "비로소 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f0f08174-ab77-4b4d-967b-e5052fdf07cf",
+    "9f81abdc-63f6-44ef-a2cd-a5c1a0fe4f52",
+    "b90b8d9b-c875-4423-933b-4f9118c24336"
+   ],
+   "names": [
+    "비로소 애견유치원",
+    "비로소 반려견 풀케어",
+    "팔레 드 차밍 (비로소애견유치원)"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "비로소",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 지정면 지정로 ****",
+    "licensed_on": "2022-01-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317713440",
+    "work_type": null,
+    "lat": 37.389274,
+    "lon": 127.784088,
+    "nearest_vet": {
+     "name": "원동물병원",
+     "distance_m": 3725
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4fdea917-50f2-4b72-b509-d68076877ff0",
+   "name": "스카이개슬",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4fdea917-50f2-4b72-b509-d68076877ff0"
+   ],
+   "names": [
+    "스카이개슬"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스카이개슬",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 북원로 ****, *~*층 (태장동)",
+    "licensed_on": "2025-05-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.380781,
+    "lon": 127.94697,
+    "nearest_vet": {
+     "name": "삼성종합동물병원",
+     "distance_m": 351
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bc9afb54-f8d2-4a69-bc3d-048dc444d7f6",
+   "name": "아이엠도그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "bc9afb54-f8d2-4a69-bc3d-048dc444d7f6"
+   ],
+   "names": [
+    "아이엠도그"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "i'm dog(아이엠도그)",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 늘품로 * (단구동)",
+    "licensed_on": "2024-09-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.320799,
+    "lon": 127.949152,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 494
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6b5a1955-8725-49f4-bd01-8fd872d92ad0",
+   "name": "애견유치원 품다",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b5a1955-8725-49f4-bd01-8fd872d92ad0"
+   ],
+   "names": [
+    "애견유치원 품다"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견유치원 품다",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 양지로 **, ***호 (반곡동)",
+    "licensed_on": "2024-01-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.324517,
+    "lon": 127.980492,
+    "nearest_vet": {
+     "name": "패밀리동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "61143bb9-1a0d-4722-824c-4c071a82dac7",
+   "name": "예쁘개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "61143bb9-1a0d-4722-824c-4c071a82dac7"
+   ],
+   "names": [
+    "예쁘개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "예쁘개 미용",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 판부면 오성마을길 **-**, *층",
+    "licensed_on": "2021-01-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337610911",
+    "work_type": null,
+    "lat": 37.318603,
+    "lon": 127.949082,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 604
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "802ef70b-e441-4a06-94f5-896a2c1b568a",
+   "name": "오독오독반려견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "802ef70b-e441-4a06-94f5-896a2c1b568a"
+   ],
+   "names": [
+    "오독오독반려견유치원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오독오독 반려견유치원",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 지정면 지래울로 ***-*, *층",
+    "licensed_on": "2024-07-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cddf0710-5b0a-45d4-b832-277da896ccef",
+   "name": "왈왈이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cddf0710-5b0a-45d4-b832-277da896ccef",
+    "34da1b54-686f-463c-ac24-672e2f41f19f"
+   ],
+   "names": [
+    "왈왈이",
+    "왈왈이 무실점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왈왈이 (무실점)",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 무실본동길 ** (무실동)",
+    "licensed_on": "2018-10-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337326433",
+    "work_type": null,
+    "lat": 37.336681,
+    "lon": 127.933581,
+    "nearest_vet": {
+     "name": "마루종합동물병원",
+     "distance_m": 678
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a3d7abab-3ee0-4f78-adb3-f536a44b392b",
+   "name": "원주동물보육원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "a3d7abab-3ee0-4f78-adb3-f536a44b392b"
+   ],
+   "names": [
+    "원주동물보육원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "동물보육원 원주지부",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 라옹정길 **, *층 *호 (관설동)",
+    "licensed_on": "2025-09-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.320679,
+    "lon": 127.960663,
+    "nearest_vet": {
+     "name": "혜인종합동물병원",
+     "distance_m": 335
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "60ba1ef7-1afd-474f-b255-175212422d5f",
+   "name": "이쁘게 잘라줄개 애견미용실+애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "60ba1ef7-1afd-474f-b255-175212422d5f"
+   ],
+   "names": [
+    "이쁘게 잘라줄개 애견미용실+애견호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "이쁘게 잘라줄개",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 보수골*길 **-*, 원주태장 *단지 행복주택 상가동 ***호 (태장동)",
+    "licensed_on": "2023-09-11",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.35953,
+    "lon": 127.956648,
+    "nearest_vet": {
+     "name": "강원동물병원",
+     "distance_m": 1060
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3c85dd97-6255-4d66-a068-c65c7f1b35ff",
+   "name": "저스트도그 기업도시점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3c85dd97-6255-4d66-a068-c65c7f1b35ff"
+   ],
+   "names": [
+    "저스트도그 기업도시점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "저스트도그 기업도시점",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 호저면 신평석화로 ***",
+    "licensed_on": "2024-10-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.392639,
+    "lon": 127.881457,
+    "nearest_vet": {
+     "name": "샘마루동물병원",
+     "distance_m": 1972
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fa13a3e7-61cd-4ce8-a955-9d94492c14a5",
+   "name": "저스트도그 반곡점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fa13a3e7-61cd-4ce8-a955-9d94492c14a5"
+   ],
+   "names": [
+    "저스트도그 반곡점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "저스트도그 반곡점",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 봉대길 ** (반곡동)",
+    "licensed_on": "2023-06-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331209,
+    "lon": 127.995513,
+    "nearest_vet": {
+     "name": "키다리아저씨 동물병원",
+     "distance_m": 1074
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9d95a32f-3c20-41d0-a88c-0df20ace4245",
+   "name": "컴투펫 위탁보호센터 & 펫호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9d95a32f-3c20-41d0-a88c-0df20ace4245"
+   ],
+   "names": [
+    "컴투펫 위탁보호센터 & 펫호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "컴투펫 위탁보호센터 강원원주점",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 행구로 ***, *층 (행구동)",
+    "licensed_on": "2025-01-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.344856,
+    "lon": 128.006412,
+    "nearest_vet": {
+     "name": "키다리아저씨 동물병원",
+     "distance_m": 2746
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "399139b9-8e87-4008-911f-4b972c64f57f",
+   "name": "코코네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "399139b9-8e87-4008-911f-4b972c64f57f"
+   ],
+   "names": [
+    "코코네"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코네",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 토지길 **-*, *층 (단구동)",
+    "licensed_on": "2019-05-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337644648",
+    "work_type": null,
+    "lat": 37.321289,
+    "lon": 127.958955,
+    "nearest_vet": {
+     "name": "혜인종합동물병원",
+     "distance_m": 222
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "098b5ef8-30e8-4afd-b456-cd4acb792279",
+   "name": "퀸펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "098b5ef8-30e8-4afd-b456-cd4acb792279"
+   ],
+   "names": [
+    "퀸펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퀸펫살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 늘품로 ** (단구동)",
+    "licensed_on": "2018-08-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0339047979",
+    "work_type": null,
+    "lat": 37.321927,
+    "lon": 127.949703,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 523
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ef947687-eec5-45b3-aeb3-30b682dd2363",
+   "name": "킹스독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ef947687-eec5-45b3-aeb3-30b682dd2363"
+   ],
+   "names": [
+    "킹스독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹스독",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 전망길 * (단계동)",
+    "licensed_on": "2019-05-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.353426,
+    "lon": 127.918189,
+    "nearest_vet": {
+     "name": "닥터윤 산업동물병원 (출장진료전문병원)",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "4bb6e8bb-51a1-40fc-8a3d-adb3b0598530",
+   "name": "개맘대로",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4bb6e8bb-51a1-40fc-8a3d-adb3b0598530"
+   ],
+   "names": [
+    "개맘대로"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개맘대로",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 지정면 신지정로 ***, ***호",
+    "licensed_on": "2020-07-28",
+    "years": 6,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2025-03-17",
+    "phone": "07073791114",
+    "work_type": null,
+    "lat": 37.374318,
+    "lon": 127.875413,
+    "nearest_vet": {
+     "name": "현대종합동물병원",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "5abf0ab8-7824-4e74-a5f3-9cc681a7d7a2",
+   "name": "고고독",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5abf0ab8-7824-4e74-a5f3-9cc681a7d7a2"
+   ],
+   "names": [
+    "고고독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "고고독",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 서원대로 ***, 한솔프라자 ***호 (단구동)",
+    "licensed_on": "2023-07-05",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-02-09",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.329793,
+    "lon": 127.950293,
+    "nearest_vet": {
+     "name": "누리종합동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "ddf623c4-6b90-48c7-a322-4e2905b0e524",
+   "name": "펫타운애견카페",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "ddf623c4-6b90-48c7-a322-4e2905b0e524"
+   ],
+   "names": [
+    "펫타운애견카페"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫타운",
+    "match_step": 0,
+    "address": "강원특별자치도 원주시 판부면 치악로 ****",
+    "licensed_on": "2020-07-29",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-10-18",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.288329,
+    "lon": 127.994802,
+    "nearest_vet": {
+     "name": "원주더봄동물의료센터",
+     "distance_m": 3919
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "cb12a5d2-483b-4994-89c8-d76383caadce",
+   "name": "저스트도그 단구점",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cb12a5d2-483b-4994-89c8-d76383caadce"
+   ],
+   "names": [
+    "저스트도그 단구점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "저스트도그 단구점",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 오성마을길 **-**, ***호 (단구동)",
+    "licensed_on": "2025-03-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337650588",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d608952f-aff3-4143-a477-cd89e18e92b5",
+   "name": "문막오크카운티펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "d608952f-aff3-4143-a477-cd89e18e92b5"
+   ],
+   "names": [
+    "문막오크카운티펜션"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "문막오크카운티"
+    ],
+    "matches": 2,
+    "address": "강원특별자치도 원주시 지정면 구재로 352-4, 1,2,3층"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d7cd850f-d4d8-4487-b407-fcab5330fe27",
+   "name": "오키드호텔 원주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "d7cd850f-d4d8-4487-b407-fcab5330fe27"
+   ],
+   "names": [
+    "오키드호텔 원주"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)오키드호텔"
+    ],
+    "matches": 2,
+    "address": "강원특별자치도 원주시 봉화로 26 (단계동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d67079db-5224-478f-8ca6-4c7b9d4d7354",
+   "name": "원주 이쁘다",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "d67079db-5224-478f-8ca6-4c7b9d4d7354"
+   ],
+   "names": [
+    "원주 이쁘다"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "원주호텔이쁘다"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 원주시 장미공원길 25-4 (단계동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b3edbaa0-44d7-4958-98f9-5e7b2d5930fb",
+   "name": "트리몰리",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b3edbaa0-44d7-4958-98f9-5e7b2d5930fb"
+   ],
+   "names": [
+    "트리몰리"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "트리몰리"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 원주시 신림면 둔창예찬길 261"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1db855b4-133c-4029-973a-7bc5c9502005",
+   "name": "호텔인터불고원주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "1db855b4-133c-4029-973a-7bc5c9502005"
+   ],
+   "names": [
+    "호텔인터불고원주"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔인터불고 원주",
+     "(주)호텔인터불고원주"
+    ],
+    "matches": 2,
+    "address": "강원특별자치도 원주시 동부순환로 200 (반곡동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "2dfcc8b2-7594-4a65-8f76-d53e9f9493b4",
+   "name": "바나개 애견유치원 호텔",
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바나개 애견유치원 호텔",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 서원대로 ***, 상가동 ***호 (명륜동, 더샵원주센트럴파크*단지)",
+    "licensed_on": "2025-03-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.337187,
+    "lon": 127.938933,
+    "nearest_vet": {
+     "name": "마루종합동물병원",
+     "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "*   바나개 애견유치원 호텔은 소형견 정원이 5마리이며, 24시간 직원이 상주하여 안전 관리가 이루어집니다.[10]"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "9kg 미만의 소형견 전용 공간으로, 중·대형견과의 마찰 걱정 없이 안전하게 지낼 수 있습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "호텔링 정원을 하루 5마리로 엄격히 제한해 소수 정예로 돌보며, 가둬두지 않는 자유로운 환경과 24시간 직원 상주로 분리불안이 있는 아이에게 적합합니다."
+    }
+   ]
+  },
+  {
+   "id": "61caf5b0-0f8b-488d-bd8f-433b1889a596",
+   "name": "멍스테이션",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이션",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 호저면 상만종길 *, *층",
+    "licensed_on": "2020-12-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.362913,
+    "lon": 127.913951,
+    "nearest_vet": {
+     "name": "닥터윤 산업동물병원 (출장진료전문병원)",
+     "distance_m": 997
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f49bbb52-17d2-4472-bdea-cceefd2f744c",
+   "name": "감자국댕치원",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "감자국댕치원",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 배울로 **, 팰렉스골드 *층 ***호 (반곡동)",
+    "licensed_on": "2023-07-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.324619,
+    "lon": 127.97826,
+    "nearest_vet": {
+     "name": "패밀리동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "81beb7df-008e-4ec4-ab32-b95ec93db02e",
+   "name": "원주 귀래630 애견풀빌라",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1db855b4-133c-4029-973a-7bc5c9502005",
+   "name": "호텔인터불고원주",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔인터불고 원주",
+     "(주)호텔인터불고원주"
+    ],
+    "matches": 2,
+    "address": "강원특별자치도 원주시 동부순환로 200 (반곡동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bc9afb54-f8d2-4a69-bc3d-048dc444d7f6",
+   "name": "아이엠도그",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "i'm dog(아이엠도그)",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 늘품로 * (단구동)",
+    "licensed_on": "2024-09-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.320799,
+    "lon": 127.949152,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 494
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f0f08174-ab77-4b4d-967b-e5052fdf07cf",
+   "name": "비로소 애견유치원",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "비로소",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 지정면 지정로 ****",
+    "licensed_on": "2022-01-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317713440",
+    "work_type": null,
+    "lat": 37.389274,
+    "lon": 127.784088,
+    "nearest_vet": {
+     "name": "원동물병원",
+     "distance_m": 3725
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "오전 운동, 식사, 낮잠, 개별 활동(마사지·장난감), 오후 운동 등 시간별 일과가 체계적으로 운영되며 전문 교육사 선생님이 24시간 상주합니다."
+    }
+   ]
+  },
+  {
+   "id": "d7cd850f-d4d8-4487-b407-fcab5330fe27",
+   "name": "오키드호텔 원주",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)오키드호텔"
+    ],
+    "matches": 2,
+    "address": "강원특별자치도 원주시 봉화로 26 (단계동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "60ba1ef7-1afd-474f-b255-175212422d5f",
+   "name": "이쁘게 잘라줄개 애견미용실+애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "이쁘게 잘라줄개",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 보수골*길 **-*, 원주태장 *단지 행복주택 상가동 ***호 (태장동)",
+    "licensed_on": "2023-09-11",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.35953,
+    "lon": 127.956648,
+    "nearest_vet": {
+     "name": "강원동물병원",
+     "distance_m": 1060
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "태장동에서 **24시간 운영**하는 곳을 찾는다면 살펴볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "3c85dd97-6255-4d66-a068-c65c7f1b35ff",
+   "name": "저스트도그 기업도시점",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "저스트도그 기업도시점",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 호저면 신평석화로 ***",
+    "licensed_on": "2024-10-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.392639,
+    "lon": 127.881457,
+    "nearest_vet": {
+     "name": "샘마루동물병원",
+     "distance_m": 1972
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b5ffc0cf-318f-499a-8663-f924653f6ad9",
+   "name": "강아지집",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지집",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 천사로 ***(일산동)",
+    "licensed_on": "2021-12-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337456685",
+    "work_type": null,
+    "lat": 37.348888,
+    "lon": 127.941121,
+    "nearest_vet": {
+     "name": "원주동물병원",
+     "distance_m": 683
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b5a1955-8725-49f4-bd01-8fd872d92ad0",
+   "name": "애견유치원 품다",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견유치원 품다",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 양지로 **, ***호 (반곡동)",
+    "licensed_on": "2024-01-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.324517,
+    "lon": 127.980492,
+    "nearest_vet": {
+     "name": "패밀리동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "802ef70b-e441-4a06-94f5-896a2c1b568a",
+   "name": "오독오독반려견유치원",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오독오독 반려견유치원",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 지정면 지래울로 ***-*, *층",
+    "licensed_on": "2024-07-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cddf0710-5b0a-45d4-b832-277da896ccef",
+   "name": "왈왈이",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왈왈이 (무실점)",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 무실본동길 ** (무실동)",
+    "licensed_on": "2018-10-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337326433",
+    "work_type": null,
+    "lat": 37.336681,
+    "lon": 127.933581,
+    "nearest_vet": {
+     "name": "마루종합동물병원",
+     "distance_m": 678
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "매일 밤 9시까지 운영해 퇴근 후나 늦은 일정에도 픽업하기 수월합니다."
+    }
+   ]
+  },
+  {
+   "id": "b3edbaa0-44d7-4958-98f9-5e7b2d5930fb",
+   "name": "트리몰리",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "트리몰리"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 원주시 신림면 둔창예찬길 261"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d608952f-aff3-4143-a477-cd89e18e92b5",
+   "name": "문막오크카운티펜션",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "문막오크카운티"
+    ],
+    "matches": 2,
+    "address": "강원특별자치도 원주시 지정면 구재로 352-4, 1,2,3층"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "15aac3db-bfbe-47f4-b67b-eb95862501d8",
+   "name": "송이하우스",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "지정면에서 **24시간 운영**하는 곳을 찾는다면 살펴볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "399139b9-8e87-4008-911f-4b972c64f57f",
+   "name": "코코네",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "코코네",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 토지길 **-*, *층 (단구동)",
+    "licensed_on": "2019-05-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337644648",
+    "work_type": null,
+    "lat": 37.321289,
+    "lon": 127.958955,
+    "nearest_vet": {
+     "name": "혜인종합동물병원",
+     "distance_m": 222
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d1b1c13-ffc1-43a8-b9c4-5a98d705533c",
+   "name": "더 포그하우스",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4fdea917-50f2-4b72-b509-d68076877ff0",
+   "name": "스카이개슬",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스카이개슬",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 북원로 ****, *~*층 (태장동)",
+    "licensed_on": "2025-05-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.380781,
+    "lon": 127.94697,
+    "nearest_vet": {
+     "name": "삼성종합동물병원",
+     "distance_m": 351
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ddf623c4-6b90-48c7-a322-4e2905b0e524",
+   "name": "펫타운애견카페",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫타운",
+    "match_step": 0,
+    "address": "강원특별자치도 원주시 판부면 치악로 ****",
+    "licensed_on": "2020-07-29",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-10-18",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.288329,
+    "lon": 127.994802,
+    "nearest_vet": {
+     "name": "원주더봄동물의료센터",
+     "distance_m": 3919
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 판부면인데 무실동의 폐업 기록에 이어졌다. 판부면의 \"펫타운\"도 2024-10-18에 폐업했다",
+    "date": "2026-12-27"
+   },
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "5abf0ab8-7824-4e74-a5f3-9cc681a7d7a2",
+   "name": "고고독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "고고독",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 서원대로 ***, 한솔프라자 ***호 (단구동)",
+    "licensed_on": "2023-07-05",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-02-09",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.329793,
+    "lon": 127.950293,
+    "nearest_vet": {
+     "name": "누리종합동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "3a4901e2-fc14-492b-9af4-56428ddaab0f",
+   "name": "놀다올개",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀미네 놀다올개",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 향교길 **, 대성현대아파트 ***호 (명륜동)",
+    "licensed_on": "2024-07-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339544,
+    "lon": 127.950191,
+    "nearest_vet": {
+     "name": "로얄종합동물병원",
+     "distance_m": 349
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "94404c3a-5b0c-47a6-96e0-e83b206ac830",
+   "name": "라라펍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라라펍",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 양지로 **, 오썸파크 ***호 (반곡동)",
+    "licensed_on": "2021-11-04",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337482662",
+    "work_type": null,
+    "lat": 37.324452,
+    "lon": 127.981027,
+    "nearest_vet": {
+     "name": "패밀리동물병원",
+     "distance_m": 122
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6f3c7963-175b-4792-807b-aec7e9e72eb3",
+   "name": "멍품애견유치원",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍품 애견교육센터",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 지정면 작압길 **-**",
+    "licensed_on": "2022-03-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.344683,
+    "lon": 127.867429,
+    "nearest_vet": {
+     "name": "현대종합동물병원",
+     "distance_m": 3408
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "58469016-a114-4782-8b90-98f89703f952",
+   "name": "숨고",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d95a32f-3c20-41d0-a88c-0df20ace4245",
+   "name": "컴투펫 위탁보호센터 & 펫호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "컴투펫 위탁보호센터 강원원주점",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 행구로 ***, *층 (행구동)",
+    "licensed_on": "2025-01-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.344856,
+    "lon": 128.006412,
+    "nearest_vet": {
+     "name": "키다리아저씨 동물병원",
+     "distance_m": 2746
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "df633749-13a5-4b31-acc1-1c3c1fd32850",
+   "name": "펫봄",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ece2ee8f-0a4d-4183-8b41-acd7b392dd70",
+   "name": "한국동물보육원 원주지부",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a26ece6a-e8bc-4a10-bf19-bfa453581016",
+   "name": "THE PET",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b35480f-955d-4a21-97c2-982f7e295dfc",
+   "name": "감자국댕치원 강아지유치원 애견유치원 강아지호텔 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "감자국댕치원",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 배울로 **, 팰렉스골드 *층 ***호 (반곡동)",
+    "licensed_on": "2023-07-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.324619,
+    "lon": 127.97826,
+    "nearest_vet": {
+     "name": "패밀리동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4bb6e8bb-51a1-40fc-8a3d-adb3b0598530",
+   "name": "개맘대로",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개맘대로",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 지정면 신지정로 ***, ***호",
+    "licensed_on": "2020-07-28",
+    "years": 6,
+    "open": false,
+    "status": "말소",
+    "closed_on": "2025-03-17",
+    "phone": "07073791114",
+    "work_type": null,
+    "lat": 37.374318,
+    "lon": 127.875413,
+    "nearest_vet": {
+     "name": "현대종합동물병원",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "1ffadac7-7ffe-4f0b-bc3b-0557592f8f97",
+   "name": "고고독 애견동반카페",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "439a26c9-a350-4347-bb29-d94e8e76220b",
+   "name": "김구백이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "김구백이",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 봉화로 *** (단계동)",
+    "licensed_on": "2020-09-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.358056,
+    "lon": 127.92869,
+    "nearest_vet": {
+     "name": "닥터윤 산업동물병원 (출장진료전문병원)",
+     "distance_m": 1141
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "05fe5dd8-4ebf-4141-9668-fb57132a76b0",
+   "name": "김구백이 애견유치원·호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "김구백이",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 봉화로 *** (단계동)",
+    "licensed_on": "2020-09-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.358056,
+    "lon": 127.92869,
+    "nearest_vet": {
+     "name": "닥터윤 산업동물병원 (출장진료전문병원)",
+     "distance_m": 1141
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "49f9805b-5544-4411-ae07-7bfe5411b1c6",
+   "name": "나와놀개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "나와놀개",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 문막읍 건등로 **-**, *층",
+    "licensed_on": "2023-09-18",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.311716,
+    "lon": 127.819241,
+    "nearest_vet": {
+     "name": "원주축협동물병원",
+     "distance_m": 537
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19a198c7-59db-4f3a-8d1f-0af13fde7707",
+   "name": "명품 애견 유치원호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "79ac12e0-cb24-4d80-9ca6-3ca79b66329a",
+   "name": "보드리 애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "보드리",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 구곡길 *-** (단구동)",
+    "licensed_on": "2020-05-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.321954,
+    "lon": 127.949195,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 478
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "유치원과 호텔뿐만 아니라 픽업 서비스와 위생 미용까지 한 번에 이용할 수 있어 보호자의 이동 편의성이 높습니다."
+    }
+   ]
+  },
+  {
+   "id": "9f81abdc-63f6-44ef-a2cd-a5c1a0fe4f52",
+   "name": "비로소 반려견 풀케어",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "비로소",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 지정면 지정로 ****",
+    "licensed_on": "2022-01-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317713440",
+    "work_type": null,
+    "lat": 37.389274,
+    "lon": 127.784088,
+    "nearest_vet": {
+     "name": "원동물병원",
+     "distance_m": 3725
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "55e01d28-56b0-4f02-82e0-ca3312eaca1f",
+   "name": "비안단테 펜션 원주점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5a68d951-d041-4d3d-a0de-cdbc298b38da",
+   "name": "스테이페이브",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "61143bb9-1a0d-4722-824c-4c071a82dac7",
+   "name": "예쁘개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "예쁘개 미용",
+    "match_step": 2,
+    "address": "강원특별자치도 원주시 판부면 오성마을길 **-**, *층",
+    "licensed_on": "2021-01-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337610911",
+    "work_type": null,
+    "lat": 37.318603,
+    "lon": 127.949082,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 604
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "299968c0-2a7f-42e7-b1c7-7d5905e36c8c",
+   "name": "와요",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "34da1b54-686f-463c-ac24-672e2f41f19f",
+   "name": "왈왈이 무실점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왈왈이 (무실점)",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 무실본동길 ** (무실동)",
+    "licensed_on": "2018-10-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337326433",
+    "work_type": null,
+    "lat": 37.336681,
+    "lon": 127.933581,
+    "nearest_vet": {
+     "name": "마루종합동물병원",
+     "distance_m": 678
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6f494ed4-0d29-45a9-96bd-c53bd309001f",
+   "name": "왈왈이 애견카페 단계점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "38396f22-c6af-46cd-aae5-4648ddcba303",
+   "name": "우주펫",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d67079db-5224-478f-8ca6-4c7b9d4d7354",
+   "name": "원주 이쁘다",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "원주호텔이쁘다"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 원주시 장미공원길 25-4 (단계동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3d7abab-3ee0-4f78-adb3-f536a44b392b",
+   "name": "원주동물보육원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "동물보육원 원주지부",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 라옹정길 **, *층 *호 (관설동)",
+    "licensed_on": "2025-09-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.320679,
+    "lon": 127.960663,
+    "nearest_vet": {
+     "name": "혜인종합동물병원",
+     "distance_m": 335
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "df2deb24-a163-42f8-9838-5087fb4f9731",
+   "name": "저스트도그 — 행구로점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cb12a5d2-483b-4994-89c8-d76383caadce",
+   "name": "저스트도그 단구점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "저스트도그 단구점",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 오성마을길 **-**, ***호 (단구동)",
+    "licensed_on": "2025-03-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0337650588",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fa13a3e7-61cd-4ce8-a955-9d94492c14a5",
+   "name": "저스트도그 반곡점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "저스트도그 반곡점",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 봉대길 ** (반곡동)",
+    "licensed_on": "2023-06-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331209,
+    "lon": 127.995513,
+    "nearest_vet": {
+     "name": "키다리아저씨 동물병원",
+     "distance_m": 1074
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "예약할 때는 야간 상주 여부, 개별 분리 공간, 예방접종 기준, CCTV·사진 전송, 입·퇴실 시간을 꼭 확인하세요."
+    }
+   ]
+  },
+  {
+   "id": "098b5ef8-30e8-4afd-b456-cd4acb792279",
+   "name": "퀸펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퀸펫살롱",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 늘품로 ** (단구동)",
+    "licensed_on": "2018-08-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0339047979",
+    "work_type": null,
+    "lat": 37.321927,
+    "lon": 127.949703,
+    "nearest_vet": {
+     "name": "해든동물병원",
+     "distance_m": 523
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ef947687-eec5-45b3-aeb3-30b682dd2363",
+   "name": "킹스독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "킹스독",
+    "match_step": 1,
+    "address": "강원특별자치도 원주시 전망길 * (단계동)",
+    "licensed_on": "2019-05-23",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.353426,
+    "lon": 127.918189,
+    "nearest_vet": {
+     "name": "닥터윤 산업동물병원 (출장진료전문병원)",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b90b8d9b-c875-4423-933b-4f9118c24336",
+   "name": "팔레 드 차밍 (비로소애견유치원)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "비로소",
+    "match_step": 4,
+    "address": "강원특별자치도 원주시 지정면 지정로 ****",
+    "licensed_on": "2022-01-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317713440",
+    "work_type": null,
+    "lat": 37.389274,
+    "lon": 127.784088,
+    "nearest_vet": {
+     "name": "원동물병원",
+     "distance_m": 3725
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

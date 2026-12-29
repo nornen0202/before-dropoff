@@ -1,0 +1,2220 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "mokpo",
+  "name": "목포시",
+  "address_prefixes": [
+   "전남광주통합특별시 목포시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--mokpo",
+  "text": "목포 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 45,
+  "registered_open": 9,
+  "registered_not_open": 2,
+  "other_pet_license": 2,
+  "not_in_ledger": 30,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 15,
+   "other_region": 2,
+   "not_business": 1,
+   "unverified": 12
+  },
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 1,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 1,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 7,
+  "registered_not_open": 2,
+  "other_pet_license": 2,
+  "human_lodging": 12,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 9,
+   "registered_not_open": 2,
+   "other_pet_license": 2,
+   "human_lodging": 15,
+   "other_region": 2
+  }
+ },
+ "overrides": {
+  "total": 3,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 0
+ },
+ "places": [
+  {
+   "id": "3aae21ae-fd91-483d-9472-16357ed09103",
+   "name": "강아지놀이터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3aae21ae-fd91-483d-9472-16357ed09103"
+   ],
+   "names": [
+    "강아지놀이터"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지놀이터",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 연산로***번길 **-* (산정동)",
+    "licensed_on": "2018-04-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0612450828",
+    "work_type": null,
+    "lat": 34.809198,
+    "lon": 126.377477,
+    "nearest_vet": {
+     "name": "서울",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "3cefb4e3-6191-4c7a-9c00-e3d7883718cf",
+   "name": "개놀자",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3cefb4e3-6191-4c7a-9c00-e3d7883718cf"
+   ],
+   "names": [
+    "개놀자"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개놀자",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 산정로 ***, *층 (산정동)",
+    "licensed_on": "2019-10-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.799157,
+    "lon": 126.3928,
+    "nearest_vet": {
+     "name": "도야동물병원",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e4251b2a-6a0b-44b0-9e73-6739ae734fc7",
+   "name": "댕구르르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e4251b2a-6a0b-44b0-9e73-6739ae734fc7"
+   ],
+   "names": [
+    "댕구르르"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕구르르",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 교육로 **, 전남광주통합특별시새마을회관 (상동)",
+    "licensed_on": "2023-06-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.802191,
+    "lon": 126.420088,
+    "nearest_vet": {
+     "name": "한빛 동물병원",
+     "distance_m": 620
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8b079134-6558-454a-bfb4-9105a16d16ce",
+   "name": "도무스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "8b079134-6558-454a-bfb4-9105a16d16ce",
+    "b951ccd4-a066-45c1-924d-c366a8322cb9",
+    "b89627f7-2415-4151-a17e-94bb7cf0b475"
+   ],
+   "names": [
+    "도무스",
+    "도무스 (DOMUS)",
+    "도무스 애견카페 & 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Domus(도무스)",
+    "match_step": 4,
+    "address": "전남광주통합특별시 목포시 영산로 *** (대양동)",
+    "licensed_on": "2020-11-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.835837,
+    "lon": 126.420728,
+    "nearest_vet": {
+     "name": "현대가축병원",
+     "distance_m": 1068
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5d30afa0-0589-48fc-8b1b-b6093314d14c",
+   "name": "라라올라",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5d30afa0-0589-48fc-8b1b-b6093314d14c"
+   ],
+   "names": [
+    "라라올라"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라라올라",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 신흥로**번길 * (옥암동)",
+    "licensed_on": "2024-08-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.805009,
+    "lon": 126.429007,
+    "nearest_vet": {
+     "name": "한빛 동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5fe682ab-de2c-48b0-9baf-62acbdf0f217",
+   "name": "머리하고 놀다올개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5fe682ab-de2c-48b0-9baf-62acbdf0f217"
+   ],
+   "names": [
+    "머리하고 놀다올개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "머리하고 놀다올개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 자유로 ** (산정동)",
+    "licensed_on": "2025-08-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.793207,
+    "lon": 126.39931,
+    "nearest_vet": {
+     "name": "도야동물병원",
+     "distance_m": 787
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f78e8a41-4ab5-4bc4-b15d-e2f3e84536e2",
+   "name": "펫스티벌 (목포 반려동물 호텔)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f78e8a41-4ab5-4bc4-b15d-e2f3e84536e2"
+   ],
+   "names": [
+    "펫스티벌 (목포 반려동물 호텔)"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스티벌",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 옥암로 **, 쇼핑천국포르모 *동 *층 ****호 (상동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.807303,
+    "lon": 126.425831,
+    "nearest_vet": {
+     "name": "PET119동물병원",
+     "distance_m": 312
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "83781b0f-b00f-4ccd-ac8b-3394d5af420b",
+   "name": "개의꿈",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "83781b0f-b00f-4ccd-ac8b-3394d5af420b"
+   ],
+   "names": [
+    "개의꿈"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개의꿈",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 텃골로**번길 *, 근화네오빌*차여유당아파트 상가***호 (석현동)",
+    "licensed_on": "2020-11-03",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-12-09",
+    "phone": "0612815140",
+    "work_type": null,
+    "lat": 34.822305,
+    "lon": 126.419714,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "48a5e712-0fba-4b46-8df2-ffc2f1dae4ab",
+   "name": "똥꼬발랄",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "48a5e712-0fba-4b46-8df2-ffc2f1dae4ab"
+   ],
+   "names": [
+    "똥꼬발랄"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "똥꼬발랄",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 삼학로 ***, *층 (용해동)",
+    "licensed_on": "2018-06-18",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-10-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 34.79958,
+    "lon": 126.408478,
+    "nearest_vet": {
+     "name": "목포동물병원",
+     "distance_m": 1237
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "2eaa6e4e-34aa-4be0-97f1-4f9a794a60db",
+   "name": "PET119동물병원",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2eaa6e4e-34aa-4be0-97f1-4f9a794a60db"
+   ],
+   "names": [
+    "PET119동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "동물병원",
+    "name": "PET119동물병원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 옥암로 129 (상동)",
+    "licensed_on": "2002-12-04",
+    "years": 24,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.80991,
+    "lon": 126.42456,
+    "nearest_vet": {
+     "name": "PET119동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ad3f9afc-9b33-4b4b-876c-b07eba261e85",
+   "name": "목포동물병원",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ad3f9afc-9b33-4b4b-876c-b07eba261e85"
+   ],
+   "names": [
+    "목포동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "동물병원",
+    "name": "목포동물병원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 용당로 223 (용당동)",
+    "licensed_on": "2020-02-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0612737582",
+    "work_type": null,
+    "lat": 34.806789,
+    "lon": 126.39816,
+    "nearest_vet": {
+     "name": "목포동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "115048df-b029-44a1-9b11-d4e60f42ab97",
+   "name": "목포 뉴에버그린 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "115048df-b029-44a1-9b11-d4e60f42ab97"
+   ],
+   "names": [
+    "목포 뉴에버그린 호텔"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "뉴에버그린"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 하당남부로 59 (상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "869ef752-51a6-4121-8a06-17bc470418f3",
+   "name": "목포 시티호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "869ef752-51a6-4121-8a06-17bc470418f3"
+   ],
+   "names": [
+    "목포 시티호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "시티호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 번영로 26 (상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c9629c5f-e224-4063-ab46-fe017fa5bab3",
+   "name": "목포 어반 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c9629c5f-e224-4063-ab46-fe017fa5bab3",
+    "35e231c3-375c-4173-98fd-1d3976e15f30",
+    "a050eb2f-8cb6-492e-87c6-ad1a2803126f"
+   ],
+   "names": [
+    "목포 어반 호텔",
+    "어반",
+    "어반호텔(북항)"
+   ],
+   "mentions_4w": 16,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "어반"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 죽교천로 109 (죽교동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5a141695-28b5-4bbb-9255-c12cfc10bc1b",
+   "name": "목포 오션 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5a141695-28b5-4bbb-9255-c12cfc10bc1b"
+   ],
+   "names": [
+    "목포 오션 호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "목포오션호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 해안로279번길 3 (동명동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c17593c7-4168-478e-ac41-119bae63b11f",
+   "name": "목포 호텔 더 시티",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c17593c7-4168-478e-ac41-119bae63b11f"
+   ],
+   "names": [
+    "목포 호텔 더 시티"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더시티호텔목포"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 남악1로52번길 23-6 (옥암동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "290d25ad-b239-46f5-8633-178817c71c42",
+   "name": "브라운도트 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "290d25ad-b239-46f5-8633-178817c71c42"
+   ],
+   "names": [
+    "브라운도트 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트(갓바위점)"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 미항로 14 (상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c8e86e65-53c5-4240-a0fa-34a00952907b",
+   "name": "샹그리아비치호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c8e86e65-53c5-4240-a0fa-34a00952907b"
+   ],
+   "names": [
+    "샹그리아비치호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)샹그리아비치호텔"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 목포시 평화로 79 (상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "43bc611c-1051-46d6-bca8-a20704d85ee3",
+   "name": "에디션스호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "43bc611c-1051-46d6-bca8-a20704d85ee3"
+   ],
+   "names": [
+    "에디션스호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "호텔 에디션스 목포"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 평화로 75 (상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "65fe38a6-c69a-415d-8e06-2b969c731b1c",
+   "name": "이코노미호텔 목포점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "65fe38a6-c69a-415d-8e06-2b969c731b1c",
+    "cd4f74ad-b31c-4f9b-aba3-e91c850bf04f"
+   ],
+   "names": [
+    "이코노미호텔 목포점",
+    "Mokpo Economy"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "이코노미호스텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 옥암로54번길 35 (옥암동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1aa2fefb-9b76-4deb-9285-9cf382dfa765",
+   "name": "주노무인호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "1aa2fefb-9b76-4deb-9285-9cf382dfa765"
+   ],
+   "names": [
+    "주노무인호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주노무인호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 상리로 6 (상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b2331eb6-4fdf-4665-8d20-c5cbc9da68bc",
+   "name": "주노호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b2331eb6-4fdf-4665-8d20-c5cbc9da68bc"
+   ],
+   "names": [
+    "주노호텔"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주노호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 상리로 8-1 (상동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c4d510fb-0ff2-4b27-bdc2-34c3cfb4ef8f",
+   "name": "파미유호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c4d510fb-0ff2-4b27-bdc2-34c3cfb4ef8f"
+   ],
+   "names": [
+    "파미유호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "파미유호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 해안로163번길 2 (해안동3가,1층~8층)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9d068979-a51d-418d-baba-f3c3ffde1434",
+   "name": "스퀘어독스 롯데남악점",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "9d068979-a51d-418d-baba-f3c3ffde1434",
+    "932f3ccd-4423-497f-98c6-df62c055206c"
+   ],
+   "names": [
+    "스퀘어독스 롯데남악점",
+    "스퀘어독스"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "무안군",
+    "name": "스퀘어독스 롯데남악점",
+    "open": true,
+    "status": "정상",
+    "address": "전남광주통합특별시 무안군 삼향읍 남악로***번길 **, *층"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "c9629c5f-e224-4063-ab46-fe017fa5bab3",
+   "name": "목포 어반 호텔",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "어반"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 죽교천로 109 (죽교동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "564ec5a6-1301-413a-afce-7594e4e4a278",
+   "name": "목포시티호텔 평화광장점",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "115048df-b029-44a1-9b11-d4e60f42ab97",
+   "name": "목포 뉴에버그린 호텔",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "뉴에버그린"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 하당남부로 59 (상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b2331eb6-4fdf-4665-8d20-c5cbc9da68bc",
+   "name": "주노호텔",
+   "mentions_4w": 10,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주노호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 상리로 8-1 (상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "83781b0f-b00f-4ccd-ac8b-3394d5af420b",
+   "name": "개의꿈",
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개의꿈",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 텃골로**번길 *, 근화네오빌*차여유당아파트 상가***호 (석현동)",
+    "licensed_on": "2020-11-03",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-12-09",
+    "phone": "0612815140",
+    "work_type": null,
+    "lat": 34.822305,
+    "lon": 126.419714,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "f78e8a41-4ab5-4bc4-b15d-e2f3e84536e2",
+   "name": "펫스티벌 (목포 반려동물 호텔)",
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫스티벌",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 옥암로 **, 쇼핑천국포르모 *동 *층 ****호 (상동)",
+    "licensed_on": "2024-03-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.807303,
+    "lon": 126.425831,
+    "nearest_vet": {
+     "name": "PET119동물병원",
+     "distance_m": 312
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1aa2fefb-9b76-4deb-9285-9cf382dfa765",
+   "name": "주노무인호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주노무인호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 상리로 6 (상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "401422b1-a33d-4b1c-a810-4a57234268d5",
+   "name": "브라운도트 평화광장점",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a0255526-7074-4c54-9d51-55db1dfd2858",
+   "name": "영암 한옥호텔 영산재",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e4251b2a-6a0b-44b0-9e73-6739ae734fc7",
+   "name": "댕구르르",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕구르르",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 교육로 **, 전남광주통합특별시새마을회관 (상동)",
+    "licensed_on": "2023-06-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.802191,
+    "lon": 126.420088,
+    "nearest_vet": {
+     "name": "한빛 동물병원",
+     "distance_m": 620
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3455bd87-3ef4-4a83-83ad-c67f4a6ed8a0",
+   "name": "호텔현대 바이 라한 목포",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3cefb4e3-6191-4c7a-9c00-e3d7883718cf",
+   "name": "개놀자",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개놀자",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 산정로 ***, *층 (산정동)",
+    "licensed_on": "2019-10-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.799157,
+    "lon": 126.3928,
+    "nearest_vet": {
+     "name": "도야동물병원",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "35e231c3-375c-4173-98fd-1d3976e15f30",
+   "name": "어반",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "어반"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 죽교천로 109 (죽교동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "65fe38a6-c69a-415d-8e06-2b969c731b1c",
+   "name": "이코노미호텔 목포점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "이코노미호스텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 옥암로54번길 35 (옥암동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3aae21ae-fd91-483d-9472-16357ed09103",
+   "name": "강아지놀이터",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지놀이터",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 연산로***번길 **-* (산정동)",
+    "licensed_on": "2018-04-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0612450828",
+    "work_type": null,
+    "lat": 34.809198,
+    "lon": 126.377477,
+    "nearest_vet": {
+     "name": "서울",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec6f10c9-cb28-4ad4-aa10-60cad3301d70",
+   "name": "목포 HOTEL STAR",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d723d8ed-efe2-47b4-81f9-96f261e0ee39",
+   "name": "목포 센텀 관광호텔 남악점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5a141695-28b5-4bbb-9255-c12cfc10bc1b",
+   "name": "목포 오션 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "목포오션호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 해안로279번길 3 (동명동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d068979-a51d-418d-baba-f3c3ffde1434",
+   "name": "스퀘어독스 롯데남악점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "무안군",
+    "name": "스퀘어독스 롯데남악점",
+    "open": true,
+    "status": "정상",
+    "address": "전남광주통합특별시 무안군 삼향읍 남악로***번길 **, *층"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c4d510fb-0ff2-4b27-bdc2-34c3cfb4ef8f",
+   "name": "파미유호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "파미유호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 해안로163번길 2 (해안동3가,1층~8층)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5b505113-8998-4fe0-b88d-db66be41e7ad",
+   "name": "DOGCAFE 똥꼬발랄",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "똥꼬발랄",
+     "address": "전남광주통합특별시 목포시 삼학로 ***, *층 (용해동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2025-10-15"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cd4f74ad-b31c-4f9b-aba3-e91c850bf04f",
+   "name": "Mokpo Economy",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "이코노미호스텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 옥암로54번길 35 (옥암동)"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 옥암로54번길 35에 \"이코노미호스텔\"이 영업 중이다. 영문과 한글 표기만 다르다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "a3d877fc-3d7c-430a-8d3e-453cdec90bea",
+   "name": "NOL",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2eaa6e4e-34aa-4be0-97f1-4f9a794a60db",
+   "name": "PET119동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "동물병원",
+    "name": "PET119동물병원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 옥암로 129 (상동)",
+    "licensed_on": "2002-12-04",
+    "years": 24,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.80991,
+    "lon": 126.42456,
+    "nearest_vet": {
+     "name": "PET119동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8b079134-6558-454a-bfb4-9105a16d16ce",
+   "name": "도무스",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Domus(도무스)",
+    "match_step": 4,
+    "address": "전남광주통합특별시 목포시 영산로 *** (대양동)",
+    "licensed_on": "2020-11-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.835837,
+    "lon": 126.420728,
+    "nearest_vet": {
+     "name": "현대가축병원",
+     "distance_m": 1068
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "실내에서 다른 친구들과 신나게 뛰어놀 수 있고, 상주 관리자가 케어해주는 공간입니다."
+    }
+   ]
+  },
+  {
+   "id": "b951ccd4-a066-45c1-924d-c366a8322cb9",
+   "name": "도무스 (DOMUS)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Domus(도무스)",
+    "match_step": 4,
+    "address": "전남광주통합특별시 목포시 영산로 *** (대양동)",
+    "licensed_on": "2020-11-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.835837,
+    "lon": 126.420728,
+    "nearest_vet": {
+     "name": "현대가축병원",
+     "distance_m": 1068
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b89627f7-2415-4151-a17e-94bb7cf0b475",
+   "name": "도무스 애견카페 & 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Domus(도무스)",
+    "match_step": 4,
+    "address": "전남광주통합특별시 목포시 영산로 *** (대양동)",
+    "licensed_on": "2020-11-30",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.835837,
+    "lon": 126.420728,
+    "nearest_vet": {
+     "name": "현대가축병원",
+     "distance_m": 1068
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "48a5e712-0fba-4b46-8df2-ffc2f1dae4ab",
+   "name": "똥꼬발랄",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "똥꼬발랄",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 삼학로 ***, *층 (용해동)",
+    "licensed_on": "2018-06-18",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-10-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 34.79958,
+    "lon": 126.408478,
+    "nearest_vet": {
+     "name": "목포동물병원",
+     "distance_m": 1237
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "5d30afa0-0589-48fc-8b1b-b6093314d14c",
+   "name": "라라올라",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라라올라",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 신흥로**번길 * (옥암동)",
+    "licensed_on": "2024-08-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.805009,
+    "lon": 126.429007,
+    "nearest_vet": {
+     "name": "한빛 동물병원",
+     "distance_m": 365
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fbf361b0-722c-4bc6-a85c-9bd337d1cc59",
+   "name": "마마스미독 펜트하우스",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5fe682ab-de2c-48b0-9baf-62acbdf0f217",
+   "name": "머리하고 놀다올개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "머리하고 놀다올개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 자유로 ** (산정동)",
+    "licensed_on": "2025-08-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.793207,
+    "lon": 126.39931,
+    "nearest_vet": {
+     "name": "도야동물병원",
+     "distance_m": 787
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "710d7fb1-3358-42fe-92a0-0fab11f1210a",
+   "name": "목포 손가 스테이",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "869ef752-51a6-4121-8a06-17bc470418f3",
+   "name": "목포 시티호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "시티호텔"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 번영로 26 (상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e4953509-37e5-47b3-86ca-94f2eedffa6a",
+   "name": "목포 하운드 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c17593c7-4168-478e-ac41-119bae63b11f",
+   "name": "목포 호텔 더 시티",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더시티호텔목포"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 남악1로52번길 23-6 (옥암동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ad3f9afc-9b33-4b4b-876c-b07eba261e85",
+   "name": "목포동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "동물병원",
+    "name": "목포동물병원",
+    "match_step": 1,
+    "address": "전남광주통합특별시 목포시 용당로 223 (용당동)",
+    "licensed_on": "2020-02-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0612737582",
+    "work_type": null,
+    "lat": 34.806789,
+    "lon": 126.39816,
+    "nearest_vet": {
+     "name": "목포동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "290d25ad-b239-46f5-8633-178817c71c42",
+   "name": "브라운도트 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트(갓바위점)"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 미항로 14 (상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c8e86e65-53c5-4240-a0fa-34a00952907b",
+   "name": "샹그리아비치호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)샹그리아비치호텔"
+    ],
+    "matches": 2,
+    "address": "전남광주통합특별시 목포시 평화로 79 (상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "932f3ccd-4423-497f-98c6-df62c055206c",
+   "name": "스퀘어독스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "무안군",
+    "name": "스퀘어독스 롯데남악점",
+    "open": true,
+    "status": "정상",
+    "address": "전남광주통합특별시 무안군 삼향읍 남악로***번길 **, *층"
+   },
+   "override": {
+    "action": "link",
+    "reason": "답은 무안군 삼향읍의 롯데 남악점이고, 삼향읍에 \"스퀘어독스 롯데남악점\"이 위탁관리업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "a79bbd3d-f99b-4cc2-b107-ae7398fa8e55",
+   "name": "아고다",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a050eb2f-8cb6-492e-87c6-ad1a2803126f",
+   "name": "어반호텔(북항)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "어반"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 죽교천로 109 (죽교동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "43bc611c-1051-46d6-bca8-a20704d85ee3",
+   "name": "에디션스호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "호텔 에디션스 목포"
+    ],
+    "matches": 1,
+    "address": "전남광주통합특별시 목포시 평화로 75 (상동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "176ed057-2a97-4973-a14b-bbb9fcfdf98b",
+   "name": "퍼피 그라운드",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "퍼피 그라운드",
+     "address": "전남광주통합특별시 목포시 자유로 **, *층 (산정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "퍼피그라운드",
+     "address": "전남광주통합특별시 목포시 고하대로 *** (산정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "산정동에 같은 이름의 위탁관리업이 자유로와 고하대로에 하나씩 영업 중이다. 답에는 위치가 없어 어느 곳인지 정할 수 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "ee1755f2-15de-4528-b578-82479bd9c643",
+   "name": "펫플래닛",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9eef6652-a02f-4bce-a4e7-6bc0be456e31",
+   "name": "포트30스테이 목포",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

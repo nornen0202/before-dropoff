@@ -1,0 +1,3443 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gumi",
+  "name": "구미시",
+  "address_prefixes": [
+   "경상북도 구미시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gumi",
+  "text": "구미 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 53,
+  "registered_open": 39,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 12,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 2,
+   "unverified": 10
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 36,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 39,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "19a5bdce-683e-4516-9c15-d17fd5510425",
+   "name": "mongly",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "19a5bdce-683e-4516-9c15-d17fd5510425"
+   ],
+   "names": [
+    "mongly"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "mongly",
+    "match_step": 1,
+    "address": "경상북도 구미시 고아읍 문성로 **",
+    "licensed_on": "2025-12-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.154225,
+    "lon": 128.348322,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 762
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e3858b70-d8d6-4b35-bc9d-20006439305c",
+   "name": "구미산동애견미용 눈부시개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e3858b70-d8d6-4b35-bc9d-20006439305c",
+    "e0569a89-d058-458a-88a8-d18bdcae3509"
+   ],
+   "names": [
+    "구미산동애견미용 눈부시개",
+    "구미눈부시개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "구미산동 애견미용 눈부시개",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로*길 *, 지테라쎄 *동 ***호",
+    "licensed_on": "2022-07-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.154363,
+    "lon": 128.429134,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 201
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b5b02072-0ffa-40e7-99fc-7f3e2b03fc99",
+   "name": "까끄몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b5b02072-0ffa-40e7-99fc-7f3e2b03fc99"
+   ],
+   "names": [
+    "까끄몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까끄몽",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡로**길 **-* (봉곡동)",
+    "licensed_on": "2019-03-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.150082,
+    "lon": 128.312646,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 301
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7281e8a6-6e31-4463-86b3-c858973949bb",
+   "name": "나나강아지미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7281e8a6-6e31-4463-86b3-c858973949bb"
+   ],
+   "names": [
+    "나나강아지미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "나나강아지미용실",
+    "match_step": 1,
+    "address": "경상북도 구미시 원남로 ** (남통동)",
+    "licensed_on": "2026-04-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.129876,
+    "lon": 128.324509,
+    "nearest_vet": {
+     "name": "구미TOP동물의료센터",
+     "distance_m": 878
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a09d9993-3647-4213-a8b5-c57ce50701f4",
+   "name": "다녀오개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a09d9993-3647-4213-a8b5-c57ce50701f4"
+   ],
+   "names": [
+    "다녀오개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다녀오개",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡서로 ** (봉곡동)",
+    "licensed_on": "2020-12-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155249,
+    "lon": 128.307012,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 772
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b57c91f5-b3e7-4bea-8074-c2d76f6723a0",
+   "name": "단비네애견미용실 네이버",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "b57c91f5-b3e7-4bea-8074-c2d76f6723a0"
+   ],
+   "names": [
+    "단비네애견미용실 네이버"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "단비네 애견미용실",
+    "match_step": 4,
+    "address": "경상북도 구미시 형곡로**길 **, 낙원탕 *층 (형곡동)",
+    "licensed_on": "2023-11-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.10916,
+    "lon": 128.340051,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 443
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4381be2e-3a23-4ea0-93b1-9f8bf81334c5",
+   "name": "댕댕이숲",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4381be2e-3a23-4ea0-93b1-9f8bf81334c5"
+   ],
+   "names": [
+    "댕댕이숲"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이 숲",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡남로**길 *-*, *층 (봉곡동)",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.148653,
+    "lon": 128.312621,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 254
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "12998e62-390b-4ef1-ae95-4ae021de3cd2",
+   "name": "더 도그맘",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "12998e62-390b-4ef1-ae95-4ae021de3cd2"
+   ],
+   "names": [
+    "더 도그맘"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더 도그맘",
+    "match_step": 1,
+    "address": "경상북도 구미시 옥계북로 ** (옥계동)",
+    "licensed_on": "2018-04-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.138195,
+    "lon": 128.427861,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "aec31556-7e12-4f67-95dd-b4bbcd519801",
+   "name": "동그란댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aec31556-7e12-4f67-95dd-b4bbcd519801"
+   ],
+   "names": [
+    "동그란댕"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "동그란,댕",
+    "match_step": 1,
+    "address": "경상북도 구미시 신시로**길 **, *층 (송정동)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.116076,
+    "lon": 128.344283,
+    "nearest_vet": {
+     "name": "라온 동물 메디컬센터",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0f13972e-c4af-4eff-af71-cfeb4f64ef66",
+   "name": "딘딘펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0f13972e-c4af-4eff-af71-cfeb4f64ef66"
+   ],
+   "names": [
+    "딘딘펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "딘딘펫살롱(Dindin's PETSALON)",
+    "match_step": 1,
+    "address": "경상북도 구미시 도봉로 ** (봉곡동)",
+    "licensed_on": "2020-09-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.140945,
+    "lon": 128.313562,
+    "nearest_vet": {
+     "name": "늘푸른 동물병원",
+     "distance_m": 377
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2ee8875c-39b3-4fb8-a531-1a9fec1fe86d",
+   "name": "딩동댕펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2ee8875c-39b3-4fb8-a531-1a9fec1fe86d"
+   ],
+   "names": [
+    "딩동댕펫살롱"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "딩동댕 펫살롱",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡로 **, *층 (형곡동)",
+    "licensed_on": "2024-06-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.113568,
+    "lon": 128.332108,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 681
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6157ec34-a5ea-44dd-acb7-a49885721198",
+   "name": "따사로이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6157ec34-a5ea-44dd-acb7-a49885721198"
+   ],
+   "names": [
+    "따사로이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "따사로이(ddasaroi)",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동*길 *, *층 ***호 (인의동, 진흥*차명문빌라)",
+    "licensed_on": "2019-03-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.102407,
+    "lon": 128.423998,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 229
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7b702c05-82a8-4365-8783-a52a9a6b5e68",
+   "name": "또보개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b702c05-82a8-4365-8783-a52a9a6b5e68"
+   ],
+   "names": [
+    "또보개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또보개",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡로 ***, *동 (봉곡동)",
+    "licensed_on": "2026-07-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.152746,
+    "lon": 128.311028,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c521a8d-d0f1-4292-a403-6869d961ca8f",
+   "name": "라뿡이네애견샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c521a8d-d0f1-4292-a403-6869d961ca8f"
+   ],
+   "names": [
+    "라뿡이네애견샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "라뿡이네 애견샵",
+    "match_step": 1,
+    "address": "경상북도 구미시 도봉로*안길 *-**, 도량빌 (도량동)",
+    "licensed_on": "2025-10-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.141537,
+    "lon": 128.320041,
+    "nearest_vet": {
+     "name": "늘푸른 동물병원",
+     "distance_m": 467
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "74df3911-dd3c-43c5-a581-12cb5370085e",
+   "name": "러브펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "74df3911-dd3c-43c5-a581-12cb5370085e"
+   ],
+   "names": [
+    "러브펫살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러브펫살롱",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 * (인의동)",
+    "licensed_on": "2015-03-18",
+    "years": 11,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544754428",
+    "work_type": null,
+    "lat": 36.095074,
+    "lon": 128.432373,
+    "nearest_vet": {
+     "name": "구평동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0281d134-a257-4e93-80a5-3bc49e728119",
+   "name": "멍데이즈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0281d134-a257-4e93-80a5-3bc49e728119"
+   ],
+   "names": [
+    "멍데이즈"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍데이즈",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로*길 **-*, 나비프라자 *층 ***호",
+    "licensed_on": "2023-06-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155314,
+    "lon": 128.429695,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1e510d62-94a3-4b1c-901b-b6d74405714b",
+   "name": "멍뜰리에",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1e510d62-94a3-4b1c-901b-b6d74405714b"
+   ],
+   "names": [
+    "멍뜰리에"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뜰리에",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡로**길 *-*, ***호 (형곡동)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.10746,
+    "lon": 128.332891,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 876
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fc59b053-e86a-444a-84d6-84b443d45954",
+   "name": "멍멍이미장원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fc59b053-e86a-444a-84d6-84b443d45954"
+   ],
+   "names": [
+    "멍멍이미장원"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 미장원",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡서로 **, 풍림*차아파트 ***호 (형곡동)",
+    "licensed_on": "2020-07-14",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.110836,
+    "lon": 128.333591,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 603
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "fa060256-26b1-4aaa-9d2c-7091c41c0c97",
+   "name": "멍뭉이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fa060256-26b1-4aaa-9d2c-7091c41c0c97"
+   ],
+   "names": [
+    "멍뭉이네"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉이네",
+    "match_step": 1,
+    "address": "경상북도 구미시 신시로**길 **-*, *층 (송정동)",
+    "licensed_on": "2018-05-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0546046161",
+    "work_type": null,
+    "lat": 36.116435,
+    "lon": 128.344945,
+    "nearest_vet": {
+     "name": "라온 동물 메디컬센터",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1caa48f3-ac86-4778-a4fd-89365f6a0254",
+   "name": "멍발소하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1caa48f3-ac86-4778-a4fd-89365f6a0254"
+   ],
+   "names": [
+    "멍발소하우스"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍발소 하우스",
+    "match_step": 1,
+    "address": "경상북도 구미시 문장로**안길 **-* (도량동)",
+    "licensed_on": "2025-06-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.14158,
+    "lon": 128.335752,
+    "nearest_vet": {
+     "name": "구미TOP동물의료센터",
+     "distance_m": 1020
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "566f4e26-a1ce-43f6-92ea-eae116f691ed",
+   "name": "멜로디펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "566f4e26-a1ce-43f6-92ea-eae116f691ed"
+   ],
+   "names": [
+    "멜로디펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멜로디펫살롱",
+    "match_step": 1,
+    "address": "경상북도 구미시 상사서로**길 **, 주원빌딩 *층 (상모동)",
+    "licensed_on": "2019-02-01",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544620068",
+    "work_type": null,
+    "lat": 36.091875,
+    "lon": 128.35781,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 361
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "420a51f7-dfec-4f33-8b49-602bd671816b",
+   "name": "몽클라우드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "420a51f7-dfec-4f33-8b49-602bd671816b"
+   ],
+   "names": [
+    "몽클라우드"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽클라우드",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡로 **, 파인빌딩 ***호 (형곡동)",
+    "licensed_on": "2026-01-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.11599,
+    "lon": 128.337533,
+    "nearest_vet": {
+     "name": "신세계동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3acfa536-06c8-4089-bfaf-55ab2b19649c",
+   "name": "버블리독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3acfa536-06c8-4089-bfaf-55ab2b19649c"
+   ],
+   "names": [
+    "버블리독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블리독",
+    "match_step": 1,
+    "address": "경상북도 구미시 여헌로*길 *, *층 (인의동)",
+    "licensed_on": "2021-07-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103132,
+    "lon": 128.424848,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 255
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ac55c3d6-c6ee-4d37-93f5-5f6d62b9ca73",
+   "name": "뽀도독애견미용호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ac55c3d6-c6ee-4d37-93f5-5f6d62b9ca73"
+   ],
+   "names": [
+    "뽀도독애견미용호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독 애견카페",
+    "match_step": 2,
+    "address": "경상북도 구미시 고아읍 들성로 ***, ***호",
+    "licensed_on": "2019-12-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160463,
+    "lon": 128.34499,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 17
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6d869a9a-10ef-4da2-9d95-d2cef537d36f",
+   "name": "뽀프퍼피 (구미 문성)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6d869a9a-10ef-4da2-9d95-d2cef537d36f"
+   ],
+   "names": [
+    "뽀프퍼피 (구미 문성)"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀프퍼피",
+    "match_step": 1,
+    "address": "경상북도 구미시 고아읍 들성로 ***, *층",
+    "licensed_on": "2025-01-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160484,
+    "lon": 128.346011,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 109
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "86321464-fc70-48a0-9035-94cae8d39453",
+   "name": "사랑동물병원 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "86321464-fc70-48a0-9035-94cae8d39453"
+   ],
+   "names": [
+    "사랑동물병원 미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑동물병원",
+    "match_step": 2,
+    "address": "경상북도 구미시 인동*길 * (인의동)",
+    "licensed_on": "2018-12-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544737080",
+    "work_type": null,
+    "lat": 36.103824,
+    "lon": 128.422146,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "79dd2e04-18c4-45d7-bb6e-d30f61663e18",
+   "name": "살랑살랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "79dd2e04-18c4-45d7-bb6e-d30f61663e18",
+    "044ce00b-d356-49c0-884c-b4e36ae79344"
+   ],
+   "names": [
+    "살랑살랑",
+    "살랑살랑반려견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살랑살랑 반려견미용실",
+    "match_step": 2,
+    "address": "경상북도 구미시 수출대로**길 * (황상동)",
+    "licensed_on": "2024-01-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.110862,
+    "lon": 128.423112,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 687
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b2af16bc-b1fb-47d3-9c3f-2819fc681010",
+   "name": "아르미끄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b2af16bc-b1fb-47d3-9c3f-2819fc681010",
+    "6c8967a8-8da0-47aa-8737-08aba8ebdeb0"
+   ],
+   "names": [
+    "아르미끄",
+    "아르미끄 (ARMIQUE)"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아르미끄",
+    "match_step": 1,
+    "address": "경상북도 구미시 상사동로 **, ***호 (상모동)",
+    "licensed_on": "2026-05-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.089997,
+    "lon": 128.358231,
+    "nearest_vet": {
+     "name": "상모동물병원",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "35c6960d-846a-442c-91dc-05fe41b73dde",
+   "name": "예그리나",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "35c6960d-846a-442c-91dc-05fe41b73dde"
+   ],
+   "names": [
+    "예그리나"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "예그리나",
+    "match_step": 1,
+    "address": "경상북도 구미시 진평길 ** (진평동)",
+    "licensed_on": "2024-08-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.104496,
+    "lon": 128.417924,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 298
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7b4c9520-abe6-4a67-ae06-e13032e23471",
+   "name": "온댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b4c9520-abe6-4a67-ae06-e13032e23471"
+   ],
+   "names": [
+    "온댕"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "온댕",
+    "match_step": 1,
+    "address": "경상북도 구미시 신비로 ***-* (비산동)",
+    "licensed_on": "2024-07-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.121232,
+    "lon": 128.375585,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 구미점",
+     "distance_m": 1242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "afb2221c-abab-412d-991d-3079f4b985f4",
+   "name": "왕짱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "afb2221c-abab-412d-991d-3079f4b985f4"
+   ],
+   "names": [
+    "왕짱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "왕짱",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동남길 **-* (진평동)",
+    "licensed_on": "2018-09-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544751909",
+    "work_type": null,
+    "lat": 36.102098,
+    "lon": 128.422537,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a02c1711-2e9c-412f-9cfb-b30660bcfecc",
+   "name": "인생댕컷 반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a02c1711-2e9c-412f-9cfb-b30660bcfecc"
+   ],
+   "names": [
+    "인생댕컷 반려견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "인생댕컷 반려견미용실",
+    "match_step": 1,
+    "address": "경상북도 구미시 흥안로 **, 대동한마음타운 ***호 (옥계동)",
+    "licensed_on": "2023-11-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.147261,
+    "lon": 128.409657,
+    "nearest_vet": {
+     "name": "구미옥계동물병원",
+     "distance_m": 1610
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a1a2c25a-2994-4a1d-b5f8-223afd835ceb",
+   "name": "잇츠소미스타일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a1a2c25a-2994-4a1d-b5f8-223afd835ceb"
+   ],
+   "names": [
+    "잇츠소미스타일"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "잇츠 소미 스타일",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 **, *층 (진평동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544758998",
+    "work_type": null,
+    "lat": 36.098659,
+    "lon": 128.424303,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 166
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9e092776-64b4-4d79-9946-aeba291df591",
+   "name": "펫아뜰리에",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9e092776-64b4-4d79-9946-aeba291df591"
+   ],
+   "names": [
+    "펫아뜰리에"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫아뜰리에",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당인덕*로*길 *-*, *동",
+    "licensed_on": "2024-07-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.157416,
+    "lon": 128.436961,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 610
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "adb99247-866b-46be-99da-daa5b2578021",
+   "name": "행복더하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "adb99247-866b-46be-99da-daa5b2578021"
+   ],
+   "names": [
+    "행복더하개"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "행복더하개",
+    "match_step": 1,
+    "address": "경상북도 구미시 진평*길 *-*, *층 (진평동)",
+    "licensed_on": "2024-10-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.101425,
+    "lon": 128.422412,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 216
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9a66bf41-ce7e-4adc-b441-60fe1a09e413",
+   "name": "황제펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9a66bf41-ce7e-4adc-b441-60fe1a09e413"
+   ],
+   "names": [
+    "황제펫"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "황제 펫",
+    "match_step": 1,
+    "address": "경상북도 구미시 여헌로 ** (인의동)",
+    "licensed_on": "2023-02-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103073,
+    "lon": 128.424032,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e20c9d8-e175-4d47-a797-425ba3578a71",
+   "name": "이리오개",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3e20c9d8-e175-4d47-a797-425ba3578a71"
+   ],
+   "names": [
+    "이리오개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이리오개",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 *, 섬계빌딩 *층 ***호 (인의동)",
+    "licensed_on": "2019-02-01",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-06-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.09992,
+    "lon": 128.425827,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  }
+ ],
+ "names": [
+  {
+   "id": "420a51f7-dfec-4f33-8b49-602bd671816b",
+   "name": "몽클라우드",
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽클라우드",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡로 **, 파인빌딩 ***호 (형곡동)",
+    "licensed_on": "2026-01-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.11599,
+    "lon": 128.337533,
+    "nearest_vet": {
+     "name": "신세계동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "* **특징:** 가위컷 전문 및 1:1 예약제로 운영되는 애견 미용실입니다."
+    }
+   ]
+  },
+  {
+   "id": "e3858b70-d8d6-4b35-bc9d-20006439305c",
+   "name": "구미산동애견미용 눈부시개",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "구미산동 애견미용 눈부시개",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로*길 *, 지테라쎄 *동 ***호",
+    "licensed_on": "2022-07-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.154363,
+    "lon": 128.429134,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 201
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc59b053-e86a-444a-84d6-84b443d45954",
+   "name": "멍멍이미장원",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 미장원",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡서로 **, 풍림*차아파트 ***호 (형곡동)",
+    "licensed_on": "2020-07-14",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.110836,
+    "lon": 128.333591,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 603
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1e510d62-94a3-4b1c-901b-b6d74405714b",
+   "name": "멍뜰리에",
+   "mentions_4w": 11,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뜰리에",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡로**길 *-*, ***호 (형곡동)",
+    "licensed_on": "2026-01-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.10746,
+    "lon": 128.332891,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 876
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "미용 요금은 견종, 체중, 털 엉킴 정도, 스파·팩 추가 여부에 따라 달라지므로 예약 전에 사진과 함께 견적 및 픽업 가능 여부를 먼저 물어보는 편이 안전합니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 견종과 체중 (대형견·특수견 수용 여부 확인용)"
+    }
+   ]
+  },
+  {
+   "id": "2ee8875c-39b3-4fb8-a531-1a9fec1fe86d",
+   "name": "딩동댕펫살롱",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "딩동댕 펫살롱",
+    "match_step": 1,
+    "address": "경상북도 구미시 형곡로 **, *층 (형곡동)",
+    "licensed_on": "2024-06-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.113568,
+    "lon": 128.332108,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 681
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1caa48f3-ac86-4778-a4fd-89365f6a0254",
+   "name": "멍발소하우스",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍발소 하우스",
+    "match_step": 1,
+    "address": "경상북도 구미시 문장로**안길 **-* (도량동)",
+    "licensed_on": "2025-06-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.14158,
+    "lon": 128.335752,
+    "nearest_vet": {
+     "name": "구미TOP동물의료센터",
+     "distance_m": 1020
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "74df3911-dd3c-43c5-a581-12cb5370085e",
+   "name": "러브펫살롱",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러브펫살롱",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 * (인의동)",
+    "licensed_on": "2015-03-18",
+    "years": 11,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544754428",
+    "work_type": null,
+    "lat": 36.095074,
+    "lon": 128.432373,
+    "nearest_vet": {
+     "name": "구평동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b4c9520-abe6-4a67-ae06-e13032e23471",
+   "name": "온댕",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "온댕",
+    "match_step": 1,
+    "address": "경상북도 구미시 신비로 ***-* (비산동)",
+    "licensed_on": "2024-07-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.121232,
+    "lon": 128.375585,
+    "nearest_vet": {
+     "name": "쿨펫동물병원 구미점",
+     "distance_m": 1242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6d869a9a-10ef-4da2-9d95-d2cef537d36f",
+   "name": "뽀프퍼피 (구미 문성)",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀프퍼피",
+    "match_step": 1,
+    "address": "경상북도 구미시 고아읍 들성로 ***, *층",
+    "licensed_on": "2025-01-20",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160484,
+    "lon": 128.346011,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 109
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "35c6960d-846a-442c-91dc-05fe41b73dde",
+   "name": "예그리나",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "예그리나",
+    "match_step": 1,
+    "address": "경상북도 구미시 진평길 ** (진평동)",
+    "licensed_on": "2024-08-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.104496,
+    "lon": 128.417924,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 298
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14cc9f13-4914-4cd8-82dc-12d62e5e6921",
+   "name": "헬로우멍멍",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d8637284-cfcb-4218-b00b-bdfdaeeb31ad",
+   "name": "인동애견미용 (강아지맛집&펫살롱)",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c79655a-dc2f-488d-919e-c5582ab730b2",
+   "name": "카카오톡",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9a66bf41-ce7e-4adc-b441-60fe1a09e413",
+   "name": "황제펫",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "황제 펫",
+    "match_step": 1,
+    "address": "경상북도 구미시 여헌로 ** (인의동)",
+    "licensed_on": "2023-02-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103073,
+    "lon": 128.424032,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 189
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aec31556-7e12-4f67-95dd-b4bbcd519801",
+   "name": "동그란댕",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "동그란,댕",
+    "match_step": 1,
+    "address": "경상북도 구미시 신시로**길 **, *층 (송정동)",
+    "licensed_on": "2024-01-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.116076,
+    "lon": 128.344283,
+    "nearest_vet": {
+     "name": "라온 동물 메디컬센터",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d3d71ee-6e6c-4fae-a27b-324b5189c550",
+   "name": "벨라루시 애견미용학원 구미점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "86321464-fc70-48a0-9035-94cae8d39453",
+   "name": "사랑동물병원 미용실",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑동물병원",
+    "match_step": 2,
+    "address": "경상북도 구미시 인동*길 * (인의동)",
+    "licensed_on": "2018-12-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544737080",
+    "work_type": null,
+    "lat": 36.103824,
+    "lon": 128.422146,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "100% 예약제로 운영되며, 영업시간은 11시부터 19시까지이고 토·일·월요일은 쉽니다."
+    }
+   ]
+  },
+  {
+   "id": "3e20c9d8-e175-4d47-a797-425ba3578a71",
+   "name": "이리오개",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이리오개",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 *, 섬계빌딩 *층 ***호 (인의동)",
+    "licensed_on": "2019-02-01",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-06-15",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.09992,
+    "lon": 128.425827,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 146
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "19a5bdce-683e-4516-9c15-d17fd5510425",
+   "name": "mongly",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "mongly",
+    "match_step": 1,
+    "address": "경상북도 구미시 고아읍 문성로 **",
+    "licensed_on": "2025-12-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.154225,
+    "lon": 128.348322,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 762
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "010be4f6-0989-4d98-8645-1298abb47dfa",
+   "name": "권미정과독벤져스 오픈미용실",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b5b02072-0ffa-40e7-99fc-7f3e2b03fc99",
+   "name": "까끄몽",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까끄몽",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡로**길 **-* (봉곡동)",
+    "licensed_on": "2019-03-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.150082,
+    "lon": 128.312646,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 301
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4381be2e-3a23-4ea0-93b1-9f8bf81334c5",
+   "name": "댕댕이숲",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이 숲",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡남로**길 *-*, *층 (봉곡동)",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.148653,
+    "lon": 128.312621,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 254
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9a664974-c2b3-4148-967f-43e67604d8c7",
+   "name": "도그캐슬",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "도그캐슬",
+     "address": "경상북도 구미시 인동북길 ** (인의동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "도그캐슬",
+     "address": "경상북도 구미시 인동**길 **-* (인의동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "인의동에 같은 이름의 미용업이 인동북길과 다른 길에 하나씩 영업 중이다. 답에는 위치가 없어 어느 곳인지 정할 수 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "7b702c05-82a8-4365-8783-a52a9a6b5e68",
+   "name": "또보개",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또보개",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡로 ***, *동 (봉곡동)",
+    "licensed_on": "2026-07-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.152746,
+    "lon": 128.311028,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0281d134-a257-4e93-80a5-3bc49e728119",
+   "name": "멍데이즈",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍데이즈",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당*로*길 **-*, 나비프라자 *층 ***호",
+    "licensed_on": "2023-06-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155314,
+    "lon": 128.429695,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fa060256-26b1-4aaa-9d2c-7091c41c0c97",
+   "name": "멍뭉이네",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉이네",
+    "match_step": 1,
+    "address": "경상북도 구미시 신시로**길 **-*, *층 (송정동)",
+    "licensed_on": "2018-05-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0546046161",
+    "work_type": null,
+    "lat": 36.116435,
+    "lon": 128.344945,
+    "nearest_vet": {
+     "name": "라온 동물 메디컬센터",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3acfa536-06c8-4089-bfaf-55ab2b19649c",
+   "name": "버블리독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블리독",
+    "match_step": 1,
+    "address": "경상북도 구미시 여헌로*길 *, *층 (인의동)",
+    "licensed_on": "2021-07-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.103132,
+    "lon": 128.424848,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 255
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ac55c3d6-c6ee-4d37-93f5-5f6d62b9ca73",
+   "name": "뽀도독애견미용호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀도독 애견카페",
+    "match_step": 2,
+    "address": "경상북도 구미시 고아읍 들성로 ***, ***호",
+    "licensed_on": "2019-12-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.160463,
+    "lon": 128.34499,
+    "nearest_vet": {
+     "name": "새문성동물병원",
+     "distance_m": 17
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b2af16bc-b1fb-47d3-9c3f-2819fc681010",
+   "name": "아르미끄",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아르미끄",
+    "match_step": 1,
+    "address": "경상북도 구미시 상사동로 **, ***호 (상모동)",
+    "licensed_on": "2026-05-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.089997,
+    "lon": 128.358231,
+    "nearest_vet": {
+     "name": "상모동물병원",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- 아르미끄 (상모동 66-7 101호) — 원장 1:1 케어와 디자인 컷·가위컷 중심으로 운영되며, 팩·스파 옵션도 안내됩니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "아르미끄 | 상모동 | 1:1 케어, 디자인 컷 | 신규 예약 대기 여부, 수·목 휴무"
+    }
+   ]
+  },
+  {
+   "id": "afdb7d9f-6d79-47db-9259-e980321ba024",
+   "name": "애견미용잘해줄개",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e092776-64b4-4d79-9946-aeba291df591",
+   "name": "펫아뜰리에",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫아뜰리에",
+    "match_step": 1,
+    "address": "경상북도 구미시 산동읍 신당인덕*로*길 *-*, *동",
+    "licensed_on": "2024-07-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.157416,
+    "lon": 128.436961,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 610
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "adb99247-866b-46be-99da-daa5b2578021",
+   "name": "행복더하개",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "행복더하개",
+    "match_step": 1,
+    "address": "경상북도 구미시 진평*길 *-*, *층 (진평동)",
+    "licensed_on": "2024-10-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.101425,
+    "lon": 128.422412,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 216
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **진평동 행복더하개** — **1:1 교감 미용·가위컷 전문**을 내세우고, 야간 예약도 가능하다고 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "e0569a89-d058-458a-88a8-d18bdcae3509",
+   "name": "구미눈부시개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "구미산동 애견미용 눈부시개",
+    "match_step": 4,
+    "address": "경상북도 구미시 산동읍 신당*로*길 *, 지테라쎄 *동 ***호",
+    "licensed_on": "2022-07-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.154363,
+    "lon": 128.429134,
+    "nearest_vet": {
+     "name": "구미 산동 아이엔 동물병원",
+     "distance_m": 201
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce01adb7-804d-49d1-8d2b-1086677ca0cc",
+   "name": "꽃길만 걷게 해줄 '개'",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7281e8a6-6e31-4463-86b3-c858973949bb",
+   "name": "나나강아지미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "나나강아지미용실",
+    "match_step": 1,
+    "address": "경상북도 구미시 원남로 ** (남통동)",
+    "licensed_on": "2026-04-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.129876,
+    "lon": 128.324509,
+    "nearest_vet": {
+     "name": "구미TOP동물의료센터",
+     "distance_m": 878
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b64698be-6d45-4d8d-9b29-cd5d278f59d8",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a09d9993-3647-4213-a8b5-c57ce50701f4",
+   "name": "다녀오개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다녀오개",
+    "match_step": 1,
+    "address": "경상북도 구미시 봉곡서로 ** (봉곡동)",
+    "licensed_on": "2020-12-02",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.155249,
+    "lon": 128.307012,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 772
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b57c91f5-b3e7-4bea-8074-c2d76f6723a0",
+   "name": "단비네애견미용실 네이버",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "단비네 애견미용실",
+    "match_step": 4,
+    "address": "경상북도 구미시 형곡로**길 **, 낙원탕 *층 (형곡동)",
+    "licensed_on": "2023-11-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.10916,
+    "lon": 128.340051,
+    "nearest_vet": {
+     "name": "형곡동물병원",
+     "distance_m": 443
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "12998e62-390b-4ef1-ae95-4ae021de3cd2",
+   "name": "더 도그맘",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더 도그맘",
+    "match_step": 1,
+    "address": "경상북도 구미시 옥계북로 ** (옥계동)",
+    "licensed_on": "2018-04-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.138195,
+    "lon": 128.427861,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f13972e-c4af-4eff-af71-cfeb4f64ef66",
+   "name": "딘딘펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "딘딘펫살롱(Dindin's PETSALON)",
+    "match_step": 1,
+    "address": "경상북도 구미시 도봉로 ** (봉곡동)",
+    "licensed_on": "2020-09-10",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.140945,
+    "lon": 128.313562,
+    "nearest_vet": {
+     "name": "늘푸른 동물병원",
+     "distance_m": 377
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6157ec34-a5ea-44dd-acb7-a49885721198",
+   "name": "따사로이",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "따사로이(ddasaroi)",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동*길 *, *층 ***호 (인의동, 진흥*차명문빌라)",
+    "licensed_on": "2019-03-06",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.102407,
+    "lon": 128.423998,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 229
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c521a8d-d0f1-4292-a403-6869d961ca8f",
+   "name": "라뿡이네애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "라뿡이네 애견샵",
+    "match_step": 1,
+    "address": "경상북도 구미시 도봉로*안길 *-**, 도량빌 (도량동)",
+    "licensed_on": "2025-10-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.141537,
+    "lon": 128.320041,
+    "nearest_vet": {
+     "name": "늘푸른 동물병원",
+     "distance_m": 467
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "566f4e26-a1ce-43f6-92ea-eae116f691ed",
+   "name": "멜로디펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멜로디펫살롱",
+    "match_step": 1,
+    "address": "경상북도 구미시 상사서로**길 **, 주원빌딩 *층 (상모동)",
+    "licensed_on": "2019-02-01",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544620068",
+    "work_type": null,
+    "lat": 36.091875,
+    "lon": 128.35781,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 361
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0d5f9ef5-86e5-4000-8ed5-96ab19505df3",
+   "name": "몽글리 강아지수제간식,목욕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "79dd2e04-18c4-45d7-bb6e-d30f61663e18",
+   "name": "살랑살랑",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살랑살랑 반려견미용실",
+    "match_step": 2,
+    "address": "경상북도 구미시 수출대로**길 * (황상동)",
+    "licensed_on": "2024-01-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.110862,
+    "lon": 128.423112,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 687
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "044ce00b-d356-49c0-884c-b4e36ae79344",
+   "name": "살랑살랑반려견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살랑살랑 반려견미용실",
+    "match_step": 1,
+    "address": "경상북도 구미시 수출대로**길 * (황상동)",
+    "licensed_on": "2024-01-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.110862,
+    "lon": 128.423112,
+    "nearest_vet": {
+     "name": "인동동물병원",
+     "distance_m": 687
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c8967a8-8da0-47aa-8737-08aba8ebdeb0",
+   "name": "아르미끄 (ARMIQUE)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아르미끄",
+    "match_step": 1,
+    "address": "경상북도 구미시 상사동로 **, ***호 (상모동)",
+    "licensed_on": "2026-05-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.089997,
+    "lon": 128.358231,
+    "nearest_vet": {
+     "name": "상모동물병원",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fee078d0-a5c7-409a-ab55-27aa6dd90297",
+   "name": "앙지스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "afb2221c-abab-412d-991d-3079f4b985f4",
+   "name": "왕짱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "왕짱",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동남길 **-* (진평동)",
+    "licensed_on": "2018-09-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544751909",
+    "work_type": null,
+    "lat": 36.102098,
+    "lon": 128.422537,
+    "nearest_vet": {
+     "name": "사랑동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a02c1711-2e9c-412f-9cfb-b30660bcfecc",
+   "name": "인생댕컷 반려견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "인생댕컷 반려견미용실",
+    "match_step": 1,
+    "address": "경상북도 구미시 흥안로 **, 대동한마음타운 ***호 (옥계동)",
+    "licensed_on": "2023-11-17",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.147261,
+    "lon": 128.409657,
+    "nearest_vet": {
+     "name": "구미옥계동물병원",
+     "distance_m": 1610
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a1a2c25a-2994-4a1d-b5f8-223afd835ceb",
+   "name": "잇츠소미스타일",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "잇츠 소미 스타일",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 **, *층 (진평동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0544758998",
+    "work_type": null,
+    "lat": 36.098659,
+    "lon": 128.424303,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 166
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a8754e04-a091-4ec7-9057-1a7c1bf6bc77",
+   "name": "치로네",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ac7e77dc-f003-4882-8cef-9487e2f2f2be",
+   "name": "행집사 펫뷰티 살롱",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

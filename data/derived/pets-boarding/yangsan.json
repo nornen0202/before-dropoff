@@ -1,0 +1,2308 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "yangsan",
+  "name": "양산시",
+  "address_prefixes": [
+   "경상남도 양산시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--yangsan",
+  "text": "양산 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 38,
+  "registered_open": 24,
+  "registered_not_open": 0,
+  "other_pet_license": 1,
+  "not_in_ledger": 11,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 2,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 8
+  },
+  "partial": {
+   "registered_open": 4,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 18,
+  "registered_not_open": 0,
+  "other_pet_license": 1,
+  "human_lodging": 2,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 24,
+   "registered_not_open": 0,
+   "other_pet_license": 1,
+   "human_lodging": 2,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 3,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "d43a6cb9-e5e4-41ac-9717-8c09549fc928",
+   "name": "Cozy Doggie(코지도기)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d43a6cb9-e5e4-41ac-9717-8c09549fc928"
+   ],
+   "names": [
+    "Cozy Doggie(코지도기)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Cozy Doggie (코지도기)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 물금로 **, ***호",
+    "licensed_on": "2024-04-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0553633291",
+    "work_type": null,
+    "lat": 35.308836,
+    "lon": 128.988299,
+    "nearest_vet": {
+     "name": "물금 본 동물병원",
+     "distance_m": 698
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "eabd31de-2fbd-402a-a67a-853774a521e6",
+   "name": "놀러오개 양산 석산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eabd31de-2fbd-402a-a67a-853774a521e6"
+   ],
+   "names": [
+    "놀러오개 양산 석산점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 양산석산점",
+    "match_step": 2,
+    "address": "경상남도 양산시 동면 금오**길 *-**, *층",
+    "licensed_on": "2026-05-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.316794,
+    "lon": 129.026647,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4a11f69f-ad5c-465c-84c5-4012543648bc",
+   "name": "더펫 양산",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4a11f69f-ad5c-465c-84c5-4012543648bc",
+    "03da8454-3fa6-4bba-aae4-6e2f3b598542"
+   ],
+   "names": [
+    "더펫 양산",
+    "더펫(The Pet)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더펫(The Pet)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 백호*길 **, *층",
+    "licensed_on": "2025-07-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.317666,
+    "lon": 128.997024,
+    "nearest_vet": {
+     "name": "더나은 동물병원",
+     "distance_m": 568
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "1f253a35-0cc2-419c-b55f-46c7d2256b69",
+   "name": "도기하우스 양산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "1f253a35-0cc2-419c-b55f-46c7d2256b69"
+   ],
+   "names": [
+    "도기하우스 양산점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도기하우스 자연유치원(양산점)",
+    "match_step": 4,
+    "address": "경상남도 양산시 어실로 ***-*** (어곡동)",
+    "licensed_on": "2026-01-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.390167,
+    "lon": 129.005506,
+    "nearest_vet": {
+     "name": "나우 동물병원",
+     "distance_m": 4853
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3fda027a-384b-45ee-a4a6-6d2e87818bd7",
+   "name": "라이크어독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3fda027a-384b-45ee-a4a6-6d2e87818bd7",
+    "c6e1a0cd-1fdc-4e65-915f-b4f1d17336a5"
+   ],
+   "names": [
+    "라이크어독",
+    "라이크어독 양산점"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라이크어독 애견유치원 강아지유치원 애견호텔 애견미용",
+    "match_step": 2,
+    "address": "경상남도 양산시 물금읍 범어로 ***, 범서미라클 ***호",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.325816,
+    "lon": 129.018712,
+    "nearest_vet": {
+     "name": "해동물병원",
+     "distance_m": 327
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "94b82fdd-4858-4670-a6a3-f4500d907506",
+   "name": "숲속댕토리애견호텔N유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "94b82fdd-4858-4670-a6a3-f4500d907506",
+    "a76317cb-360b-40f0-a6bd-73d630768687"
+   ],
+   "names": [
+    "숲속댕토리애견호텔N유치원",
+    "숲속댕토리"
+   ],
+   "mentions_4w": 14,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "숲속댕토리 애견 호텔N유치원",
+    "match_step": 1,
+    "address": "경상남도 양산시 동면 본법*길 *",
+    "licensed_on": "2023-12-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.34607,
+    "lon": 129.110622,
+    "nearest_vet": {
+     "name": "웅상동물병원",
+     "distance_m": 4778
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aa66b250-05c6-413f-8044-06fe9dab2b8c",
+   "name": "슬기로운애견생활 Dog (명동)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "aa66b250-05c6-413f-8044-06fe9dab2b8c",
+    "642cd552-94e8-4ad0-8906-f6b04006422b"
+   ],
+   "names": [
+    "슬기로운애견생활 Dog (명동)",
+    "독점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Dog.(독점)",
+    "match_step": 4,
+    "address": "경상남도 양산시 명동*길 *(명동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.395502,
+    "lon": 129.164874,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 1986
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2d441a1e-cb85-44b0-bbf0-7ad6760ba6fe",
+   "name": "양산 댕댕휴개소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2d441a1e-cb85-44b0-bbf0-7ad6760ba6fe"
+   ],
+   "names": [
+    "양산 댕댕휴개소"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕휴개소",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 황산로 ***, *층",
+    "licensed_on": "2026-07-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.309262,
+    "lon": 128.985694,
+    "nearest_vet": {
+     "name": "물금 본 동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e58c3fa6-07eb-4714-843d-ddeb7d07ccde",
+   "name": "양산 애견호텔유치원 우리집첫째",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e58c3fa6-07eb-4714-843d-ddeb7d07ccde",
+    "ff6bde29-86fe-4c60-b4a8-e235645254fc"
+   ],
+   "names": [
+    "양산 애견호텔유치원 우리집첫째",
+    "우리집첫째"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리집첫째 양산점",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 부산대학로 ***, 에이원메트로 ***호",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.315199,
+    "lon": 129.012104,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 701
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "55ff0d87-6fbc-4f83-9871-45b0e064d7f9",
+   "name": "오프독 반려견 종합교육문화센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "55ff0d87-6fbc-4f83-9871-45b0e064d7f9"
+   ],
+   "names": [
+    "오프독 반려견 종합교육문화센터"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오프독 반려견 종합교육문화센터",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 범구로 **, ***호",
+    "licensed_on": "2023-02-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.327403,
+    "lon": 129.014285,
+    "nearest_vet": {
+     "name": "해동물병원",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0128cb4a-3e1e-429d-a636-d5dd7e5ee0a8",
+   "name": "올리스 애견호텔셀프목욕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "0128cb4a-3e1e-429d-a636-d5dd7e5ee0a8"
+   ],
+   "names": [
+    "올리스 애견호텔셀프목욕"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올리스24 양산",
+    "match_step": 0,
+    "address": "경상남도 양산시 동면 금오*길 **-**",
+    "licensed_on": "2020-10-05",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.312958,
+    "lon": 129.022682,
+    "nearest_vet": {
+     "name": "해방동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e8fe542f-c7b7-4257-a653-8d7a20a71557",
+   "name": "올리스24 펫셀프워시앤호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "e8fe542f-c7b7-4257-a653-8d7a20a71557"
+   ],
+   "names": [
+    "올리스24 펫셀프워시앤호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올리스24 펫셀프워시엔호텔",
+    "match_step": 0,
+    "address": "경상남도 양산시 물금읍 가촌새터길 **, *층",
+    "licensed_on": "2026-07-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.316572,
+    "lon": 128.991371,
+    "nearest_vet": {
+     "name": "물금 본 동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ec6c3ebd-65ec-4d48-992d-e00d7e6e9f57",
+   "name": "왈왈 애견유치원&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ec6c3ebd-65ec-4d48-992d-e00d7e6e9f57"
+   ],
+   "names": [
+    "왈왈 애견유치원&호텔"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왈왈 애견유치원&호텔",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 야리로 *, 스타빌딩 *층",
+    "licensed_on": "2021-12-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.318501,
+    "lon": 128.999933,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 541
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "9e76fd79-6014-484c-8fe8-cb5b4d1bd5bc",
+   "name": "치즈 애견유치원&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9e76fd79-6014-484c-8fe8-cb5b4d1bd5bc"
+   ],
+   "names": [
+    "치즈 애견유치원&애견호텔"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "치즈 애견유치원&애견호텔",
+    "match_step": 1,
+    "address": "경상남도 양산시 회현*길 **, 교동숯불갈비 (교동)",
+    "licensed_on": "2023-11-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0559135959",
+    "work_type": null,
+    "lat": 35.346204,
+    "lon": 129.021497,
+    "nearest_vet": {
+     "name": "가온동물병원",
+     "distance_m": 895
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a3b5406f-71fc-4f3a-ba53-03868b098528",
+   "name": "하이도기",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a3b5406f-71fc-4f3a-ba53-03868b098528"
+   ],
+   "names": [
+    "하이도기"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이도기",
+    "match_step": 1,
+    "address": "경상남도 양산시 연호*길 ** (삼호동)",
+    "licensed_on": "2024-05-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0559123090",
+    "work_type": null,
+    "lat": 35.418354,
+    "lon": 129.176287,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 965
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "924f9d0e-651d-40e3-8ba2-7ffefeeaa5df",
+   "name": "한국반려동물전문학원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "924f9d0e-651d-40e3-8ba2-7ffefeeaa5df"
+   ],
+   "names": [
+    "한국반려동물전문학원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "한국반려동물전문학원",
+    "match_step": 1,
+    "address": "경상남도 양산시 양산대로 ***, 마레의집 *층 (북정동)",
+    "licensed_on": "2025-12-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0553650720",
+    "work_type": null,
+    "lat": 35.358448,
+    "lon": 129.040508,
+    "nearest_vet": {
+     "name": "나우 동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b45e6988-d942-4c80-a5b6-50e3b7ef7099",
+   "name": "핸즈독 (HANDSDOG)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b45e6988-d942-4c80-a5b6-50e3b7ef7099",
+    "60999a85-ef71-4d93-a67f-0b4540c3a5d9"
+   ],
+   "names": [
+    "핸즈독 (HANDSDOG)",
+    "핸즈독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "핸즈독(HANDSDOG)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 야리로 **-**, 행복빌딩 *층",
+    "licensed_on": "2020-04-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07082871091",
+    "work_type": null,
+    "lat": 35.317684,
+    "lon": 129.001432,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 379
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "82a4a316-bd2d-4b93-91fb-1e081448761e",
+   "name": "행복하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "82a4a316-bd2d-4b93-91fb-1e081448761e"
+   ],
+   "names": [
+    "행복하개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "행복하개",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 야리*길 **, 원타운 ***호",
+    "licensed_on": "2023-07-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.31494,
+    "lon": 129.011328,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 632
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "390c4122-3004-40a4-842f-d2447d27c592",
+   "name": "제이그루밍",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "390c4122-3004-40a4-842f-d2447d27c592"
+   ],
+   "names": [
+    "제이그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "제이그루밍",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 백호*길 **-*, *층",
+    "licensed_on": "2018-09-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.320096,
+    "lon": 128.996349,
+    "nearest_vet": {
+     "name": "낙동가축병원",
+     "distance_m": 734
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d05d1422-e2a9-4438-9c44-4ee227138f42",
+   "name": "내포리, 머뭄",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "d05d1422-e2a9-4438-9c44-4ee227138f42"
+   ],
+   "names": [
+    "내포리, 머뭄"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "내포리,머뭄"
+    ],
+    "matches": 1,
+    "address": "경상남도 양산시 원동면 늘밭로 480-9"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "74768d1a-fe7d-447e-81a4-a1c68d2d82fb",
+   "name": "스테이도랑 (동면)",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "74768d1a-fe7d-447e-81a4-a1c68d2d82fb"
+   ],
+   "names": [
+    "스테이도랑 (동면)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이 도랑"
+    ],
+    "matches": 2,
+    "address": "경상남도 양산시 동면 창기2길 17-12"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "94b82fdd-4858-4670-a6a3-f4500d907506",
+   "name": "숲속댕토리애견호텔N유치원",
+   "mentions_4w": 12,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "숲속댕토리 애견 호텔N유치원",
+    "match_step": 1,
+    "address": "경상남도 양산시 동면 본법*길 *",
+    "licensed_on": "2023-12-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.34607,
+    "lon": 129.110622,
+    "nearest_vet": {
+     "name": "웅상동물병원",
+     "distance_m": 4778
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec6c3ebd-65ec-4d48-992d-e00d7e6e9f57",
+   "name": "왈왈 애견유치원&호텔",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "왈왈 애견유치원&호텔",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 야리로 *, 스타빌딩 *층",
+    "licensed_on": "2021-12-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.318501,
+    "lon": 128.999933,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 541
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV",
+      "대형견"
+     ],
+     "text": "예약 전화할 때는 **야간 상주 여부, CCTV·사진 공유, 소형견/대형견 분리, 추가요금, 응급 시 병원 이동 방식**을 물어보세요."
+    }
+   ]
+  },
+  {
+   "id": "55ff0d87-6fbc-4f83-9871-45b0e064d7f9",
+   "name": "오프독 반려견 종합교육문화센터",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오프독 반려견 종합교육문화센터",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 범구로 **, ***호",
+    "licensed_on": "2023-02-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.327403,
+    "lon": 129.014285,
+    "nearest_vet": {
+     "name": "해동물병원",
+     "distance_m": 134
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e76fd79-6014-484c-8fe8-cb5b4d1bd5bc",
+   "name": "치즈 애견유치원&애견호텔",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "치즈 애견유치원&애견호텔",
+    "match_step": 1,
+    "address": "경상남도 양산시 회현*길 **, 교동숯불갈비 (교동)",
+    "licensed_on": "2023-11-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0559135959",
+    "work_type": null,
+    "lat": 35.346204,
+    "lon": 129.021497,
+    "nearest_vet": {
+     "name": "가온동물병원",
+     "distance_m": 895
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3fda027a-384b-45ee-a4a6-6d2e87818bd7",
+   "name": "라이크어독",
+   "mentions_4w": 9,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라이크어독 애견유치원 강아지유치원 애견호텔 애견미용",
+    "match_step": 2,
+    "address": "경상남도 양산시 물금읍 범어로 ***, 범서미라클 ***호",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.325816,
+    "lon": 129.018712,
+    "nearest_vet": {
+     "name": "해동물병원",
+     "distance_m": 327
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "KPA 등 전문 자격을 갖춘 대표 원장이 현장에 상주하며 긍정강화 교육과 Fear Free(공포 최소화) 원칙으로 아이들을 돌봅니다."
+    }
+   ]
+  },
+  {
+   "id": "5a320b38-b36d-43ca-87ad-98f703e1bdcd",
+   "name": "핸즈독스쿨",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "호텔링뿐만 아니라 미용, 트레이닝까지 한곳에서 해결할 수 있고 분야별 전문 선생님이 상주해 있어 세심한 케어가 가능합니다."
+    }
+   ]
+  },
+  {
+   "id": "eabd31de-2fbd-402a-a67a-853774a521e6",
+   "name": "놀러오개 양산 석산점",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 양산석산점",
+    "match_step": 2,
+    "address": "경상남도 양산시 동면 금오**길 *-**, *층",
+    "licensed_on": "2026-05-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.316794,
+    "lon": 129.026647,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b8b5d5a8-6bda-4a06-b78f-bfd5fa192f87",
+   "name": "양산 연희재 애견풀빌라",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "후기에서는 잔디관리 짱짱, 마당 진짜 넓음 대형견들도 가능해요라는 평이 있고, 개별 마당이 있다는 점이 장점으로 언급됩니다."
+    }
+   ]
+  },
+  {
+   "id": "0128cb4a-3e1e-429d-a636-d5dd7e5ee0a8",
+   "name": "올리스 애견호텔셀프목욕",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올리스24 양산",
+    "match_step": 0,
+    "address": "경상남도 양산시 동면 금오*길 **-**",
+    "licensed_on": "2020-10-05",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.312958,
+    "lon": 129.022682,
+    "nearest_vet": {
+     "name": "해방동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 동면 금오7길과 등록 주소(동면 금오*길)가 맞는 \"올리스24 양산\"이 위탁관리업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "4a11f69f-ad5c-465c-84c5-4012543648bc",
+   "name": "더펫 양산",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더펫(The Pet)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 백호*길 **, *층",
+    "licensed_on": "2025-07-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.317666,
+    "lon": 128.997024,
+    "nearest_vet": {
+     "name": "더나은 동물병원",
+     "distance_m": 568
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "74768d1a-fe7d-447e-81a4-a1c68d2d82fb",
+   "name": "스테이도랑 (동면)",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "스테이 도랑"
+    ],
+    "matches": 2,
+    "address": "경상남도 양산시 동면 창기2길 17-12"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e58c3fa6-07eb-4714-843d-ddeb7d07ccde",
+   "name": "양산 애견호텔유치원 우리집첫째",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리집첫째 양산점",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 부산대학로 ***, 에이원메트로 ***호",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.315199,
+    "lon": 129.012104,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 701
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "50dad0f0-2574-4b5a-a0ad-35f39931ecc4",
+   "name": "요요랜드",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "82a4a316-bd2d-4b93-91fb-1e081448761e",
+   "name": "행복하개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "행복하개",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 야리*길 **, 원타운 ***호",
+    "licensed_on": "2023-07-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.31494,
+    "lon": 129.011328,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 632
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a379ca8-ae71-4882-bbc1-482993c70cef",
+   "name": "도담도담 (물금)",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aa66b250-05c6-413f-8044-06fe9dab2b8c",
+   "name": "슬기로운애견생활 Dog (명동)",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Dog.(독점)",
+    "match_step": 4,
+    "address": "경상남도 양산시 명동*길 *(명동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.395502,
+    "lon": 129.164874,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 1986
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eabda662-9eb3-453b-8407-7cf1fe8080d9",
+   "name": "올리스 양산점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "올리스24 양산",
+     "address": "경상남도 양산시 동면 금오*길 **-**",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "올리스24 펫셀프워시엔호텔",
+     "address": "경상남도 양산시 물금읍 가촌새터길 **, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "답은 24시간 하는 애견호텔·셀프목욕이라고만 적고 동네가 없다. 양산에는 위탁관리업 \"올리스24 양산\"(동면)과 \"올리스24 펫셀프워시엔호텔\"(물금읍)이 영업 중이라 어느 곳인지 정할 수 없다. 규칙이 이은 판매업 \"올리스\"는 2026-06-23에 폐업했다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "| 올리스 양산점 | 애견호텔, 셀프목욕 | 24시간 영업하며, 호텔링은 29,000원부터 이용 가능합니다."
+    }
+   ]
+  },
+  {
+   "id": "97e023c4-a977-465c-ae83-ab21380ff54c",
+   "name": "댕댕월드 애견유치원 & 애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03da8454-3fa6-4bba-aae4-6e2f3b598542",
+   "name": "더펫(The Pet)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더펫(The Pet)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 백호*길 **, *층",
+    "licensed_on": "2025-07-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.317666,
+    "lon": 128.997024,
+    "nearest_vet": {
+     "name": "더나은 동물병원",
+     "distance_m": 568
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e12e3c8-7c11-4762-aab9-02a0b0fb460a",
+   "name": "디엠 다우리 강아지유치원 도그 센터",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c6e1a0cd-1fdc-4e65-915f-b4f1d17336a5",
+   "name": "라이크어독 양산점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라이크어독 애견유치원 강아지유치원 애견호텔 애견미용",
+    "match_step": 2,
+    "address": "경상남도 양산시 물금읍 범어로 ***, 범서미라클 ***호",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.325816,
+    "lon": 129.018712,
+    "nearest_vet": {
+     "name": "해동물병원",
+     "distance_m": 327
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a76317cb-360b-40f0-a6bd-73d630768687",
+   "name": "숲속댕토리",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "숲속댕토리 애견 호텔N유치원",
+    "match_step": 4,
+    "address": "경상남도 양산시 동면 본법*길 *",
+    "licensed_on": "2023-12-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.34607,
+    "lon": 129.110622,
+    "nearest_vet": {
+     "name": "웅상동물병원",
+     "distance_m": 4778
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "네이버 플레이스 기준 **평점 4.82, 리뷰 109개**로 공개된 후기가 비교적 많고, 대형견 관련 이용 정보도 보여요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견을 포함해 문의해 볼 만하지만, 실제 수용 여부와 밤 시간 돌봄 방식은 꼭 확인하세요."
+    }
+   ]
+  },
+  {
+   "id": "2d441a1e-cb85-44b0-bbf0-7ad6760ba6fe",
+   "name": "양산 댕댕휴개소",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕휴개소",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 황산로 ***, *층",
+    "licensed_on": "2026-07-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.309262,
+    "lon": 128.985694,
+    "nearest_vet": {
+     "name": "물금 본 동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0688a38-fd60-4c46-8796-b6f40887cf70",
+   "name": "올리스24 양산",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "올리스24 양산",
+     "address": "경상남도 양산시 동면 금오*길 **-**",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "올리스24 펫셀프워시엔호텔",
+     "address": "경상남도 양산시 물금읍 가촌새터길 **, *층",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b45e6988-d942-4c80-a5b6-50e3b7ef7099",
+   "name": "핸즈독 (HANDSDOG)",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "핸즈독(HANDSDOG)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 야리로 **-**, 행복빌딩 *층",
+    "licensed_on": "2020-04-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07082871091",
+    "work_type": null,
+    "lat": 35.317684,
+    "lon": 129.001432,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 379
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d43a6cb9-e5e4-41ac-9717-8c09549fc928",
+   "name": "Cozy Doggie(코지도기)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Cozy Doggie (코지도기)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 물금로 **, ***호",
+    "licensed_on": "2024-04-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0553633291",
+    "work_type": null,
+    "lat": 35.308836,
+    "lon": 128.988299,
+    "nearest_vet": {
+     "name": "물금 본 동물병원",
+     "distance_m": 698
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d05d1422-e2a9-4438-9c44-4ee227138f42",
+   "name": "내포리, 머뭄",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "내포리,머뭄"
+    ],
+    "matches": 1,
+    "address": "경상남도 양산시 원동면 늘밭로 480-9"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1f253a35-0cc2-419c-b55f-46c7d2256b69",
+   "name": "도기하우스 양산점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도기하우스 자연유치원(양산점)",
+    "match_step": 4,
+    "address": "경상남도 양산시 어실로 ***-*** (어곡동)",
+    "licensed_on": "2026-01-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.390167,
+    "lon": 129.005506,
+    "nearest_vet": {
+     "name": "나우 동물병원",
+     "distance_m": 4853
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "642cd552-94e8-4ad0-8906-f6b04006422b",
+   "name": "독점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Dog.(독점)",
+    "match_step": 4,
+    "address": "경상남도 양산시 명동*길 *(명동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.395502,
+    "lon": 129.164874,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 1986
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "대형견"
+     ],
+     "text": "대형견 수용 및 24시간 훈련사 밀착 케어: 슬기로운애견생활 독점"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "대형견"
+     ],
+     "text": "중·대형견 보호자이거나 야간 시간대에도 전문 인력의 상주 케어를 원하는 경우 좋은 선택지입니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "픽업"
+     ],
+     "text": "반려견 행동 분석 전문 애견훈련사들이 24시간 안심 밀착 케어 시스템을 운영하며, 직접 픽업이나 드롭이 어려운 보호자를 위한 상담도 지원합니다."
+    }
+   ]
+  },
+  {
+   "id": "5baa4cd5-1c70-4f30-94e5-9150d1c4871f",
+   "name": "보리네애견카페",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e8fe542f-c7b7-4257-a653-8d7a20a71557",
+   "name": "올리스24 펫셀프워시앤호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올리스24 펫셀프워시엔호텔",
+    "match_step": 0,
+    "address": "경상남도 양산시 물금읍 가촌새터길 **, *층",
+    "licensed_on": "2026-07-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.316572,
+    "lon": 128.991371,
+    "nearest_vet": {
+     "name": "물금 본 동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "물금읍에 \"올리스24 펫셀프워시엔호텔\"이 위탁관리업으로 영업 중이다. \"앤\"과 \"엔\"만 다르다. 답은 물금읍/가촌리 일대의 \"올리스24(셀프워시&호텔)\"라고 적었다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "ff6bde29-86fe-4c60-b4a8-e235645254fc",
+   "name": "우리집첫째",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리집첫째 양산점",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 부산대학로 ***, 에이원메트로 ***호",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.315199,
+    "lon": 129.012104,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 701
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "390c4122-3004-40a4-842f-d2447d27c592",
+   "name": "제이그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "제이그루밍",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 백호*길 **-*, *층",
+    "licensed_on": "2018-09-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.320096,
+    "lon": 128.996349,
+    "nearest_vet": {
+     "name": "낙동가축병원",
+     "distance_m": 734
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ed559a5a-ba6a-4195-9acf-03286ef75a2c",
+   "name": "펫토피아",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3b5406f-71fc-4f3a-ba53-03868b098528",
+   "name": "하이도기",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이도기",
+    "match_step": 1,
+    "address": "경상남도 양산시 연호*길 ** (삼호동)",
+    "licensed_on": "2024-05-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0559123090",
+    "work_type": null,
+    "lat": 35.418354,
+    "lon": 129.176287,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 965
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "924f9d0e-651d-40e3-8ba2-7ffefeeaa5df",
+   "name": "한국반려동물전문학원",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "한국반려동물전문학원",
+    "match_step": 1,
+    "address": "경상남도 양산시 양산대로 ***, 마레의집 *층 (북정동)",
+    "licensed_on": "2025-12-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0553650720",
+    "work_type": null,
+    "lat": 35.358448,
+    "lon": 129.040508,
+    "nearest_vet": {
+     "name": "나우 동물병원",
+     "distance_m": 436
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "맡기기 전에는 교육 철학과 청결 관리를 살피고, 상주 여부도 점검하는 것이 좋다는 조언도 참고할 만합니다."
+    }
+   ]
+  },
+  {
+   "id": "60999a85-ef71-4d93-a67f-0b4540c3a5d9",
+   "name": "핸즈독",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "핸즈독(HANDSDOG)",
+    "match_step": 1,
+    "address": "경상남도 양산시 물금읍 야리로 **-**, 행복빌딩 *층",
+    "licensed_on": "2020-04-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07082871091",
+    "work_type": null,
+    "lat": 35.317684,
+    "lon": 129.001432,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 379
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "소형견부터 중·대형견까지 케어가 가능하며 연중무휴로 호텔링을 운영하고 있어 활기찬 아이들이 머물기에 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "7553d62c-4fa8-4f79-9e99-d8c962d8e74f",
+   "name": "호텔 여기어때 양산점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

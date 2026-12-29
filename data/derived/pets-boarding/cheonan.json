@@ -1,0 +1,2682 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "cheonan",
+  "name": "천안시",
+  "address_prefixes": [
+   "충청남도 천안시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--cheonan",
+  "text": "천안 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 41,
+  "registered_open": 24,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 14,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 10,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 4
+  },
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 2,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 2,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 20,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 9,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 24,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 10,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 1,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "a2be14a6-9290-4cf9-b918-18c7a95ed6fd",
+   "name": "개편한하루 애견유치원&호텔&미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a2be14a6-9290-4cf9-b918-18c7a95ed6fd"
+   ],
+   "names": [
+    "개편한하루 애견유치원&호텔&미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한 하루",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 백석*길 **, 천안백석종합상가 *층 ***호 (백석동)",
+    "licensed_on": "2026-04-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415632727",
+    "work_type": null,
+    "lat": 36.821961,
+    "lon": 127.123506,
+    "nearest_vet": {
+     "name": "백석동물병원",
+     "distance_m": 135
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "56a2a0be-204f-430e-83e3-99f0db28de0e",
+   "name": "꽃분이네 애견카페",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "56a2a0be-204f-430e-83e3-99f0db28de0e",
+    "d4e99997-5acc-4b0c-b680-29eaa5f88557"
+   ],
+   "names": [
+    "꽃분이네 애견카페",
+    "꽃분이네애견카페애견호텔애견미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꽃분이네",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 통정*로 **-**, *층 (신방동)",
+    "licensed_on": "2018-07-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07088416984",
+    "work_type": null,
+    "lat": 36.775254,
+    "lon": 127.133323,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "48413eb0-22b5-4329-80d9-a614a7135187",
+   "name": "놀다가시개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "48413eb0-22b5-4329-80d9-a614a7135187",
+    "e2e4ebc9-dc76-42a6-a3bf-71b7cf99a301"
+   ],
+   "names": [
+    "놀다가시개",
+    "놀다가시개 애견유치원호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀다가시개",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 신촌로 *, *층 (신방동)",
+    "licensed_on": "2020-10-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.788836,
+    "lon": 127.11998,
+    "nearest_vet": {
+     "name": "람파스동물병원",
+     "distance_m": 496
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9df96808-e87c-421c-b77b-110eeba8f47e",
+   "name": "놀러오개 천안점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9df96808-e87c-421c-b77b-110eeba8f47e"
+   ],
+   "names": [
+    "놀러오개 천안점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 천안점",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 두정중*길 *, *층 (두정동)",
+    "licensed_on": "2025-04-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.834413,
+    "lon": 127.138514,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 109
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5760f30c-db05-483b-85c5-7ef0209bbe63",
+   "name": "드림애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5760f30c-db05-483b-85c5-7ef0209bbe63",
+    "97917fa1-d26e-44d6-b2b5-84ad533c7268"
+   ],
+   "names": [
+    "드림애견",
+    "드림애견유치원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "드림애견",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 오성*길 **, 서연빌딩 *층 (두정동)",
+    "licensed_on": "2021-04-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.831883,
+    "lon": 127.133065,
+    "nearest_vet": {
+     "name": "정하동물병원(출장진료만을 하는동물병원)",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "667d0824-956d-402f-8cad-7738045845d9",
+   "name": "레이크동물의료센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "667d0824-956d-402f-8cad-7738045845d9"
+   ],
+   "names": [
+    "레이크동물의료센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "레이크동물의료센터",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성성*로 *, *층 (성성동)",
+    "licensed_on": "2020-10-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0416215000",
+    "work_type": null,
+    "lat": 36.839741,
+    "lon": 127.128741,
+    "nearest_vet": {
+     "name": "레이크동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "eef234ae-31d7-4f77-a7da-dc859c34be3d",
+   "name": "마벨펫 천안점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eef234ae-31d7-4f77-a7da-dc859c34be3d"
+   ],
+   "names": [
+    "마벨펫 천안점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마벨펫 천안점",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 ***, 율곡스퀘어더에이스 *동 *층 ***호 (불당동)",
+    "licensed_on": "2018-10-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415690866",
+    "work_type": null,
+    "lat": 36.816219,
+    "lon": 127.109116,
+    "nearest_vet": {
+     "name": "나우동물메디컬센터 신불당본원",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "88b1abd0-3e01-43c8-a6a9-f3082f035970",
+   "name": "마조르댕 애견유치원&호텔 천안점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "88b1abd0-3e01-43c8-a6a9-f3082f035970"
+   ],
+   "names": [
+    "마조르댕 애견유치원&호텔 천안점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마조르댕",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 백석로 ***, *층 (성정동)",
+    "licensed_on": "2024-08-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.818749,
+    "lon": 127.138161,
+    "nearest_vet": {
+     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ddfe1842-3f8e-40fe-bfee-9b013c0bf6a3",
+   "name": "멍그리고 (직산읍)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ddfe1842-3f8e-40fe-bfee-9b013c0bf6a3"
+   ],
+   "names": [
+    "멍그리고 (직산읍)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그리고",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 직산읍 군수*길 *, *층",
+    "licensed_on": "2022-07-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.893907,
+    "lon": 127.137549,
+    "nearest_vet": {
+     "name": "천안공주낙농축산업협동조합부설동물병원",
+     "distance_m": 1408
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "eed108a8-187b-403e-8236-05aaa8e77ba8",
+   "name": "멍냥스테이 애견호텔 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eed108a8-187b-403e-8236-05aaa8e77ba8"
+   ],
+   "names": [
+    "멍냥스테이 애견호텔 애견유치원"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍냥스테이 애견호텔유치원",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 불당**길 **-*, *동 ***호 (불당동)",
+    "licensed_on": "2024-11-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.809011,
+    "lon": 127.101952,
+    "nearest_vet": {
+     "name": "처음동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "fcf1743e-08d4-4ac2-a4b7-3822e74b7474",
+   "name": "멍띠끄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fcf1743e-08d4-4ac2-a4b7-3822e74b7474"
+   ],
+   "names": [
+    "멍띠끄"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍띠끄",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, 영현빌딩 *층 ***호 (성정동)",
+    "licensed_on": "2024-08-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.825409,
+    "lon": 127.137644,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 59
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d1276710-621f-43be-9727-59f6eb206edc",
+   "name": "멍스테이지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d1276710-621f-43be-9727-59f6eb206edc"
+   ],
+   "names": [
+    "멍스테이지"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이지",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 미라*길 **, *층 (쌍용동)",
+    "licensed_on": "2026-04-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.803415,
+    "lon": 127.130039,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bcb44d1b-b629-4351-b02b-5e076abf07d3",
+   "name": "쉬다가개 애견호텔유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bcb44d1b-b629-4351-b02b-5e076abf07d3",
+    "d72d3b0f-bbeb-4580-9186-b2076ca864f7"
+   ],
+   "names": [
+    "쉬다가개 애견호텔유치원",
+    "쉬다가개"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쉬다가개 애견호텔유치원",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 검은들*길 **, 미래시티빌딩 ***호 (불당동)",
+    "licensed_on": "2023-06-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810527,
+    "lon": 127.108645,
+    "nearest_vet": {
+     "name": "불당동물병원",
+     "distance_m": 45
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "544f4f8a-2e61-4356-9d21-c30ae71a6094",
+   "name": "안녕똑독아 안서점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "544f4f8a-2e61-4356-9d21-c30ae71a6094"
+   ],
+   "names": [
+    "안녕똑독아 안서점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안녕 똑독아(안서점)",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 호서대길 **(안서동)",
+    "licensed_on": "2021-11-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.82759,
+    "lon": 127.185965,
+    "nearest_vet": {
+     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
+     "distance_m": 2508
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "19657fa0-52e9-4e46-a196-96b9101b4f49",
+   "name": "어썸 강아지 호텔 & 유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "19657fa0-52e9-4e46-a196-96b9101b4f49"
+   ],
+   "names": [
+    "어썸 강아지 호텔 & 유치원"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어썸 강아지 호텔 & 목욕",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, *층 (성정동)",
+    "licensed_on": "2018-04-26",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07082868259",
+    "work_type": null,
+    "lat": 36.821581,
+    "lon": 127.135975,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 416
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b55e2ab3-1eec-4c1d-8705-c1a10d5940a3",
+   "name": "잊지멍 (애견호텔)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b55e2ab3-1eec-4c1d-8705-c1a10d5940a3"
+   ],
+   "names": [
+    "잊지멍 (애견호텔)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "잊지 멍(ITZY  MUNG)",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성정공원*길 **, *층 (성정동)",
+    "licensed_on": "2021-08-18",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.828578,
+    "lon": 127.138818,
+    "nearest_vet": {
+     "name": "펫가든동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "55a990dc-59dc-44d1-990e-eb7ad2e0fcd4",
+   "name": "천안 애견호텔 딩굴댕굴",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "55a990dc-59dc-44d1-990e-eb7ad2e0fcd4"
+   ],
+   "names": [
+    "천안 애견호텔 딩굴댕굴"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩굴댕굴 애견호텔 유치원",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 성정두정로 ***, 열매빌딩 (두정동)",
+    "licensed_on": "2022-02-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.834481,
+    "lon": 127.142077,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "be70cae2-61df-477d-9651-e738ed1cc594",
+   "name": "통이네다방",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "be70cae2-61df-477d-9651-e738ed1cc594"
+   ],
+   "names": [
+    "통이네다방"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "통이네다방",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 과수원길 **-* (부대동)",
+    "licensed_on": "2018-10-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.839569,
+    "lon": 127.143204,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 699
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d627655d-bbbf-4212-b162-29cf1e8e93ad",
+   "name": "펫프닝 타운",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d627655d-bbbf-4212-b162-29cf1e8e93ad"
+   ],
+   "names": [
+    "펫프닝 타운"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫프닝 타운",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 각원사길 ***(안서동)",
+    "licensed_on": "2023-03-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.831457,
+    "lon": 127.187042,
+    "nearest_vet": {
+     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
+     "distance_m": 2793
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cdf999e1-a215-468e-8466-b75ea53e402f",
+   "name": "하이댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cdf999e1-a215-468e-8466-b75ea53e402f"
+   ],
+   "names": [
+    "하이댕"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이댕",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 통정*로 **-** (신방동)",
+    "licensed_on": "2019-08-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.777252,
+    "lon": 127.128574,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 502
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b4c4ea70-2665-4b24-a79a-396b64864a71",
+   "name": "아리스타 펫 호텔",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b4c4ea70-2665-4b24-a79a-396b64864a71"
+   ],
+   "names": [
+    "아리스타 펫 호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아리스타펫호텔",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 **-**, 불당아리스타팰리스 ***~***호 (불당동)",
+    "licensed_on": "2020-08-06",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-01-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.82005,
+    "lon": 127.110392,
+    "nearest_vet": {
+     "name": "아리스타동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "49509fdf-5913-4b6d-8fd4-908895aa3a2e",
+   "name": "더 메인즈 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "49509fdf-5913-4b6d-8fd4-908895aa3a2e"
+   ],
+   "names": [
+    "더 메인즈 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더메인즈호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 동남구 청수11로 34, 4~10층 (청당동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "143b104f-6193-4250-af7a-8a9400566741",
+   "name": "라마다 앙코르 바이 윈덤 천안",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "143b104f-6193-4250-af7a-8a9400566741"
+   ],
+   "names": [
+    "라마다 앙코르 바이 윈덤 천안"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "라마다앙코르바이윈덤천안"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 차돌들길 12, 천안라마다앙코르호텔 1층,4-19층 일부호 (쌍용동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bbc63ec4-628d-4bc1-b6ef-58f62265c8df",
+   "name": "렉스호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "bbc63ec4-628d-4bc1-b6ef-58f62265c8df"
+   ],
+   "names": [
+    "렉스호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "렉스호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 양지8길 10-4 (성정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c1ac9924-e0e7-45ce-a2b5-b0ac62fd7f5e",
+   "name": "소노벨 천안",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c1ac9924-e0e7-45ce-a2b5-b0ac62fd7f5e"
+   ],
+   "names": [
+    "소노벨 천안"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "소노벨 천안"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 동남구 성남면 소노로 1"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8a146531-5cd4-46f9-8641-d9cc7b397820",
+   "name": "아늑호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "8a146531-5cd4-46f9-8641-d9cc7b397820",
+    "8f79def4-89ec-43a4-94ab-751b64535b11"
+   ],
+   "names": [
+    "아늑호텔",
+    "소륜 호텔 by 아늑 천안"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "천안아늑호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 성정공원4길 11 (성정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f57ac507-aa08-410a-98bc-5e3278477c82",
+   "name": "아늑호텔 천안역 2호점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "f57ac507-aa08-410a-98bc-5e3278477c82"
+   ],
+   "names": [
+    "아늑호텔 천안역 2호점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑호텔천안역2호점"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 양지21길 37 (성정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "81108c44-c17f-419d-aaa6-c3cdf094f0b3",
+   "name": "오엔스마트호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "81108c44-c17f-419d-aaa6-c3cdf094f0b3"
+   ],
+   "names": [
+    "오엔스마트호텔"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "오엔스마트호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 검은들3길 57, 8~10층 (불당동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e46b79ea-5c7a-4932-868d-5592213cb2c7",
+   "name": "천안 원플러스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e46b79ea-5c7a-4932-868d-5592213cb2c7"
+   ],
+   "names": [
+    "천안 원플러스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "원플러스"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 동남구 목천읍 충절로 902"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9759490d-15da-4747-a5f7-7ee916f59b7c",
+   "name": "호텔 솔리드 천안",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "9759490d-15da-4747-a5f7-7ee916f59b7c"
+   ],
+   "names": [
+    "호텔 솔리드 천안"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔솔리드(Solide)"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 차돌들길 11-9 (쌍용동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "bcb44d1b-b629-4351-b02b-5e076abf07d3",
+   "name": "쉬다가개 애견호텔유치원",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쉬다가개 애견호텔유치원",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 검은들*길 **, 미래시티빌딩 ***호 (불당동)",
+    "licensed_on": "2023-06-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810527,
+    "lon": 127.108645,
+    "nearest_vet": {
+     "name": "불당동물병원",
+     "distance_m": 45
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cdf999e1-a215-468e-8466-b75ea53e402f",
+   "name": "하이댕",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이댕",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 통정*로 **-** (신방동)",
+    "licensed_on": "2019-08-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.777252,
+    "lon": 127.128574,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 502
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "하이댕 | 신방동 | 24시간 상주 케어·성향별 분리·장기 상담"
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "**고르기 전엔** 야간에 사람이 상주하는지, 혼자 쉬는 공간이 있는지, CCTV·사진 공유가 되는지, 응급 시 제휴 동물병원이 있는지 꼭 물어보세요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "평일 09:00~19:30, 주말 10:00~19:30 안내가 있으며, 성향별 공간 분리·매트 시공·24시간 상주 케어와 장기 호텔 상담을 내세웁니다."
+    }
+   ]
+  },
+  {
+   "id": "81108c44-c17f-419d-aaa6-c3cdf094f0b3",
+   "name": "오엔스마트호텔",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "오엔스마트호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 검은들3길 57, 8~10층 (불당동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "55a990dc-59dc-44d1-990e-eb7ad2e0fcd4",
+   "name": "천안 애견호텔 딩굴댕굴",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "딩굴댕굴 애견호텔 유치원",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 성정두정로 ***, 열매빌딩 (두정동)",
+    "licensed_on": "2022-02-16",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.834481,
+    "lon": 127.142077,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 227
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eed108a8-187b-403e-8236-05aaa8e77ba8",
+   "name": "멍냥스테이 애견호텔 애견유치원",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍냥스테이 애견호텔유치원",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 불당**길 **-*, *동 ***호 (불당동)",
+    "licensed_on": "2024-11-11",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.809011,
+    "lon": 127.101952,
+    "nearest_vet": {
+     "name": "처음동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "불당동에서 **24시간 운영**하는 곳을 찾는다면 멍냥스테이가 후보예요."
+    }
+   ]
+  },
+  {
+   "id": "9df96808-e87c-421c-b77b-110eeba8f47e",
+   "name": "놀러오개 천안점",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 천안점",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 두정중*길 *, *층 (두정동)",
+    "licensed_on": "2025-04-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.834413,
+    "lon": 127.138514,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 109
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c1ac9924-e0e7-45ce-a2b5-b0ac62fd7f5e",
+   "name": "소노벨 천안",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "소노벨 천안"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 동남구 성남면 소노로 1"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c245fdb9-d99f-4114-a48c-e6b53ae0b249",
+   "name": "천안 프렌즈애견빌리지",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "소형견은 기본 2마리까지 마리당 2만 원, 중형견은 마리당 3만 원, 대형견은 마리당 5만 원 추가 요금이 적용됩니다(예약 사이트 기준)."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 반려견이 여러 마리거나 대형견이라면 후보로 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "f57ac507-aa08-410a-98bc-5e3278477c82",
+   "name": "아늑호텔 천안역 2호점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑호텔천안역2호점"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 양지21길 37 (성정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19657fa0-52e9-4e46-a196-96b9101b4f49",
+   "name": "어썸 강아지 호텔 & 유치원",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어썸 강아지 호텔 & 목욕",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, *층 (성정동)",
+    "licensed_on": "2018-04-26",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07082868259",
+    "work_type": null,
+    "lat": 36.821581,
+    "lon": 127.135975,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 416
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "544f4f8a-2e61-4356-9d21-c30ae71a6094",
+   "name": "안녕똑독아 안서점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안녕 똑독아(안서점)",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 호서대길 **(안서동)",
+    "licensed_on": "2021-11-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.82759,
+    "lon": 127.185965,
+    "nearest_vet": {
+     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
+     "distance_m": 2508
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b55e2ab3-1eec-4c1d-8705-c1a10d5940a3",
+   "name": "잊지멍 (애견호텔)",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "잊지 멍(ITZY  MUNG)",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성정공원*길 **, *층 (성정동)",
+    "licensed_on": "2021-08-18",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.828578,
+    "lon": 127.138818,
+    "nearest_vet": {
+     "name": "펫가든동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d68a4515-8736-4fbb-8115-ca081048996a",
+   "name": "노케이지 애견호견 애견유치원",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "노케이지",
+     "address": "충청남도 천안시 서북구 두정상가*길 **, *층 (두정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "노케이지",
+     "address": "충청남도 천안시 서북구 오성로 **, *층 (두정동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "두정동에 같은 이름의 위탁관리업이 두정상가길과 오성로에 하나씩 영업 중이다. 답은 두정동이라고만 적어 어느 곳인지 정할 수 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "88b1abd0-3e01-43c8-a6a9-f3082f035970",
+   "name": "마조르댕 애견유치원&호텔 천안점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마조르댕",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 백석로 ***, *층 (성정동)",
+    "licensed_on": "2024-08-12",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.818749,
+    "lon": 127.138161,
+    "nearest_vet": {
+     "name": "성심동물병원(가축 및 수생동물 출장진료만을 하는 동물병원)",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "성정동에서 **24시간 운영**하는 곳을 찾는다면 마조르댕이 후보예요."
+    }
+   ]
+  },
+  {
+   "id": "d1276710-621f-43be-9727-59f6eb206edc",
+   "name": "멍스테이지",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍스테이지",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 미라*길 **, *층 (쌍용동)",
+    "licensed_on": "2026-04-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.803415,
+    "lon": 127.130039,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 194
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "34862799-0647-4134-87f3-ffcddc7b153f",
+   "name": "몽이랑애견스쿨 애견유치원호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "성정동에서 **24시간 운영**하는 곳을 찾는다면 몽이랑애견스쿨이 후보예요."
+    }
+   ]
+  },
+  {
+   "id": "d627655d-bbbf-4212-b162-29cf1e8e93ad",
+   "name": "펫프닝 타운",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫프닝 타운",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 각원사길 ***(안서동)",
+    "licensed_on": "2023-03-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.831457,
+    "lon": 127.187042,
+    "nearest_vet": {
+     "name": "썬 애니멀 클리닉(S.A.clinic)(출장진료전문)",
+     "distance_m": 2793
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "| 펫프닝 타운 | 대규모 실내외 놀이 공간, 수의사 건강 체크, 24시간 호텔 운영 | 각원사 쪽, 400평 규모, 호텔은 24시간 연중무휴 운영 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "*   펫프닝 타운은 400평 규모의 넓은 실내외 공간을 갖추고 있으며, 천안 애견 호텔은 24시간 전문 관리를 제공합니다.[3]"
+    }
+   ]
+  },
+  {
+   "id": "a2be14a6-9290-4cf9-b918-18c7a95ed6fd",
+   "name": "개편한하루 애견유치원&호텔&미용",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한 하루",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 백석*길 **, 천안백석종합상가 *층 ***호 (백석동)",
+    "licensed_on": "2026-04-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415632727",
+    "work_type": null,
+    "lat": 36.821961,
+    "lon": 127.123506,
+    "nearest_vet": {
+     "name": "백석동물병원",
+     "distance_m": 135
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bbc63ec4-628d-4bc1-b6ef-58f62265c8df",
+   "name": "렉스호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "렉스호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 양지8길 10-4 (성정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8f79def4-89ec-43a4-94ab-751b64535b11",
+   "name": "소륜 호텔 by 아늑 천안",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "천안아늑호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 성정공원4길 11 (성정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b4c4ea70-2665-4b24-a79a-396b64864a71",
+   "name": "아리스타 펫 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아리스타펫호텔",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 **-**, 불당아리스타팰리스 ***~***호 (불당동)",
+    "licensed_on": "2020-08-06",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-01-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.82005,
+    "lon": 127.110392,
+    "nearest_vet": {
+     "name": "아리스타동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "객실별 CCTV와 항체검사지 지참·계약서 작성 등 이용 수칙을 강조한 곳으로, 최근 운영 여부는 전화(041-621-6600)로 먼저 확인하는 게 안전합니다."
+    }
+   ],
+   "location_check": "answer"
+  },
+  {
+   "id": "56a2a0be-204f-430e-83e3-99f0db28de0e",
+   "name": "꽃분이네 애견카페",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꽃분이네",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 통정*로 **-**, *층 (신방동)",
+    "licensed_on": "2018-07-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07088416984",
+    "work_type": null,
+    "lat": 36.775254,
+    "lon": 127.133323,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d4e99997-5acc-4b0c-b680-29eaa5f88557",
+   "name": "꽃분이네애견카페애견호텔애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "꽃분이네",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 통정*로 **-**, *층 (신방동)",
+    "licensed_on": "2018-07-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07088416984",
+    "work_type": null,
+    "lat": 36.775254,
+    "lon": 127.133323,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "48413eb0-22b5-4329-80d9-a614a7135187",
+   "name": "놀다가시개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀다가시개",
+    "match_step": 1,
+    "address": "충청남도 천안시 동남구 신촌로 *, *층 (신방동)",
+    "licensed_on": "2020-10-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.788836,
+    "lon": 127.11998,
+    "nearest_vet": {
+     "name": "람파스동물병원",
+     "distance_m": 496
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e2e4ebc9-dc76-42a6-a3bf-71b7cf99a301",
+   "name": "놀다가시개 애견유치원호텔",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀다가시개",
+    "match_step": 2,
+    "address": "충청남도 천안시 동남구 신촌로 *, *층 (신방동)",
+    "licensed_on": "2020-10-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.788836,
+    "lon": 127.11998,
+    "nearest_vet": {
+     "name": "람파스동물병원",
+     "distance_m": 496
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "49509fdf-5913-4b6d-8fd4-908895aa3a2e",
+   "name": "더 메인즈 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더메인즈호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 동남구 청수11로 34, 4~10층 (청당동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5760f30c-db05-483b-85c5-7ef0209bbe63",
+   "name": "드림애견",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "드림애견",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 오성*길 **, 서연빌딩 *층 (두정동)",
+    "licensed_on": "2021-04-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.831883,
+    "lon": 127.133065,
+    "nearest_vet": {
+     "name": "정하동물병원(출장진료만을 하는동물병원)",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "97917fa1-d26e-44d6-b2b5-84ad533c7268",
+   "name": "드림애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "드림애견",
+    "match_step": 3,
+    "address": "충청남도 천안시 서북구 오성*길 **, 서연빌딩 *층 (두정동)",
+    "licensed_on": "2021-04-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.831883,
+    "lon": 127.133065,
+    "nearest_vet": {
+     "name": "정하동물병원(출장진료만을 하는동물병원)",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "143b104f-6193-4250-af7a-8a9400566741",
+   "name": "라마다 앙코르 바이 윈덤 천안",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "라마다앙코르바이윈덤천안"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 차돌들길 12, 천안라마다앙코르호텔 1층,4-19층 일부호 (쌍용동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "667d0824-956d-402f-8cad-7738045845d9",
+   "name": "레이크동물의료센터",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "레이크동물의료센터",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 성성*로 *, *층 (성성동)",
+    "licensed_on": "2020-10-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0416215000",
+    "work_type": null,
+    "lat": 36.839741,
+    "lon": 127.128741,
+    "nearest_vet": {
+     "name": "레이크동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eef234ae-31d7-4f77-a7da-dc859c34be3d",
+   "name": "마벨펫 천안점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마벨펫 천안점",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 불당**로 ***, 율곡스퀘어더에이스 *동 *층 ***호 (불당동)",
+    "licensed_on": "2018-10-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0415690866",
+    "work_type": null,
+    "lat": 36.816219,
+    "lon": 127.109116,
+    "nearest_vet": {
+     "name": "나우동물메디컬센터 신불당본원",
+     "distance_m": 130
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ddfe1842-3f8e-40fe-bfee-9b013c0bf6a3",
+   "name": "멍그리고 (직산읍)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그리고",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 직산읍 군수*길 *, *층",
+    "licensed_on": "2022-07-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.893907,
+    "lon": 127.137549,
+    "nearest_vet": {
+     "name": "천안공주낙농축산업협동조합부설동물병원",
+     "distance_m": 1408
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fcf1743e-08d4-4ac2-a4b7-3822e74b7474",
+   "name": "멍띠끄",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍띠끄",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 쌍용대로 ***, 영현빌딩 *층 ***호 (성정동)",
+    "licensed_on": "2024-08-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.825409,
+    "lon": 127.137644,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 59
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7428fffd-1047-425a-a3ad-d588032c752a",
+   "name": "멍스테이",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "af3b7955-173b-4e5e-a172-4ee774e6388e",
+   "name": "소륜호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d72d3b0f-bbeb-4580-9186-b2076ca864f7",
+   "name": "쉬다가개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쉬다가개 애견호텔유치원",
+    "match_step": 2,
+    "address": "충청남도 천안시 서북구 검은들*길 **, 미래시티빌딩 ***호 (불당동)",
+    "licensed_on": "2023-06-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.810527,
+    "lon": 127.108645,
+    "nearest_vet": {
+     "name": "불당동물병원",
+     "distance_m": 45
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a146531-5cd4-46f9-8641-d9cc7b397820",
+   "name": "아늑호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "천안아늑호텔"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 성정공원4길 11 (성정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e7ecb4e9-b985-4eaf-97b7-7725beb47776",
+   "name": "아시나요 (애견호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e46b79ea-5c7a-4932-868d-5592213cb2c7",
+   "name": "천안 원플러스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "원플러스"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 동남구 목천읍 충절로 902"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be70cae2-61df-477d-9651-e738ed1cc594",
+   "name": "통이네다방",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "통이네다방",
+    "match_step": 1,
+    "address": "충청남도 천안시 서북구 과수원길 **-* (부대동)",
+    "licensed_on": "2018-10-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.839569,
+    "lon": 127.143204,
+    "nearest_vet": {
+     "name": "펫프렌즈동물병원",
+     "distance_m": 699
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9759490d-15da-4747-a5f7-7ee916f59b7c",
+   "name": "호텔 솔리드 천안",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔솔리드(Solide)"
+    ],
+    "matches": 1,
+    "address": "충청남도 천안시 서북구 차돌들길 11-9 (쌍용동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

@@ -1,0 +1,2933 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-hanam",
+  "name": "하남시",
+  "address_prefixes": [
+   "경기도 하남시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-hanam",
+  "text": "하남 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 41,
+  "registered_open": 31,
+  "registered_not_open": 2,
+  "other_pet_license": 1,
+  "not_in_ledger": 7,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 6
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 31,
+  "registered_not_open": 2,
+  "other_pet_license": 1,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 31,
+   "registered_not_open": 2,
+   "other_pet_license": 1,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "d8bd45b9-a457-4e8a-982f-cad4a7521293",
+   "name": "개팔자상팔자",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d8bd45b9-a457-4e8a-982f-cad4a7521293"
+   ],
+   "names": [
+    "개팔자상팔자"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개팔자 상팔자",
+    "match_step": 1,
+    "address": "경기도 하남시 하남대로***번길 **, *층일부 (신장동)",
+    "licensed_on": "2018-06-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317959419",
+    "work_type": null,
+    "lat": 37.539086,
+    "lon": 127.207345,
+    "nearest_vet": {
+     "name": "러브펫",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "28b68af7-cd79-422a-be02-efead718ea7d",
+   "name": "견공간샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "28b68af7-cd79-422a-be02-efead718ea7d"
+   ],
+   "names": [
+    "견공간샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "견공간샵",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변대로***번안길 **, 디럭스프라자* ***호 (망월동)",
+    "licensed_on": "2022-04-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.568894,
+    "lon": 127.185241,
+    "nearest_vet": {
+     "name": "미사숲동물의료센터",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "291c708c-f09b-4983-8828-044efcfbeaf2",
+   "name": "그로밋 미사점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "291c708c-f09b-4983-8828-044efcfbeaf2"
+   ],
+   "names": [
+    "그로밋 미사점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그로밋(미사점)",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변동로 ***-*, 미사역 파라곤 스퀘어 ****호 (망월동)",
+    "licensed_on": "2026-02-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.564327,
+    "lon": 127.193851,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fd4651a1-01cb-47a2-ad25-5493070368fe",
+   "name": "그루밍베베",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fd4651a1-01cb-47a2-ad25-5493070368fe"
+   ],
+   "names": [
+    "그루밍베베"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍베베",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 더퍼스트테라스 *층 ***호 (망월동)",
+    "licensed_on": "2022-02-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.562596,
+    "lon": 127.189951,
+    "nearest_vet": {
+     "name": "정직 동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6a5a935b-3d75-498a-8b36-54498fb8cc67",
+   "name": "글로리아애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6a5a935b-3d75-498a-8b36-54498fb8cc67"
+   ],
+   "names": [
+    "글로리아애견"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "글로리아 애견",
+    "match_step": 1,
+    "address": "경기도 하남시 수리북로 **, *층 (덕풍동)",
+    "licensed_on": "2025-09-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.541369,
+    "lon": 127.202418,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0f64e4e3-4bfc-4271-80ff-583bb3d67944",
+   "name": "나봄이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0f64e4e3-4bfc-4271-80ff-583bb3d67944"
+   ],
+   "names": [
+    "나봄이네"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "나봄이네",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변대로***번길 **, A+구산프라자 ***호 (망월동)",
+    "licensed_on": "2024-04-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.569791,
+    "lon": 127.185858,
+    "nearest_vet": {
+     "name": "페테리안동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "94b7d6cd-3d6b-4db3-819c-16ce84d44f98",
+   "name": "도그드살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "94b7d6cd-3d6b-4db3-819c-16ce84d44f98"
+   ],
+   "names": [
+    "도그드살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그드살롱",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, ***호 (망월동)",
+    "licensed_on": "2023-09-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.562596,
+    "lon": 127.189951,
+    "nearest_vet": {
+     "name": "정직 동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8e2dbaec-41db-4e6a-9374-1a15d473ade8",
+   "name": "러블리댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8e2dbaec-41db-4e6a-9374-1a15d473ade8"
+   ],
+   "names": [
+    "러블리댕"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "러블리댕",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***, ***호 (망월동)",
+    "licensed_on": "2026-01-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.569827,
+    "lon": 127.194393,
+    "nearest_vet": {
+     "name": "한결동물병원",
+     "distance_m": 485
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "54999522-f9a4-4166-987b-ab265a2b58df",
+   "name": "럽둥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "54999522-f9a4-4166-987b-ab265a2b58df"
+   ],
+   "names": [
+    "럽둥"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "럽둥",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변남로 **, 르보아파크 Ⅱ ***호 (망월동)",
+    "licensed_on": "2026-07-28",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.560677,
+    "lon": 127.19178,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2978bcfd-3a19-415d-820f-c740528071cc",
+   "name": "루트231",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2978bcfd-3a19-415d-820f-c740528071cc"
+   ],
+   "names": [
+    "루트231"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루트 231",
+    "match_step": 1,
+    "address": "경기도 하남시 신평로***번길 **, K 빌딩 ***호 (신장동)",
+    "licensed_on": "2019-06-19",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15779291",
+    "work_type": null,
+    "lat": 37.546521,
+    "lon": 127.214648,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8cca2e45-8e06-4851-b1f3-156d4d55d30b",
+   "name": "멍9멍9 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8cca2e45-8e06-4851-b1f3-156d4d55d30b"
+   ],
+   "names": [
+    "멍9멍9 애견미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍9멍9",
+    "match_step": 2,
+    "address": "경기도 하남시 미사강변남로 ***, 미사역마이움푸르지오 ***동 ***호 (망월동)",
+    "licensed_on": "2025-11-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.56179,
+    "lon": 127.194478,
+    "nearest_vet": {
+     "name": "튼튼동물의료센터",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7f9d76cc-2160-429f-b14a-587e310c7276",
+   "name": "몽드펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7f9d76cc-2160-429f-b14a-587e310c7276"
+   ],
+   "names": [
+    "몽드펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽드펫",
+    "match_step": 1,
+    "address": "경기도 하남시 위례대로 ***, 위례 효성해링턴 타워 *층 ***호 (학암동)",
+    "licensed_on": "2025-06-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.478549,
+    "lon": 127.148423,
+    "nearest_vet": {
+     "name": "위례 별 동물의료센터",
+     "distance_m": 430
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "416b7891-282b-40dc-a692-751fe2baa0f0",
+   "name": "몽베베",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "416b7891-282b-40dc-a692-751fe2baa0f0"
+   ],
+   "names": [
+    "몽베베"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽베베",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변대로 **, 그린프라자 *층 ***호 (풍산동)",
+    "licensed_on": "2021-11-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.557023,
+    "lon": 127.187849,
+    "nearest_vet": {
+     "name": "서서동물의료센터",
+     "distance_m": 59
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "640a20d3-522b-4f24-93b2-a7479f1ef5c9",
+   "name": "미라클 독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "640a20d3-522b-4f24-93b2-a7479f1ef5c9"
+   ],
+   "names": [
+    "미라클 독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미라클 독",
+    "match_step": 1,
+    "address": "경기도 하남시 미사대로 ***, 미사강변 오벨리스크 *층 ***호 (망월동)",
+    "licensed_on": "2019-07-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.566871,
+    "lon": 127.197113,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "578dc5de-035f-44ce-a045-437207eacd49",
+   "name": "발바리(BALBARI) 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "578dc5de-035f-44ce-a045-437207eacd49"
+   ],
+   "names": [
+    "발바리(BALBARI) 애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "BALBARI(발바리)",
+    "match_step": 4,
+    "address": "경기도 하남시 감일백제로***번길 **, 퀸즈에비뉴 ***호 (감이동)",
+    "licensed_on": "2023-07-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.50916,
+    "lon": 127.154846,
+    "nearest_vet": {
+     "name": "다정한 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1116db43-8666-4249-9c5b-cdc2bc79c61b",
+   "name": "버블독스 미사강변점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1116db43-8666-4249-9c5b-cdc2bc79c61b"
+   ],
+   "names": [
+    "버블독스 미사강변점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블독스 미사강변점",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***-*, 미사역 호반 써밋 ***동 *-***, *-***호 (망월동)",
+    "licensed_on": "2026-04-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.564972,
+    "lon": 127.196067,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 208
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cfcf79d9-b5d1-4aac-8b8d-c49b723b7ed1",
+   "name": "블루멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cfcf79d9-b5d1-4aac-8b8d-c49b723b7ed1"
+   ],
+   "names": [
+    "블루멍멍"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "블루멍멍",
+    "match_step": 1,
+    "address": "경기도 하남시 신평로**번길 *, *층 (신장동)",
+    "licensed_on": "2025-07-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.539744,
+    "lon": 127.20541,
+    "nearest_vet": {
+     "name": "러브펫",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "327d3769-65e7-4944-9baa-7f289ce84ab5",
+   "name": "비비그룸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "327d3769-65e7-4944-9baa-7f289ce84ab5"
+   ],
+   "names": [
+    "비비그룸"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "비비그룸",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변동로 ***, 더랜드시티 ***호 (망월동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.565408,
+    "lon": 127.191395,
+    "nearest_vet": {
+     "name": "데이동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "071763b3-c4a6-450a-b431-a4051af3f9a9",
+   "name": "아마리 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "071763b3-c4a6-450a-b431-a4051af3f9a9"
+   ],
+   "names": [
+    "아마리 애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아마리",
+    "match_step": 2,
+    "address": "경기도 하남시 신장로***번길 **(덕풍동)",
+    "licensed_on": "2022-12-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.542833,
+    "lon": 127.201372,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c3a4590-142c-4f40-92d3-6117c42370a8",
+   "name": "안아줄개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c3a4590-142c-4f40-92d3-6117c42370a8"
+   ],
+   "names": [
+    "안아줄개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "안아줄개",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로***번길 **, *층 (망월동)",
+    "licensed_on": "2022-12-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.568952,
+    "lon": 127.193126,
+    "nearest_vet": {
+     "name": "한결동물병원",
+     "distance_m": 337
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "05d1eed3-9e9e-418e-9c9e-686e4707c560",
+   "name": "어서오시개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "05d1eed3-9e9e-418e-9c9e-686e4707c560"
+   ],
+   "names": [
+    "어서오시개"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "어서오시개",
+    "match_step": 1,
+    "address": "경기도 하남시 수리남로*번길 *, *층 (덕풍동)",
+    "licensed_on": "2023-01-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.539647,
+    "lon": 127.200684,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c55ecd31-dc68-452a-8f2c-e321ff2e5c5e",
+   "name": "옐레드 애견유치원 & 애견호텔 (하남미사점)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c55ecd31-dc68-452a-8f2c-e321ff2e5c5e"
+   ],
+   "names": [
+    "옐레드 애견유치원 & 애견호텔 (하남미사점)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "옐레드 애견유치원 애견호텔 하남미사점",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 우성미사타워 *층 ***호 (망월동)",
+    "licensed_on": "2023-12-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.566292,
+    "lon": 127.189214,
+    "nearest_vet": {
+     "name": "미사동물병원",
+     "distance_m": 84
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2c5165e9-e7d6-45af-9d72-12a4267c101a",
+   "name": "와르아르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2c5165e9-e7d6-45af-9d72-12a4267c101a"
+   ],
+   "names": [
+    "와르아르"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "와르아르",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***, ***동 *층 ***호 (망월동, 미사강변 호반 써밋)",
+    "licensed_on": "2022-04-20",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.564972,
+    "lon": 127.196067,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 208
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "291f669d-33f8-4c84-9c6c-145b15e9f6cc",
+   "name": "왕개상점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "291f669d-33f8-4c84-9c6c-145b15e9f6cc"
+   ],
+   "names": [
+    "왕개상점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "왕개상점",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***, ***호 (망월동)",
+    "licensed_on": "2021-10-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.57639,
+    "lon": 127.190302,
+    "nearest_vet": {
+     "name": "미사마이펫",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "324cc1d1-c738-4341-965a-9b38f380b6c1",
+   "name": "위례딤플",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "324cc1d1-c738-4341-965a-9b38f380b6c1"
+   ],
+   "names": [
+    "위례딤플"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "딤플",
+    "match_step": 4,
+    "address": "경기도 하남시 위례순환로 ***, *층 ***호 (학암동, 위례그린파크 푸르지오)",
+    "licensed_on": "2022-09-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.473262,
+    "lon": 127.155539,
+    "nearest_vet": {
+     "name": "위례나무동물병원",
+     "distance_m": 486
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5abb9803-8c5d-4ccf-919e-61bb352a214c",
+   "name": "유앤아이동물병원 미용센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5abb9803-8c5d-4ccf-919e-61bb352a214c"
+   ],
+   "names": [
+    "유앤아이동물병원 미용센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "유앤아이동물병원",
+    "match_step": 2,
+    "address": "경기도 하남시 미사강변남로 **, 르보아파크 Ⅱ ***동 ***호 (망월동)",
+    "licensed_on": "2021-01-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.560677,
+    "lon": 127.19178,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1ce87113-5e0b-426b-b31a-97dc64172234",
+   "name": "으나펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ce87113-5e0b-426b-b31a-97dc64172234"
+   ],
+   "names": [
+    "으나펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "으나펫",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변남로 ***, 퀸즈파크 미사*차 *층 ***호 (망월동)",
+    "licensed_on": "2022-02-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.562655,
+    "lon": 127.195599,
+    "nearest_vet": {
+     "name": "튼튼동물의료센터",
+     "distance_m": 180
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c316da9-12e9-46ea-b7db-15b6d0a7ad77",
+   "name": "툴레아살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c316da9-12e9-46ea-b7db-15b6d0a7ad77"
+   ],
+   "names": [
+    "툴레아살롱"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "툴레아살롱",
+    "match_step": 1,
+    "address": "경기도 하남시 미사대로 ***, 힐스테이트에코미사강변 ***호 (망월동)",
+    "licensed_on": "2022-05-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.565609,
+    "lon": 127.198222,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 412
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fd3024ce-8bbe-4da5-8ef5-43d8b428f6f9",
+   "name": "트레벨애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fd3024ce-8bbe-4da5-8ef5-43d8b428f6f9"
+   ],
+   "names": [
+    "트레벨애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "트레벨애견미용",
+    "match_step": 1,
+    "address": "경기도 하남시 하남대로 ***, ***호 (신장동)",
+    "licensed_on": "2018-09-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.538971,
+    "lon": 127.211881,
+    "nearest_vet": {
+     "name": "트레벨동물병원",
+     "distance_m": 12
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "59fe0ce9-ed67-4ca5-9470-5c56c5231fbe",
+   "name": "퍼피빌",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "59fe0ce9-ed67-4ca5-9470-5c56c5231fbe"
+   ],
+   "names": [
+    "퍼피빌"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피빌",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로***번길 **, 신성프라자 **층 (망월동)",
+    "licensed_on": "2024-08-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.56154,
+    "lon": 127.191794,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 96
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a683b358-ab2c-484d-8cb3-d38575185f28",
+   "name": "하남강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a683b358-ab2c-484d-8cb3-d38575185f28"
+   ],
+   "names": [
+    "하남강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하남강아지",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로***번길 **, ***호 (망월동)",
+    "licensed_on": "2020-11-13",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075371727",
+    "work_type": null,
+    "lat": 37.558966,
+    "lon": 127.200541,
+    "nearest_vet": {
+     "name": "로아클리닉(ROAR clinic)",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f96f0b76-51e8-4a0a-b5b8-ae23ced3032d",
+   "name": "미사랑동물병원",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f96f0b76-51e8-4a0a-b5b8-ae23ced3032d"
+   ],
+   "names": [
+    "미사랑동물병원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "미사랑동물병원",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 에코브리지* *층 ***호 (망월동)",
+    "licensed_on": "2021-08-06",
+    "years": 5,
+    "open": false,
+    "status": "휴업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.563279,
+    "lon": 127.189707,
+    "nearest_vet": {
+     "name": "정직 동물병원",
+     "distance_m": 102
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "8a9c04df-3c97-4453-97df-c12318202431",
+   "name": "윌리하니그루밍",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8a9c04df-3c97-4453-97df-c12318202431"
+   ],
+   "names": [
+    "윌리하니그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "윌리하니 그루밍",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 미사파크뷰 *층 ***호 (망월동)",
+    "licensed_on": "2021-07-06",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-08-01",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.561077,
+    "lon": 127.19068,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "d216cc25-dbd0-49e0-a4e3-883021bd83f6",
+   "name": "몰리스펫샵 스타필드하남",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "d216cc25-dbd0-49e0-a4e3-883021bd83f6"
+   ],
+   "names": [
+    "몰리스펫샵 스타필드하남"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몰리스펫샵 스타필드 하남점",
+    "match_step": 0,
+    "address": "경기도 하남시 미사대로 ***, 스타필드 하남 *층 (신장동)",
+    "licensed_on": "2018-04-30",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-07-12",
+    "phone": "03180728000",
+    "work_type": null,
+    "lat": 37.545485,
+    "lon": 127.223697,
+    "nearest_vet": {
+     "name": "웰니스 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "cfcf79d9-b5d1-4aac-8b8d-c49b723b7ed1",
+   "name": "블루멍멍",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "블루멍멍",
+    "match_step": 1,
+    "address": "경기도 하남시 신평로**번길 *, *층 (신장동)",
+    "licensed_on": "2025-07-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.539744,
+    "lon": 127.20541,
+    "nearest_vet": {
+     "name": "러브펫",
+     "distance_m": 121
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "05d1eed3-9e9e-418e-9c9e-686e4707c560",
+   "name": "어서오시개",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "어서오시개",
+    "match_step": 1,
+    "address": "경기도 하남시 수리남로*번길 *, *층 (덕풍동)",
+    "licensed_on": "2023-01-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.539647,
+    "lon": 127.200684,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d216cc25-dbd0-49e0-a4e3-883021bd83f6",
+   "name": "몰리스펫샵 스타필드하남",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몰리스펫샵 스타필드 하남점",
+    "match_step": 0,
+    "address": "경기도 하남시 미사대로 ***, 스타필드 하남 *층 (신장동)",
+    "licensed_on": "2018-04-30",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-07-12",
+    "phone": "03180728000",
+    "work_type": null,
+    "lat": 37.545485,
+    "lon": 127.223697,
+    "nearest_vet": {
+     "name": "웰니스 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "이름에 든 스타필드 하남과 등록 주소가 맞다. 그 위탁관리업 \"몰리스펫샵 스타필드 하남점\"은 2024-07-12에 폐업했다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "291c708c-f09b-4983-8828-044efcfbeaf2",
+   "name": "그로밋 미사점",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그로밋(미사점)",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변동로 ***-*, 미사역 파라곤 스퀘어 ****호 (망월동)",
+    "licensed_on": "2026-02-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.564327,
+    "lon": 127.193851,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c3a4590-142c-4f40-92d3-6117c42370a8",
+   "name": "안아줄개",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "안아줄개",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로***번길 **, *층 (망월동)",
+    "licensed_on": "2022-12-02",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.568952,
+    "lon": 127.193126,
+    "nearest_vet": {
+     "name": "한결동물병원",
+     "distance_m": 337
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c316da9-12e9-46ea-b7db-15b6d0a7ad77",
+   "name": "툴레아살롱",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "툴레아살롱",
+    "match_step": 1,
+    "address": "경기도 하남시 미사대로 ***, 힐스테이트에코미사강변 ***호 (망월동)",
+    "licensed_on": "2022-05-17",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.565609,
+    "lon": 127.198222,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 412
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8cca2e45-8e06-4851-b1f3-156d4d55d30b",
+   "name": "멍9멍9 애견미용실",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍9멍9",
+    "match_step": 2,
+    "address": "경기도 하남시 미사강변남로 ***, 미사역마이움푸르지오 ***동 ***호 (망월동)",
+    "licensed_on": "2025-11-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.56179,
+    "lon": 127.194478,
+    "nearest_vet": {
+     "name": "튼튼동물의료센터",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "327d3769-65e7-4944-9baa-7f289ce84ab5",
+   "name": "비비그룸",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "비비그룸",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변동로 ***, 더랜드시티 ***호 (망월동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.565408,
+    "lon": 127.191395,
+    "nearest_vet": {
+     "name": "데이동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "예약제로 운영되며, 한 공간에서 한 아이만 미용하는 프리미엄 반려견 미용실이라고 소개되어 있어요."
+    }
+   ]
+  },
+  {
+   "id": "fd4651a1-01cb-47a2-ad25-5493070368fe",
+   "name": "그루밍베베",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍베베",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 더퍼스트테라스 *층 ***호 (망월동)",
+    "licensed_on": "2022-02-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.562596,
+    "lon": 127.189951,
+    "nearest_vet": {
+     "name": "정직 동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "94b7d6cd-3d6b-4db3-819c-16ce84d44f98",
+   "name": "도그드살롱",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그드살롱",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, ***호 (망월동)",
+    "licensed_on": "2023-09-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.562596,
+    "lon": 127.189951,
+    "nearest_vet": {
+     "name": "정직 동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "640a20d3-522b-4f24-93b2-a7479f1ef5c9",
+   "name": "미라클 독",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미라클 독",
+    "match_step": 1,
+    "address": "경기도 하남시 미사대로 ***, 미사강변 오벨리스크 *층 ***호 (망월동)",
+    "licensed_on": "2019-07-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.566871,
+    "lon": 127.197113,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "미라클 독 | 미사대로(오벨리스크) | 1:1 미용, 가위컷·스포팅컷, 소독 관리 | 100% 예약제, 주차 가능"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- 미라클 독 (하남시 미사대로 410 미사강변오벨리스크 상가 3층 307호): 1:1 맞춤 미용과 가위컷·스포팅컷 위주로 운영되며, 미용 전 상담과 도구 소독을 강조합니다."
+    }
+   ]
+  },
+  {
+   "id": "1ce87113-5e0b-426b-b31a-97dc64172234",
+   "name": "으나펫",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "으나펫",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변남로 ***, 퀸즈파크 미사*차 *층 ***호 (망월동)",
+    "licensed_on": "2022-02-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.562655,
+    "lon": 127.195599,
+    "nearest_vet": {
+     "name": "튼튼동물의료센터",
+     "distance_m": 180
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "28b68af7-cd79-422a-be02-efead718ea7d",
+   "name": "견공간샵",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "견공간샵",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변대로***번안길 **, 디럭스프라자* ***호 (망월동)",
+    "licensed_on": "2022-04-15",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.568894,
+    "lon": 127.185241,
+    "nearest_vet": {
+     "name": "미사숲동물의료센터",
+     "distance_m": 113
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "578dc5de-035f-44ce-a045-437207eacd49",
+   "name": "발바리(BALBARI) 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "BALBARI(발바리)",
+    "match_step": 4,
+    "address": "경기도 하남시 감일백제로***번길 **, 퀸즈에비뉴 ***호 (감이동)",
+    "licensed_on": "2023-07-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.50916,
+    "lon": 127.154846,
+    "nearest_vet": {
+     "name": "다정한 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d8bd45b9-a457-4e8a-982f-cad4a7521293",
+   "name": "개팔자상팔자",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개팔자 상팔자",
+    "match_step": 1,
+    "address": "경기도 하남시 하남대로***번길 **, *층일부 (신장동)",
+    "licensed_on": "2018-06-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0317959419",
+    "work_type": null,
+    "lat": 37.539086,
+    "lon": 127.207345,
+    "nearest_vet": {
+     "name": "러브펫",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6a5a935b-3d75-498a-8b36-54498fb8cc67",
+   "name": "글로리아애견",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "글로리아 애견",
+    "match_step": 1,
+    "address": "경기도 하남시 수리북로 **, *층 (덕풍동)",
+    "licensed_on": "2025-09-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.541369,
+    "lon": 127.202418,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "31fde5eb-5213-4ea1-87d7-7554ab3477fd",
+   "name": "바두기",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "59fe0ce9-ed67-4ca5-9470-5c56c5231fbe",
+   "name": "퍼피빌",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피빌",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로***번길 **, 신성프라자 **층 (망월동)",
+    "licensed_on": "2024-08-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.56154,
+    "lon": 127.191794,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 96
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8e2dbaec-41db-4e6a-9374-1a15d473ade8",
+   "name": "러블리댕",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "러블리댕",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***, ***호 (망월동)",
+    "licensed_on": "2026-01-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.569827,
+    "lon": 127.194393,
+    "nearest_vet": {
+     "name": "한결동물병원",
+     "distance_m": 485
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "54999522-f9a4-4166-987b-ab265a2b58df",
+   "name": "럽둥",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "럽둥",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변남로 **, 르보아파크 Ⅱ ***호 (망월동)",
+    "licensed_on": "2026-07-28",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.560677,
+    "lon": 127.19178,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "324cc1d1-c738-4341-965a-9b38f380b6c1",
+   "name": "위례딤플",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "딤플",
+    "match_step": 4,
+    "address": "경기도 하남시 위례순환로 ***, *층 ***호 (학암동, 위례그린파크 푸르지오)",
+    "licensed_on": "2022-09-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.473262,
+    "lon": 127.155539,
+    "nearest_vet": {
+     "name": "위례나무동물병원",
+     "distance_m": 486
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "416b7891-282b-40dc-a692-751fe2baa0f0",
+   "name": "몽베베",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽베베",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변대로 **, 그린프라자 *층 ***호 (풍산동)",
+    "licensed_on": "2021-11-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.557023,
+    "lon": 127.187849,
+    "nearest_vet": {
+     "name": "서서동물의료센터",
+     "distance_m": 59
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f96f0b76-51e8-4a0a-b5b8-ae23ced3032d",
+   "name": "미사랑동물병원",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "미사랑동물병원",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 에코브리지* *층 ***호 (망월동)",
+    "licensed_on": "2021-08-06",
+    "years": 5,
+    "open": false,
+    "status": "휴업",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.563279,
+    "lon": 127.189707,
+    "nearest_vet": {
+     "name": "정직 동물병원",
+     "distance_m": 102
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "2c5165e9-e7d6-45af-9d72-12a4267c101a",
+   "name": "와르아르",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "와르아르",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***, ***동 *층 ***호 (망월동, 미사강변 호반 써밋)",
+    "licensed_on": "2022-04-20",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.564972,
+    "lon": 127.196067,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 208
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "291f669d-33f8-4c84-9c6c-145b15e9f6cc",
+   "name": "왕개상점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "왕개상점",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***, ***호 (망월동)",
+    "licensed_on": "2021-10-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.57639,
+    "lon": 127.190302,
+    "nearest_vet": {
+     "name": "미사마이펫",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f64e4e3-4bfc-4271-80ff-583bb3d67944",
+   "name": "나봄이네",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "나봄이네",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변대로***번길 **, A+구산프라자 ***호 (망월동)",
+    "licensed_on": "2024-04-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.569791,
+    "lon": 127.185858,
+    "nearest_vet": {
+     "name": "페테리안동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9369195c-a7b1-4aed-a663-b56c946888c9",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2978bcfd-3a19-415d-820f-c740528071cc",
+   "name": "루트231",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루트 231",
+    "match_step": 1,
+    "address": "경기도 하남시 신평로***번길 **, K 빌딩 ***호 (신장동)",
+    "licensed_on": "2019-06-19",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "15779291",
+    "work_type": null,
+    "lat": 37.546521,
+    "lon": 127.214648,
+    "nearest_vet": {
+     "name": "고려동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "대형견"
+     ],
+     "text": "- 루트231 (하남시 신장동 231-1 반려동물문화공간 2층): 신장동 쪽에서 대형견 미용이나 100% 예약제 가위컷 미용을 찾는 경우 살펴볼 만한 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "7f9d76cc-2160-429f-b14a-587e310c7276",
+   "name": "몽드펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽드펫",
+    "match_step": 1,
+    "address": "경기도 하남시 위례대로 ***, 위례 효성해링턴 타워 *층 ***호 (학암동)",
+    "licensed_on": "2025-06-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.478549,
+    "lon": 127.148423,
+    "nearest_vet": {
+     "name": "위례 별 동물의료센터",
+     "distance_m": 430
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "04eb5623-cc6d-4553-8c6a-e5446ad68ffe",
+   "name": "반짝",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "74283181-9696-4f3c-84f6-9acb45a4fa1f",
+   "name": "반짝 (하남 애견미용실)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1116db43-8666-4249-9c5b-cdc2bc79c61b",
+   "name": "버블독스 미사강변점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블독스 미사강변점",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로 ***-*, 미사역 호반 써밋 ***동 *-***, *-***호 (망월동)",
+    "licensed_on": "2026-04-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.564972,
+    "lon": 127.196067,
+    "nearest_vet": {
+     "name": "다나을동물병원",
+     "distance_m": 208
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "49a29d50-2383-40f4-a541-096669a3e776",
+   "name": "스위프트살롱",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dd2881d5-3b83-46f6-8365-c8eb2a40478a",
+   "name": "쓰담쓰담애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "071763b3-c4a6-450a-b431-a4051af3f9a9",
+   "name": "아마리 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아마리",
+    "match_step": 2,
+    "address": "경기도 하남시 신장로***번길 **(덕풍동)",
+    "licensed_on": "2022-12-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.542833,
+    "lon": 127.201372,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c55ecd31-dc68-452a-8f2c-e321ff2e5c5e",
+   "name": "옐레드 애견유치원 & 애견호텔 (하남미사점)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "옐레드 애견유치원 애견호텔 하남미사점",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 우성미사타워 *층 ***호 (망월동)",
+    "licensed_on": "2023-12-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.566292,
+    "lon": 127.189214,
+    "nearest_vet": {
+     "name": "미사동물병원",
+     "distance_m": 84
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "1:1"
+     ],
+     "text": "* *그 외 미사 지구:* 미사역 주변으로 1:1 예약제로 오직 한 마리에게만 집중하여 스트레스를 최소화(가위컷 전문, 오픈형 통유리 미용 등)하는 소규모 프리미엄 샵들이 밀집해 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "8a9c04df-3c97-4453-97df-c12318202431",
+   "name": "윌리하니그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "윌리하니 그루밍",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변중앙로 ***, 미사파크뷰 *층 ***호 (망월동)",
+    "licensed_on": "2021-07-06",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-08-01",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.561077,
+    "lon": 127.19068,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "5abb9803-8c5d-4ccf-919e-61bb352a214c",
+   "name": "유앤아이동물병원 미용센터",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "유앤아이동물병원",
+    "match_step": 2,
+    "address": "경기도 하남시 미사강변남로 **, 르보아파크 Ⅱ ***동 ***호 (망월동)",
+    "licensed_on": "2021-01-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.560677,
+    "lon": 127.19178,
+    "nearest_vet": {
+     "name": "유앤아이동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "548bce55-bb7d-4bca-bb43-5af5b6dcf6a0",
+   "name": "카카오톡 채널",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fd3024ce-8bbe-4da5-8ef5-43d8b428f6f9",
+   "name": "트레벨애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "트레벨애견미용",
+    "match_step": 1,
+    "address": "경기도 하남시 하남대로 ***, ***호 (신장동)",
+    "licensed_on": "2018-09-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.538971,
+    "lon": 127.211881,
+    "nearest_vet": {
+     "name": "트레벨동물병원",
+     "distance_m": 12
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a683b358-ab2c-484d-8cb3-d38575185f28",
+   "name": "하남강아지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하남강아지",
+    "match_step": 1,
+    "address": "경기도 하남시 미사강변한강로***번길 **, ***호 (망월동)",
+    "licensed_on": "2020-11-13",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075371727",
+    "work_type": null,
+    "lat": 37.558966,
+    "lon": 127.200541,
+    "nearest_vet": {
+     "name": "로아클리닉(ROAR clinic)",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

@@ -1,0 +1,1930 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "seoul-yangcheon",
+  "name": "양천구",
+  "address_prefixes": [
+   "서울특별시 양천구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--seoul-yangcheon",
+  "text": "목동 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 28,
+  "registered_open": 16,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "not_in_ledger": 7,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 3,
+   "not_business": 0,
+   "unverified": 4
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 14,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 3,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 16,
+   "registered_not_open": 4,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 3
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 2,
+  "요금표": 0,
+  "자격": 3
+ },
+ "places": [
+  {
+   "id": "0631218e-982d-4e66-8c15-7f110a76bbd1",
+   "name": "도그인그레이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0631218e-982d-4e66-8c15-7f110a76bbd1",
+    "0d9089e7-855e-46bd-8491-3a4dde415615"
+   ],
+   "names": [
+    "도그인그레이",
+    "도그인그레이 반려동물미용 목동"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그인 그레이",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙로**나길 **, ***호 (목동)",
+    "licensed_on": "2023-03-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.545765,
+    "lon": 126.880458,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 460
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "23215472-dc82-47d7-9f01-b985331e8469",
+   "name": "땡큐 펫 살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "23215472-dc82-47d7-9f01-b985331e8469"
+   ],
+   "names": [
+    "땡큐 펫 살롱"
+   ],
+   "mentions_4w": 17,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "땡큐 펫 살롱",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙남로 ** (목동)",
+    "licensed_on": "2021-06-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.536073,
+    "lon": 126.868026,
+    "nearest_vet": {
+     "name": "리즈동물병원",
+     "distance_m": 310
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f811951a-4988-460e-b0b3-4db5bdf1e824",
+   "name": "마마멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f811951a-4988-460e-b0b3-4db5bdf1e824"
+   ],
+   "names": [
+    "마마멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마마멍",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 ***, 상가C동 ***호 (신정동, 목동신시가지아파트**단지)",
+    "licensed_on": "2019-09-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.514191,
+    "lon": 126.865003,
+    "nearest_vet": {
+     "name": "공원옆동물의료센터",
+     "distance_m": 369
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0f551708-06e7-47ba-a247-86587de1a5e6",
+   "name": "목욕하는 강아지 (신정동)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0f551708-06e7-47ba-a247-86587de1a5e6"
+   ],
+   "names": [
+    "목욕하는 강아지 (신정동)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "목욕하는 강아지",
+    "match_step": 1,
+    "address": "서울특별시 양천구 신목로**길 *, *층 (신정동)",
+    "licensed_on": "2023-01-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.521728,
+    "lon": 126.875298,
+    "nearest_vet": {
+     "name": "리더스 동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f22f873e-8213-4818-bd02-f96e9c8fd401",
+   "name": "살롱드꽃개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f22f873e-8213-4818-bd02-f96e9c8fd401"
+   ],
+   "names": [
+    "살롱드꽃개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드 꽃개",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 **, 상가 A동 ***호 (신정동, 목동신시가지아파트**단지)",
+    "licensed_on": "2018-04-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0226552543",
+    "work_type": null,
+    "lat": 37.512056,
+    "lon": 126.85841,
+    "nearest_vet": {
+     "name": "클로버동물병원",
+     "distance_m": 286
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0776c864-ab1b-4f3c-bbf8-d1c07f773b1b",
+   "name": "아이러브독애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0776c864-ab1b-4f3c-bbf8-d1c07f773b1b"
+   ],
+   "names": [
+    "아이러브독애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아이러브독 애견미용실",
+    "match_step": 1,
+    "address": "서울특별시 양천구 오목로 ***, *층 (신정동)",
+    "licensed_on": "2020-02-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.525211,
+    "lon": 126.85621,
+    "nearest_vet": {
+     "name": "신정 동물병원",
+     "distance_m": 288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a547960c-6cbe-4350-8d54-0ab541068d7c",
+   "name": "앤써독 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a547960c-6cbe-4350-8d54-0ab541068d7c",
+    "bab1650e-32bd-4791-9262-3529dbd6fc6c"
+   ],
+   "names": [
+    "앤써독 애견미용실",
+    "앤써독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "앤써독",
+    "match_step": 2,
+    "address": "서울특별시 양천구 목동중앙북로*길 **, ***호 (목동)",
+    "licensed_on": "2024-03-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.546855,
+    "lon": 126.865206,
+    "nearest_vet": {
+     "name": "미니주동물병원",
+     "distance_m": 268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e175c037-8cf2-47dc-ae1f-7c37428a5a3b",
+   "name": "와우퍼피 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e175c037-8cf2-47dc-ae1f-7c37428a5a3b"
+   ],
+   "names": [
+    "와우퍼피 애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "와우퍼피",
+    "match_step": 2,
+    "address": "서울특별시 양천구 등촌로 ***, *층 (목동)",
+    "licensed_on": "2025-09-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.54048,
+    "lon": 126.864022,
+    "nearest_vet": {
+     "name": "가온동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1ff3312f-14dd-4f6d-986b-060ba170e19d",
+   "name": "잔다냥 목동점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ff3312f-14dd-4f6d-986b-060ba170e19d"
+   ],
+   "names": [
+    "잔다냥 목동점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "잔다냥",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙남로*길 **, *층 (목동)",
+    "licensed_on": "2020-05-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.535584,
+    "lon": 126.865615,
+    "nearest_vet": {
+     "name": "하니동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7e80be47-2e35-45a4-a1f9-8c54322c4fbb",
+   "name": "트리밍마인드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7e80be47-2e35-45a4-a1f9-8c54322c4fbb"
+   ],
+   "names": [
+    "트리밍마인드"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "트리밍마인드",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 **, *층 ***호 (신정동, 동문굿모닝탑Ⅰ)",
+    "licensed_on": "2025-10-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515054,
+    "lon": 126.860757,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aaa979f4-7339-4afe-a3ea-c1ca4c78d87c",
+   "name": "파마네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "aaa979f4-7339-4afe-a3ea-c1ca4c78d87c"
+   ],
+   "names": [
+    "파마네"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "파마네 Dog Salon",
+    "match_step": 4,
+    "address": "서울특별시 양천구 목동동로**길 **(목동)",
+    "licensed_on": "2022-11-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.522911,
+    "lon": 126.873543,
+    "nearest_vet": {
+     "name": "리더스 동물병원",
+     "distance_m": 139
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e9314afc-47eb-45fa-a6d3-9faf314caf91",
+   "name": "펫구름",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e9314afc-47eb-45fa-a6d3-9faf314caf91"
+   ],
+   "names": [
+    "펫구름"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫구름",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 ***, 중소기업유통센터(행복한백화점) 지하*층 (목동)",
+    "licensed_on": "2020-08-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.529373,
+    "lon": 126.876084,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b32f2ed3-23e7-4296-a4ca-eea1ef485090",
+   "name": "편안한댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b32f2ed3-23e7-4296-a4ca-eea1ef485090"
+   ],
+   "names": [
+    "편안한댕"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "편안한 댕",
+    "match_step": 1,
+    "address": "서울특별시 양천구 은행정로*길 **-*, *층 (신정동)",
+    "licensed_on": "2025-01-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.521198,
+    "lon": 126.857801,
+    "nearest_vet": {
+     "name": "24시 서울 탑 동물병원",
+     "distance_m": 52
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9f164d67-9bc9-45f5-a376-6d1a637aa937",
+   "name": "허그허그",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9f164d67-9bc9-45f5-a376-6d1a637aa937"
+   ],
+   "names": [
+    "허그허그"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "허그허그(HUGHUG)",
+    "match_step": 1,
+    "address": "서울특별시 양천구 오목로 ***, *층 (신정동)",
+    "licensed_on": "2021-10-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.525011,
+    "lon": 126.854869,
+    "nearest_vet": {
+     "name": "신정 동물병원",
+     "distance_m": 407
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c0bc1216-34fc-40b8-8daf-b4fa99cd1400",
+   "name": "루와그루밍",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c0bc1216-34fc-40b8-8daf-b4fa99cd1400"
+   ],
+   "names": [
+    "루와그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루와 그루밍",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동서로 ***, 목동스포츠센터 ***호 (목동, 목동신시가지아파트*단지)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-11-03",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.531931,
+    "lon": 126.871592,
+    "nearest_vet": {
+     "name": "리즈동물병원",
+     "distance_m": 257
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "3c73fc57-6936-41f0-b603-388d9f45efdf",
+   "name": "매일행복하개",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3c73fc57-6936-41f0-b603-388d9f45efdf"
+   ],
+   "names": [
+    "매일행복하개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "매일행복하개",
+    "match_step": 1,
+    "address": "서울특별시 양천구 신정중앙로 **, 양정빌딩 *층 (신정동)",
+    "licensed_on": "2024-10-04",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-09-17",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527096,
+    "lon": 126.859397,
+    "nearest_vet": {
+     "name": "신정 동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "f9cb884f-432a-4f81-985a-af0572fe5fac",
+   "name": "멍멍이 이발소",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f9cb884f-432a-4f81-985a-af0572fe5fac"
+   ],
+   "names": [
+    "멍멍이 이발소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 이발소",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙북로**길 **, *층 (목동)",
+    "licensed_on": "2018-04-12",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2021-12-27",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.544317,
+    "lon": 126.873996,
+    "nearest_vet": {
+     "name": "대현동물병원",
+     "distance_m": 275
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "51ebb3d4-0cd7-47db-be9e-5f6cc7b4cb20",
+   "name": "오큐트",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "51ebb3d4-0cd7-47db-be9e-5f6cc7b4cb20"
+   ],
+   "names": [
+    "오큐트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오큐트",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 **, 대영프라자 ***호 (신정동)",
+    "licensed_on": "2021-10-19",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-08-11",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515309,
+    "lon": 126.862318,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "12accdda-228b-4d30-b1b4-b57c444c775d",
+   "name": "그라운독 그루밍",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "12accdda-228b-4d30-b1b4-b57c444c775d"
+   ],
+   "names": [
+    "그라운독 그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "영등포구",
+    "name": "그라운독 그루밍",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 영등포구 영중로 ***, ***동 *층 ***호 (영등포동*가, 영등포삼환아파트)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "0cd991fb-04f0-4961-8955-54becc0692ba",
+   "name": "만점애견미용",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "0cd991fb-04f0-4961-8955-54becc0692ba"
+   ],
+   "names": [
+    "만점애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "은평구",
+    "name": "만점애견미용",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 은평구 통일로**길 *, *층 (대조동)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "fc222184-cb30-4dc3-9e1f-691b538824f9",
+   "name": "소우주 애견미용실",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "fc222184-cb30-4dc3-9e1f-691b538824f9"
+   ],
+   "names": [
+    "소우주 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "영등포구",
+    "name": "소우주 애견미용실",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 영등포구 당산로**길 *-* (당산동*가)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "23215472-dc82-47d7-9f01-b985331e8469",
+   "name": "땡큐 펫 살롱",
+   "mentions_4w": 17,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "땡큐 펫 살롱",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙남로 ** (목동)",
+    "licensed_on": "2021-06-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.536073,
+    "lon": 126.868026,
+    "nearest_vet": {
+     "name": "리즈동물병원",
+     "distance_m": 310
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0631218e-982d-4e66-8c15-7f110a76bbd1",
+   "name": "도그인그레이",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그인 그레이",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙로**나길 **, ***호 (목동)",
+    "licensed_on": "2023-03-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.545765,
+    "lon": 126.880458,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 460
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "반오픈 구조와 24시간 CCTV, 주차 지원, 대형견 응대 등이 언급되며, 위치는 서울 양천구 목동중앙로13나길 21 상가 1층 103호(매일 10:00~20:00 운영으로 안내됨)입니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **도그인그레이** — 1:1 맞춤 미용을 찾는다면 후보로 좋아요."
+    }
+   ]
+  },
+  {
+   "id": "1ba3eadf-414b-48ae-ab51-200e012a11be",
+   "name": "펫이발소",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "펫 이발소",
+     "address": "서울특별시 양천구 목동로 ***, *층 (목동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-08-05"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e9314afc-47eb-45fa-a6d3-9faf314caf91",
+   "name": "펫구름",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫구름",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 ***, 중소기업유통센터(행복한백화점) 지하*층 (목동)",
+    "licensed_on": "2020-08-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.529373,
+    "lon": 126.876084,
+    "nearest_vet": {
+     "name": "펫사랑동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b32f2ed3-23e7-4296-a4ca-eea1ef485090",
+   "name": "편안한댕",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "편안한 댕",
+    "match_step": 1,
+    "address": "서울특별시 양천구 은행정로*길 **-*, *층 (신정동)",
+    "licensed_on": "2025-01-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.521198,
+    "lon": 126.857801,
+    "nearest_vet": {
+     "name": "24시 서울 탑 동물병원",
+     "distance_m": 52
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cc06d694-7d8d-4594-95d9-f348205f79e2",
+   "name": "정글살롱 애견미용실",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **정글살롱 애견미용실 목동**: 1급 자격증 보유원장 1:1 세심케어 서비스를 내세우며, 짧은 시간에 여러 아이를 몰아 처리하지 않는 방식을 강조합니다."
+    }
+   ]
+  },
+  {
+   "id": "a547960c-6cbe-4350-8d54-0ab541068d7c",
+   "name": "앤써독 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "앤써독",
+    "match_step": 2,
+    "address": "서울특별시 양천구 목동중앙북로*길 **, ***호 (목동)",
+    "licensed_on": "2024-03-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.546855,
+    "lon": 126.865206,
+    "nearest_vet": {
+     "name": "미니주동물병원",
+     "distance_m": 268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e175c037-8cf2-47dc-ae1f-7c37428a5a3b",
+   "name": "와우퍼피 애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "와우퍼피",
+    "match_step": 2,
+    "address": "서울특별시 양천구 등촌로 ***, *층 (목동)",
+    "licensed_on": "2025-09-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.54048,
+    "lon": 126.864022,
+    "nearest_vet": {
+     "name": "가온동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aaa979f4-7339-4afe-a3ea-c1ca4c78d87c",
+   "name": "파마네",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "파마네 Dog Salon",
+    "match_step": 4,
+    "address": "서울특별시 양천구 목동동로**길 **(목동)",
+    "licensed_on": "2022-11-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.522911,
+    "lon": 126.873543,
+    "nearest_vet": {
+     "name": "리더스 동물병원",
+     "distance_m": 139
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "be3f8754-0903-452c-b222-4c7e88c51b2e",
+   "name": "안녕그림아 반려동물미용",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7e80be47-2e35-45a4-a1f9-8c54322c4fbb",
+   "name": "트리밍마인드",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "트리밍마인드",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 **, *층 ***호 (신정동, 동문굿모닝탑Ⅰ)",
+    "licensed_on": "2025-10-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515054,
+    "lon": 126.860757,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **트리밍마인드** — 가위컷이나 1:1 케어를 원할 때 살펴볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "12accdda-228b-4d30-b1b4-b57c444c775d",
+   "name": "그라운독 그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "영등포구",
+    "name": "그라운독 그루밍",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 영등포구 영중로 ***, ***동 *층 ***호 (영등포동*가, 영등포삼환아파트)"
+   },
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **그라운독 그루밍**: 영등포동8가에 있으며, 1:1 예약과 얼굴형·털결을 분석한 디자인 미용을 내세웁니다."
+    }
+   ]
+  },
+  {
+   "id": "0d9089e7-855e-46bd-8491-3a4dde415615",
+   "name": "도그인그레이 반려동물미용 목동",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그인 그레이",
+    "match_step": 2,
+    "address": "서울특별시 양천구 목동중앙로**나길 **, ***호 (목동)",
+    "licensed_on": "2023-03-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.545765,
+    "lon": 126.880458,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 460
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **도그인그레이 반려동물미용 목동**: 가위컷 중심의 미용과 대형견 미용, 목욕을 전문으로 합니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "강아지가위컷 전문 대형견미용, 목욕 전문이라고 소개되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "c0bc1216-34fc-40b8-8daf-b4fa99cd1400",
+   "name": "루와그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루와 그루밍",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동서로 ***, 목동스포츠센터 ***호 (목동, 목동신시가지아파트*단지)",
+    "licensed_on": "2026-05-22",
+    "years": 0,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-11-03",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.531931,
+    "lon": 126.871592,
+    "nearest_vet": {
+     "name": "리즈동물병원",
+     "distance_m": 257
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "f811951a-4988-460e-b0b3-4db5bdf1e824",
+   "name": "마마멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마마멍",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 ***, 상가C동 ***호 (신정동, 목동신시가지아파트**단지)",
+    "licensed_on": "2019-09-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.514191,
+    "lon": 126.865003,
+    "nearest_vet": {
+     "name": "공원옆동물의료센터",
+     "distance_m": 369
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0cd991fb-04f0-4961-8955-54becc0692ba",
+   "name": "만점애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "은평구",
+    "name": "만점애견미용",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 은평구 통일로**길 *, *층 (대조동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c73fc57-6936-41f0-b603-388d9f45efdf",
+   "name": "매일행복하개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "매일행복하개",
+    "match_step": 1,
+    "address": "서울특별시 양천구 신정중앙로 **, 양정빌딩 *층 (신정동)",
+    "licensed_on": "2024-10-04",
+    "years": 2,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-09-17",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527096,
+    "lon": 126.859397,
+    "nearest_vet": {
+     "name": "신정 동물병원",
+     "distance_m": 203
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- 매일행복하개: 목동·신정 일대에서 1:1 맞춤 미용과 가위컷·스파를 내세우는 곳으로, 인스타그램 계정(@happydog_grooming__)을 통해 예약 안내를 확인하는 형태입니다."
+    }
+   ],
+   "location_check": "answer"
+  },
+  {
+   "id": "f9cb884f-432a-4f81-985a-af0572fe5fac",
+   "name": "멍멍이 이발소",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이 이발소",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙북로**길 **, *층 (목동)",
+    "licensed_on": "2018-04-12",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2021-12-27",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.544317,
+    "lon": 126.873996,
+    "nearest_vet": {
+     "name": "대현동물병원",
+     "distance_m": 275
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "0d51b60d-84fe-41f4-aac1-38078b26dd6a",
+   "name": "목동애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "대형견"
+     ],
+     "text": "예약제·대형견 가능 여부·요금은 시기나 털 엉킴 정도에 따라 달라지니 방문 전 문의해 보시는 걸 권합니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 견종과 체급 (소형견, 대형견, 털 엉킴 정도)"
+    }
+   ]
+  },
+  {
+   "id": "0f551708-06e7-47ba-a247-86587de1a5e6",
+   "name": "목욕하는 강아지 (신정동)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "목욕하는 강아지",
+    "match_step": 1,
+    "address": "서울특별시 양천구 신목로**길 *, *층 (신정동)",
+    "licensed_on": "2023-01-16",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.521728,
+    "lon": 126.875298,
+    "nearest_vet": {
+     "name": "리더스 동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "42a858d0-f9e0-4b40-a281-4c41b89de83a",
+   "name": "봄봄애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f22f873e-8213-4818-bd02-f96e9c8fd401",
+   "name": "살롱드꽃개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드 꽃개",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 **, 상가 A동 ***호 (신정동, 목동신시가지아파트**단지)",
+    "licensed_on": "2018-04-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0226552543",
+    "work_type": null,
+    "lat": 37.512056,
+    "lon": 126.85841,
+    "nearest_vet": {
+     "name": "클로버동물병원",
+     "distance_m": 286
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc222184-cb30-4dc3-9e1f-691b538824f9",
+   "name": "소우주 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "영등포구",
+    "name": "소우주 애견미용실",
+    "open": true,
+    "status": "정상",
+    "address": "서울특별시 영등포구 당산로**길 *-* (당산동*가)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0776c864-ab1b-4f3c-bbf8-d1c07f773b1b",
+   "name": "아이러브독애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아이러브독 애견미용실",
+    "match_step": 1,
+    "address": "서울특별시 양천구 오목로 ***, *층 (신정동)",
+    "licensed_on": "2020-02-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.525211,
+    "lon": 126.85621,
+    "nearest_vet": {
+     "name": "신정 동물병원",
+     "distance_m": 288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bab1650e-32bd-4791-9262-3529dbd6fc6c",
+   "name": "앤써독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "앤써독",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙북로*길 **, ***호 (목동)",
+    "licensed_on": "2024-03-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.546855,
+    "lon": 126.865206,
+    "nearest_vet": {
+     "name": "미니주동물병원",
+     "distance_m": 268
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "51ebb3d4-0cd7-47db-be9e-5f6cc7b4cb20",
+   "name": "오큐트",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오큐트",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동동로 **, 대영프라자 ***호 (신정동)",
+    "licensed_on": "2021-10-19",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-08-11",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.515309,
+    "lon": 126.862318,
+    "nearest_vet": {
+     "name": "산책동물병원",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "1ff3312f-14dd-4f6d-986b-060ba170e19d",
+   "name": "잔다냥 목동점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "잔다냥",
+    "match_step": 1,
+    "address": "서울특별시 양천구 목동중앙남로*길 **, *층 (목동)",
+    "licensed_on": "2020-05-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.535584,
+    "lon": 126.865615,
+    "nearest_vet": {
+     "name": "하니동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9f164d67-9bc9-45f5-a376-6d1a637aa937",
+   "name": "허그허그",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "허그허그(HUGHUG)",
+    "match_step": 1,
+    "address": "서울특별시 양천구 오목로 ***, *층 (신정동)",
+    "licensed_on": "2021-10-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.525011,
+    "lon": 126.854869,
+    "nearest_vet": {
+     "name": "신정 동물병원",
+     "distance_m": 407
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

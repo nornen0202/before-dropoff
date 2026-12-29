@@ -1,0 +1,2746 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gg-gimpo",
+  "name": "김포시",
+  "address_prefixes": [
+   "경기도 김포시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gg-gimpo",
+  "text": "김포 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 47,
+  "registered_open": 30,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "not_in_ledger": 14,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 3,
+   "other_region": 1,
+   "not_business": 1,
+   "unverified": 9
+  },
+  "partial": {
+   "registered_open": 5,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 21,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "human_lodging": 3,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 30,
+   "registered_not_open": 1,
+   "other_pet_license": 1,
+   "human_lodging": 3,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 3
+ },
+ "places": [
+  {
+   "id": "d2660276-5d81-48c3-befa-5e49675710bf",
+   "name": "BondPet 반려견케어센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "d2660276-5d81-48c3-befa-5e49675710bf",
+    "a0ae9cea-d96f-4b2c-be05-805eb5407cdf"
+   ],
+   "names": [
+    "BondPet 반려견케어센터",
+    "본펫 플래닛 반려견 케어센터"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "본펫(bondpetplanet)",
+    "match_step": 0,
+    "address": "경기도 김포시 김포한강*로 ***, 한강메디플라자 ***호 (구래동)",
+    "licensed_on": "2026-02-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645844,
+    "lon": 126.626151,
+    "nearest_vet": {
+     "name": "온심동물병원 심장,내과 클리닉",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5143de6c-42b0-40fe-bbb0-42de82009a31",
+   "name": "HADA 펫 부띠끄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5143de6c-42b0-40fe-bbb0-42de82009a31"
+   ],
+   "names": [
+    "HADA 펫 부띠끄"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "HADA 펫 부띠끄",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, 지오플러스 ***호 (구래동)",
+    "licensed_on": "2018-10-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180498875",
+    "work_type": null,
+    "lat": 37.643192,
+    "lon": 126.624707,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "08054c00-36e7-4240-b228-8bbc15408f65",
+   "name": "견복궁 애견유치원&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "08054c00-36e7-4240-b228-8bbc15408f65",
+    "71369620-9c23-4158-b99c-c9838f6d10d1"
+   ],
+   "names": [
+    "견복궁 애견유치원&애견호텔",
+    "견복궁"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견복궁",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강**로***번길 ***-**, 가동 (운양동)",
+    "licensed_on": "2023-01-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.660559,
+    "lon": 126.680312,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 593
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "493b0c26-399e-45fe-b95e-b16a3dd3a739",
+   "name": "견출지 애견유치원&애견호텔 김포점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "493b0c26-399e-45fe-b95e-b16a3dd3a739",
+    "7e209bf4-d7dd-4ef6-81f9-9123ce8184f6"
+   ],
+   "names": [
+    "견출지 애견유치원&애견호텔 김포점",
+    "견출지"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견출지 애견유치원&애견호텔 김포점",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, ***호 (구래동)",
+    "licensed_on": "2026-04-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645596,
+    "lon": 126.624886,
+    "nearest_vet": {
+     "name": "온심동물병원 심장,내과 클리닉",
+     "distance_m": 115
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0a2479b6-f3e2-4303-b53a-1b5ae59925bf",
+   "name": "꼬똥이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "0a2479b6-f3e2-4303-b53a-1b5ae59925bf"
+   ],
+   "names": [
+    "꼬똥이네"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "김포 애견호텔 애견유치원 꼬똥이네",
+    "match_step": 4,
+    "address": "경기도 김포시 통진읍 조강로**번길 ***-**",
+    "licensed_on": "2024-10-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.694676,
+    "lon": 126.605014,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 649
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "90d47a9d-6523-4bd4-a20b-2d3f5526e41e",
+   "name": "댕봄애견유치원호텔 김포점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "90d47a9d-6523-4bd4-a20b-2d3f5526e41e"
+   ],
+   "names": [
+    "댕봄애견유치원호텔 김포점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견유치원 애견호텔 댕봄 김포점",
+    "match_step": 2,
+    "address": "경기도 김포시 양촌읍 듬박로 **-*",
+    "licensed_on": "2026-12-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.636308,
+    "lon": 126.622385,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 748
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8dd80ffa-102d-4000-9b79-904b6299bb0f",
+   "name": "더누리개 애견유치원&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8dd80ffa-102d-4000-9b79-904b6299bb0f"
+   ],
+   "names": [
+    "더누리개 애견유치원&애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더누리개",
+    "match_step": 2,
+    "address": "경기도 김포시 양도로**번길 **, *층 (풍무동)",
+    "licensed_on": "2021-08-19",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "71b51997-cd18-441a-be18-a6e6fa5d6d36",
+   "name": "도그캠프 공항점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "71b51997-cd18-441a-be18-a6e6fa5d6d36"
+   ],
+   "names": [
+    "도그캠프 공항점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그캠프 공항점",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 신기신동로**번길 **",
+    "licensed_on": "2026-10-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07041444555",
+    "work_type": null,
+    "lat": 37.612525,
+    "lon": 126.77412,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 1068
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "895ad9f5-8604-469a-b4e7-22b07cf9048c",
+   "name": "도그캠프 김포점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "895ad9f5-8604-469a-b4e7-22b07cf9048c"
+   ],
+   "names": [
+    "도그캠프 김포점"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그캠프",
+    "match_step": 1,
+    "address": "경기도 김포시 하성면 금포로****번길 **",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.699779,
+    "lon": 126.661053,
+    "nearest_vet": {
+     "name": "한마음동물병원",
+     "distance_m": 4204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "607a6fc6-e734-4f68-bdb1-4d24f9c0618b",
+   "name": "도깅",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "607a6fc6-e734-4f68-bdb1-4d24f9c0618b"
+   ],
+   "names": [
+    "도깅"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도깅",
+    "match_step": 1,
+    "address": "경기도 김포시 검단로 ***-** (감정동)",
+    "licensed_on": "2024-04-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.618966,
+    "lon": 126.698066,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 485
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f52dc402-9daa-44c3-9561-49b35993f426",
+   "name": "라인하트 애견호텔애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f52dc402-9daa-44c3-9561-49b35993f426"
+   ],
+   "names": [
+    "라인하트 애견호텔애견유치원"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라인하트 애견호텔 유치원",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강**로***번길 ***-*, *층 (운양동)",
+    "licensed_on": "2024-08-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.652634,
+    "lon": 126.692267,
+    "nearest_vet": {
+     "name": "한강동물메디컬센터",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8a728f85-9e92-4e29-b32d-61d3388e22ec",
+   "name": "러닝독스테이 애견유치원 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8a728f85-9e92-4e29-b32d-61d3388e22ec",
+    "fb773d48-6329-4548-881d-11c7990a5aff"
+   ],
+   "names": [
+    "러닝독스테이 애견유치원 애견호텔",
+    "러닝독"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "러닝독 스테이",
+    "match_step": 2,
+    "address": "경기도 김포시 고촌읍 신기신동로 **, *층, *층",
+    "licensed_on": "2022-09-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.608593,
+    "lon": 126.773588,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 644
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9ea094ed-b9ce-4911-9dc6-e198f95dbab8",
+   "name": "루카스독트레이닝",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9ea094ed-b9ce-4911-9dc6-e198f95dbab8"
+   ],
+   "names": [
+    "루카스독트레이닝"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루카스독트레이닝",
+    "match_step": 1,
+    "address": "경기도 김포시 통진읍 월하로 ***-**",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.709289,
+    "lon": 126.59997,
+    "nearest_vet": {
+     "name": "천풍동물병원",
+     "distance_m": 2097
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fe8357b2-da7e-4e79-b502-3580fd9967a9",
+   "name": "멍더랜드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fe8357b2-da7e-4e79-b502-3580fd9967a9"
+   ],
+   "names": [
+    "멍더랜드"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더랜드",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 황색로***번길 **",
+    "licensed_on": "2023-02-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.616474,
+    "lon": 126.752382,
+    "nearest_vet": {
+     "name": "미소동물 의료센터",
+     "distance_m": 1907
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6695c435-9ea9-4816-bb39-bc147b534495",
+   "name": "멍더쿠 (김포 반려견 호텔·유치원)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6695c435-9ea9-4816-bb39-bc147b534495",
+    "0a13bf20-9c20-4ba9-b34f-097013df91fb"
+   ],
+   "names": [
+    "멍더쿠 (김포 반려견 호텔·유치원)",
+    "멍더쿠 애견호텔"
+   ],
+   "mentions_4w": 14,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더쿠",
+    "match_step": 1,
+    "address": "경기도 김포시 모담공원로 ** (운양동)",
+    "licensed_on": "2023-09-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.652041,
+    "lon": 126.688815,
+    "nearest_vet": {
+     "name": "아델동물병원",
+     "distance_m": 288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "69bb27ab-9c0d-4ae0-ba64-a7f424997c63",
+   "name": "멍블리샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "69bb27ab-9c0d-4ae0-ba64-a7f424997c63"
+   ],
+   "names": [
+    "멍블리샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블리#",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로***번길 **, *층 ***호 (마산동)",
+    "licensed_on": "2026-10-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63462,
+    "lon": 126.646403,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 490
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "a795c235-89db-45a3-8d1e-cea0d82b74a1",
+   "name": "스플랜독 SPLENDOG",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a795c235-89db-45a3-8d1e-cea0d82b74a1",
+    "8cf339cc-9b2f-4987-acf0-51a55a66a04c",
+    "db0eed93-8cd4-45fe-b005-f85bd83a222c"
+   ],
+   "names": [
+    "스플랜독 SPLENDOG",
+    "스플랜독 (김포 애견호텔)",
+    "스플랜독 애견유치원/호텔"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스플랜독 SPLENDOG",
+    "match_step": 1,
+    "address": "경기도 김포시 양촌읍 황금로**번길 **-*, *층",
+    "licensed_on": "2021-12-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.62204,
+    "lon": 126.631369,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 2192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b3dd481a-08fc-4d4d-8695-5f306d51ba34",
+   "name": "어스독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b3dd481a-08fc-4d4d-8695-5f306d51ba34",
+    "f5fdbec3-b356-4e3e-b8b0-c51a3d6e76cc"
+   ],
+   "names": [
+    "어스독",
+    "어스독 애견유치원 & 애견호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어스독",
+    "match_step": 1,
+    "address": "경기도 김포시 양촌읍 김포한강*로 **-*",
+    "licensed_on": "2020-03-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634004,
+    "lon": 126.62957,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 1106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "447afa42-5d07-46b3-87b7-d344e8a49c95",
+   "name": "올마스터독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "447afa42-5d07-46b3-87b7-d344e8a49c95"
+   ],
+   "names": [
+    "올마스터독"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올 마스터 독",
+    "match_step": 1,
+    "address": "경기도 김포시 하성면 태산로**번길 **",
+    "licensed_on": "2025-03-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.716102,
+    "lon": 126.626373,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 3673
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0e5d5c66-e44e-4332-a26a-2b3410c100de",
+   "name": "포렌티아 애견유치원&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0e5d5c66-e44e-4332-a26a-2b3410c100de",
+    "77ba5ad0-197b-4302-aba5-6d7f4e2a6632"
+   ],
+   "names": [
+    "포렌티아 애견유치원&애견호텔",
+    "포렌티아 애견호텔 (김포)"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포렌티아 애견유치원&호텔",
+    "match_step": 2,
+    "address": "경기도 김포시 양촌읍 김포한강*로***번길 **-**",
+    "licensed_on": "2025-12-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654912,
+    "lon": 126.654628,
+    "nearest_vet": {
+     "name": "치료해주오 동물병원 김포장기점",
+     "distance_m": 756
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "4d282cbd-a44d-413f-96c7-b2a1b6c9af0f",
+   "name": "플라이투더뭉 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4d282cbd-a44d-413f-96c7-b2a1b6c9af0f"
+   ],
+   "names": [
+    "플라이투더뭉 애견호텔"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "플라이투더뭉",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강*로**번길 **, 서경프라자 ***호 (구래동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.643748,
+    "lon": 126.625078,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "971a6191-e85a-4c2b-81ad-471e9e61158e",
+   "name": "제이스동물병원 (김포 고촌)",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "971a6191-e85a-4c2b-81ad-471e9e61158e"
+   ],
+   "names": [
+    "제이스동물병원 (김포 고촌)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "제이스동물병원",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 장차로 **, *층",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-16",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.603368,
+    "lon": 126.770419,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "other_open_ledgers": [
+    "미용업",
+    "동물병원"
+   ],
+   "location_check": "name"
+  },
+  {
+   "id": "a6af1cb5-e621-4b29-8865-bec90c34afe9",
+   "name": "카페몽몽",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a6af1cb5-e621-4b29-8865-bec90c34afe9"
+   ],
+   "names": [
+    "카페몽몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "카페몽몽",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 ***, *층 ***호 (구래동)",
+    "licensed_on": "2018-09-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.643962,
+    "lon": 126.622748,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 136
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ce6acc50-0562-490f-b77b-5ab4bb3eadc3",
+   "name": "김포 그레이 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ce6acc50-0562-490f-b77b-5ab4bb3eadc3"
+   ],
+   "names": [
+    "김포 그레이 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "그레이호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 김포시 김포한강9로75번길 24, 6-7층 (구래동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "66ae6809-9717-4864-85fc-7384fad69541",
+   "name": "루브호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "66ae6809-9717-4864-85fc-7384fad69541"
+   ],
+   "names": [
+    "루브호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "루브호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 김포시 대곶면 약암로 879"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3b355226-86e7-4cd9-b98f-4fef33f7f18c",
+   "name": "스타비아 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "3b355226-86e7-4cd9-b98f-4fef33f7f18c"
+   ],
+   "names": [
+    "스타비아 호텔"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스타비아호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 김포시 태장로795번길 147 (장기동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1beea75f-9fbd-42bd-92ed-1cf19f466df1",
+   "name": "도그앤도그",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "1beea75f-9fbd-42bd-92ed-1cf19f466df1"
+   ],
+   "names": [
+    "도그앤도그"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "파주시",
+    "name": "도그앤도그",
+    "open": false,
+    "status": "폐업",
+    "address": "경기도 파주시 문산읍 문산역로 **, 삼문빌딩 *층"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "6695c435-9ea9-4816-bb39-bc147b534495",
+   "name": "멍더쿠 (김포 반려견 호텔·유치원)",
+   "mentions_4w": 13,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더쿠",
+    "match_step": 1,
+    "address": "경기도 김포시 모담공원로 ** (운양동)",
+    "licensed_on": "2023-09-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.652041,
+    "lon": 126.688815,
+    "nearest_vet": {
+     "name": "아델동물병원",
+     "distance_m": 288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "895ad9f5-8604-469a-b4e7-22b07cf9048c",
+   "name": "도그캠프 김포점",
+   "mentions_4w": 10,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그캠프",
+    "match_step": 1,
+    "address": "경기도 김포시 하성면 금포로****번길 **",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.699779,
+    "lon": 126.661053,
+    "nearest_vet": {
+     "name": "한마음동물병원",
+     "distance_m": 4204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "* 좁은 케이지 안에만 가두어두는 호텔이 아니라, 상주하는 훈련사들의 케어 아래 **하루 3회 이상의 야외 산책**과 실외활동이 기본으로 포함되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "4d282cbd-a44d-413f-96c7-b2a1b6c9af0f",
+   "name": "플라이투더뭉 애견호텔",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "플라이투더뭉",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강*로**번길 **, 서경프라자 ***호 (구래동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.643748,
+    "lon": 126.625078,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a6af1cb5-e621-4b29-8865-bec90c34afe9",
+   "name": "카페몽몽",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "카페몽몽",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 ***, *층 ***호 (구래동)",
+    "licensed_on": "2018-09-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.643962,
+    "lon": 126.622748,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 136
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3b355226-86e7-4cd9-b98f-4fef33f7f18c",
+   "name": "스타비아 호텔",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스타비아호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 김포시 태장로795번길 147 (장기동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a795c235-89db-45a3-8d1e-cea0d82b74a1",
+   "name": "스플랜독 SPLENDOG",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스플랜독 SPLENDOG",
+    "match_step": 1,
+    "address": "경기도 김포시 양촌읍 황금로**번길 **-*, *층",
+    "licensed_on": "2021-12-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.62204,
+    "lon": 126.631369,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 2192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "스플랜독 SPLENDOG | 양촌읍 | 24시간 상주 케어·운동/재활 프로그램 중심 | 5.0 (1)"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 특징: 실내외 약 200평 규모 공간에서 24시간 상주 케어와 가두지 않는 호텔링을 표방하는 교육·돌봄 센터예요."
+    }
+   ]
+  },
+  {
+   "id": "f52dc402-9daa-44c3-9561-49b35993f426",
+   "name": "라인하트 애견호텔애견유치원",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "라인하트 애견호텔 유치원",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강**로***번길 ***-*, *층 (운양동)",
+    "licensed_on": "2024-08-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.652634,
+    "lon": 126.692267,
+    "nearest_vet": {
+     "name": "한강동물메디컬센터",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a728f85-9e92-4e29-b32d-61d3388e22ec",
+   "name": "러닝독스테이 애견유치원 애견호텔",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "러닝독 스테이",
+    "match_step": 2,
+    "address": "경기도 김포시 고촌읍 신기신동로 **, *층, *층",
+    "licensed_on": "2022-09-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.608593,
+    "lon": 126.773588,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 644
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "고촌읍 신곡리에 있는 곳으로, **24시간 운영**으로 표시돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "493b0c26-399e-45fe-b95e-b16a3dd3a739",
+   "name": "견출지 애견유치원&애견호텔 김포점",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견출지 애견유치원&애견호텔 김포점",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, ***호 (구래동)",
+    "licensed_on": "2026-04-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645596,
+    "lon": 126.624886,
+    "nearest_vet": {
+     "name": "온심동물병원 심장,내과 클리닉",
+     "distance_m": 115
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "53ff70a2-7b3f-453c-bca8-44adac0bb6c0",
+   "name": "도그캠프",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "예약 전에 **야간 실제 상주 여부, 다른 강아지와 분리·합사 기준, CCTV나 사진 공유, 응급 시 병원 대응, 체중·예방접종 조건과 요금**을 확인하고, 가능하면 당일 돌봄이나 1박으로 먼저 적응을 보는 걸 권해요."
+    }
+   ]
+  },
+  {
+   "id": "0e5d5c66-e44e-4332-a26a-2b3410c100de",
+   "name": "포렌티아 애견유치원&애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포렌티아 애견유치원&호텔",
+    "match_step": 2,
+    "address": "경기도 김포시 양촌읍 김포한강*로***번길 **-**",
+    "licensed_on": "2025-12-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654912,
+    "lon": 126.654628,
+    "nearest_vet": {
+     "name": "치료해주오 동물병원 김포장기점",
+     "distance_m": 756
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "양촌읍 석모리에 있으며, **24시간 운영**으로 표시돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "fe8357b2-da7e-4e79-b502-3580fd9967a9",
+   "name": "멍더랜드",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더랜드",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 황색로***번길 **",
+    "licensed_on": "2023-02-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.616474,
+    "lon": 126.752382,
+    "nearest_vet": {
+     "name": "미소동물 의료센터",
+     "distance_m": 1907
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d85531d-6ea3-457f-ab18-4fc7dbf8b977",
+   "name": "버블독",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b3dd481a-08fc-4d4d-8695-5f306d51ba34",
+   "name": "어스독",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어스독",
+    "match_step": 1,
+    "address": "경기도 김포시 양촌읍 김포한강*로 **-*",
+    "licensed_on": "2020-03-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634004,
+    "lon": 126.62957,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 1106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "08054c00-36e7-4240-b228-8bbc15408f65",
+   "name": "견복궁 애견유치원&애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견복궁",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강**로***번길 ***-**, 가동 (운양동)",
+    "licensed_on": "2023-01-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.660559,
+    "lon": 126.680312,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 593
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4d105068-314a-40a5-a70e-4abf5022b1ee",
+   "name": "독독 애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "447afa42-5d07-46b3-87b7-d344e8a49c95",
+   "name": "올마스터독",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "올 마스터 독",
+    "match_step": 1,
+    "address": "경기도 김포시 하성면 태산로**번길 **",
+    "licensed_on": "2025-03-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.716102,
+    "lon": 126.626373,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 3673
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c0405a37-381a-408e-a48e-7aaf689869ee",
+   "name": "김포 뮤즈",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d2660276-5d81-48c3-befa-5e49675710bf",
+   "name": "BondPet 반려견케어센터",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "본펫(bondpetplanet)",
+    "match_step": 0,
+    "address": "경기도 김포시 김포한강*로 ***, 한강메디플라자 ***호 (구래동)",
+    "licensed_on": "2026-02-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645844,
+    "lon": 126.626151,
+    "nearest_vet": {
+     "name": "온심동물병원 심장,내과 클리닉",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 구래동이고, 구래동에 \"본펫(bondpetplanet)\"이 위탁관리업으로 영업 중이다. 괄호 안의 영문이 이 이름과 같다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "3200f8eb-4af6-4521-bb56-61e52537b66f",
+   "name": "강아지유치원&애견호텔&강아지교육 락",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "71369620-9c23-4158-b99c-c9838f6d10d1",
+   "name": "견복궁",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견복궁",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강**로***번길 ***-**, 가동 (운양동)",
+    "licensed_on": "2023-01-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.660559,
+    "lon": 126.680312,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 593
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a2479b6-f3e2-4303-b53a-1b5ae59925bf",
+   "name": "꼬똥이네",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "김포 애견호텔 애견유치원 꼬똥이네",
+    "match_step": 4,
+    "address": "경기도 김포시 통진읍 조강로**번길 ***-**",
+    "licensed_on": "2024-10-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.694676,
+    "lon": 126.605014,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 649
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb773d48-6329-4548-881d-11c7990a5aff",
+   "name": "러닝독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "러닝독 스테이",
+    "match_step": 4,
+    "address": "경기도 김포시 고촌읍 신기신동로 **, *층, *층",
+    "licensed_on": "2022-09-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.608593,
+    "lon": 126.773588,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 644
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "66ae6809-9717-4864-85fc-7384fad69541",
+   "name": "루브호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "루브호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 김포시 대곶면 약암로 879"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "69bb27ab-9c0d-4ae0-ba64-a7f424997c63",
+   "name": "멍블리샵",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블리#",
+    "match_step": 4,
+    "address": "경기도 김포시 김포한강*로***번길 **, *층 ***호 (마산동)",
+    "licensed_on": "2026-10-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.63462,
+    "lon": 126.646403,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 490
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5143de6c-42b0-40fe-bbb0-42de82009a31",
+   "name": "HADA 펫 부띠끄",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "HADA 펫 부띠끄",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로 ***, 지오플러스 ***호 (구래동)",
+    "licensed_on": "2018-10-07",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "03180498875",
+    "work_type": null,
+    "lat": 37.643192,
+    "lon": 126.624707,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b615bf08-bc99-40e6-b3c0-75ad1634bbb0",
+   "name": "강변글램핑",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7e209bf4-d7dd-4ef6-81f9-9123ce8184f6",
+   "name": "견출지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "견출지 애견유치원&애견호텔 김포점",
+    "match_step": 2,
+    "address": "경기도 김포시 김포한강*로 ***, ***호 (구래동)",
+    "licensed_on": "2026-04-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645596,
+    "lon": 126.624886,
+    "nearest_vet": {
+     "name": "온심동물병원 심장,내과 클리닉",
+     "distance_m": 115
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce6acc50-0562-490f-b77b-5ab4bb3eadc3",
+   "name": "김포 그레이 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "그레이호텔"
+    ],
+    "matches": 1,
+    "address": "경기도 김포시 김포한강9로75번길 24, 6-7층 (구래동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6a36f54d-0bab-4fdf-bafc-ba5262c82b4c",
+   "name": "김포공항 애견센터",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ef119d3-5676-4eef-8077-2b40f96b6984",
+   "name": "네이버 예약",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "90d47a9d-6523-4bd4-a20b-2d3f5526e41e",
+   "name": "댕봄애견유치원호텔 김포점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견유치원 애견호텔 댕봄 김포점",
+    "match_step": 2,
+    "address": "경기도 김포시 양촌읍 듬박로 **-*",
+    "licensed_on": "2026-12-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.636308,
+    "lon": 126.622385,
+    "nearest_vet": {
+     "name": "온아동물의료센터",
+     "distance_m": 748
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8dd80ffa-102d-4000-9b79-904b6299bb0f",
+   "name": "더누리개 애견유치원&애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "더누리개",
+    "match_step": 2,
+    "address": "경기도 김포시 양도로**번길 **, *층 (풍무동)",
+    "licensed_on": "2021-08-19",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1beea75f-9fbd-42bd-92ed-1cf19f466df1",
+   "name": "도그앤도그",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "파주시",
+    "name": "도그앤도그",
+    "open": false,
+    "status": "폐업",
+    "address": "경기도 파주시 문산읍 문산역로 **, 삼문빌딩 *층"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "71b51997-cd18-441a-be18-a6e6fa5d6d36",
+   "name": "도그캠프 공항점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그캠프 공항점",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 신기신동로**번길 **",
+    "licensed_on": "2026-10-23",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07041444555",
+    "work_type": null,
+    "lat": 37.612525,
+    "lon": 126.77412,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 1068
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "607a6fc6-e734-4f68-bdb1-4d24f9c0618b",
+   "name": "도깅",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도깅",
+    "match_step": 1,
+    "address": "경기도 김포시 검단로 ***-** (감정동)",
+    "licensed_on": "2024-04-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.618966,
+    "lon": 126.698066,
+    "nearest_vet": {
+     "name": "다우동물병원",
+     "distance_m": 485
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9ea094ed-b9ce-4911-9dc6-e198f95dbab8",
+   "name": "루카스독트레이닝",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루카스독트레이닝",
+    "match_step": 1,
+    "address": "경기도 김포시 통진읍 월하로 ***-**",
+    "licensed_on": "2023-07-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.709289,
+    "lon": 126.59997,
+    "nearest_vet": {
+     "name": "천풍동물병원",
+     "distance_m": 2097
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a13bf20-9c20-4ba9-b34f-097013df91fb",
+   "name": "멍더쿠 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍더쿠",
+    "match_step": 2,
+    "address": "경기도 김포시 모담공원로 ** (운양동)",
+    "licensed_on": "2023-09-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.652041,
+    "lon": 126.688815,
+    "nearest_vet": {
+     "name": "아델동물병원",
+     "distance_m": 288
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a0ae9cea-d96f-4b2c-be05-805eb5407cdf",
+   "name": "본펫 플래닛 반려견 케어센터",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "본펫(bondpetplanet)",
+    "match_step": 0,
+    "address": "경기도 김포시 김포한강*로 ***, 한강메디플라자 ***호 (구래동)",
+    "licensed_on": "2026-02-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.645844,
+    "lon": 126.626151,
+    "nearest_vet": {
+     "name": "온심동물병원 심장,내과 클리닉",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "구래동에 \"본펫(bondpetplanet)\"이 위탁관리업으로 영업 중이다. 괄호 안의 영문이 이 이름과 같다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "8cf339cc-9b2f-4987-acf0-51a55a66a04c",
+   "name": "스플랜독 (김포 애견호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스플랜독 SPLENDOG",
+    "match_step": 4,
+    "address": "경기도 김포시 양촌읍 황금로**번길 **-*, *층",
+    "licensed_on": "2021-12-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.62204,
+    "lon": 126.631369,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 2192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "db0eed93-8cd4-45fe-b005-f85bd83a222c",
+   "name": "스플랜독 애견유치원/호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스플랜독 SPLENDOG",
+    "match_step": 4,
+    "address": "경기도 김포시 양촌읍 황금로**번길 **-*, *층",
+    "licensed_on": "2021-12-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.62204,
+    "lon": 126.631369,
+    "nearest_vet": {
+     "name": "땡큐DOG동물병원",
+     "distance_m": 2192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "36131af3-43fd-4414-a446-9767fdee98e5",
+   "name": "애견호텔몽몽 애견유치원&애견호텔&애견돌봄",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f5fdbec3-b356-4e3e-b8b0-c51a3d6e76cc",
+   "name": "어스독 애견유치원 & 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어스독",
+    "match_step": 2,
+    "address": "경기도 김포시 양촌읍 김포한강*로 **-*",
+    "licensed_on": "2020-03-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.634004,
+    "lon": 126.62957,
+    "nearest_vet": {
+     "name": "동물병원 HADA",
+     "distance_m": 1106
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "929090e2-229f-4e62-94c1-fe69a3f2bc78",
+   "name": "오션 파크나인 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "971a6191-e85a-4c2b-81ad-471e9e61158e",
+   "name": "제이스동물병원 (김포 고촌)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "제이스동물병원",
+    "match_step": 1,
+    "address": "경기도 김포시 고촌읍 장차로 **, *층",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-16",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.603368,
+    "lon": 126.770419,
+    "nearest_vet": {
+     "name": "제이스동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "name"
+  },
+  {
+   "id": "77ba5ad0-197b-4302-aba5-6d7f4e2a6632",
+   "name": "포렌티아 애견호텔 (김포)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포렌티아 애견유치원&호텔",
+    "match_step": 2,
+    "address": "경기도 김포시 양촌읍 김포한강*로***번길 **-**",
+    "licensed_on": "2025-12-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654912,
+    "lon": 126.654628,
+    "nearest_vet": {
+     "name": "치료해주오 동물병원 김포장기점",
+     "distance_m": 756
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "40ff098f-edc5-4518-90b9-6de04f0ce854",
+   "name": "핀독 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

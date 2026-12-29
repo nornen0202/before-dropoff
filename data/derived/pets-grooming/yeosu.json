@@ -1,0 +1,2448 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "yeosu",
+  "name": "여수시",
+  "address_prefixes": [
+   "전남광주통합특별시 여수시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--yeosu",
+  "text": "여수 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 44,
+  "registered_open": 26,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 17,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 3,
+   "unverified": 14
+  },
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 23,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 26,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "7b934974-7ccb-42c0-a495-5959b52cd5a4",
+   "name": "개편한세상",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b934974-7ccb-42c0-a495-5959b52cd5a4"
+   ],
+   "names": [
+    "개편한세상"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개편한세상",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 남산로 **, *층 (남산동)",
+    "licensed_on": "2024-10-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.734195,
+    "lon": 127.73113,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 1033
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "402c7bf4-af80-48b7-a2bd-3ece335e23fc",
+   "name": "귀요미제작소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "402c7bf4-af80-48b7-a2bd-3ece335e23fc"
+   ],
+   "names": [
+    "귀요미제작소"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "귀요미제작소",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천남*로 **, ***동 제지 *층 제*호 (웅천동, 포레나 여수웅천 더테라스 *단지)",
+    "licensed_on": "2024-09-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.741984,
+    "lon": 127.679267,
+    "nearest_vet": {
+     "name": "예울동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "79571e6c-9fd2-44ef-8256-702d78c0f198",
+   "name": "꼬리살랑 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "79571e6c-9fd2-44ef-8256-702d78c0f198"
+   ],
+   "names": [
+    "꼬리살랑 애견미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬리살랑",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 선소로 ***, *층 (신기동)",
+    "licensed_on": "2025-06-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763407,
+    "lon": 127.669671,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 657
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "66965489-1344-4e78-9ab7-90fa1d1aab69",
+   "name": "꼬숩",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "66965489-1344-4e78-9ab7-90fa1d1aab69"
+   ],
+   "names": [
+    "꼬숩"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬숩",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신기북*길 **(신기동)",
+    "licensed_on": "2022-03-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763008,
+    "lon": 127.673756,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1032
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4061ea8d-bd2e-45bb-b8fd-cc41d4fc5cc2",
+   "name": "냥빗는집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4061ea8d-bd2e-45bb-b8fd-cc41d4fc5cc2"
+   ],
+   "names": [
+    "냥빗는집"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "냥빗는집",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천남*로 **, *층 ***호 (웅천동)",
+    "licensed_on": "2026-06-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.739386,
+    "lon": 127.676308,
+    "nearest_vet": {
+     "name": "예울동물병원",
+     "distance_m": 160
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3f4251fd-fd73-428b-82a5-3965b09015e2",
+   "name": "댕 빌리지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3f4251fd-fd73-428b-82a5-3965b09015e2"
+   ],
+   "names": [
+    "댕 빌리지"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕 빌리지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 좌수영로 ***(광무동)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.755135,
+    "lon": 127.724183,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 1376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68fa50cb-b042-4533-bdaa-8475520d678f",
+   "name": "댕바이댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68fa50cb-b042-4533-bdaa-8475520d678f"
+   ],
+   "names": [
+    "댕바이댕"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕바이댕(DANG BY DANG)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천남*로 **, 포레나 여수 웅천 디 아일랜드 A동 ***호 (웅천동)",
+    "licensed_on": "2023-11-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.74286,
+    "lon": 127.672849,
+    "nearest_vet": {
+     "name": "예울동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "5bd63988-e107-4a1b-9b0a-187404183ca0",
+   "name": "땡큐멍냥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5bd63988-e107-4a1b-9b0a-187404183ca0"
+   ],
+   "names": [
+    "땡큐멍냥"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "땡큐멍냥",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 소호로 ***, *층 (소호동)",
+    "licensed_on": "2024-11-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.744879,
+    "lon": 127.652404,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 1941
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "63fb5b59-b880-4f6f-8252-8dfc0dd38a8f",
+   "name": "마마살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "63fb5b59-b880-4f6f-8252-8dfc0dd38a8f",
+    "00d420e0-874b-47d0-bab6-0e0c768ea1e4"
+   ],
+   "names": [
+    "마마살롱",
+    "마마펫살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마마펫살롱",
+    "match_step": 3,
+    "address": "전남광주통합특별시 여수시 여문*로 ***, 세종캐슬하임 상가동 *층 (문수동)",
+    "licensed_on": "2019-12-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754107,
+    "lon": 127.696916,
+    "nearest_vet": {
+     "name": "닥터수동물병원",
+     "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ca74d4e0-1c45-49b5-8903-5ca968132016",
+   "name": "멍구름",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "ca74d4e0-1c45-49b5-8903-5ca968132016"
+   ],
+   "names": [
+    "멍구름"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍!구름",
+    "match_step": 0,
+    "address": "전남광주통합특별시 여수시 소호로 ***-**, *층 (소호동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.746399,
+    "lon": 127.652657,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 1775
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0f439581-8d19-4a59-b048-7930e885d9dc",
+   "name": "멍멍살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0f439581-8d19-4a59-b048-7930e885d9dc"
+   ],
+   "names": [
+    "멍멍살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 새터로 **-*, *층 (신기동)",
+    "licensed_on": "2023-04-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616860410",
+    "work_type": null,
+    "lat": 34.760397,
+    "lon": 127.674647,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f462106a-340e-48b2-97ad-52106a9c2e3b",
+   "name": "멍블리살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f462106a-340e-48b2-97ad-52106a9c2e3b"
+   ],
+   "names": [
+    "멍블리살롱"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍블리살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 좌수영로 ***-* (미평동)",
+    "licensed_on": "2025-02-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763332,
+    "lon": 127.706204,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 1339
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "64e41f8e-4373-4dcb-bf35-d28ad5fd6367",
+   "name": "멍이올래",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "64e41f8e-4373-4dcb-bf35-d28ad5fd6367"
+   ],
+   "names": [
+    "멍이올래"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이올래",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신월로 *** (봉산동)",
+    "licensed_on": "2018-05-29",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.737941,
+    "lon": 127.723713,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 727
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7d848540-a53c-4d39-97c5-ee39d7ce3ca0",
+   "name": "멍토피아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7d848540-a53c-4d39-97c5-ee39d7ce3ca0"
+   ],
+   "names": [
+    "멍토피아"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍토피아",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 선소로 **, *층 (학동)",
+    "licensed_on": "2021-06-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616861113",
+    "work_type": null,
+    "lat": 34.757095,
+    "lon": 127.666279,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "616d0e39-5b41-4d97-b471-c6aef4ffe082",
+   "name": "메리포",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "616d0e39-5b41-4d97-b471-c6aef4ffe082"
+   ],
+   "names": [
+    "메리포"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메리포",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 미평로 ** (미평동)",
+    "licensed_on": "2025-12-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.766971,
+    "lon": 127.707829,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 1769
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9d51cd00-7154-43e9-9579-5c2f9dc5979c",
+   "name": "뭉치펫 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9d51cd00-7154-43e9-9579-5c2f9dc5979c",
+    "4cebd6a7-23f4-4f34-869a-c8e10d4b2942"
+   ],
+   "names": [
+    "뭉치펫 애견미용",
+    "뭉치펫"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뭉치펫",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 장군산길 **, 경남아파트 상가 *층 *호 (여서동)",
+    "licensed_on": "2018-09-10",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754391,
+    "lon": 127.711019,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 893
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8b48ce7c-d329-4a8a-aba9-15676047618d",
+   "name": "블루멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8b48ce7c-d329-4a8a-aba9-15676047618d"
+   ],
+   "names": [
+    "블루멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "블루멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천북*로 **, ***동 ***호 (웅천동, 웅천 골드클래스 테라스힐)",
+    "licensed_on": "2020-10-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.75069,
+    "lon": 127.684386,
+    "nearest_vet": {
+     "name": "웅천동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "74b4dede-0f20-4eba-9066-4de3cf149aae",
+   "name": "뽀송댕 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "74b4dede-0f20-4eba-9066-4de3cf149aae",
+    "e4c948ad-e099-4e2f-aea6-531427e32e54"
+   ],
+   "names": [
+    "뽀송댕 애견미용",
+    "뽀송댕"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀송댕 애견미용",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 여문*로 ** (문수동)",
+    "licensed_on": "2026-01-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754237,
+    "lon": 127.703101,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 294
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ed9a35ce-9b10-4411-8c3b-10d289906bda",
+   "name": "스타펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ed9a35ce-9b10-4411-8c3b-10d289906bda"
+   ],
+   "names": [
+    "스타펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "스타펫",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 여문*로 **(여서동)",
+    "licensed_on": "2022-10-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.752031,
+    "lon": 127.70482,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 279
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5664b464-ab8b-4bbb-a07d-68ec5cae42fc",
+   "name": "에브리멍스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5664b464-ab8b-4bbb-a07d-68ec5cae42fc"
+   ],
+   "names": [
+    "에브리멍스"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "에브리멍스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 예울마루로 **, 상가동 ***호 (웅천동, 웅천지웰)",
+    "licensed_on": "2025-11-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.747995,
+    "lon": 127.672373,
+    "nearest_vet": {
+     "name": "웅천동물병원",
+     "distance_m": 845
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e5b7b485-d349-429a-b6de-a3d58911fd07",
+   "name": "채널독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e5b7b485-d349-429a-b6de-a3d58911fd07"
+   ],
+   "names": [
+    "채널독"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "채널독",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신월로 ***, *층 (국동)",
+    "licensed_on": "2023-03-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616420448",
+    "work_type": null,
+    "lat": 34.729441,
+    "lon": 127.716206,
+    "nearest_vet": {
+     "name": "애니피아동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f9057531-9690-464b-87a1-48fb76d3f2e2",
+   "name": "퍼피숑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f9057531-9690-464b-87a1-48fb76d3f2e2"
+   ],
+   "names": [
+    "퍼피숑"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피숑",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신기북*길 **, *층 *호 (신기동)",
+    "licensed_on": "2024-08-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763693,
+    "lon": 127.674976,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1144
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f685e012-498d-4dd2-8b0b-e70fe95e1e55",
+   "name": "하이파이브독스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f685e012-498d-4dd2-8b0b-e70fe95e1e55"
+   ],
+   "names": [
+    "하이파이브독스"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이파이브 독스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 소라면 죽림*길 *, *층",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.761578,
+    "lon": 127.636213,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 39
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "5664b464-ab8b-4bbb-a07d-68ec5cae42fc",
+   "name": "에브리멍스",
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "에브리멍스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 예울마루로 **, 상가동 ***호 (웅천동, 웅천지웰)",
+    "licensed_on": "2025-11-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.747995,
+    "lon": 127.672373,
+    "nearest_vet": {
+     "name": "웅천동물병원",
+     "distance_m": 845
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f685e012-498d-4dd2-8b0b-e70fe95e1e55",
+   "name": "하이파이브독스",
+   "mentions_4w": 10,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이파이브 독스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 소라면 죽림*길 *, *층",
+    "licensed_on": "2024-07-18",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.761578,
+    "lon": 127.636213,
+    "nearest_vet": {
+     "name": "여수 죽림 동물병원",
+     "distance_m": 39
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "402c7bf4-af80-48b7-a2bd-3ece335e23fc",
+   "name": "귀요미제작소",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "귀요미제작소",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천남*로 **, ***동 제지 *층 제*호 (웅천동, 포레나 여수웅천 더테라스 *단지)",
+    "licensed_on": "2024-09-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.741984,
+    "lon": 127.679267,
+    "nearest_vet": {
+     "name": "예울동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d51cd00-7154-43e9-9579-5c2f9dc5979c",
+   "name": "뭉치펫 애견미용",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뭉치펫",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 장군산길 **, 경남아파트 상가 *층 *호 (여서동)",
+    "licensed_on": "2018-09-10",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754391,
+    "lon": 127.711019,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 893
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "고양이"
+     ],
+     "text": "| 뭉치펫 애견미용 | 고양이 미용 경험, 섬세한 손길 | 여수 고양이 미용 관련 후기 언급 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "고양이"
+     ],
+     "text": "*   뭉치펫 애견미용은 고양이 미용 시 예민한 아이도 편안하게 케어할 수 있다는 후기가 있으며, 위생 관리가 철저하다는 평가가 있습니다.[4]"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "고양이"
+     ],
+     "text": "*   뭉치펫 애견미용은 고양이 미용 관련 후기가 있으나, 애견 미용 관련 정보도 참고할 수 있습니다.[4]"
+    }
+   ]
+  },
+  {
+   "id": "68fa50cb-b042-4533-bdaa-8475520d678f",
+   "name": "댕바이댕",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕바이댕(DANG BY DANG)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천남*로 **, 포레나 여수 웅천 디 아일랜드 A동 ***호 (웅천동)",
+    "licensed_on": "2023-11-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.74286,
+    "lon": 127.672849,
+    "nearest_vet": {
+     "name": "예울동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "74b4dede-0f20-4eba-9066-4de3cf149aae",
+   "name": "뽀송댕 애견미용",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀송댕 애견미용",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 여문*로 ** (문수동)",
+    "licensed_on": "2026-01-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754237,
+    "lon": 127.703101,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 294
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e5b7b485-d349-429a-b6de-a3d58911fd07",
+   "name": "채널독",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "채널독",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신월로 ***, *층 (국동)",
+    "licensed_on": "2023-03-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616420448",
+    "work_type": null,
+    "lat": 34.729441,
+    "lon": 127.716206,
+    "nearest_vet": {
+     "name": "애니피아동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4cebd6a7-23f4-4f34-869a-c8e10d4b2942",
+   "name": "뭉치펫",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뭉치펫",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 장군산길 **, 경남아파트 상가 *층 *호 (여서동)",
+    "licensed_on": "2018-09-10",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754391,
+    "lon": 127.711019,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 893
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "254cdbdd-84ad-4dda-b78d-90a15610a1ca",
+   "name": "모노퍼피",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **하이파이브 독스 — 소라면 죽림**: 1:1 맞춤·논스트레스 미용을 내세우고, 겁이 많거나 미용 스트레스를 줄이고 싶은 아이에게 고려해볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "5bd63988-e107-4a1b-9b0a-187404183ca0",
+   "name": "땡큐멍냥",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "땡큐멍냥",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 소호로 ***, *층 (소호동)",
+    "licensed_on": "2024-11-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.744879,
+    "lon": 127.652404,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 1941
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e4c948ad-e099-4e2f-aea6-531427e32e54",
+   "name": "뽀송댕",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀송댕 애견미용",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 여문*로 ** (문수동)",
+    "licensed_on": "2026-01-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754237,
+    "lon": 127.703101,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 294
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3f4251fd-fd73-428b-82a5-3965b09015e2",
+   "name": "댕 빌리지",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕 빌리지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 좌수영로 ***(광무동)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.755135,
+    "lon": 127.724183,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 1376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f462106a-340e-48b2-97ad-52106a9c2e3b",
+   "name": "멍블리살롱",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍블리살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 좌수영로 ***-* (미평동)",
+    "licensed_on": "2025-02-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763332,
+    "lon": 127.706204,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 1339
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ed9a35ce-9b10-4411-8c3b-10d289906bda",
+   "name": "스타펫",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "스타펫",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 여문*로 **(여서동)",
+    "licensed_on": "2022-10-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.752031,
+    "lon": 127.70482,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 279
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b934974-7ccb-42c0-a495-5959b52cd5a4",
+   "name": "개편한세상",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개편한세상",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 남산로 **, *층 (남산동)",
+    "licensed_on": "2024-10-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.734195,
+    "lon": 127.73113,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 1033
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3b7f87ea-31d1-4ce6-bc2b-7b5468319f87",
+   "name": "똘또네",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견",
+      "고양이"
+     ],
+     "text": "- 반려동물 종류와 체중 (소형견·대형견·고양이 여부)"
+    }
+   ]
+  },
+  {
+   "id": "7efe0ab1-8157-436c-b069-704330f5fe74",
+   "name": "우두리포펫",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2c086fc6-8846-4716-af96-c6b34da4a041",
+   "name": "멍실장",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "02e96aa1-8240-4350-8ee7-612e442c7f14",
+   "name": "스테이멍 애견펜션",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f9057531-9690-464b-87a1-48fb76d3f2e2",
+   "name": "퍼피숑",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피숑",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신기북*길 **, *층 *호 (신기동)",
+    "licensed_on": "2024-08-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763693,
+    "lon": 127.674976,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1144
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "79571e6c-9fd2-44ef-8256-702d78c0f198",
+   "name": "꼬리살랑 애견미용",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬리살랑",
+    "match_step": 2,
+    "address": "전남광주통합특별시 여수시 선소로 ***, *층 (신기동)",
+    "licensed_on": "2025-06-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763407,
+    "lon": 127.669671,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 657
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "66965489-1344-4e78-9ab7-90fa1d1aab69",
+   "name": "꼬숩",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꼬숩",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신기북*길 **(신기동)",
+    "licensed_on": "2022-03-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.763008,
+    "lon": 127.673756,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1032
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4061ea8d-bd2e-45bb-b8fd-cc41d4fc5cc2",
+   "name": "냥빗는집",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "냥빗는집",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천남*로 **, *층 ***호 (웅천동)",
+    "licensed_on": "2026-06-01",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.739386,
+    "lon": 127.676308,
+    "nearest_vet": {
+     "name": "예울동물병원",
+     "distance_m": 160
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3655cdc0-2b70-48f4-bf2b-86e86c2af0d2",
+   "name": "네이버 지도",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63fb5b59-b880-4f6f-8252-8dfc0dd38a8f",
+   "name": "마마살롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마마펫살롱",
+    "match_step": 3,
+    "address": "전남광주통합특별시 여수시 여문*로 ***, 세종캐슬하임 상가동 *층 (문수동)",
+    "licensed_on": "2019-12-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754107,
+    "lon": 127.696916,
+    "nearest_vet": {
+     "name": "닥터수동물병원",
+     "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f439581-8d19-4a59-b048-7930e885d9dc",
+   "name": "멍멍살롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 새터로 **-*, *층 (신기동)",
+    "licensed_on": "2023-04-03",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616860410",
+    "work_type": null,
+    "lat": 34.760397,
+    "lon": 127.674647,
+    "nearest_vet": {
+     "name": "더블리스동물의료센터",
+     "distance_m": 1157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d7b68c7a-07f0-42e4-a847-60aea2d5831f",
+   "name": "웅천동물병원 미용센터",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0213e8f-623d-4654-ad26-660bdb2c6a58",
+   "name": "카카오맵",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "97e72fd1-1837-4ed9-9cec-c4d26c29c28d",
+   "name": "1:탑샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb9e9469-3df7-49a2-ba1d-2bfa336119ba",
+   "name": "둘리애견",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "67e77619-c774-4710-9797-a0a2716b624f",
+   "name": "땡스 펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "대형견",
+      "고양이",
+      "픽업"
+     ],
+     "text": "- 땡스 펫살롱 — 소호로 471, 2층에 위치한 100% 예약제 샵으로, 강아지 스파·대형견 미용·고양이 무마취 미용과 여수 전 지역 픽업, 호텔/놀이방 연계가 안내되어 있습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제",
+      "대형견",
+      "고양이",
+      "픽업"
+     ],
+     "text": "대형견·픽업 | 땡스 펫살롱 | 여수시 소호로 471, 2층 / 010-○○○○-○○○○ | 대형견·스파·고양이 무마취·픽업 지원, 100% 예약제"
+    }
+   ]
+  },
+  {
+   "id": "00d420e0-874b-47d0-bab6-0e0c768ea1e4",
+   "name": "마마펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마마펫살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 여문*로 ***, 세종캐슬하임 상가동 *층 (문수동)",
+    "licensed_on": "2019-12-08",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.754107,
+    "lon": 127.696916,
+    "nearest_vet": {
+     "name": "닥터수동물병원",
+     "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ca74d4e0-1c45-49b5-8903-5ca968132016",
+   "name": "멍구름",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍!구름",
+    "match_step": 0,
+    "address": "전남광주통합특별시 여수시 소호로 ***-**, *층 (소호동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.746399,
+    "lon": 127.652657,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 1775
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "소호동에 \"멍!구름\"이 미용업으로 영업 중이다. 느낌표만 다르다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "64e41f8e-4373-4dcb-bf35-d28ad5fd6367",
+   "name": "멍이올래",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이올래",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 신월로 *** (봉산동)",
+    "licensed_on": "2018-05-29",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.737941,
+    "lon": 127.723713,
+    "nearest_vet": {
+     "name": "여수동물병원",
+     "distance_m": 727
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d848540-a53c-4d39-97c5-ee39d7ce3ca0",
+   "name": "멍토피아",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍토피아",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 선소로 **, *층 (학동)",
+    "licensed_on": "2021-06-20",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0616861113",
+    "work_type": null,
+    "lat": 34.757095,
+    "lon": 127.666279,
+    "nearest_vet": {
+     "name": "제일동물병원",
+     "distance_m": 754
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "616d0e39-5b41-4d97-b471-c6aef4ffe082",
+   "name": "메리포",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리포",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 미평로 ** (미평동)",
+    "licensed_on": "2025-12-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.766971,
+    "lon": 127.707829,
+    "nearest_vet": {
+     "name": "여서동물병원",
+     "distance_m": 1769
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dd882040-2be8-42db-ba7f-20833361351a",
+   "name": "반짝",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8b48ce7c-d329-4a8a-aba9-15676047618d",
+   "name": "블루멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "블루멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 여수시 웅천북*로 **, ***동 ***호 (웅천동, 웅천 골드클래스 테라스힐)",
+    "licensed_on": "2020-10-27",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 34.75069,
+    "lon": 127.684386,
+    "nearest_vet": {
+     "name": "웅천동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7562aff8-9135-492c-adec-8f20e9676949",
+   "name": "여수 느낌스파애견동반펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4ccd6a31-a07f-4178-8e77-8fada0401c64",
+   "name": "여수 다시봄 애견동반 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cb88b750-43fe-476d-a553-8ba233d17eb3",
+   "name": "여수 댕댕이 애견 가족 펜션 골드",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bde9ab1a-4d73-4471-a30a-2b29d46904c7",
+   "name": "온유쌤 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f539c53-dd5b-4d3f-a001-88b1e17d76fe",
+   "name": "인스타그램",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "156a1bb9-316a-4214-aac7-185af0716256",
+   "name": "펫VIP",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

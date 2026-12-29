@@ -1,0 +1,2104 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "jinju",
+  "name": "진주시",
+  "address_prefixes": [
+   "경상남도 진주시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--jinju",
+  "text": "진주 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 34,
+  "registered_open": 13,
+  "registered_not_open": 2,
+  "other_pet_license": 1,
+  "not_in_ledger": 17,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 8,
+   "other_region": 1,
+   "not_business": 0,
+   "unverified": 8
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 1,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 1,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 13,
+  "registered_not_open": 2,
+  "other_pet_license": 1,
+  "human_lodging": 8,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 1,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 13,
+   "registered_not_open": 2,
+   "other_pet_license": 1,
+   "human_lodging": 8,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "a6acc0a8-7805-4020-99e9-5348c17d0797",
+   "name": "다독다독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a6acc0a8-7805-4020-99e9-5348c17d0797"
+   ],
+   "names": [
+    "다독다독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다독다독",
+    "match_step": 1,
+    "address": "경상남도 진주시 하대로**번길 * (하대동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0557549383",
+    "work_type": null,
+    "lat": 35.192396,
+    "lon": 128.11785,
+    "nearest_vet": {
+     "name": "강동물병원",
+     "distance_m": 394
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "2fe4b5a0-ed89-4fe3-8248-9d50402d0e16",
+   "name": "댕댕이보호구역",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2fe4b5a0-ed89-4fe3-8248-9d50402d0e16"
+   ],
+   "names": [
+    "댕댕이보호구역"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕이 보호구역",
+    "match_step": 1,
+    "address": "경상남도 진주시 진양호로**번길 **, 위너스타워 *층 (평거동)",
+    "licensed_on": "2022-04-20",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.165828,
+    "lon": 128.044278,
+    "nearest_vet": {
+     "name": "시아동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5d9d023b-0058-4a5f-b6e4-b2b9e49b9b86",
+   "name": "러블리몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5d9d023b-0058-4a5f-b6e4-b2b9e49b9b86"
+   ],
+   "names": [
+    "러블리몽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "러블리몽",
+    "match_step": 1,
+    "address": "경상남도 진주시 하대로 ** (하대동)",
+    "licensed_on": "2018-04-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192803,
+    "lon": 128.116938,
+    "nearest_vet": {
+     "name": "강동물병원",
+     "distance_m": 488
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "41b1ba5a-a9ac-461a-8476-4e28737f05aa",
+   "name": "멍담동 (진주 초전동)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "41b1ba5a-a9ac-461a-8476-4e28737f05aa"
+   ],
+   "names": [
+    "멍담동 (진주 초전동)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍담동",
+    "match_step": 1,
+    "address": "경상남도 진주시 장재길 *-* (장재동)",
+    "licensed_on": "2025-09-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.216637,
+    "lon": 128.100552,
+    "nearest_vet": {
+     "name": "내마음의 동물병원",
+     "distance_m": 1410
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a325fc91-9218-4d35-8736-68b9033bf323",
+   "name": "미소댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a325fc91-9218-4d35-8736-68b9033bf323"
+   ],
+   "names": [
+    "미소댕댕"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "미소댕댕",
+    "match_step": 1,
+    "address": "경상남도 진주시 진주역로 ***, 상가동*동 ***호 (가좌동, 시티프라디움)",
+    "licensed_on": "2021-06-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151217,
+    "lon": 128.115896,
+    "nearest_vet": {
+     "name": "마음든 동물병원",
+     "distance_m": 138
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "298c9859-4266-4d98-ac54-72ddd74b1e0c",
+   "name": "세이프독하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "298c9859-4266-4d98-ac54-72ddd74b1e0c"
+   ],
+   "names": [
+    "세이프독하우스"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "세이프독하우스",
+    "match_step": 1,
+    "address": "경상남도 진주시 문산읍 동부로 ***",
+    "licensed_on": "2024-09-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.161139,
+    "lon": 128.140568,
+    "nearest_vet": {
+     "name": "굿닥터동물병원",
+     "distance_m": 1442
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b6280048-e9a2-4068-9509-8ca6e092ba67",
+   "name": "스테일 펫호텔&살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b6280048-e9a2-4068-9509-8ca6e092ba67"
+   ],
+   "names": [
+    "스테일 펫호텔&살롱"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스테일 펫호텔&살롱",
+    "match_step": 1,
+    "address": "경상남도 진주시 진주대로 ***-*, *층 (강남동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.182353,
+    "lon": 128.089155,
+    "nearest_vet": {
+     "name": "지안동물의료센터",
+     "distance_m": 390
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cbe287df-4a1b-43c9-a251-ec958e0eedb2",
+   "name": "아웃독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cbe287df-4a1b-43c9-a251-ec958e0eedb2"
+   ],
+   "names": [
+    "아웃독"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아웃독(OUT DOG)",
+    "match_step": 1,
+    "address": "경상남도 진주시 내동면 내축로***번길 **",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0557560742",
+    "work_type": null,
+    "lat": 35.132335,
+    "lon": 128.016592,
+    "nearest_vet": {
+     "name": "촉석동물병원",
+     "distance_m": 4146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "122028ed-143e-4d5b-bb52-b3ee2b0b2db9",
+   "name": "야옹아멍멍해봐 진주초전점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "122028ed-143e-4d5b-bb52-b3ee2b0b2db9"
+   ],
+   "names": [
+    "야옹아멍멍해봐 진주초전점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "야옹아멍멍해봐(초전점)",
+    "match_step": 1,
+    "address": "경상남도 진주시 대신로 *** (초전동)",
+    "licensed_on": "2023-04-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.200726,
+    "lon": 128.116509,
+    "nearest_vet": {
+     "name": "튼튼 동물병원",
+     "distance_m": 926
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e3107c15-f859-4ce5-9e4e-5bf54b9e7cba",
+   "name": "여리네멍멍 미용&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "e3107c15-f859-4ce5-9e4e-5bf54b9e7cba"
+   ],
+   "names": [
+    "여리네멍멍 미용&호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "여리네멍멍묭실",
+    "match_step": 4,
+    "address": "경상남도 진주시 대신로 *** (초전동)",
+    "licensed_on": "2026-11-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.213038,
+    "lon": 128.114642,
+    "nearest_vet": {
+     "name": "내마음의 동물병원",
+     "distance_m": 127
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "fbf81a30-ce00-4503-b675-76935d4a2b19",
+   "name": "옐레드 애견유치원&애견호텔 진주초전점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fbf81a30-ce00-4503-b675-76935d4a2b19"
+   ],
+   "names": [
+    "옐레드 애견유치원&애견호텔 진주초전점"
+   ],
+   "mentions_4w": 22,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원 & 애견호텔 진주초전점",
+    "match_step": 1,
+    "address": "경상남도 진주시 하촌로 *** (하촌동)",
+    "licensed_on": "2024-06-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.215685,
+    "lon": 128.07905,
+    "nearest_vet": {
+     "name": "진주 돌담 동물병원",
+     "distance_m": 2601
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e719b7cb-52a6-4aec-8805-6f3adab70872",
+   "name": "오늘도 고양이처럼 고씨네 하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e719b7cb-52a6-4aec-8805-6f3adab70872"
+   ],
+   "names": [
+    "오늘도 고양이처럼 고씨네 하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오늘도 고양이처럼 고씨네 하우스",
+    "match_step": 1,
+    "address": "경상남도 진주시 영천강로 ***, ***호 (충무공동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178851,
+    "lon": 128.139724,
+    "nearest_vet": {
+     "name": "혁신동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8b5e9093-e105-45e4-a94e-97731a788660",
+   "name": "펫츠텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8b5e9093-e105-45e4-a94e-97731a788660"
+   ],
+   "names": [
+    "펫츠텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫츠텔",
+    "match_step": 1,
+    "address": "경상남도 진주시 새들말로**번길 *-* (평거동)",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0557410729",
+    "work_type": null,
+    "lat": 35.165602,
+    "lon": 128.057059,
+    "nearest_vet": {
+     "name": "이솝동물메디컬",
+     "distance_m": 656
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "52bd4f5c-07a6-4ce7-b4f9-5b932c8b6bd1",
+   "name": "댕댕댕",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "52bd4f5c-07a6-4ce7-b4f9-5b932c8b6bd1"
+   ],
+   "names": [
+    "댕댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕댕",
+    "match_step": 1,
+    "address": "경상남도 진주시 강남로***번길 **, *층 (칠암동)",
+    "licensed_on": "2022-11-11",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-12-30",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187618,
+    "lon": 128.090094,
+    "nearest_vet": {
+     "name": "가람동물병원",
+     "distance_m": 278
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "8ca03fe4-5612-4e86-b9e8-3fb6ad76b2c7",
+   "name": "쓰담쓰담",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8ca03fe4-5612-4e86-b9e8-3fb6ad76b2c7"
+   ],
+   "names": [
+    "쓰담쓰담"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쓰담쓰담",
+    "match_step": 1,
+    "address": "경상남도 진주시 진양호로 ***-* (인사동)",
+    "licensed_on": "2019-03-29",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-26",
+    "phone": "07040429962",
+    "work_type": null,
+    "lat": 35.189728,
+    "lon": 128.0741,
+    "nearest_vet": {
+     "name": "민들레동물병원",
+     "distance_m": 117
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "9ca4de5a-e654-45e9-87b4-7219b5c534b4",
+   "name": "선샤인퍼피",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9ca4de5a-e654-45e9-87b4-7219b5c534b4"
+   ],
+   "names": [
+    "선샤인퍼피"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "선샤인퍼피",
+    "match_step": 1,
+    "address": "경상남도 진주시 진주역로 ***, 더퍼스트웰가시티 ***호 (가좌동)",
+    "licensed_on": "2022-10-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151973,
+    "lon": 128.11642,
+    "nearest_vet": {
+     "name": "마음든 동물병원",
+     "distance_m": 44
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c8f328f3-1252-40d2-afcd-5adc146ab465",
+   "name": "Yeoubi Hotel (진주)",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "c8f328f3-1252-40d2-afcd-5adc146ab465"
+   ],
+   "names": [
+    "Yeoubi Hotel (진주)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "여우비호텔"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 비봉로54번길 5 (계동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "305963f3-c600-485b-810c-31440558a4c1",
+   "name": "뉴 라온 스테이 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "305963f3-c600-485b-810c-31440558a4c1"
+   ],
+   "names": [
+    "뉴 라온 스테이 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "뉴라온스테이"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 영천강로 166, 라온 스테이 인 페를라 2차 3~14층 (충무공동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "528aa45c-2f74-4679-8b58-c411521a3475",
+   "name": "더클라우드 호텔 진주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "528aa45c-2f74-4679-8b58-c411521a3475"
+   ],
+   "names": [
+    "더클라우드 호텔 진주"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더클라우드"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 논개길 47-2 (장대동, 1층~6층)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "961552da-0cdb-4b17-8472-9bbe75eb168b",
+   "name": "쉼표 이프호텔 진주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "961552da-0cdb-4b17-8472-9bbe75eb168b"
+   ],
+   "names": [
+    "쉼표 이프호텔 진주"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "이프호텔 진주"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 진양호로564번길 12-4 (장대동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4a8ae4c8-30aa-4d46-b4d3-1afee32090d5",
+   "name": "아요하우스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4a8ae4c8-30aa-4d46-b4d3-1afee32090d5"
+   ],
+   "names": [
+    "아요하우스"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "아요하우스"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 지수면 용봉로 7-48"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c35e047-bfd7-4ab1-bd13-3b51e91e723d",
+   "name": "진주 유럽유럽 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4c35e047-bfd7-4ab1-bd13-3b51e91e723d"
+   ],
+   "names": [
+    "진주 유럽유럽 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "유럽유럽호텔(U Love Europe Hotel)"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 장대로5번길 3 (장대동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "336e03ee-db97-44f6-927f-78a8a2268dd1",
+   "name": "호텔 꿀밤스테이",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "336e03ee-db97-44f6-927f-78a8a2268dd1"
+   ],
+   "names": [
+    "호텔 꿀밤스테이"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔꿀밤스테이"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 비봉로73번길 7, 1층~5층 (봉곡동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "01e97148-faab-45e2-98af-fe1b0b592bf7",
+   "name": "호텔무로",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "01e97148-faab-45e2-98af-fe1b0b592bf7"
+   ],
+   "names": [
+    "호텔무로"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔무로"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 동진로107번길 8, 3층 (상대동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d2cca438-3114-4fe5-836a-ff4a8d496bbb",
+   "name": "노아의방주",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "d2cca438-3114-4fe5-836a-ff4a8d496bbb"
+   ],
+   "names": [
+    "노아의방주"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "사천시",
+    "name": "노아의 방주",
+    "open": true,
+    "status": "정상",
+    "address": "경상남도 사천시 정동면 화암길 ***"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "fbf81a30-ce00-4503-b675-76935d4a2b19",
+   "name": "옐레드 애견유치원&애견호텔 진주초전점",
+   "mentions_4w": 22,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원 & 애견호텔 진주초전점",
+    "match_step": 1,
+    "address": "경상남도 진주시 하촌로 *** (하촌동)",
+    "licensed_on": "2024-06-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.215685,
+    "lon": 128.07905,
+    "nearest_vet": {
+     "name": "진주 돌담 동물병원",
+     "distance_m": 2601
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "공개된 시설 안내에는 **1견 1실, 야외 잔디 공간, 픽업·드롭**이 소개돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "336e03ee-db97-44f6-927f-78a8a2268dd1",
+   "name": "호텔 꿀밤스테이",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔꿀밤스테이"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 비봉로73번길 7, 1층~5층 (봉곡동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "후기에 따르면 진돗개 동반이 가능했고, 다른 숙소는 소형견만 받는 경우가 많아 대형견 동반자에게 도움이 된다는 평가가 있었습니다."
+    }
+   ]
+  },
+  {
+   "id": "2fe4b5a0-ed89-4fe3-8248-9d50402d0e16",
+   "name": "댕댕이보호구역",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕이 보호구역",
+    "match_step": 1,
+    "address": "경상남도 진주시 진양호로**번길 **, 위너스타워 *층 (평거동)",
+    "licensed_on": "2022-04-20",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.165828,
+    "lon": 128.044278,
+    "nearest_vet": {
+     "name": "시아동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cbe287df-4a1b-43c9-a251-ec958e0eedb2",
+   "name": "아웃독",
+   "mentions_4w": 9,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아웃독(OUT DOG)",
+    "match_step": 1,
+    "address": "경상남도 진주시 내동면 내축로***번길 **",
+    "licensed_on": "2018-10-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0557560742",
+    "work_type": null,
+    "lat": 35.132335,
+    "lon": 128.016592,
+    "nearest_vet": {
+     "name": "촉석동물병원",
+     "distance_m": 4146
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "대형견"
+     ],
+     "text": "공개된 요금은 **24시간 기준 3만5천~5만5천 원**이며, 중·대형견 등 이용 제한이 안내돼 있어 체중과 견종을 먼저 문의하는 게 좋아요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "- 아웃독 (내동면 내축로563번길 37): 야외 잔디 운동장과 호텔·유치원을 함께 운영하는 대형 시설로, 24시간 기준 몸무게별 요금(약 35,000~55,000원대 공지 기준)이 안내됩니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "전문 호텔·유치원 | 아웃독 | 실내·외 운동장 보유, 호텔링 병행 | 24시간 기준 35,000~55,000원대(체중 제한 확인)"
+    }
+   ]
+  },
+  {
+   "id": "b6280048-e9a2-4068-9509-8ca6e092ba67",
+   "name": "스테일 펫호텔&살롱",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "스테일 펫호텔&살롱",
+    "match_step": 1,
+    "address": "경상남도 진주시 진주대로 ***-*, *층 (강남동)",
+    "licensed_on": "2026-02-05",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.182353,
+    "lon": 128.089155,
+    "nearest_vet": {
+     "name": "지안동물의료센터",
+     "distance_m": 390
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a91901fe-9263-4a2d-885d-55d6af0fbade",
+   "name": "호텔 꿀잠 스테이",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b92eb640-5bfc-4fda-b912-e5860d9ce46a",
+   "name": "라온스테이 인 페를라 호텔",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "298c9859-4266-4d98-ac54-72ddd74b1e0c",
+   "name": "세이프독하우스",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "세이프독하우스",
+    "match_step": 1,
+    "address": "경상남도 진주시 문산읍 동부로 ***",
+    "licensed_on": "2024-09-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.161139,
+    "lon": 128.140568,
+    "nearest_vet": {
+     "name": "굿닥터동물병원",
+     "distance_m": 1442
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "305963f3-c600-485b-810c-31440558a4c1",
+   "name": "뉴 라온 스테이 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "뉴라온스테이"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 영천강로 166, 라온 스테이 인 페를라 2차 3~14층 (충무공동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a325fc91-9218-4d35-8736-68b9033bf323",
+   "name": "미소댕댕",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "미소댕댕",
+    "match_step": 1,
+    "address": "경상남도 진주시 진주역로 ***, 상가동*동 ***호 (가좌동, 시티프라디움)",
+    "licensed_on": "2021-06-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151217,
+    "lon": 128.115896,
+    "nearest_vet": {
+     "name": "마음든 동물병원",
+     "distance_m": 138
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a6acc0a8-7805-4020-99e9-5348c17d0797",
+   "name": "다독다독",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다독다독",
+    "match_step": 1,
+    "address": "경상남도 진주시 하대로**번길 * (하대동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0557549383",
+    "work_type": null,
+    "lat": 35.192396,
+    "lon": 128.11785,
+    "nearest_vet": {
+     "name": "강동물병원",
+     "distance_m": 394
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8b5e9093-e105-45e4-a94e-97731a788660",
+   "name": "펫츠텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫츠텔",
+    "match_step": 1,
+    "address": "경상남도 진주시 새들말로**번길 *-* (평거동)",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0557410729",
+    "work_type": null,
+    "lat": 35.165602,
+    "lon": 128.057059,
+    "nearest_vet": {
+     "name": "이솝동물메디컬",
+     "distance_m": 656
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4a8ae4c8-30aa-4d46-b4d3-1afee32090d5",
+   "name": "아요하우스",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "아요하우스"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 지수면 용봉로 7-48"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e3107c15-f859-4ce5-9e4e-5bf54b9e7cba",
+   "name": "여리네멍멍 미용&호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "여리네멍멍묭실",
+    "match_step": 4,
+    "address": "경상남도 진주시 대신로 *** (초전동)",
+    "licensed_on": "2026-11-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.213038,
+    "lon": 128.114642,
+    "nearest_vet": {
+     "name": "내마음의 동물병원",
+     "distance_m": 127
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5d9d023b-0058-4a5f-b6e4-b2b9e49b9b86",
+   "name": "러블리몽",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "러블리몽",
+    "match_step": 1,
+    "address": "경상남도 진주시 하대로 ** (하대동)",
+    "licensed_on": "2018-04-30",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192803,
+    "lon": 128.116938,
+    "nearest_vet": {
+     "name": "강동물병원",
+     "distance_m": 488
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "961552da-0cdb-4b17-8472-9bbe75eb168b",
+   "name": "쉼표 이프호텔 진주",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "이프호텔 진주"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 진양호로564번길 12-4 (장대동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c8f328f3-1252-40d2-afcd-5adc146ab465",
+   "name": "Yeoubi Hotel (진주)",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "여우비호텔"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 비봉로54번길 5 (계동)"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "진주 계동에 \"여우비호텔\"이 영업 중이다. 영문과 한글 표기만 다르다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "e2b5766c-a108-49a9-a005-3f2f9f98b9c9",
+   "name": "신세개 (진주시 내동면 애견카페)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "122028ed-143e-4d5b-bb52-b3ee2b0b2db9",
+   "name": "야옹아멍멍해봐 진주초전점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "야옹아멍멍해봐(초전점)",
+    "match_step": 1,
+    "address": "경상남도 진주시 대신로 *** (초전동)",
+    "licensed_on": "2023-04-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.200726,
+    "lon": 128.116509,
+    "nearest_vet": {
+     "name": "튼튼 동물병원",
+     "distance_m": 926
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "727e94d2-8c75-4a70-81af-b5bab3a0dba4",
+   "name": "Maison De Puppy",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d2cca438-3114-4fe5-836a-ff4a8d496bbb",
+   "name": "노아의방주",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "사천시",
+    "name": "노아의 방주",
+    "open": true,
+    "status": "정상",
+    "address": "경상남도 사천시 정동면 화암길 ***"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "52bd4f5c-07a6-4ce7-b4f9-5b932c8b6bd1",
+   "name": "댕댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕댕",
+    "match_step": 1,
+    "address": "경상남도 진주시 강남로***번길 **, *층 (칠암동)",
+    "licensed_on": "2022-11-11",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-12-30",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187618,
+    "lon": 128.090094,
+    "nearest_vet": {
+     "name": "가람동물병원",
+     "distance_m": 278
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "528aa45c-2f74-4679-8b58-c411521a3475",
+   "name": "더클라우드 호텔 진주",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더클라우드"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 논개길 47-2 (장대동, 1층~6층)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fe020efd-6cd0-42b1-84f9-caa24bdd86de",
+   "name": "딩댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "41b1ba5a-a9ac-461a-8476-4e28737f05aa",
+   "name": "멍담동 (진주 초전동)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍담동",
+    "match_step": 1,
+    "address": "경상남도 진주시 장재길 *-* (장재동)",
+    "licensed_on": "2025-09-26",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.216637,
+    "lon": 128.100552,
+    "nearest_vet": {
+     "name": "내마음의 동물병원",
+     "distance_m": 1410
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9ca4de5a-e654-45e9-87b4-7219b5c534b4",
+   "name": "선샤인퍼피",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "선샤인퍼피",
+    "match_step": 1,
+    "address": "경상남도 진주시 진주역로 ***, 더퍼스트웰가시티 ***호 (가좌동)",
+    "licensed_on": "2022-10-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.151973,
+    "lon": 128.11642,
+    "nearest_vet": {
+     "name": "마음든 동물병원",
+     "distance_m": 44
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8ca03fe4-5612-4e86-b9e8-3fb6ad76b2c7",
+   "name": "쓰담쓰담",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쓰담쓰담",
+    "match_step": 1,
+    "address": "경상남도 진주시 진양호로 ***-* (인사동)",
+    "licensed_on": "2019-03-29",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-26",
+    "phone": "07040429962",
+    "work_type": null,
+    "lat": 35.189728,
+    "lon": 128.0741,
+    "nearest_vet": {
+     "name": "민들레동물병원",
+     "distance_m": 117
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "9ca41661-240c-4a8b-a6dd-8aa9c15fb98a",
+   "name": "야옹아멍멍해봐 진주점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "exact",
+   "record": null,
+   "candidates": [
+    {
+     "name": "야옹아 멍멍해봐",
+     "address": "경상남도 진주시 진양호로 *** (인사동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2020-10-22"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e719b7cb-52a6-4aec-8805-6f3adab70872",
+   "name": "오늘도 고양이처럼 고씨네 하우스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "오늘도 고양이처럼 고씨네 하우스",
+    "match_step": 1,
+    "address": "경상남도 진주시 영천강로 ***, ***호 (충무공동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.178851,
+    "lon": 128.139724,
+    "nearest_vet": {
+     "name": "혁신동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c35e047-bfd7-4ab1-bd13-3b51e91e723d",
+   "name": "진주 유럽유럽 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "유럽유럽호텔(U Love Europe Hotel)"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 장대로5번길 3 (장대동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "296c18ad-5fad-49d4-b8bc-7418d259fb37",
+   "name": "페텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f9751f41-3636-47b0-863e-ead13b1edee9",
+   "name": "펫봄",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bcd63427-7e42-4fc5-b96c-43f7e53a48dc",
+   "name": "하루 집사",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "01e97148-faab-45e2-98af-fe1b0b592bf7",
+   "name": "호텔무로",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔무로"
+    ],
+    "matches": 1,
+    "address": "경상남도 진주시 동진로107번길 8, 3층 (상대동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

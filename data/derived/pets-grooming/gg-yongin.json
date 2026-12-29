@@ -1,0 +1,4966 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-yongin",
+  "name": "용인시",
+  "address_prefixes": [
+   "경기도 용인시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-yongin",
+  "text": "용인 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 72,
+  "registered_open": 60,
+  "registered_not_open": 2,
+  "other_pet_license": 1,
+  "not_in_ledger": 8,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 8
+  },
+  "partial": {
+   "registered_open": 6,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 53,
+  "registered_not_open": 2,
+  "other_pet_license": 1,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 60,
+   "registered_not_open": 2,
+   "other_pet_license": 1,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "5cba87c3-0f24-48e2-8e67-b955ab64c3d4",
+   "name": "강아지미용실정독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "5cba87c3-0f24-48e2-8e67-b955ab64c3d4"
+   ],
+   "names": [
+    "강아지미용실정독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지미용실 정독",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 기흥역로**번길 **, O동 ***호 (구갈동, 기흥역 더샵)",
+    "licensed_on": "2021-04-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.272405,
+    "lon": 127.118536,
+    "nearest_vet": {
+     "name": "기흥로움동물병원",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d71d1cd9-270b-4de5-9b36-40d85d1543fd",
+   "name": "견사무소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d71d1cd9-270b-4de5-9b36-40d85d1543fd"
+   ],
+   "names": [
+    "견사무소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "견사무소 애견미용실",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 용구대로****번길 **, *층 일부호 (보라동)",
+    "licensed_on": "2022-10-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.260216,
+    "lon": 127.103187,
+    "nearest_vet": {
+     "name": "보라종합동물병원",
+     "distance_m": 626
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a7073f76-0480-4487-a3fb-5fc545c20761",
+   "name": "견생폼사",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a7073f76-0480-4487-a3fb-5fc545c20761"
+   ],
+   "names": [
+    "견생폼사"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "견생폼사",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로 ***, *층 (언남동)",
+    "licensed_on": "2021-02-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.291903,
+    "lon": 127.128004,
+    "nearest_vet": {
+     "name": "기흥동물병원",
+     "distance_m": 609
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0bfbacfa-214f-4f62-87fd-de2100f465c3",
+   "name": "그루밍 스팟",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0bfbacfa-214f-4f62-87fd-de2100f465c3"
+   ],
+   "names": [
+    "그루밍 스팟"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 스팟",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 달맞이로 **, 현대프라자 *층 ***호 (죽전동)",
+    "licensed_on": "2021-05-10",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.325764,
+    "lon": 127.114968,
+    "nearest_vet": {
+     "name": "죽전예담동물병원",
+     "distance_m": 325
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b4f8867c-dc28-4689-8caf-14af277396dd",
+   "name": "그루밍라운지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b4f8867c-dc28-4689-8caf-14af277396dd"
+   ],
+   "names": [
+    "그루밍라운지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍라운지",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 신갈로 ***, 트윈시스템 *층 (신갈동)",
+    "licensed_on": "2022-05-31",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.277927,
+    "lon": 127.105528,
+    "nearest_vet": {
+     "name": "강남종합동물병원",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "00d7762d-563f-4ff8-b421-51bdc385882e",
+   "name": "그루밍뽀송",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "00d7762d-563f-4ff8-b421-51bdc385882e"
+   ],
+   "names": [
+    "그루밍뽀송"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍뽀송",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 용구대로****번길 **, ***호 (마북동)",
+    "licensed_on": "2026-08-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299902,
+    "lon": 127.108692,
+    "nearest_vet": {
+     "name": "온 동물의료센터",
+     "distance_m": 90
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "64f9aebe-142a-450a-8c2a-484c0d28c3f2",
+   "name": "그루밍포레",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "64f9aebe-142a-450a-8c2a-484c0d28c3f2"
+   ],
+   "names": [
+    "그루밍포레"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍포레",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 광교중앙로***번길 *, 광교어드벤스힐 *층 ***호 (상현동)",
+    "licensed_on": "2026-07-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.295989,
+    "lon": 127.069974,
+    "nearest_vet": {
+     "name": "웰 동물병원",
+     "distance_m": 100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c27f416b-677b-4c16-bbe4-2e989d23d15f",
+   "name": "까까펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c27f416b-677b-4c16-bbe4-2e989d23d15f"
+   ],
+   "names": [
+    "까까펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "까까펫살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 상현로 *, 상현프라자 지하*층 ***호 (상현동)",
+    "licensed_on": "2021-10-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.303027,
+    "lon": 127.074867,
+    "nearest_vet": {
+     "name": "광교호수 동물병원",
+     "distance_m": 586
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3ed0081e-d0c9-4fff-a71d-16e39a4349b9",
+   "name": "나나펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3ed0081e-d0c9-4fff-a71d-16e39a4349b9",
+    "e9e7faaf-7ad4-46ce-8b3f-f97d00a58a52"
+   ],
+   "names": [
+    "나나펫살롱",
+    "나나펫살롱 청덕점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "나나 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로 ***, ***호 (청덕동)",
+    "licensed_on": "2020-06-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312870905",
+    "work_type": null,
+    "lat": 37.290301,
+    "lon": 127.143382,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 216
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "802f563f-e04a-43a4-a049-48605d13ec7e",
+   "name": "다정하개펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "802f563f-e04a-43a4-a049-48605d13ec7e"
+   ],
+   "names": [
+    "다정하개펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다정하개펫살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 흥덕*로**번길 *-**, ***호 (영덕동)",
+    "licensed_on": "2026-03-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.273864,
+    "lon": 127.073918,
+    "nearest_vet": {
+     "name": "뉴케어동물병원",
+     "distance_m": 43
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "859228c8-fd8c-4236-b6da-50dda99b58ee",
+   "name": "달콤하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "859228c8-fd8c-4236-b6da-50dda99b58ee"
+   ],
+   "names": [
+    "달콤하개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "달콤하개",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 보정로 ***, 리베로* *층 ***호 (보정동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.319837,
+    "lon": 127.114319,
+    "nearest_vet": {
+     "name": "해뜰동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e3575b27-847e-4483-abfd-6ff8ee15986b",
+   "name": "댕글댕글",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e3575b27-847e-4483-abfd-6ff8ee15986b"
+   ],
+   "names": [
+    "댕글댕글"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글댕글",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 흥덕*로**번길 *-**, *층 *호 (영덕동)",
+    "licensed_on": "2021-03-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.273611,
+    "lon": 127.069253,
+    "nearest_vet": {
+     "name": "동물병원 이음",
+     "distance_m": 197
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fb9b05ab-9cb7-430f-95e2-9a31285cf601",
+   "name": "도그라니",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fb9b05ab-9cb7-430f-95e2-9a31285cf601"
+   ],
+   "names": [
+    "도그라니"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그라니",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 갈곡로*번길 *-*, *층 (구갈동)",
+    "licensed_on": "2020-06-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312825028",
+    "work_type": null,
+    "lat": 37.271551,
+    "lon": 127.130052,
+    "nearest_vet": {
+     "name": "제일종합동물병원",
+     "distance_m": 86
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "4084188d-13d3-4b42-aa62-106a447cd3c7",
+   "name": "도그레이 용인신갈점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4084188d-13d3-4b42-aa62-106a447cd3c7"
+   ],
+   "names": [
+    "도그레이 용인신갈점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그레이",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 용구대로 ****, *층 (신갈동)",
+    "licensed_on": "2022-02-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.285572,
+    "lon": 127.106242,
+    "nearest_vet": {
+     "name": "에어벳동물병원",
+     "distance_m": 567
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "c4699e73-6adf-48d4-8ada-cfaa40c5a1a8",
+   "name": "디어디디",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c4699e73-6adf-48d4-8ada-cfaa40c5a1a8",
+    "3e85ff55-d9c0-43b8-bd17-66ca99b4a8f2"
+   ],
+   "names": [
+    "디어디디",
+    "디어디디 Dear DD"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디어디디",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 평촌*로*번길 **-**, *층 ***호 (동백동)",
+    "licensed_on": "2026-09-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.282984,
+    "lon": 127.152128,
+    "nearest_vet": {
+     "name": "용인도담동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4bf4e8f1-caab-4331-a665-6cf48e03be7d",
+   "name": "딩댕독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4bf4e8f1-caab-4331-a665-6cf48e03be7d"
+   ],
+   "names": [
+    "딩댕독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "딩댕독",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 한터로 **(고림동)",
+    "licensed_on": "2020-09-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.251562,
+    "lon": 127.221541,
+    "nearest_vet": {
+     "name": "파이 동물의료센터",
+     "distance_m": 867
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "99c71121-15e8-4b67-81da-4221a2671795",
+   "name": "또보자 반려견목욕탕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "99c71121-15e8-4b67-81da-4221a2671795"
+   ],
+   "names": [
+    "또보자 반려견목욕탕"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "또보자 반려견목욕탕",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 관곡로 **, 가현마을 신안아파트 상가동 ***호 (구갈동)",
+    "licensed_on": "2019-02-25",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284011,
+    "lon": 127.112273,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "403584e3-bbc0-4d79-bb93-628602ad2480",
+   "name": "라오미펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "403584e3-bbc0-4d79-bb93-628602ad2480"
+   ],
+   "names": [
+    "라오미펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "라오미펫",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 중부대로****번길 **, 상가동 ***호 (삼가동, 행정타운늘푸른오스카빌)",
+    "licensed_on": "2025-10-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.2381,
+    "lon": 127.172417,
+    "nearest_vet": {
+     "name": "펫 동물병원",
+     "distance_m": 237
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c8365b31-b932-4ecb-91ae-de35ed68946c",
+   "name": "랄라펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c8365b31-b932-4ecb-91ae-de35ed68946c"
+   ],
+   "names": [
+    "랄라펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "랄라펫살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 강남동로 **, 강남마을*단지자연&아이원아파트 상가동 ***호 (구갈동)",
+    "licensed_on": "2020-12-28",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.269207,
+    "lon": 127.131029,
+    "nearest_vet": {
+     "name": "제일종합동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e67ed961-3f4f-4bbf-a4be-8e0d2628c490",
+   "name": "루이앤몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e67ed961-3f4f-4bbf-a4be-8e0d2628c490"
+   ],
+   "names": [
+    "루이앤몽"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루이앤몽",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 현암로***번길 **, 상가동 *층 ***,***호 (죽전동, 새터마을죽전힐스테이트)",
+    "licensed_on": "2026-10-28",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334121,
+    "lon": 127.122201,
+    "nearest_vet": {
+     "name": "파우동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "909d16a1-e40b-4ad7-8ac7-cf49e66d8d8d",
+   "name": "멍그림",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "909d16a1-e40b-4ad7-8ac7-cf49e66d8d8d"
+   ],
+   "names": [
+    "멍그림"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍그림",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백중앙로 ***-*, 쥬네브스타월드빌딩 지하층 비***호 (중동)",
+    "licensed_on": "2020-02-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.273972,
+    "lon": 127.150189,
+    "nearest_vet": {
+     "name": "동백동물병원",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "32e03a6c-916a-4a72-adfa-ed59173afdc1",
+   "name": "멍로하",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "32e03a6c-916a-4a72-adfa-ed59173afdc1"
+   ],
+   "names": [
+    "멍로하"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍로하",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 포곡읍 포곡로 ***, 향촌 ***호",
+    "licensed_on": "2020-11-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313346950",
+    "work_type": null,
+    "lat": 37.281621,
+    "lon": 127.233091,
+    "nearest_vet": {
+     "name": "포곡동물병원",
+     "distance_m": 1043
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b87d468a-2c64-49fe-ba7c-c6408cd9897c",
+   "name": "멍발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b87d468a-2c64-49fe-ba7c-c6408cd9897c"
+   ],
+   "names": [
+    "멍발소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍발소",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 서천동로**번길 *, *층 ***호 (농서동)",
+    "licensed_on": "2019-05-10",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.233601,
+    "lon": 127.072235,
+    "nearest_vet": {
+     "name": "유앤미동물병원",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c7a2d4fc-c97e-43d7-8e53-0639b4d76fba",
+   "name": "멍스라이프",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c7a2d4fc-c97e-43d7-8e53-0639b4d76fba",
+    "3e5f0798-bae4-42ce-8ffe-5a7888a9d902"
+   ],
+   "names": [
+    "멍스라이프",
+    "멍스라이프 애견애묘호텔 미용"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스라이프",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로***번길 ** (청덕동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312815004",
+    "work_type": null,
+    "lat": 37.290867,
+    "lon": 127.141383,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 32
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0dc28795-65e2-43ed-a136-7f257b2ae81d",
+   "name": "모모펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0dc28795-65e2-43ed-a136-7f257b2ae81d"
+   ],
+   "names": [
+    "모모펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모모샵",
+    "match_step": 3,
+    "address": "경기도 용인시 처인구 양지읍 양지로 ***, *호",
+    "licensed_on": "2019-11-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313357744",
+    "work_type": null,
+    "lat": 37.234255,
+    "lon": 127.290249,
+    "nearest_vet": {
+     "name": "양지종합동물병원",
+     "distance_m": 328
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "92e0d67b-6131-438a-a477-ba2bedb64f10",
+   "name": "몽땅 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "92e0d67b-6131-438a-a477-ba2bedb64f10"
+   ],
+   "names": [
+    "몽땅 애견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽땅",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 성복*로 ***, ***호, ***호 (성복동, 용인성복아이파크)",
+    "licensed_on": "2026-08-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.322406,
+    "lon": 127.061498,
+    "nearest_vet": {
+     "name": "아침동물병원",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "40d35859-19be-45b2-8a1d-cdf3e6ee40c3",
+   "name": "뭉게그룸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "40d35859-19be-45b2-8a1d-cdf3e6ee40c3"
+   ],
+   "names": [
+    "뭉게그룸"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뭉게그룸",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 성복*로 **, 골드프라자* B***호 (성복동)",
+    "licensed_on": "2021-12-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.310793,
+    "lon": 127.081196,
+    "nearest_vet": {
+     "name": "웰니스 동물병원",
+     "distance_m": 254
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "fc33c259-94f2-4549-9ea7-1a9936656485",
+   "name": "바람정원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fc33c259-94f2-4549-9ea7-1a9936656485"
+   ],
+   "names": [
+    "바람정원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "바람정원",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 흥덕*로 **, 상가동 *층 C***호 (영덕동, 광교 풍경채 어바니티)",
+    "licensed_on": "2024-01-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.270248,
+    "lon": 127.070075,
+    "nearest_vet": {
+     "name": "동물병원 이음",
+     "distance_m": 441
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "087ad3ea-dd26-4928-9684-b996d0e840db",
+   "name": "벨르몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "087ad3ea-dd26-4928-9684-b996d0e840db"
+   ],
+   "names": [
+    "벨르몽"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "벨르몽",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 평촌*로*번길 **, ***호 (동백동)",
+    "licensed_on": "2024-09-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.28066,
+    "lon": 127.154404,
+    "nearest_vet": {
+     "name": "동백동물병원",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "66e4aa78-c799-4384-b6be-e7fd779c1e36",
+   "name": "별빛애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "66e4aa78-c799-4384-b6be-e7fd779c1e36",
+    "57dfcfe4-37b5-432f-974c-a96fd4aa8043"
+   ],
+   "names": [
+    "별빛애견",
+    "별빛 애견 호텔 미용 목욕"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "별빛애견",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 중부대로***번길 *, ***호 (상하동)",
+    "licensed_on": "2019-04-12",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.26172,
+    "lon": 127.13974,
+    "nearest_vet": {
+     "name": "우사랑동물병원(출장전문진료병원)",
+     "distance_m": 964
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "70b884f0-9503-48e1-8c2a-5a6ef4be6a81",
+   "name": "블레스동물메디컬센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "70b884f0-9503-48e1-8c2a-5a6ef4be6a81"
+   ],
+   "names": [
+    "블레스동물메디컬센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "블레스동물메디컬센터",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백*로**번길 *, ***호 (중동)",
+    "licensed_on": "2019-07-22",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315460942",
+    "work_type": null,
+    "lat": 37.269701,
+    "lon": 127.152948,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "98486dc4-50b6-4e9d-9646-bc82c1250245",
+   "name": "비비펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "98486dc4-50b6-4e9d-9646-bc82c1250245",
+    "33522018-bc9f-449f-8a71-57c3a1fc831e"
+   ],
+   "names": [
+    "비비펫",
+    "비비펫 애견미용실"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "비비펫",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 모현읍 오포로 **, 모덕빌딩 *층",
+    "licensed_on": "2019-06-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339706,
+    "lon": 127.172347,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 4252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8538be41-afb4-49ae-9c01-384f57440dda",
+   "name": "뽀야애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8538be41-afb4-49ae-9c01-384f57440dda"
+   ],
+   "names": [
+    "뽀야애견미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀야",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 탑실로 **, ***호 (공세동)",
+    "licensed_on": "2024-04-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.238951,
+    "lon": 127.109786,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0a1ec80b-24fe-46fd-b196-64372c4dcd1d",
+   "name": "슈앤트리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0a1ec80b-24fe-46fd-b196-64372c4dcd1d"
+   ],
+   "names": [
+    "슈앤트리"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "슈앤트리",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 샘말로**번길 **, *층 (고기동)",
+    "licensed_on": "2019-08-30",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.355883,
+    "lon": 127.046622,
+    "nearest_vet": {
+     "name": "판교포레동물병원",
+     "distance_m": 2285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "af190a97-a21c-439a-930a-e287b70e007e",
+   "name": "쓰담쓰담동물메디컬센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "af190a97-a21c-439a-930a-e287b70e007e"
+   ],
+   "names": [
+    "쓰담쓰담동물메디컬센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "24시 쓰담쓰담 동물메디컬센터",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 중부대로 ***, *층 (신갈동)",
+    "licensed_on": "2019-01-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315484480",
+    "work_type": null,
+    "lat": 37.271239,
+    "lon": 127.107431,
+    "nearest_vet": {
+     "name": "24시 쓰담쓰담 동물메디컬 센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bdfcce90-747b-4de6-b355-6bffc4dc6d0d",
+   "name": "아르떼그룸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bdfcce90-747b-4de6-b355-6bffc4dc6d0d"
+   ],
+   "names": [
+    "아르떼그룸"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아르떼그룸",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 현암로 ***, 에이스프라자 ***호 (죽전동)",
+    "licensed_on": "2023-07-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331891,
+    "lon": 127.127563,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 279
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7d6f9bad-43e5-41bc-9c5b-5ce2f2b0fea2",
+   "name": "아름답개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7d6f9bad-43e5-41bc-9c5b-5ce2f2b0fea2"
+   ],
+   "names": [
+    "아름답개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아름답개",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 수풍로***번길 *-*, ***호 (동천동)",
+    "licensed_on": "2022-07-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334283,
+    "lon": 127.093408,
+    "nearest_vet": {
+     "name": "늘봄동물병원",
+     "distance_m": 77
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "41692374-8a5a-4d05-9d15-9982b1daf593",
+   "name": "아온펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "41692374-8a5a-4d05-9d15-9982b1daf593"
+   ],
+   "names": [
+    "아온펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아온펫",
+    "match_step": 3,
+    "address": "경기도 용인시 기흥구 중부대로 ***, 힉스유타워 A동 *층 ***호 (영덕동)",
+    "licensed_on": "2023-05-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.268891,
+    "lon": 127.090467,
+    "nearest_vet": {
+     "name": "보현동물병원",
+     "distance_m": 850
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c812a44c-9592-4077-af21-d00addcf2918",
+   "name": "에어그룸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c812a44c-9592-4077-af21-d00addcf2918"
+   ],
+   "names": [
+    "에어그룸"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "에어그룸",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 새천년로**번길 *, *층 ***호 (신갈동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.288584,
+    "lon": 127.11124,
+    "nearest_vet": {
+     "name": "에어벳동물병원",
+     "distance_m": 21
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2012a895-aac5-49a1-9c4d-60fc6948fe25",
+   "name": "올데이독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2012a895-aac5-49a1-9c4d-60fc6948fe25"
+   ],
+   "names": [
+    "올데이독"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "올데이독",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 명지로**번길 **, *층 ***호 (역북동)",
+    "licensed_on": "2024-05-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.232778,
+    "lon": 127.187442,
+    "nearest_vet": {
+     "name": "용인해성동물병원",
+     "distance_m": 127
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a6c535bd-bc69-4b0c-83cd-2fa435cef8f5",
+   "name": "이쁘개 강아지 이발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a6c535bd-bc69-4b0c-83cd-2fa435cef8f5"
+   ],
+   "names": [
+    "이쁘개 강아지 이발소"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘개 강아지 이발소",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 서천동로**번길 *-*(서천동)",
+    "licensed_on": "2022-06-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.237037,
+    "lon": 127.077157,
+    "nearest_vet": {
+     "name": "유앤미동물병원",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fc57bfa1-97ee-4187-b366-38498eab417a",
+   "name": "지구별댕댕이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fc57bfa1-97ee-4187-b366-38498eab417a"
+   ],
+   "names": [
+    "지구별댕댕이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "지구별댕댕이",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백죽전대로***번길 ***-**, 하우스타 B***호 (중동)",
+    "licensed_on": "2025-02-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.28278,
+    "lon": 127.141974,
+    "nearest_vet": {
+     "name": "THE힘찬동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e0d98ce8-11b8-450e-9117-a1a092c07f3b",
+   "name": "콩자반하숙집 애견미용·애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e0d98ce8-11b8-450e-9117-a1a092c07f3b"
+   ],
+   "names": [
+    "콩자반하숙집 애견미용·애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "콩자반 하숙집",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 금령로**번길 *, *층 (김량장동)",
+    "licensed_on": "2025-12-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.23446,
+    "lon": 127.198635,
+    "nearest_vet": {
+     "name": "애견종합병원",
+     "distance_m": 35
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0426ef50-b623-4ced-83b4-bfa8ed8d274a",
+   "name": "큐트핏 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0426ef50-b623-4ced-83b4-bfa8ed8d274a",
+    "2d3e263d-3109-4e0e-89aa-e856f5a2ecb8"
+   ],
+   "names": [
+    "큐트핏 애견미용실",
+    "큐트핏"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "큐트핏",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 경안천로 ***, ***동 ***호 (고림동, 용인고림 양우내안愛 더센트럴)",
+    "licensed_on": "2024-10-24",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.243163,
+    "lon": 127.214962,
+    "nearest_vet": {
+     "name": "파이 동물의료센터",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "19a73ff2-02c6-4d86-bd38-7d055143239f",
+   "name": "타로몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "19a73ff2-02c6-4d86-bd38-7d055143239f"
+   ],
+   "names": [
+    "타로몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "타로몽",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 고진로 **-*, *층 *호 (고림동)",
+    "licensed_on": "2019-11-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313368502",
+    "work_type": null,
+    "lat": 37.236285,
+    "lon": 127.216892,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 559
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "307ad934-6e19-4bac-8571-52e6dca01a41",
+   "name": "테디베어 반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "307ad934-6e19-4bac-8571-52e6dca01a41"
+   ],
+   "names": [
+    "테디베어 반려견미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "테디베어",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 죽전로 ***, ***호 (죽전동)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331774,
+    "lon": 127.128165,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 333
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2683b11c-ff30-4583-a5cd-770be9a891ba",
+   "name": "파리봉강아지미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2683b11c-ff30-4583-a5cd-770be9a891ba"
+   ],
+   "names": [
+    "파리봉강아지미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "파리봉강아지미용실",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 이종무로 *** (고기동)",
+    "licensed_on": "2018-11-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.361237,
+    "lon": 127.037959,
+    "nearest_vet": {
+     "name": "판교포레동물병원",
+     "distance_m": 2776
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "55c2ee58-3bca-4518-9720-cde394e3984f",
+   "name": "퍼오프",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "55c2ee58-3bca-4518-9720-cde394e3984f",
+    "a505e001-2f3e-4dcb-8b11-f76e8e1935e3"
+   ],
+   "names": [
+    "퍼오프",
+    "퍼 오프(fur off)"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "furoff",
+    "match_step": 0,
+    "address": "경기도 용인시 수지구 현암로 ***, SR프라자 *층 ***호 (죽전동)",
+    "licensed_on": "2026-09-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331972,
+    "lon": 127.121208,
+    "nearest_vet": {
+     "name": "파우동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bb8259cf-90d5-490d-bb58-70febbc4452e",
+   "name": "펫가디언",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "bb8259cf-90d5-490d-bb58-70febbc4452e"
+   ],
+   "names": [
+    "펫가디언"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 가디언",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 신구로 **, 정훈빌딩 *층 ***호 (신갈동)",
+    "licensed_on": "2022-09-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315463443",
+    "work_type": null,
+    "lat": 37.277133,
+    "lon": 127.109341,
+    "nearest_vet": {
+     "name": "24시동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3bce8d78-4b43-4655-b92c-1faca45bf721",
+   "name": "펫스타일 동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3bce8d78-4b43-4655-b92c-1faca45bf721"
+   ],
+   "names": [
+    "펫스타일 동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫스타일",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 중부대로 ****, ***호 (삼가동)",
+    "licensed_on": "2018-05-09",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.240107,
+    "lon": 127.171512,
+    "nearest_vet": {
+     "name": "펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8a722422-35e5-46c1-b194-63cb97677254",
+   "name": "퐁퐁파피 용인점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8a722422-35e5-46c1-b194-63cb97677254"
+   ],
+   "names": [
+    "퐁퐁파피 용인점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퐁퐁파피",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 포곡읍 백옥대로****번길 *, *층",
+    "licensed_on": "2021-04-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.297912,
+    "lon": 127.234115,
+    "nearest_vet": {
+     "name": "에버랜드 동물병원",
+     "distance_m": 1787
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bc2aed15-64bf-44bd-a49b-7bda03c19d3a",
+   "name": "프라임애견",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bc2aed15-64bf-44bd-a49b-7bda03c19d3a"
+   ],
+   "names": [
+    "프라임애견"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "프라임 애견",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 동천로 **, ***호 (동천동)",
+    "licensed_on": "2018-05-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312618087",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0061b1e6-8f53-48f3-9296-e1f27dc79b5e",
+   "name": "하오하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0061b1e6-8f53-48f3-9296-e1f27dc79b5e"
+   ],
+   "names": [
+    "하오하개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하오하개",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 한보라*로 ***, *층 (공세동)",
+    "licensed_on": "2024-05-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.244128,
+    "lon": 127.105914,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 689
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "639e1853-6978-476f-903e-0fa73db16f6a",
+   "name": "구름9-6 펫살롱",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "639e1853-6978-476f-903e-0fa73db16f6a"
+   ],
+   "names": [
+    "구름9-6 펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "구름9-6 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 모현읍 포은대로****번길 **-*, ***동 B**호 (허스트빌)",
+    "licensed_on": "2023-07-03",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-07-25",
+    "phone": "07086570096",
+    "work_type": null,
+    "lat": 37.335526,
+    "lon": 127.159748,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 3156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "58bfd3fa-af66-40fe-a05b-2cceb38ead7e",
+   "name": "예몽 애견미용실",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "58bfd3fa-af66-40fe-a05b-2cceb38ead7e"
+   ],
+   "names": [
+    "예몽 애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "예몽",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 양지읍 한터로***번길 **-**, *동",
+    "licensed_on": "2025-02-19",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-08",
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "3ae5543b-a790-4450-b9b2-67ef31e6b7a7",
+   "name": "도그레이 용인공세점",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3ae5543b-a790-4450-b9b2-67ef31e6b7a7"
+   ],
+   "names": [
+    "도그레이 용인공세점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그레이 공세점",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 고매로**번길 ** (공세동)",
+    "licensed_on": "2026-01-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.234753,
+    "lon": 127.116888,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 755
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "087ad3ea-dd26-4928-9684-b996d0e840db",
+   "name": "벨르몽",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "벨르몽",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 평촌*로*번길 **, ***호 (동백동)",
+    "licensed_on": "2024-09-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.28066,
+    "lon": 127.154404,
+    "nearest_vet": {
+     "name": "동백동물병원",
+     "distance_m": 376
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "| 벨르몽 | 맞춤 디자인 시그니처 귀툭튀컷, 오래 유지되는 미용, 100% 예약제 | 용인 동백 |"
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "1:1 맞춤 케어 반려견 미용실로 소개되어 있어, 개별 관리를 중시하신다면 살펴볼 만합니다."
+    }
+   ]
+  },
+  {
+   "id": "c812a44c-9592-4077-af21-d00addcf2918",
+   "name": "에어그룸",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "에어그룸",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 새천년로**번길 *, *층 ***호 (신갈동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.288584,
+    "lon": 127.11124,
+    "nearest_vet": {
+     "name": "에어벳동물병원",
+     "distance_m": 21
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "98486dc4-50b6-4e9d-9646-bc82c1250245",
+   "name": "비비펫",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "비비펫",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 모현읍 오포로 **, 모덕빌딩 *층",
+    "licensed_on": "2019-06-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339706,
+    "lon": 127.172347,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 4252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d6f9bad-43e5-41bc-9c5b-5ce2f2b0fea2",
+   "name": "아름답개",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아름답개",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 수풍로***번길 *-*, ***호 (동천동)",
+    "licensed_on": "2022-07-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334283,
+    "lon": 127.093408,
+    "nearest_vet": {
+     "name": "늘봄동물병원",
+     "distance_m": 77
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2683b11c-ff30-4583-a5cd-770be9a891ba",
+   "name": "파리봉강아지미용실",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "파리봉강아지미용실",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 이종무로 *** (고기동)",
+    "licensed_on": "2018-11-06",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.361237,
+    "lon": 127.037959,
+    "nearest_vet": {
+     "name": "판교포레동물병원",
+     "distance_m": 2776
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "64f9aebe-142a-450a-8c2a-484c0d28c3f2",
+   "name": "그루밍포레",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍포레",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 광교중앙로***번길 *, 광교어드벤스힐 *층 ***호 (상현동)",
+    "licensed_on": "2026-07-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.295989,
+    "lon": 127.069974,
+    "nearest_vet": {
+     "name": "웰 동물병원",
+     "distance_m": 100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3ed0081e-d0c9-4fff-a71d-16e39a4349b9",
+   "name": "나나펫살롱",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "나나 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로 ***, ***호 (청덕동)",
+    "licensed_on": "2020-06-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312870905",
+    "work_type": null,
+    "lat": 37.290301,
+    "lon": 127.143382,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 216
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2012a895-aac5-49a1-9c4d-60fc6948fe25",
+   "name": "올데이독",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "올데이독",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 명지로**번길 **, *층 ***호 (역북동)",
+    "licensed_on": "2024-05-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.232778,
+    "lon": 127.187442,
+    "nearest_vet": {
+     "name": "용인해성동물병원",
+     "distance_m": 127
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a722422-35e5-46c1-b194-63cb97677254",
+   "name": "퐁퐁파피 용인점",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퐁퐁파피",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 포곡읍 백옥대로****번길 *, *층",
+    "licensed_on": "2021-04-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.297912,
+    "lon": 127.234115,
+    "nearest_vet": {
+     "name": "에버랜드 동물병원",
+     "distance_m": 1787
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c7a2d4fc-c97e-43d7-8e53-0639b4d76fba",
+   "name": "멍스라이프",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스라이프",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로***번길 ** (청덕동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312815004",
+    "work_type": null,
+    "lat": 37.290867,
+    "lon": 127.141383,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 32
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "92e0d67b-6131-438a-a477-ba2bedb64f10",
+   "name": "몽땅 애견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽땅",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 성복*로 ***, ***호, ***호 (성복동, 용인성복아이파크)",
+    "licensed_on": "2026-08-03",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.322406,
+    "lon": 127.061498,
+    "nearest_vet": {
+     "name": "아침동물병원",
+     "distance_m": 297
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "307ad934-6e19-4bac-8571-52e6dca01a41",
+   "name": "테디베어 반려견미용실",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "테디베어",
+    "match_step": 2,
+    "address": "경기도 용인시 수지구 죽전로 ***, ***호 (죽전동)",
+    "licensed_on": "2025-06-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331774,
+    "lon": 127.128165,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 333
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c27f416b-677b-4c16-bbe4-2e989d23d15f",
+   "name": "까까펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "까까펫살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 상현로 *, 상현프라자 지하*층 ***호 (상현동)",
+    "licensed_on": "2021-10-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.303027,
+    "lon": 127.074867,
+    "nearest_vet": {
+     "name": "광교호수 동물병원",
+     "distance_m": 586
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3ae5543b-a790-4450-b9b2-67ef31e6b7a7",
+   "name": "도그레이 용인공세점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그레이 공세점",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 고매로**번길 ** (공세동)",
+    "licensed_on": "2026-01-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.234753,
+    "lon": 127.116888,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 755
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "909d16a1-e40b-4ad7-8ac7-cf49e66d8d8d",
+   "name": "멍그림",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍그림",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백중앙로 ***-*, 쥬네브스타월드빌딩 지하층 비***호 (중동)",
+    "licensed_on": "2020-02-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.273972,
+    "lon": 127.150189,
+    "nearest_vet": {
+     "name": "동백동물병원",
+     "distance_m": 457
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a1ec80b-24fe-46fd-b196-64372c4dcd1d",
+   "name": "슈앤트리",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "슈앤트리",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 샘말로**번길 **, *층 (고기동)",
+    "licensed_on": "2019-08-30",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.355883,
+    "lon": 127.046622,
+    "nearest_vet": {
+     "name": "판교포레동물병원",
+     "distance_m": 2285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c4699e73-6adf-48d4-8ada-cfaa40c5a1a8",
+   "name": "디어디디",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어디디",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 평촌*로*번길 **-**, *층 ***호 (동백동)",
+    "licensed_on": "2026-09-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.282984,
+    "lon": 127.152128,
+    "nearest_vet": {
+     "name": "용인도담동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e85ff55-d9c0-43b8-bd17-66ca99b4a8f2",
+   "name": "디어디디 Dear DD",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어디디",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 평촌*로*번길 **-**, *층 ***호 (동백동)",
+    "licensed_on": "2026-09-16",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.282984,
+    "lon": 127.152128,
+    "nearest_vet": {
+     "name": "용인도담동물병원",
+     "distance_m": 215
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e67ed961-3f4f-4bbf-a4be-8e0d2628c490",
+   "name": "루이앤몽",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루이앤몽",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 현암로***번길 **, 상가동 *층 ***,***호 (죽전동, 새터마을죽전힐스테이트)",
+    "licensed_on": "2026-10-28",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.334121,
+    "lon": 127.122201,
+    "nearest_vet": {
+     "name": "파우동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "58bfd3fa-af66-40fe-a05b-2cceb38ead7e",
+   "name": "예몽 애견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "예몽",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 양지읍 한터로***번길 **-**, *동",
+    "licensed_on": "2025-02-19",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-08",
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "55c2ee58-3bca-4518-9720-cde394e3984f",
+   "name": "퍼오프",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "furoff",
+    "match_step": 0,
+    "address": "경기도 용인시 수지구 현암로 ***, SR프라자 *층 ***호 (죽전동)",
+    "licensed_on": "2026-09-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331972,
+    "lon": 127.121208,
+    "nearest_vet": {
+     "name": "파우동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 죽전동이고 같은 죽전동에 \"furoff\"가 영업 중이다. 영문과 한글 표기만 다르다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "fb9b05ab-9cb7-430f-95e2-9a31285cf601",
+   "name": "도그라니",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그라니",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 갈곡로*번길 *-*, *층 (구갈동)",
+    "licensed_on": "2020-06-25",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312825028",
+    "work_type": null,
+    "lat": 37.271551,
+    "lon": 127.130052,
+    "nearest_vet": {
+     "name": "제일종합동물병원",
+     "distance_m": 86
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f293d8c1-2d61-49f1-b567-d4a8e9d433c2",
+   "name": "도글도글 용인점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "99c71121-15e8-4b67-81da-4221a2671795",
+   "name": "또보자 반려견목욕탕",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "또보자 반려견목욕탕",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 관곡로 **, 가현마을 신안아파트 상가동 ***호 (구갈동)",
+    "licensed_on": "2019-02-25",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284011,
+    "lon": 127.112273,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "40d35859-19be-45b2-8a1d-cdf3e6ee40c3",
+   "name": "뭉게그룸",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뭉게그룸",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 성복*로 **, 골드프라자* B***호 (성복동)",
+    "licensed_on": "2021-12-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.310793,
+    "lon": 127.081196,
+    "nearest_vet": {
+     "name": "웰니스 동물병원",
+     "distance_m": 254
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **수지 성복동 — 뭉게그룸**: 공개된 소개 기준 원장 15년 경력, 1:1 맞춤 미용·가위컷을 내세우는 곳이에요."
+    }
+   ]
+  },
+  {
+   "id": "66e4aa78-c799-4384-b6be-e7fd779c1e36",
+   "name": "별빛애견",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "별빛애견",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 중부대로***번길 *, ***호 (상하동)",
+    "licensed_on": "2019-04-12",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.26172,
+    "lon": 127.13974,
+    "nearest_vet": {
+     "name": "우사랑동물병원(출장전문진료병원)",
+     "distance_m": 964
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "* **특징:** 소형견부터 대형견 미용 및 목욕을 전문으로 다루며, 셀프 목욕/미용 시설과 위탁 미용을 병행하여 견주들의 선택 폭이 넓습니다."
+    }
+   ]
+  },
+  {
+   "id": "a6c535bd-bc69-4b0c-83cd-2fa435cef8f5",
+   "name": "이쁘개 강아지 이발소",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이쁘개 강아지 이발소",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 서천동로**번길 *-*(서천동)",
+    "licensed_on": "2022-06-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.237037,
+    "lon": 127.077157,
+    "nearest_vet": {
+     "name": "유앤미동물병원",
+     "distance_m": 419
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a505e001-2f3e-4dcb-8b11-f76e8e1935e3",
+   "name": "퍼 오프(fur off)",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "furoff",
+    "match_step": 4,
+    "address": "경기도 용인시 수지구 현암로 ***, SR프라자 *층 ***호 (죽전동)",
+    "licensed_on": "2026-09-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331972,
+    "lon": 127.121208,
+    "nearest_vet": {
+     "name": "파우동물병원",
+     "distance_m": 209
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5cba87c3-0f24-48e2-8e67-b955ab64c3d4",
+   "name": "강아지미용실정독",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지미용실 정독",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 기흥역로**번길 **, O동 ***호 (구갈동, 기흥역 더샵)",
+    "licensed_on": "2021-04-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.272405,
+    "lon": 127.118536,
+    "nearest_vet": {
+     "name": "기흥로움동물병원",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8538be41-afb4-49ae-9c01-384f57440dda",
+   "name": "뽀야애견미용",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀야",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 탑실로 **, ***호 (공세동)",
+    "licensed_on": "2024-04-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.238951,
+    "lon": 127.109786,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 36
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5a2217d6-3c5a-46df-9266-d5864ce2c7e0",
+   "name": "숲속애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0426ef50-b623-4ced-83b4-bfa8ed8d274a",
+   "name": "큐트핏 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "큐트핏",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 경안천로 ***, ***동 ***호 (고림동, 용인고림 양우내안愛 더센트럴)",
+    "licensed_on": "2024-10-24",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.243163,
+    "lon": 127.214962,
+    "nearest_vet": {
+     "name": "파이 동물의료센터",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4b9577ec-a191-4376-ac86-111fdc992f0a",
+   "name": "PET VIP",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "794623b7-f671-4cce-98ea-ae82d145dc22",
+   "name": "강냥이와친구들",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70d95578-f245-4f4f-b741-da21eba170a0",
+   "name": "강아지왈츠",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "강아지 왈츠",
+     "address": "경기도 용인시 기흥구 용인향교로 **, ***호 (언남동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-05-31"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d71d1cd9-270b-4de5-9b36-40d85d1543fd",
+   "name": "견사무소",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "견사무소 애견미용실",
+    "match_step": 2,
+    "address": "경기도 용인시 기흥구 용구대로****번길 **, *층 일부호 (보라동)",
+    "licensed_on": "2022-10-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.260216,
+    "lon": 127.103187,
+    "nearest_vet": {
+     "name": "보라종합동물병원",
+     "distance_m": 626
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a7073f76-0480-4487-a3fb-5fc545c20761",
+   "name": "견생폼사",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "견생폼사",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로 ***, *층 (언남동)",
+    "licensed_on": "2021-02-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.291903,
+    "lon": 127.128004,
+    "nearest_vet": {
+     "name": "기흥동물병원",
+     "distance_m": 609
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "639e1853-6978-476f-903e-0fa73db16f6a",
+   "name": "구름9-6 펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "구름9-6 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 모현읍 포은대로****번길 **-*, ***동 B**호 (허스트빌)",
+    "licensed_on": "2023-07-03",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-07-25",
+    "phone": "07086570096",
+    "work_type": null,
+    "lat": 37.335526,
+    "lon": 127.159748,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 3156
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "0bfbacfa-214f-4f62-87fd-de2100f465c3",
+   "name": "그루밍 스팟",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍 스팟",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 달맞이로 **, 현대프라자 *층 ***호 (죽전동)",
+    "licensed_on": "2021-05-10",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.325764,
+    "lon": 127.114968,
+    "nearest_vet": {
+     "name": "죽전예담동물병원",
+     "distance_m": 325
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b4f8867c-dc28-4689-8caf-14af277396dd",
+   "name": "그루밍라운지",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍라운지",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 신갈로 ***, 트윈시스템 *층 (신갈동)",
+    "licensed_on": "2022-05-31",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.277927,
+    "lon": 127.105528,
+    "nearest_vet": {
+     "name": "강남종합동물병원",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "00d7762d-563f-4ff8-b421-51bdc385882e",
+   "name": "그루밍뽀송",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍뽀송",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 용구대로****번길 **, ***호 (마북동)",
+    "licensed_on": "2026-08-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299902,
+    "lon": 127.108692,
+    "nearest_vet": {
+     "name": "온 동물의료센터",
+     "distance_m": 90
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e9e7faaf-7ad4-46ce-8b3f-f97d00a58a52",
+   "name": "나나펫살롱 청덕점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "나나 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 구성로 ***, ***호 (청덕동)",
+    "licensed_on": "2020-06-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312870905",
+    "work_type": null,
+    "lat": 37.290301,
+    "lon": 127.143382,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 216
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "802f563f-e04a-43a4-a049-48605d13ec7e",
+   "name": "다정하개펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다정하개펫살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 흥덕*로**번길 *-**, ***호 (영덕동)",
+    "licensed_on": "2026-03-26",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.273864,
+    "lon": 127.073918,
+    "nearest_vet": {
+     "name": "뉴케어동물병원",
+     "distance_m": 43
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "859228c8-fd8c-4236-b6da-50dda99b58ee",
+   "name": "달콤하개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "달콤하개",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 보정로 ***, 리베로* *층 ***호 (보정동)",
+    "licensed_on": "2024-04-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.319837,
+    "lon": 127.114319,
+    "nearest_vet": {
+     "name": "해뜰동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e3575b27-847e-4483-abfd-6ff8ee15986b",
+   "name": "댕글댕글",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글댕글",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 흥덕*로**번길 *-**, *층 *호 (영덕동)",
+    "licensed_on": "2021-03-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.273611,
+    "lon": 127.069253,
+    "nearest_vet": {
+     "name": "동물병원 이음",
+     "distance_m": 197
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "92fa52cf-0206-48c3-a63d-4eccb8aa2e26",
+   "name": "더벨라",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4084188d-13d3-4b42-aa62-106a447cd3c7",
+   "name": "도그레이 용인신갈점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그레이",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 용구대로 ****, *층 (신갈동)",
+    "licensed_on": "2022-02-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.285572,
+    "lon": 127.106242,
+    "nearest_vet": {
+     "name": "에어벳동물병원",
+     "distance_m": 567
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4bf4e8f1-caab-4331-a665-6cf48e03be7d",
+   "name": "딩댕독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "딩댕독",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 한터로 **(고림동)",
+    "licensed_on": "2020-09-07",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.251562,
+    "lon": 127.221541,
+    "nearest_vet": {
+     "name": "파이 동물의료센터",
+     "distance_m": 867
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "403584e3-bbc0-4d79-bb93-628602ad2480",
+   "name": "라오미펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "라오미펫",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 중부대로****번길 **, 상가동 ***호 (삼가동, 행정타운늘푸른오스카빌)",
+    "licensed_on": "2025-10-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.2381,
+    "lon": 127.172417,
+    "nearest_vet": {
+     "name": "펫 동물병원",
+     "distance_m": 237
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c8365b31-b932-4ecb-91ae-de35ed68946c",
+   "name": "랄라펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "랄라펫살롱",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 강남동로 **, 강남마을*단지자연&아이원아파트 상가동 ***호 (구갈동)",
+    "licensed_on": "2020-12-28",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.269207,
+    "lon": 127.131029,
+    "nearest_vet": {
+     "name": "제일종합동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "32e03a6c-916a-4a72-adfa-ed59173afdc1",
+   "name": "멍로하",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍로하",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 포곡읍 포곡로 ***, 향촌 ***호",
+    "licensed_on": "2020-11-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313346950",
+    "work_type": null,
+    "lat": 37.281621,
+    "lon": 127.233091,
+    "nearest_vet": {
+     "name": "포곡동물병원",
+     "distance_m": 1043
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b87d468a-2c64-49fe-ba7c-c6408cd9897c",
+   "name": "멍발소",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍발소",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 서천동로**번길 *, *층 ***호 (농서동)",
+    "licensed_on": "2019-05-10",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.233601,
+    "lon": 127.072235,
+    "nearest_vet": {
+     "name": "유앤미동물병원",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e5f0798-bae4-42ce-8ffe-5a7888a9d902",
+   "name": "멍스라이프 애견애묘호텔 미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스라이프",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 구성로***번길 ** (청덕동)",
+    "licensed_on": "2018-08-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312815004",
+    "work_type": null,
+    "lat": 37.290867,
+    "lon": 127.141383,
+    "nearest_vet": {
+     "name": "따스한 동물병원",
+     "distance_m": 32
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0dc28795-65e2-43ed-a136-7f257b2ae81d",
+   "name": "모모펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "모모샵",
+    "match_step": 3,
+    "address": "경기도 용인시 처인구 양지읍 양지로 ***, *호",
+    "licensed_on": "2019-11-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313357744",
+    "work_type": null,
+    "lat": 37.234255,
+    "lon": 127.290249,
+    "nearest_vet": {
+     "name": "양지종합동물병원",
+     "distance_m": 328
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc33c259-94f2-4549-9ea7-1a9936656485",
+   "name": "바람정원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "바람정원",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 흥덕*로 **, 상가동 *층 C***호 (영덕동, 광교 풍경채 어바니티)",
+    "licensed_on": "2024-01-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.270248,
+    "lon": 127.070075,
+    "nearest_vet": {
+     "name": "동물병원 이음",
+     "distance_m": 441
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a7e6a95-d0ff-45a6-81dc-e26fb3dc52ad",
+   "name": "바이루아 (애견미용실)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "57dfcfe4-37b5-432f-974c-a96fd4aa8043",
+   "name": "별빛 애견 호텔 미용 목욕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "별빛애견",
+    "match_step": 3,
+    "address": "경기도 용인시 기흥구 중부대로***번길 *, ***호 (상하동)",
+    "licensed_on": "2019-04-12",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.26172,
+    "lon": 127.13974,
+    "nearest_vet": {
+     "name": "우사랑동물병원(출장전문진료병원)",
+     "distance_m": 964
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 특징: 호텔·미용·목욕을 함께 다루며 100% 예약제로 운영되는 곳으로 언급됩니다."
+    }
+   ]
+  },
+  {
+   "id": "70b884f0-9503-48e1-8c2a-5a6ef4be6a81",
+   "name": "블레스동물메디컬센터",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "블레스동물메디컬센터",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백*로**번길 *, ***호 (중동)",
+    "licensed_on": "2019-07-22",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315460942",
+    "work_type": null,
+    "lat": 37.269701,
+    "lon": 127.152948,
+    "nearest_vet": {
+     "name": "24시 블레스동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "33522018-bc9f-449f-8a71-57c3a1fc831e",
+   "name": "비비펫 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "비비펫",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 모현읍 오포로 **, 모덕빌딩 *층",
+    "licensed_on": "2019-06-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339706,
+    "lon": 127.172347,
+    "nearest_vet": {
+     "name": "활기찬동물병원",
+     "distance_m": 4252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "af190a97-a21c-439a-930a-e287b70e007e",
+   "name": "쓰담쓰담동물메디컬센터",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "24시 쓰담쓰담 동물메디컬센터",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 중부대로 ***, *층 (신갈동)",
+    "licensed_on": "2019-01-02",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315484480",
+    "work_type": null,
+    "lat": 37.271239,
+    "lon": 127.107431,
+    "nearest_vet": {
+     "name": "24시 쓰담쓰담 동물메디컬 센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bdfcce90-747b-4de6-b355-6bffc4dc6d0d",
+   "name": "아르떼그룸",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아르떼그룸",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 현암로 ***, 에이스프라자 ***호 (죽전동)",
+    "licensed_on": "2023-07-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.331891,
+    "lon": 127.127563,
+    "nearest_vet": {
+     "name": "서울앤탑 동물병원",
+     "distance_m": 279
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "41692374-8a5a-4d05-9d15-9982b1daf593",
+   "name": "아온펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아온펫",
+    "match_step": 3,
+    "address": "경기도 용인시 기흥구 중부대로 ***, 힉스유타워 A동 *층 ***호 (영덕동)",
+    "licensed_on": "2023-05-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.268891,
+    "lon": 127.090467,
+    "nearest_vet": {
+     "name": "보현동물병원",
+     "distance_m": 850
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1b34ab43-641c-40f5-bdcf-f0846fdf552a",
+   "name": "우리집강아지",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제",
+      "대형견"
+     ],
+     "text": "* **특징:** 주말 100% 예약제로 운영되며, 특히 **특수견, 대형견, 가위컷(시저링) 전문**으로 실력이 검증된 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "ed7ca42d-73de-462b-8492-9168e47a4c8f",
+   "name": "장보는강아지와고양이 용인시청점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc57bfa1-97ee-4187-b366-38498eab417a",
+   "name": "지구별댕댕이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "지구별댕댕이",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 동백죽전대로***번길 ***-**, 하우스타 B***호 (중동)",
+    "licensed_on": "2025-02-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.28278,
+    "lon": 127.141974,
+    "nearest_vet": {
+     "name": "THE힘찬동물병원",
+     "distance_m": 242
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0d98ce8-11b8-450e-9117-a1a092c07f3b",
+   "name": "콩자반하숙집 애견미용·애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "콩자반 하숙집",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 금령로**번길 *, *층 (김량장동)",
+    "licensed_on": "2025-12-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.23446,
+    "lon": 127.198635,
+    "nearest_vet": {
+     "name": "애견종합병원",
+     "distance_m": 35
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2d3e263d-3109-4e0e-89aa-e856f5a2ecb8",
+   "name": "큐트핏",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "큐트핏",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 경안천로 ***, ***동 ***호 (고림동, 용인고림 양우내안愛 더센트럴)",
+    "licensed_on": "2024-10-24",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.243163,
+    "lon": 127.214962,
+    "nearest_vet": {
+     "name": "파이 동물의료센터",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19a73ff2-02c6-4d86-bd38-7d055143239f",
+   "name": "타로몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "타로몽",
+    "match_step": 1,
+    "address": "경기도 용인시 처인구 고진로 **-*, *층 *호 (고림동)",
+    "licensed_on": "2019-11-20",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313368502",
+    "work_type": null,
+    "lat": 37.236285,
+    "lon": 127.216892,
+    "nearest_vet": {
+     "name": "스마일동물병원",
+     "distance_m": 559
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bb8259cf-90d5-490d-bb58-70febbc4452e",
+   "name": "펫가디언",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 가디언",
+    "match_step": 4,
+    "address": "경기도 용인시 기흥구 신구로 **, 정훈빌딩 *층 ***호 (신갈동)",
+    "licensed_on": "2022-09-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0315463443",
+    "work_type": null,
+    "lat": 37.277133,
+    "lon": 127.109341,
+    "nearest_vet": {
+     "name": "24시동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3bce8d78-4b43-4655-b92c-1faca45bf721",
+   "name": "펫스타일 동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫스타일",
+    "match_step": 2,
+    "address": "경기도 용인시 처인구 중부대로 ****, ***호 (삼가동)",
+    "licensed_on": "2018-05-09",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.240107,
+    "lon": 127.171512,
+    "nearest_vet": {
+     "name": "펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bc2aed15-64bf-44bd-a49b-7bda03c19d3a",
+   "name": "프라임애견",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "프라임 애견",
+    "match_step": 1,
+    "address": "경기도 용인시 수지구 동천로 **, ***호 (동천동)",
+    "licensed_on": "2018-05-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0312618087",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0061b1e6-8f53-48f3-9296-e1f27dc79b5e",
+   "name": "하오하개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하오하개",
+    "match_step": 1,
+    "address": "경기도 용인시 기흥구 한보라*로 ***, *층 (공세동)",
+    "licensed_on": "2024-05-30",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.244128,
+    "lon": 127.105914,
+    "nearest_vet": {
+     "name": "하트펫 동물병원",
+     "distance_m": 689
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

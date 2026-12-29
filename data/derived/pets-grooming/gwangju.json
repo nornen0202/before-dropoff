@@ -1,0 +1,5019 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gwangju",
+  "name": "광주광역시",
+  "address_prefixes": [
+   "전남광주통합특별시 동구",
+   "전남광주통합특별시 서구",
+   "전남광주통합특별시 남구",
+   "전남광주통합특별시 북구",
+   "전남광주통합특별시 광산구"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gwangju",
+  "text": "광주 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 75,
+  "registered_open": 61,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "not_in_ledger": 12,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 12
+  },
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 54,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 61,
+   "registered_not_open": 1,
+   "other_pet_license": 1,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 2,
+  "cut": 0,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 1,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 2
+ },
+ "places": [
+  {
+   "id": "39b15dd6-3784-4756-922f-1edbed3395f3",
+   "name": "AOW",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "39b15dd6-3784-4756-922f-1edbed3395f3",
+    "76eb219f-1fa8-44d3-899c-a33f9c4a7985"
+   ],
+   "names": [
+    "AOW",
+    "AOW반려동물미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "AOW(아오와)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 와우로 **, 임마누엘교회 *층 (중흥동)",
+    "licensed_on": "2023-04-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170458,
+    "lon": 126.917001,
+    "nearest_vet": {
+     "name": "말바우동물병원",
+     "distance_m": 515
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "28f09946-9ee6-4dee-b375-7c8b692920df",
+   "name": "강아지랑나랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "28f09946-9ee6-4dee-b375-7c8b692920df"
+   ],
+   "names": [
+    "강아지랑나랑"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지랑나랑",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 삼정로 ***(두암동)",
+    "licensed_on": "2021-12-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.171899,
+    "lon": 126.933044,
+    "nearest_vet": {
+     "name": "가야동물병원",
+     "distance_m": 701
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5fa1e375-749b-4635-956a-0672012f5b45",
+   "name": "강아지를 부탁해",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5fa1e375-749b-4635-956a-0672012f5b45"
+   ],
+   "names": [
+    "강아지를 부탁해"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지를 부탁해",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 송도로 ***, ***호 (송정동)",
+    "licensed_on": "2018-11-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0629452109",
+    "work_type": null,
+    "lat": 35.138278,
+    "lon": 126.799912,
+    "nearest_vet": {
+     "name": "녹십자동물병원",
+     "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9d1a5e56-9904-42fc-9616-31ff796f0206",
+   "name": "구름이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9d1a5e56-9904-42fc-9616-31ff796f0206"
+   ],
+   "names": [
+    "구름이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "구름이",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서강로 **(운암동)",
+    "licensed_on": "2018-05-31",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177928,
+    "lon": 126.871425,
+    "nearest_vet": {
+     "name": "나래동물병원",
+     "distance_m": 359
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5853b363-71f9-4946-a035-cd1b3749dd08",
+   "name": "그루밍온결",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5853b363-71f9-4946-a035-cd1b3749dd08"
+   ],
+   "names": [
+    "그루밍온결"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍온결",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 남문로 ***, *층 (소태동)",
+    "licensed_on": "2026-05-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.12623,
+    "lon": 126.931632,
+    "nearest_vet": {
+     "name": "광주 한사랑동물병원",
+     "distance_m": 568
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bed9aaf1-4ec2-4392-8dce-18424403c3b9",
+   "name": "김채안퍼피살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bed9aaf1-4ec2-4392-8dce-18424403c3b9"
+   ],
+   "names": [
+    "김채안퍼피살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "김채안퍼피살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 운천로***번길 **, *층 ***호 (쌍촌동)",
+    "licensed_on": "2025-12-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.146603,
+    "lon": 126.859703,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "881a0950-e57b-4e38-a7fd-2762257ddf39",
+   "name": "다드멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "881a0950-e57b-4e38-a7fd-2762257ddf39"
+   ],
+   "names": [
+    "다드멍"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다드멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 설죽로***번길 **-* (용봉동)",
+    "licensed_on": "2018-11-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177738,
+    "lon": 126.901397,
+    "nearest_vet": {
+     "name": "아나푸게안과동물병원",
+     "distance_m": 432
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a07e171c-1c1a-4258-93bd-9d1bfa1f891e",
+   "name": "다룸",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a07e171c-1c1a-4258-93bd-9d1bfa1f891e"
+   ],
+   "names": [
+    "다룸"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다룸",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 동배마을길 **(동림동)",
+    "licensed_on": "2022-06-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "121dc6a2-ab7d-4c2f-9f99-a7f264bb6c80",
+   "name": "댕그레",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "121dc6a2-ab7d-4c2f-9f99-a7f264bb6c80"
+   ],
+   "names": [
+    "댕그레"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그레",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서하로***번길 *, *층 ***호 (오치동)",
+    "licensed_on": "2023-03-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.18702,
+    "lon": 126.903807,
+    "nearest_vet": {
+     "name": "방주동물병원",
+     "distance_m": 450
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c5c81347-54c4-4ed6-98ee-a1743bee7018",
+   "name": "댕댕이발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c5c81347-54c4-4ed6-98ee-a1743bee7018"
+   ],
+   "names": [
+    "댕댕이발소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이발소",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 봉선*로 ** (봉선동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128105,
+    "lon": 126.912362,
+    "nearest_vet": {
+     "name": "루나동물병원",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "22ba65ec-8982-4f32-96f7-1e0ab19d2849",
+   "name": "댕로리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "22ba65ec-8982-4f32-96f7-1e0ab19d2849"
+   ],
+   "names": [
+    "댕로리"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕로리",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로***번안길 *, ***호 (흑석동)",
+    "licensed_on": "2024-07-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.181413,
+    "lon": 126.810865,
+    "nearest_vet": {
+     "name": "광주다온동물병원",
+     "distance_m": 243
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0a6ce655-b3ff-4f8d-a423-2e498f7445fb",
+   "name": "댕실댕실 첨단점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0a6ce655-b3ff-4f8d-a423-2e498f7445fb"
+   ],
+   "names": [
+    "댕실댕실 첨단점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕실댕실",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 첨단중앙로***번길 **, ***호 (쌍암동, 첨단 대라수 어썸시티)",
+    "licensed_on": "2025-10-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.22135,
+    "lon": 126.851194,
+    "nearest_vet": {
+     "name": "다나은 동물병원",
+     "distance_m": 619
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "19516998-e826-4190-a74c-9c2926d24e2e",
+   "name": "데이멍스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "19516998-e826-4190-a74c-9c2926d24e2e"
+   ],
+   "names": [
+    "데이멍스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "데이멍스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로***번길 **, ***호 (신창동)",
+    "licensed_on": "2024-06-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.197829,
+    "lon": 126.841968,
+    "nearest_vet": {
+     "name": "신창동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c23deacf-9b9c-4b54-b63d-c4bde6dd2af9",
+   "name": "동그리펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c23deacf-9b9c-4b54-b63d-c4bde6dd2af9"
+   ],
+   "names": [
+    "동그리펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "동그리펫살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 군왕로 ***, 제***동 지하*층 ***호 (각화동, 힐스테이트 각화)",
+    "licensed_on": "2023-10-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.186305,
+    "lon": 126.936897,
+    "nearest_vet": {
+     "name": "각화힐스동물병원",
+     "distance_m": 693
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ee6c6f2d-3d44-4a34-8b1b-cb5ef6be39ac",
+   "name": "똥강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ee6c6f2d-3d44-4a34-8b1b-cb5ef6be39ac"
+   ],
+   "names": [
+    "똥강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "똥강아지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로**번길 ** (신가동)",
+    "licensed_on": "2018-10-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0629595672",
+    "work_type": null,
+    "lat": 35.187033,
+    "lon": 126.834123,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 430
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d9d037c0-6a12-400b-b132-07074a315b1d",
+   "name": "뚱몽이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d9d037c0-6a12-400b-b132-07074a315b1d"
+   ],
+   "names": [
+    "뚱몽이네"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뚱몽이네",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 임방울대로 ***, 상가동 ***호 (월계동, 첨단삼성아파트)",
+    "licensed_on": "2023-04-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.218864,
+    "lon": 126.839712,
+    "nearest_vet": {
+     "name": "도담도담동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "42bbacf1-7ba3-4eb6-94f5-5c5be1dfc74b",
+   "name": "말랑독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "42bbacf1-7ba3-4eb6-94f5-5c5be1dfc74b",
+    "8d25ff09-500c-48e2-91c7-742ce4b19f0f"
+   ],
+   "names": [
+    "말랑독",
+    "말랑독반려동물미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "말랑독",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 금부로 ***, *층 (금호동)",
+    "licensed_on": "2023-03-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.139961,
+    "lon": 126.860532,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 353
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "30415ae0-6405-4825-a942-eff6482038f5",
+   "name": "멈무",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "30415ae0-6405-4825-a942-eff6482038f5",
+    "2489b376-2e87-43ad-ba48-298f4e67d2b3"
+   ],
+   "names": [
+    "멈무",
+    "멈무미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멈무미용실",
+    "match_step": 2,
+    "address": "전남광주통합특별시 북구 신흥로 **-*, *층 (중흥동)",
+    "licensed_on": "2024-01-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170373,
+    "lon": 126.907958,
+    "nearest_vet": {
+     "name": "글로벌꿀벌동물병원",
+     "distance_m": 385
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "5332fb79-7f79-4926-8876-6fa8f405c2f5",
+   "name": "멈무드 첨단점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5332fb79-7f79-4926-8876-6fa8f405c2f5"
+   ],
+   "names": [
+    "멈무드 첨단점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멈무드(mumood)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 첨단내촌로 **, *층 (월계동)",
+    "licensed_on": "2022-09-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.211,
+    "lon": 126.837434,
+    "nearest_vet": {
+     "name": "첨단우리동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5988c132-bbf6-4c84-b6f0-587ff36a6ee5",
+   "name": "멍끌림",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5988c132-bbf6-4c84-b6f0-587ff36a6ee5",
+    "148f1b1a-88a4-4921-93b1-c3cc18373655"
+   ],
+   "names": [
+    "멍끌림",
+    "멍끌림반려동물미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍끌림",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로 ***, *층 (장덕동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192574,
+    "lon": 126.813947,
+    "nearest_vet": {
+     "name": "온유동물병원",
+     "distance_m": 368
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8f61ebf7-2428-4e33-8168-5ea471dcc8bc",
+   "name": "멍멍살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8f61ebf7-2428-4e33-8168-5ea471dcc8bc"
+   ],
+   "names": [
+    "멍멍살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 대남대로 ***, *층 (월산동)",
+    "licensed_on": "2024-02-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.142905,
+    "lon": 126.892922,
+    "nearest_vet": {
+     "name": "24시김승현외과동물메디컬센터",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1f4b2249-195f-4605-9392-e34db78467a6",
+   "name": "멍멍이가족 운남점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1f4b2249-195f-4605-9392-e34db78467a6"
+   ],
+   "names": [
+    "멍멍이가족 운남점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이가족",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 임방울대로 ***-**, B동 ***호 (운남동, 우방아이유쉘)",
+    "licensed_on": "2025-10-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0629530715",
+    "work_type": null,
+    "lat": 35.174491,
+    "lon": 126.820024,
+    "nearest_vet": {
+     "name": "서울앤 동물병원",
+     "distance_m": 613
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "eedb5ef8-0ba9-4ce9-a139-12445fe5d60e",
+   "name": "멍뭉실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "eedb5ef8-0ba9-4ce9-a139-12445fe5d60e"
+   ],
+   "names": [
+    "멍뭉실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉실",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 용산*길 *, 더 시너지 용산 ***호 (용산동)",
+    "licensed_on": "2026-05-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.118895,
+    "lon": 126.924191,
+    "nearest_vet": {
+     "name": "청담동물병원",
+     "distance_m": 739
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6857b467-274d-4967-baaf-b5e4be8aa290",
+   "name": "멍페이스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6857b467-274d-4967-baaf-b5e4be8aa290"
+   ],
+   "names": [
+    "멍페이스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍페이스(MUNG FACE)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 첨단중앙로**번길 *-*, *층 (월계동)",
+    "licensed_on": "2026-01-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.211312,
+    "lon": 126.842157,
+    "nearest_vet": {
+     "name": "첨단우리동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "59ebda30-6db3-463e-8041-bc4540df3204",
+   "name": "몽두두",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "59ebda30-6db3-463e-8041-bc4540df3204"
+   ],
+   "names": [
+    "몽두두"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽두두",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 화운로***번길 *-* (화정동)",
+    "licensed_on": "2021-02-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.154454,
+    "lon": 126.876273,
+    "nearest_vet": {
+     "name": "다나동물병원",
+     "distance_m": 319
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8b429774-3c5b-41ba-a27d-a9cfbdd7b75c",
+   "name": "몽몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8b429774-3c5b-41ba-a27d-a9cfbdd7b75c"
+   ],
+   "names": [
+    "몽몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신가삼효로 **, *층 (신가동)",
+    "licensed_on": "2022-06-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187567,
+    "lon": 126.836324,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 273
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bca0baff-0132-444a-8e79-a09c335ffe52",
+   "name": "몽시",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bca0baff-0132-444a-8e79-a09c335ffe52",
+    "de3d10ad-ba4b-496e-a6b2-1beb1bb8e409"
+   ],
+   "names": [
+    "몽시",
+    "몽시애견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽시",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 염화로***번길 **, *층 (화정동)",
+    "licensed_on": "2026-11-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.140153,
+    "lon": 126.876998,
+    "nearest_vet": {
+     "name": "조이동물병원",
+     "distance_m": 100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8676d92f-bb0b-4676-be53-73d6c3c141bd",
+   "name": "몽쥬",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8676d92f-bb0b-4676-be53-73d6c3c141bd",
+    "130d10b8-4a62-4075-881f-b99a80248f8c"
+   ],
+   "names": [
+    "몽쥬",
+    "몽쥬 (Monzoo)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬(MONZOO)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 첨단연신로**번길 **, 제이타워 ***호 (신용동)",
+    "licensed_on": "2026-10-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.206551,
+    "lon": 126.860248,
+    "nearest_vet": {
+     "name": "마음동물병원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3f468a7b-9442-4f1d-964e-e98ffa3f0068",
+   "name": "몽쥬르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3f468a7b-9442-4f1d-964e-e98ffa3f0068",
+    "33a79ed5-43f7-4ea3-ad5e-c262c1aefb70"
+   ],
+   "names": [
+    "몽쥬르",
+    "몽쥬르반려동물미용"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬르",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 운천로***번길 *, *층 (쌍촌동)",
+    "licensed_on": "2025-06-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.142999,
+    "lon": 126.858541,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6cb3250b-98a1-4959-b72b-2c41723d6ef8",
+   "name": "물만난강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6cb3250b-98a1-4959-b72b-2c41723d6ef8"
+   ],
+   "names": [
+    "물만난강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "물만난 강아지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 봉선*로**번길 *, *층 (봉선동)",
+    "licensed_on": "2021-03-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.127084,
+    "lon": 126.90666,
+    "nearest_vet": {
+     "name": "봉선아이동물메디컬센터",
+     "distance_m": 87
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d2e0769a-3f64-47ca-bf48-ca4a4744860b",
+   "name": "미유펫 광주점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "d2e0769a-3f64-47ca-bf48-ca4a4744860b"
+   ],
+   "names": [
+    "미유펫 광주점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "광주강아지분양 고양이분양 미유펫 본점",
+    "match_step": 0,
+    "address": "전남광주통합특별시 서구 마륵복개로 *** (쌍촌동)",
+    "licensed_on": "2018-07-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.146703,
+    "lon": 126.853714,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "12234ce4-e0d0-43ff-934f-5cd6643e1a3c",
+   "name": "베비까까",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "12234ce4-e0d0-43ff-934f-5cd6643e1a3c"
+   ],
+   "names": [
+    "베비까까"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "베비까까",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로**번길 * (신가동)",
+    "licensed_on": "2025-05-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.188211,
+    "lon": 126.836686,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5319779a-1b03-46e8-abc8-45053c1d0403",
+   "name": "베이비숑 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5319779a-1b03-46e8-abc8-45053c1d0403"
+   ],
+   "names": [
+    "베이비숑 그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "베이비숑 그루밍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 남문로 ***, *층 (학동)",
+    "licensed_on": "2021-10-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.135228,
+    "lon": 126.927036,
+    "nearest_vet": {
+     "name": "현동물병원",
+     "distance_m": 33
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "6335dfd6-1bfc-411a-af52-874545d7ae48",
+   "name": "비비펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6335dfd6-1bfc-411a-af52-874545d7ae48"
+   ],
+   "names": [
+    "비비펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "비비펫 살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 장덕로**번길 **, *층 (장덕동)",
+    "licensed_on": "2024-10-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.196155,
+    "lon": 126.814117,
+    "nearest_vet": {
+     "name": "온유동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8719088f-faac-4fb8-a87e-e91f57aa95f0",
+   "name": "비숑다움",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8719088f-faac-4fb8-a87e-e91f57aa95f0"
+   ],
+   "names": [
+    "비숑다움"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "비숑다움",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 대남대로 ***, 펫타워 *층 (월산동)",
+    "licensed_on": "2023-09-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.140421,
+    "lon": 126.893934,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "cb3afc6e-364b-4b00-9eee-d94b4dd513bb",
+   "name": "빵지펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cb3afc6e-364b-4b00-9eee-d94b4dd513bb"
+   ],
+   "names": [
+    "빵지펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "빵지펫살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로**번길 *-* (신창동)",
+    "licensed_on": "2025-03-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.19339,
+    "lon": 126.837785,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 390
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fd4f904e-2ceb-47ad-85f9-13ec348972eb",
+   "name": "뽀송연구소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fd4f904e-2ceb-47ad-85f9-13ec348972eb"
+   ],
+   "names": [
+    "뽀송연구소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀송연구소",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상무민주로 ***, ***동 *층 ***호 (쌍촌동, 중흥에스-클래스)",
+    "licensed_on": "2026-04-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159632,
+    "lon": 126.86066,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "37719ad1-cec5-4ee8-b1a7-ecd98408ec92",
+   "name": "쁘띠도그 (산수동)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "37719ad1-cec5-4ee8-b1a7-ecd98408ec92"
+   ],
+   "names": [
+    "쁘띠도그 (산수동)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠도그 산수점",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 무등로 *** (산수동)",
+    "licensed_on": "2019-08-16",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.154802,
+    "lon": 126.931515,
+    "nearest_vet": {
+     "name": "영재애견종합병원",
+     "distance_m": 481
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9b99c588-d66f-46c8-be3e-27afb72a3f0e",
+   "name": "살롱드멍뭉",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9b99c588-d66f-46c8-be3e-27afb72a3f0e"
+   ],
+   "names": [
+    "살롱드멍뭉"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드멍뭉",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로***번길 ** (장덕동)",
+    "licensed_on": "2024-01-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.189153,
+    "lon": 126.811579,
+    "nearest_vet": {
+     "name": "치유동물병원",
+     "distance_m": 228
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "51fdb68e-3f2f-430c-8673-6fba142090a7",
+   "name": "수애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "51fdb68e-3f2f-430c-8673-6fba142090a7"
+   ],
+   "names": [
+    "수애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "수애견미용실",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 서문대로 ***-* (주월동)",
+    "licensed_on": "2019-04-09",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.129971,
+    "lon": 126.898136,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a12b3141-077b-4c34-a621-41280f3503f8",
+   "name": "스마일댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a12b3141-077b-4c34-a621-41280f3503f8"
+   ],
+   "names": [
+    "스마일댕댕"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "스마일댕댕",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 봉선로**번길 *, 상가동 *층 ***호 (봉선동, 봉선이지더원*단지)",
+    "licensed_on": "2025-06-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128405,
+    "lon": 126.905424,
+    "nearest_vet": {
+     "name": "봉선아이동물메디컬센터",
+     "distance_m": 192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "70cc8792-f0d9-46f6-9e78-571c284791db",
+   "name": "아우라멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "70cc8792-f0d9-46f6-9e78-571c284791db"
+   ],
+   "names": [
+    "아우라멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아우라멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 사암로 *** (산정동)",
+    "licensed_on": "2026-06-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177946,
+    "lon": 126.807604,
+    "nearest_vet": {
+     "name": "광주다온동물병원",
+     "distance_m": 244
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0504344c-125a-4116-9e76-8ca12676b5bb",
+   "name": "언제나 사랑할개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0504344c-125a-4116-9e76-8ca12676b5bb"
+   ],
+   "names": [
+    "언제나 사랑할개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "언제나 사랑할개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 풍암순환로***번길 **, *층 (풍암동)",
+    "licensed_on": "2024-01-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.121712,
+    "lon": 126.882605,
+    "nearest_vet": {
+     "name": "한결동물의료센터",
+     "distance_m": 691
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9b1e8cb2-1098-4b21-9198-7ba7f94caedd",
+   "name": "윈썸그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9b1e8cb2-1098-4b21-9198-7ba7f94caedd"
+   ],
+   "names": [
+    "윈썸그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "윈썸그루밍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 상완길 *** (수완동)",
+    "licensed_on": "2024-01-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.204876,
+    "lon": 126.829715,
+    "nearest_vet": {
+     "name": "초로동물병원",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "341ce70d-7c3c-468d-ac7e-6790a4140fe9",
+   "name": "유독그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "341ce70d-7c3c-468d-ac7e-6790a4140fe9"
+   ],
+   "names": [
+    "유독그루밍"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "유독그루밍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로***번길 ** (장덕동, 수완숲안애아파트)",
+    "licensed_on": "2025-07-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187033,
+    "lon": 126.813283,
+    "nearest_vet": {
+     "name": "치유동물병원",
+     "distance_m": 159
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7f120ea2-50fa-4fde-b3ac-695ac60ba8c9",
+   "name": "크리스타일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7f120ea2-50fa-4fde-b3ac-695ac60ba8c9"
+   ],
+   "names": [
+    "크리스타일"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "크리스타일",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상일로**번길 *-*, *층 ***호 (쌍촌동)",
+    "licensed_on": "2023-01-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159701,
+    "lon": 126.864185,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8944b7fc-fbb3-4b30-b8d8-da7d407dd1fe",
+   "name": "퍼피버터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8944b7fc-fbb3-4b30-b8d8-da7d407dd1fe"
+   ],
+   "names": [
+    "퍼피버터"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피버터",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 군왕로 **-*, *층 (풍향동)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.16301,
+    "lon": 126.929625,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "31f02208-1594-4895-b67f-19cb6fe3d767",
+   "name": "포동펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "31f02208-1594-4895-b67f-19cb6fe3d767"
+   ],
+   "names": [
+    "포동펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "포동펫살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 쌍촌로**번길 **, 골든빌 *층 (쌍촌동)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.150229,
+    "lon": 126.862052,
+    "nearest_vet": {
+     "name": "현대웰동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5953c8b1-cec2-4c66-b918-2efa0eda6f98",
+   "name": "푸르르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5953c8b1-cec2-4c66-b918-2efa0eda6f98"
+   ],
+   "names": [
+    "푸르르"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "푸르르(Prrr)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 향토문화로 **, *층 (중흥동)",
+    "licensed_on": "2024-05-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170113,
+    "lon": 126.914911,
+    "nearest_vet": {
+     "name": "말바우동물병원",
+     "distance_m": 710
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c548ba1d-9050-4046-b075-ca9558d7f653",
+   "name": "퓨어멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c548ba1d-9050-4046-b075-ca9558d7f653"
+   ],
+   "names": [
+    "퓨어멍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퓨어멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상무오월로**번길 **-**, *층 (쌍촌동)",
+    "licensed_on": "2025-10-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.157811,
+    "lon": 126.861932,
+    "nearest_vet": {
+     "name": "로하동물병원",
+     "distance_m": 168
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7053f60f-4b08-44c5-b608-008a8807696a",
+   "name": "핑독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7053f60f-4b08-44c5-b608-008a8807696a"
+   ],
+   "names": [
+    "핑독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "핑독",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 월드컵*강로**번길 **, 우미아파트 상가동 ***호 (화정동)",
+    "licensed_on": "2025-10-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.13973,
+    "lon": 126.878614,
+    "nearest_vet": {
+     "name": "리본동물병원",
+     "distance_m": 214
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "53a883bf-b030-4fae-9312-c594a767a43c",
+   "name": "하이댕댕 (북구 일곡지구)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "53a883bf-b030-4fae-9312-c594a767a43c"
+   ],
+   "names": [
+    "하이댕댕 (북구 일곡지구)"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이댕댕",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 일곡로 **, ***호 (일곡동)",
+    "licensed_on": "2022-05-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.207898,
+    "lon": 126.89239,
+    "nearest_vet": {
+     "name": "일곡동물병원",
+     "distance_m": 682
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d75eab87-fbeb-4905-8218-aa5a5979aaab",
+   "name": "허그몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d75eab87-fbeb-4905-8218-aa5a5979aaab"
+   ],
+   "names": [
+    "허그몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "허그몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 송도로 ***, *층 (도산동)",
+    "licensed_on": "2023-11-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.130362,
+    "lon": 126.793423,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 1254
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cb511b6e-02da-47d9-9ef1-f153418e118d",
+   "name": "허그몽몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cb511b6e-02da-47d9-9ef1-f153418e118d"
+   ],
+   "names": [
+    "허그몽몽"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "허그몽몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상무공원로 ***, 호반아파트 *층 (치평동)",
+    "licensed_on": "2025-05-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.155891,
+    "lon": 126.84367,
+    "nearest_vet": {
+     "name": "하나로동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d292565f-9c0b-4dfd-a796-bc5e657795eb",
+   "name": "아르떼몽",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d292565f-9c0b-4dfd-a796-bc5e657795eb"
+   ],
+   "names": [
+    "아르떼몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아르떼몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 염화로 ***-* (화정동)",
+    "licensed_on": "2023-09-15",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-01-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.1431,
+    "lon": 126.880035,
+    "nearest_vet": {
+     "name": "화정힐동물병원",
+     "distance_m": 364
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "992e8ff3-a9b1-401a-8806-7b3de2f63883",
+   "name": "도로시펫",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "992e8ff3-a9b1-401a-8806-7b3de2f63883"
+   ],
+   "names": [
+    "도로시펫"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "판매업",
+    "name": "광주강아지분양 도로시펫",
+    "match_step": 0,
+    "address": "전남광주통합특별시 남구 서문대로 ***, SK텔레콤 *층 (주월동)",
+    "licensed_on": "2025-12-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.130606,
+    "lon": 126.898801,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "7f120ea2-50fa-4fde-b3ac-695ac60ba8c9",
+   "name": "크리스타일",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "크리스타일",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상일로**번길 *-*, *층 ***호 (쌍촌동)",
+    "licensed_on": "2023-01-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159701,
+    "lon": 126.864185,
+    "nearest_vet": {
+     "name": "푸른동물병원",
+     "distance_m": 80
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- 크리스타일 (서구 상일로42번길 9-9, 1층): 매일 09:30~20:00 운영하며, 골목 주차가 가능해 픽업·드롭하기 편하다는 후기가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "881a0950-e57b-4e38-a7fd-2762257ddf39",
+   "name": "다드멍",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다드멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 설죽로***번길 **-* (용봉동)",
+    "licensed_on": "2018-11-15",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177738,
+    "lon": 126.901397,
+    "nearest_vet": {
+     "name": "아나푸게안과동물병원",
+     "distance_m": 432
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cb511b6e-02da-47d9-9ef1-f153418e118d",
+   "name": "허그몽몽",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "허그몽몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상무공원로 ***, 호반아파트 *층 (치평동)",
+    "licensed_on": "2025-05-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.155891,
+    "lon": 126.84367,
+    "nearest_vet": {
+     "name": "하나로동물병원",
+     "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **허그몽몽 (치평동)**: 1:1 맞춤미용으로 아이에게 집중케어 , 스트레스 없는 편안한 공간을 내세웁니다."
+    }
+   ]
+  },
+  {
+   "id": "5853b363-71f9-4946-a035-cd1b3749dd08",
+   "name": "그루밍온결",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍온결",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 남문로 ***, *층 (소태동)",
+    "licensed_on": "2026-05-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.12623,
+    "lon": 126.931632,
+    "nearest_vet": {
+     "name": "광주 한사랑동물병원",
+     "distance_m": 568
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c548ba1d-9050-4046-b075-ca9558d7f653",
+   "name": "퓨어멍",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퓨어멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상무오월로**번길 **-**, *층 (쌍촌동)",
+    "licensed_on": "2025-10-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.157811,
+    "lon": 126.861932,
+    "nearest_vet": {
+     "name": "로하동물병원",
+     "distance_m": 168
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a07e171c-1c1a-4258-93bd-9d1bfa1f891e",
+   "name": "다룸",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다룸",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 동배마을길 **(동림동)",
+    "licensed_on": "2022-06-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d9d037c0-6a12-400b-b132-07074a315b1d",
+   "name": "뚱몽이네",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뚱몽이네",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 임방울대로 ***, 상가동 ***호 (월계동, 첨단삼성아파트)",
+    "licensed_on": "2023-04-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.218864,
+    "lon": 126.839712,
+    "nearest_vet": {
+     "name": "도담도담동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **광산구 월계동｜뚱몽이네 애견미용** — 1:1 맞춤, 핸드 드라이, 드라이룸 미사용을 내세워요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견은 전화 문의를 권하고 있어요."
+    }
+   ]
+  },
+  {
+   "id": "341ce70d-7c3c-468d-ac7e-6790a4140fe9",
+   "name": "유독그루밍",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "유독그루밍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로***번길 ** (장덕동, 수완숲안애아파트)",
+    "licensed_on": "2025-07-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187033,
+    "lon": 126.813283,
+    "nearest_vet": {
+     "name": "치유동물병원",
+     "distance_m": 159
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "42bbacf1-7ba3-4eb6-94f5-5c5be1dfc74b",
+   "name": "말랑독",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "말랑독",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 금부로 ***, *층 (금호동)",
+    "licensed_on": "2023-03-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.139961,
+    "lon": 126.860532,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 353
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8b429774-3c5b-41ba-a27d-a9cfbdd7b75c",
+   "name": "몽몽",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신가삼효로 **, *층 (신가동)",
+    "licensed_on": "2022-06-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.187567,
+    "lon": 126.836324,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 273
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8038a783-c903-4744-ad33-2ed7501220d4",
+   "name": "바닐라애견미용학원",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cb3afc6e-364b-4b00-9eee-d94b4dd513bb",
+   "name": "빵지펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "빵지펫살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로**번길 *-* (신창동)",
+    "licensed_on": "2025-03-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.19339,
+    "lon": 126.837785,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 390
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d292565f-9c0b-4dfd-a796-bc5e657795eb",
+   "name": "아르떼몽",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아르떼몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 염화로 ***-* (화정동)",
+    "licensed_on": "2023-09-15",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-01-06",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.1431,
+    "lon": 126.880035,
+    "nearest_vet": {
+     "name": "화정힐동물병원",
+     "distance_m": 364
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "7053f60f-4b08-44c5-b608-008a8807696a",
+   "name": "핑독",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "핑독",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 월드컵*강로**번길 **, 우미아파트 상가동 ***호 (화정동)",
+    "licensed_on": "2025-10-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.13973,
+    "lon": 126.878614,
+    "nearest_vet": {
+     "name": "리본동물병원",
+     "distance_m": 214
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "59ebda30-6db3-463e-8041-bc4540df3204",
+   "name": "몽두두",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽두두",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 화운로***번길 *-* (화정동)",
+    "licensed_on": "2021-02-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.154454,
+    "lon": 126.876273,
+    "nearest_vet": {
+     "name": "다나동물병원",
+     "distance_m": 319
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0030f083-3f9b-46e4-9d76-d31f1fda4175",
+   "name": "브로콜리의 목욕탕&구멍가게",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5d75bfc-d7cd-4363-881e-88fe4024638c",
+   "name": "털복숭이친구들",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8944b7fc-fbb3-4b30-b8d8-da7d407dd1fe",
+   "name": "퍼피버터",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼피버터",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 군왕로 **-*, *층 (풍향동)",
+    "licensed_on": "2026-03-12",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.16301,
+    "lon": 126.929625,
+    "nearest_vet": {
+     "name": "주주동물병원",
+     "distance_m": 170
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **퍼피버터 (풍향동)**: 소형견 전문 샵으로, 1:1 케어로 꼼꼼하게 미용합니다."
+    }
+   ]
+  },
+  {
+   "id": "53a883bf-b030-4fae-9312-c594a767a43c",
+   "name": "하이댕댕 (북구 일곡지구)",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이댕댕",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 일곡로 **, ***호 (일곡동)",
+    "licensed_on": "2022-05-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.207898,
+    "lon": 126.89239,
+    "nearest_vet": {
+     "name": "일곡동물병원",
+     "distance_m": 682
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "28f09946-9ee6-4dee-b375-7c8b692920df",
+   "name": "강아지랑나랑",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지랑나랑",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 삼정로 ***(두암동)",
+    "licensed_on": "2021-12-14",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.171899,
+    "lon": 126.933044,
+    "nearest_vet": {
+     "name": "가야동물병원",
+     "distance_m": 701
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "- **강아지랑나랑 (두암동)**: 픽업가능을 안내하며 별점 4.8, 후기 8건입니다."
+    }
+   ]
+  },
+  {
+   "id": "0a6ce655-b3ff-4f8d-a423-2e498f7445fb",
+   "name": "댕실댕실 첨단점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕실댕실",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 첨단중앙로***번길 **, ***호 (쌍암동, 첨단 대라수 어썸시티)",
+    "licensed_on": "2025-10-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.22135,
+    "lon": 126.851194,
+    "nearest_vet": {
+     "name": "다나은 동물병원",
+     "distance_m": 619
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bca0baff-0132-444a-8e79-a09c335ffe52",
+   "name": "몽시",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽시",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 염화로***번길 **, *층 (화정동)",
+    "licensed_on": "2026-11-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.140153,
+    "lon": 126.876998,
+    "nearest_vet": {
+     "name": "조이동물병원",
+     "distance_m": 100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9b99c588-d66f-46c8-be3e-27afb72a3f0e",
+   "name": "살롱드멍뭉",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드멍뭉",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로***번길 ** (장덕동)",
+    "licensed_on": "2024-01-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.189153,
+    "lon": 126.811579,
+    "nearest_vet": {
+     "name": "치유동물병원",
+     "distance_m": 228
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "992e8ff3-a9b1-401a-8806-7b3de2f63883",
+   "name": "도로시펫",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "판매업",
+    "name": "광주강아지분양 도로시펫",
+    "match_step": 0,
+    "address": "전남광주통합특별시 남구 서문대로 ***, SK텔레콤 *층 (주월동)",
+    "licensed_on": "2025-12-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.130606,
+    "lon": 126.898801,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "같은 이름을 적은 호텔 답의 남구 주월동과 동물판매업 \"광주강아지분양 도로시펫\"의 주소(주월동)가 맞다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "c23deacf-9b9c-4b54-b63d-c4bde6dd2af9",
+   "name": "동그리펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "동그리펫살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 군왕로 ***, 제***동 지하*층 ***호 (각화동, 힐스테이트 각화)",
+    "licensed_on": "2023-10-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.186305,
+    "lon": 126.936897,
+    "nearest_vet": {
+     "name": "각화힐스동물병원",
+     "distance_m": 693
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5988c132-bbf6-4c84-b6f0-587ff36a6ee5",
+   "name": "멍끌림",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍끌림",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로 ***, *층 (장덕동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192574,
+    "lon": 126.813947,
+    "nearest_vet": {
+     "name": "온유동물병원",
+     "distance_m": 368
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1f4b2249-195f-4605-9392-e34db78467a6",
+   "name": "멍멍이가족 운남점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍이가족",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 임방울대로 ***-**, B동 ***호 (운남동, 우방아이유쉘)",
+    "licensed_on": "2025-10-02",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0629530715",
+    "work_type": null,
+    "lat": 35.174491,
+    "lon": 126.820024,
+    "nearest_vet": {
+     "name": "서울앤 동물병원",
+     "distance_m": 613
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eedb5ef8-0ba9-4ce9-a139-12445fe5d60e",
+   "name": "멍뭉실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉실",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 용산*길 *, 더 시너지 용산 ***호 (용산동)",
+    "licensed_on": "2026-05-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.118895,
+    "lon": 126.924191,
+    "nearest_vet": {
+     "name": "청담동물병원",
+     "distance_m": 739
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8676d92f-bb0b-4676-be53-73d6c3c141bd",
+   "name": "몽쥬",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬(MONZOO)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 첨단연신로**번길 **, 제이타워 ***호 (신용동)",
+    "licensed_on": "2026-10-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.206551,
+    "lon": 126.860248,
+    "nearest_vet": {
+     "name": "마음동물병원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "130d10b8-4a62-4075-881f-b99a80248f8c",
+   "name": "몽쥬 (Monzoo)",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬(MONZOO)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 첨단연신로**번길 **, 제이타워 ***호 (신용동)",
+    "licensed_on": "2026-10-20",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.206551,
+    "lon": 126.860248,
+    "nearest_vet": {
+     "name": "마음동물병원",
+     "distance_m": 89
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "| 몽쥬 (Monzoo) | 1:1 맞춤 케어, 예민한 아이 배려, KAPP 자격증 원장 | 광주 첨단지구, 강아지 속도에 맞춘 미용 진행 |"
+    }
+   ]
+  },
+  {
+   "id": "12234ce4-e0d0-43ff-934f-5cd6643e1a3c",
+   "name": "베비까까",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "베비까까",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로**번길 * (신가동)",
+    "licensed_on": "2025-05-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.188211,
+    "lon": 126.836686,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a12b3141-077b-4c34-a621-41280f3503f8",
+   "name": "스마일댕댕",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "스마일댕댕",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 봉선로**번길 *, 상가동 *층 ***호 (봉선동, 봉선이지더원*단지)",
+    "licensed_on": "2025-06-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128405,
+    "lon": 126.905424,
+    "nearest_vet": {
+     "name": "봉선아이동물메디컬센터",
+     "distance_m": 192
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6bab4527-dee3-4bbd-94db-a651ed159df3",
+   "name": "이바우펫 애견미용학원 광주아카데미",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "39b15dd6-3784-4756-922f-1edbed3395f3",
+   "name": "AOW",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "AOW(아오와)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 와우로 **, 임마누엘교회 *층 (중흥동)",
+    "licensed_on": "2023-04-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170458,
+    "lon": 126.917001,
+    "nearest_vet": {
+     "name": "말바우동물병원",
+     "distance_m": 515
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "76eb219f-1fa8-44d3-899c-a33f9c4a7985",
+   "name": "AOW반려동물미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "AOW(아오와)",
+    "match_step": 2,
+    "address": "전남광주통합특별시 북구 와우로 **, 임마누엘교회 *층 (중흥동)",
+    "licensed_on": "2023-04-06",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170458,
+    "lon": 126.917001,
+    "nearest_vet": {
+     "name": "말바우동물병원",
+     "distance_m": 515
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5fa1e375-749b-4635-956a-0672012f5b45",
+   "name": "강아지를 부탁해",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지를 부탁해",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 송도로 ***, ***호 (송정동)",
+    "licensed_on": "2018-11-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0629452109",
+    "work_type": null,
+    "lat": 35.138278,
+    "lon": 126.799912,
+    "nearest_vet": {
+     "name": "녹십자동물병원",
+     "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ab1c8b7e-085c-4b6a-92bb-a2c221118e42",
+   "name": "개in정 애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d1a5e56-9904-42fc-9616-31ff796f0206",
+   "name": "구름이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "구름이",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서강로 **(운암동)",
+    "licensed_on": "2018-05-31",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177928,
+    "lon": 126.871425,
+    "nearest_vet": {
+     "name": "나래동물병원",
+     "distance_m": 359
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bed9aaf1-4ec2-4392-8dce-18424403c3b9",
+   "name": "김채안퍼피살롱",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "김채안퍼피살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 운천로***번길 **, *층 ***호 (쌍촌동)",
+    "licensed_on": "2025-12-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.146603,
+    "lon": 126.859703,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 466
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2465243f-85dc-4f4b-90a8-de6d2c2f6d96",
+   "name": "다독다독",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "121dc6a2-ab7d-4c2f-9f99-a7f264bb6c80",
+   "name": "댕그레",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그레",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서하로***번길 *, *층 ***호 (오치동)",
+    "licensed_on": "2023-03-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.18702,
+    "lon": 126.903807,
+    "nearest_vet": {
+     "name": "방주동물병원",
+     "distance_m": 450
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c5c81347-54c4-4ed6-98ee-a1743bee7018",
+   "name": "댕댕이발소",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕이발소",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 봉선*로 ** (봉선동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.128105,
+    "lon": 126.912362,
+    "nearest_vet": {
+     "name": "루나동물병원",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "22ba65ec-8982-4f32-96f7-1e0ab19d2849",
+   "name": "댕로리",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕로리",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 풍영로***번안길 *, ***호 (흑석동)",
+    "licensed_on": "2024-07-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.181413,
+    "lon": 126.810865,
+    "nearest_vet": {
+     "name": "광주다온동물병원",
+     "distance_m": 243
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19516998-e826-4190-a74c-9c2926d24e2e",
+   "name": "데이멍스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "데이멍스",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로***번길 **, ***호 (신창동)",
+    "licensed_on": "2024-06-07",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.197829,
+    "lon": 126.841968,
+    "nearest_vet": {
+     "name": "신창동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ee6c6f2d-3d44-4a34-8b1b-cb5ef6be39ac",
+   "name": "똥강아지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "똥강아지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 신창로**번길 ** (신가동)",
+    "licensed_on": "2018-10-02",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0629595672",
+    "work_type": null,
+    "lat": 35.187033,
+    "lon": 126.834123,
+    "nearest_vet": {
+     "name": "연두동물병원",
+     "distance_m": 430
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8d25ff09-500c-48e2-91c7-742ce4b19f0f",
+   "name": "말랑독반려동물미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "말랑독",
+    "match_step": 2,
+    "address": "전남광주통합특별시 서구 금부로 ***, *층 (금호동)",
+    "licensed_on": "2023-03-30",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.139961,
+    "lon": 126.860532,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 353
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "30415ae0-6405-4825-a942-eff6482038f5",
+   "name": "멈무",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멈무미용실",
+    "match_step": 2,
+    "address": "전남광주통합특별시 북구 신흥로 **-*, *층 (중흥동)",
+    "licensed_on": "2024-01-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170373,
+    "lon": 126.907958,
+    "nearest_vet": {
+     "name": "글로벌꿀벌동물병원",
+     "distance_m": 385
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5332fb79-7f79-4926-8876-6fa8f405c2f5",
+   "name": "멈무드 첨단점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멈무드(mumood)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 첨단내촌로 **, *층 (월계동)",
+    "licensed_on": "2022-09-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.211,
+    "lon": 126.837434,
+    "nearest_vet": {
+     "name": "첨단우리동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2489b376-2e87-43ad-ba48-298f4e67d2b3",
+   "name": "멈무미용실",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멈무미용실",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 신흥로 **-*, *층 (중흥동)",
+    "licensed_on": "2024-01-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170373,
+    "lon": 126.907958,
+    "nearest_vet": {
+     "name": "글로벌꿀벌동물병원",
+     "distance_m": 385
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "148f1b1a-88a4-4921-93b1-c3cc18373655",
+   "name": "멍끌림반려동물미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍끌림",
+    "match_step": 2,
+    "address": "전남광주통합특별시 광산구 풍영로 ***, *층 (장덕동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.192574,
+    "lon": 126.813947,
+    "nearest_vet": {
+     "name": "온유동물병원",
+     "distance_m": 368
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8f61ebf7-2428-4e33-8168-5ea471dcc8bc",
+   "name": "멍멍살롱",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 대남대로 ***, *층 (월산동)",
+    "licensed_on": "2024-02-19",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.142905,
+    "lon": 126.892922,
+    "nearest_vet": {
+     "name": "24시김승현외과동물메디컬센터",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6857b467-274d-4967-baaf-b5e4be8aa290",
+   "name": "멍페이스",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍페이스(MUNG FACE)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 첨단중앙로**번길 *-*, *층 (월계동)",
+    "licensed_on": "2026-01-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.211312,
+    "lon": 126.842157,
+    "nearest_vet": {
+     "name": "첨단우리동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de3d10ad-ba4b-496e-a6b2-1beb1bb8e409",
+   "name": "몽시애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽시",
+    "match_step": 2,
+    "address": "전남광주통합특별시 서구 염화로***번길 **, *층 (화정동)",
+    "licensed_on": "2026-11-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.140153,
+    "lon": 126.876998,
+    "nearest_vet": {
+     "name": "조이동물병원",
+     "distance_m": 100
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3f468a7b-9442-4f1d-964e-e98ffa3f0068",
+   "name": "몽쥬르",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬르",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 운천로***번길 *, *층 (쌍촌동)",
+    "licensed_on": "2025-06-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.142999,
+    "lon": 126.858541,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "33a79ed5-43f7-4ea3-ad5e-c262c1aefb70",
+   "name": "몽쥬르반려동물미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쥬르",
+    "match_step": 2,
+    "address": "전남광주통합특별시 서구 운천로***번길 *, *층 (쌍촌동)",
+    "licensed_on": "2025-06-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.142999,
+    "lon": 126.858541,
+    "nearest_vet": {
+     "name": "윌 동물외상센터",
+     "distance_m": 53
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6cb3250b-98a1-4959-b72b-2c41723d6ef8",
+   "name": "물만난강아지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "물만난 강아지",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 봉선*로**번길 *, *층 (봉선동)",
+    "licensed_on": "2021-03-30",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.127084,
+    "lon": 126.90666,
+    "nearest_vet": {
+     "name": "봉선아이동물메디컬센터",
+     "distance_m": 87
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d2e0769a-3f64-47ca-bf48-ca4a4744860b",
+   "name": "미유펫 광주점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "광주강아지분양 고양이분양 미유펫 본점",
+    "match_step": 0,
+    "address": "전남광주통합특별시 서구 마륵복개로 *** (쌍촌동)",
+    "licensed_on": "2018-07-25",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.146703,
+    "lon": 126.853714,
+    "nearest_vet": {
+     "name": "미유펫 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 분양을 함께 하는 쌍촌동이고, 쌍촌동에 \"광주강아지분양 고양이분양 미유펫 본점\"이 미용업으로 영업 중이다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "5319779a-1b03-46e8-abc8-45053c1d0403",
+   "name": "베이비숑 그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "베이비숑 그루밍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 남문로 ***, *층 (학동)",
+    "licensed_on": "2021-10-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.135228,
+    "lon": 126.927036,
+    "nearest_vet": {
+     "name": "현동물병원",
+     "distance_m": 33
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8167cae5-a7db-431b-9255-b65a6d496a14",
+   "name": "봉쥬르모모",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6335dfd6-1bfc-411a-af52-874545d7ae48",
+   "name": "비비펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "비비펫 살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 장덕로**번길 **, *층 (장덕동)",
+    "licensed_on": "2024-10-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.196155,
+    "lon": 126.814117,
+    "nearest_vet": {
+     "name": "온유동물병원",
+     "distance_m": 123
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8719088f-faac-4fb8-a87e-e91f57aa95f0",
+   "name": "비숑다움",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "비숑다움",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 대남대로 ***, 펫타워 *층 (월산동)",
+    "licensed_on": "2023-09-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.140421,
+    "lon": 126.893934,
+    "nearest_vet": {
+     "name": "그린동물병원",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fd4f904e-2ceb-47ad-85f9-13ec348972eb",
+   "name": "뽀송연구소",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀송연구소",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 상무민주로 ***, ***동 *층 ***호 (쌍촌동, 중흥에스-클래스)",
+    "licensed_on": "2026-04-07",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.159632,
+    "lon": 126.86066,
+    "nearest_vet": {
+     "name": "프렌즈동물병원",
+     "distance_m": 153
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "37719ad1-cec5-4ee8-b1a7-ecd98408ec92",
+   "name": "쁘띠도그 (산수동)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쁘띠도그 산수점",
+    "match_step": 1,
+    "address": "전남광주통합특별시 동구 무등로 *** (산수동)",
+    "licensed_on": "2019-08-16",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.154802,
+    "lon": 126.931515,
+    "nearest_vet": {
+     "name": "영재애견종합병원",
+     "distance_m": 481
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "de43a808-2ce1-45a3-bf7b-79ad9b7d987d",
+   "name": "소유펫 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "51fdb68e-3f2f-430c-8673-6fba142090a7",
+   "name": "수애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "수애견미용실",
+    "match_step": 1,
+    "address": "전남광주통합특별시 남구 서문대로 ***-* (주월동)",
+    "licensed_on": "2019-04-09",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.129971,
+    "lon": 126.898136,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70cc8792-f0d9-46f6-9e78-571c284791db",
+   "name": "아우라멍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아우라멍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 사암로 *** (산정동)",
+    "licensed_on": "2026-06-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.177946,
+    "lon": 126.807604,
+    "nearest_vet": {
+     "name": "광주다온동물병원",
+     "distance_m": 244
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "*(이 외에도 각 동네마다 **‘오픈형 통유리 미용실’**(보호자가 미용 과정을 볼 수 있어 안심할 수 있는 곳)이나 **‘스트레스 최소화/무진정 미용’**을 표방하는 1인 예약제 샵들이 인기가 많습니다.)*"
+    }
+   ]
+  },
+  {
+   "id": "0504344c-125a-4116-9e76-8ca12676b5bb",
+   "name": "언제나 사랑할개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "언제나 사랑할개",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 풍암순환로***번길 **, *층 (풍암동)",
+    "licensed_on": "2024-01-16",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.121712,
+    "lon": 126.882605,
+    "nearest_vet": {
+     "name": "한결동물의료센터",
+     "distance_m": 691
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9b1e8cb2-1098-4b21-9198-7ba7f94caedd",
+   "name": "윈썸그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "윈썸그루밍",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 상완길 *** (수완동)",
+    "licensed_on": "2024-01-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.204876,
+    "lon": 126.829715,
+    "nearest_vet": {
+     "name": "초로동물병원",
+     "distance_m": 589
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b82b8737-17f5-433c-a6fd-cd30f92e7bad",
+   "name": "윤형석애견미용원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "02db7262-9d6d-42bb-a502-e5f88ccf15bf",
+   "name": "이바우펫",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fb20d6cc-72e8-4159-a3dd-79eaba0ddb13",
+   "name": "이바우펫 광주점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c5ab7f4-66ce-41e1-9633-a11ed1367504",
+   "name": "페이보릿 (애견미용실)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "31f02208-1594-4895-b67f-19cb6fe3d767",
+   "name": "포동펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "포동펫살롱",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 쌍촌로**번길 **, 골든빌 *층 (쌍촌동)",
+    "licensed_on": "2025-01-03",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.150229,
+    "lon": 126.862052,
+    "nearest_vet": {
+     "name": "현대웰동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5953c8b1-cec2-4c66-b918-2efa0eda6f98",
+   "name": "푸르르",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "푸르르(Prrr)",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 향토문화로 **, *층 (중흥동)",
+    "licensed_on": "2024-05-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.170113,
+    "lon": 126.914911,
+    "nearest_vet": {
+     "name": "말바우동물병원",
+     "distance_m": 710
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d75eab87-fbeb-4905-8218-aa5a5979aaab",
+   "name": "허그몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "허그몽",
+    "match_step": 1,
+    "address": "전남광주통합특별시 광산구 송도로 ***, *층 (도산동)",
+    "licensed_on": "2023-11-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.130362,
+    "lon": 126.793423,
+    "nearest_vet": {
+     "name": "예동물병원",
+     "distance_m": 1254
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

@@ -1,0 +1,3058 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-bucheon",
+  "name": "부천시",
+  "address_prefixes": [
+   "경기도 부천시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-bucheon",
+  "text": "부천 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 49,
+  "registered_open": 31,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 14,
+  "ambiguous": 3,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 1,
+   "not_business": 3,
+   "unverified": 10
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 31,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 1,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 31,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 1
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 2,
+  "요금표": 0,
+  "자격": 2
+ },
+ "places": [
+  {
+   "id": "85059cb9-a429-47ac-bec4-d9bfa0f3fadf",
+   "name": "견국지색",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "85059cb9-a429-47ac-bec4-d9bfa0f3fadf"
+   ],
+   "names": [
+    "견국지색"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "견국지색",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 길주로***번가길 **-*, *층 (춘의동)",
+    "licensed_on": "2022-12-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.503996,
+    "lon": 126.785688,
+    "nearest_vet": {
+     "name": "온유동물병원",
+     "distance_m": 500
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "711bb11b-2347-407f-8267-260bdd1f2358",
+   "name": "구르몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "711bb11b-2347-407f-8267-260bdd1f2358"
+   ],
+   "names": [
+    "구르몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "구르몽",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 소사로***번길 **, 제상가*동 *층 *호 (소사본동, 신일해피트리)",
+    "licensed_on": "2022-07-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.470306,
+    "lon": 126.797161,
+    "nearest_vet": {
+     "name": "소사프라임동물병원",
+     "distance_m": 494
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1e850698-215b-43e6-9ec3-8031899b0f10",
+   "name": "글로시 퍼",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1e850698-215b-43e6-9ec3-8031899b0f10"
+   ],
+   "names": [
+    "글로시 퍼"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "글로시 퍼",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 부광로 ***, 더플랫폼R ***호 (옥길동)",
+    "licensed_on": "2025-09-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.467231,
+    "lon": 126.825924,
+    "nearest_vet": {
+     "name": "옥길아라동물의료센터",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2aade766-29c7-452e-9f72-fb33520a97c3",
+   "name": "댕글하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2aade766-29c7-452e-9f72-fb33520a97c3"
+   ],
+   "names": [
+    "댕글하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글하우스",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 길주로 ***, ***동 ****호 (중동, 힐스테이트 중동)",
+    "licensed_on": "2025-03-06",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075761679",
+    "work_type": null,
+    "lat": 37.503204,
+    "lon": 126.768126,
+    "nearest_vet": {
+     "name": "부천24시SKY동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7e8e0e02-8f92-4c5f-877f-2a48d966fe11",
+   "name": "더웃개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7e8e0e02-8f92-4c5f-877f-2a48d966fe11"
+   ],
+   "names": [
+    "더웃개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더웃개",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 상동로***번길 **, 드라마 시티 ***호 (상동)",
+    "licensed_on": "2023-07-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.5078,
+    "lon": 126.750074,
+    "nearest_vet": {
+     "name": "위더스동물병원",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5c59a337-6b6b-4005-8e0f-17485a7f176e",
+   "name": "도그아모르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5c59a337-6b6b-4005-8e0f-17485a7f176e"
+   ],
+   "names": [
+    "도그아모르"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그아모르(DOGAMOR)",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 부흥로 ***, ***동 *-***호 (중동, 부천 중동 스타팰리움)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0326611007",
+    "work_type": null,
+    "lat": 37.493957,
+    "lon": 126.780616,
+    "nearest_vet": {
+     "name": "미르 동물병원",
+     "distance_m": 471
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "61c398b9-c6fb-4b7f-92e7-b93eb5e77782",
+   "name": "돌리샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "61c398b9-c6fb-4b7f-92e7-b93eb5e77782"
+   ],
+   "names": [
+    "돌리샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "돌리샵",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 중동로***번길 **, ***호 (중동)",
+    "licensed_on": "2018-06-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501935,
+    "lon": 126.771521,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "95f531ff-fe4b-4e4b-beea-ee0d8a0302b8",
+   "name": "따숨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "95f531ff-fe4b-4e4b-beea-ee0d8a0302b8"
+   ],
+   "names": [
+    "따숨"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "따숨",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 범안로 ***, 보람월드프라자 A동 ***호 (범박동)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.469798,
+    "lon": 126.809447,
+    "nearest_vet": {
+     "name": "노엘동물병원",
+     "distance_m": 372
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "96ca73ee-4fd8-47b8-bf1a-5fafcb855d6e",
+   "name": "루앤몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "96ca73ee-4fd8-47b8-bf1a-5fafcb855d6e"
+   ],
+   "names": [
+    "루앤몽"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루앤몽",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 상동로 **, 영플러스 ***호 (상동)",
+    "licensed_on": "2021-02-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504495,
+    "lon": 126.753476,
+    "nearest_vet": {
+     "name": "S동물병원",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e27d2ba1-5de7-48e2-b53a-c9573bf0a1cd",
+   "name": "리틀댕레스트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e27d2ba1-5de7-48e2-b53a-c9573bf0a1cd"
+   ],
+   "names": [
+    "리틀댕레스트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "리틀댕레스트",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 경인로 ***, 호암프라자 ***호 (송내동)",
+    "licensed_on": "2021-10-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.484285,
+    "lon": 126.766772,
+    "nearest_vet": {
+     "name": "런던동물병원",
+     "distance_m": 57
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17f2666b-377b-4e42-869f-1fd30d1b0254",
+   "name": "마이뷰티독 부천점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "17f2666b-377b-4e42-869f-1fd30d1b0254"
+   ],
+   "names": [
+    "마이뷰티독 부천점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마이뷰티독 스타필드 부천점",
+    "match_step": 4,
+    "address": "경기도 부천시 소사구 옥길로 *, 스타필드시티 부천 *층 (옥길동)",
+    "licensed_on": "2023-02-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.461516,
+    "lon": 126.813942,
+    "nearest_vet": {
+     "name": "치즈동물병원",
+     "distance_m": 131
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7f1a7514-f692-4448-a9af-54834ec5f9d9",
+   "name": "멍미살롱 부천상동",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "7f1a7514-f692-4448-a9af-54834ec5f9d9"
+   ],
+   "names": [
+    "멍미살롱 부천상동"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "부천애견미용 멍미살롱",
+    "match_step": 4,
+    "address": "경기도 부천시 원미구 길주로 **, 에이플러스 *층 *호 (상동)",
+    "licensed_on": "2023-04-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.506326,
+    "lon": 126.751952,
+    "nearest_vet": {
+     "name": "위더스동물병원",
+     "distance_m": 40
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6661ca2f-e680-4ae8-84a1-5d4137b1b1ea",
+   "name": "멍이발소",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6661ca2f-e680-4ae8-84a1-5d4137b1b1ea"
+   ],
+   "names": [
+    "멍이발소"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이발소",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 성지로 **-* (원종동)",
+    "licensed_on": "2024-02-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527106,
+    "lon": 126.811017,
+    "nearest_vet": {
+     "name": "고강동물병원",
+     "distance_m": 425
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "acac174e-0ea9-48d1-95fc-2c044b5a13b8",
+   "name": "메종드펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "acac174e-0ea9-48d1-95fc-2c044b5a13b8"
+   ],
+   "names": [
+    "메종드펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메종 드 펫",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 석천로 ** (중동)",
+    "licensed_on": "2020-06-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493957,
+    "lon": 126.761138,
+    "nearest_vet": {
+     "name": "하노바동물병원",
+     "distance_m": 359
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7430e660-c52f-4c71-9566-4974947610f2",
+   "name": "몽글댕글",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7430e660-c52f-4c71-9566-4974947610f2"
+   ],
+   "names": [
+    "몽글댕글"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글댕글",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 양지로***번길 **-**, *층 (옥길동)",
+    "licensed_on": "2023-10-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.469707,
+    "lon": 126.819867,
+    "nearest_vet": {
+     "name": "보우동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e1a2fb17-27f8-4647-bc09-b46b849825e4",
+   "name": "베리독하우스 애견미용 부천점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e1a2fb17-27f8-4647-bc09-b46b849825e4"
+   ],
+   "names": [
+    "베리독하우스 애견미용 부천점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "베리독하우스 애견유치원 & 애견호텔 부천점",
+    "match_step": 2,
+    "address": "경기도 부천시 소사구 안곡로**번길 *, *층 (괴안동)",
+    "licensed_on": "2025-05-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.47866,
+    "lon": 126.804083,
+    "nearest_vet": {
+     "name": "Be 동물병원",
+     "distance_m": 401
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "78105a7a-cf67-4abc-909c-a72135764023",
+   "name": "벨슈앙살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "78105a7a-cf67-4abc-909c-a72135764023"
+   ],
+   "names": [
+    "벨슈앙살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "벨슈앙살롱",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 원일로 *, S****동 *호 (원종동)",
+    "licensed_on": "2026-06-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.531303,
+    "lon": 126.798353,
+    "nearest_vet": {
+     "name": "리움 동물의료센터",
+     "distance_m": 649
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fabb240d-da34-4d2b-bba6-53b14c039c7c",
+   "name": "봄강아지salon",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fabb240d-da34-4d2b-bba6-53b14c039c7c"
+   ],
+   "names": [
+    "봄강아지salon"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "봄,강아지 Salon",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 원종로**번길 **, *층 (원종동)",
+    "licensed_on": "2021-04-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527368,
+    "lon": 126.802234,
+    "nearest_vet": {
+     "name": "원종동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1d679972-5781-439d-acb4-10167a24c397",
+   "name": "부천 애견미용 댕댕역",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1d679972-5781-439d-acb4-10167a24c397"
+   ],
+   "names": [
+    "부천 애견미용 댕댕역"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕역",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 성주로 ***, *층 (송내동)",
+    "licensed_on": "2024-10-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479752,
+    "lon": 126.767664,
+    "nearest_vet": {
+     "name": "런던동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "01301dd9-195a-4edc-91fe-932e306c122b",
+   "name": "블라썸펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "01301dd9-195a-4edc-91fe-932e306c122b"
+   ],
+   "names": [
+    "블라썸펫"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "블라썸펫",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 송내대로***번길 **, 보람씨티프라자 ***호 (상동)",
+    "licensed_on": "2020-02-19",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507133,
+    "lon": 126.755742,
+    "nearest_vet": {
+     "name": "채움동물병원",
+     "distance_m": 152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "55ad4602-cb4e-4392-8f49-88bb0795b8a3",
+   "name": "뽀독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "55ad4602-cb4e-4392-8f49-88bb0795b8a3"
+   ],
+   "names": [
+    "뽀독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀독 애견 미용",
+    "match_step": 0,
+    "address": "경기도 부천시 소사구 소삼로 **-*, 부천소사역 푸르지오 상가 B층 ***호 (소사본동)",
+    "licensed_on": "2021-02-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479304,
+    "lon": 126.798103,
+    "nearest_vet": {
+     "name": "늘봄 동물병원",
+     "distance_m": 453
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2286afde-a7f3-471f-b774-9f00f0fdc9fa",
+   "name": "아워몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2286afde-a7f3-471f-b774-9f00f0fdc9fa"
+   ],
+   "names": [
+    "아워몽"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아워몽",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 신흥로 ***, 굿모닝위너스텔*차 ***호 (중동)",
+    "licensed_on": "2025-08-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.498234,
+    "lon": 126.776973,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "627ebf4c-235b-44cf-93e8-c6c56bf0b132",
+   "name": "아이러브독 부천점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "627ebf4c-235b-44cf-93e8-c6c56bf0b132"
+   ],
+   "names": [
+    "아이러브독 부천점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아이러브독 강아지 부천점",
+    "match_step": 2,
+    "address": "경기도 부천시 원미구 소향로 **-**, 승재밀레니엄오피스텔 ***~***호 (상동)",
+    "licensed_on": "2020-10-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0323237417",
+    "work_type": null,
+    "lat": 37.504066,
+    "lon": 126.753675,
+    "nearest_vet": {
+     "name": "S동물병원",
+     "distance_m": 50
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a439b36e-ef87-40d0-9c4e-22453c5886ef",
+   "name": "에이프릴펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a439b36e-ef87-40d0-9c4e-22453c5886ef"
+   ],
+   "names": [
+    "에이프릴펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "에이프릴펫",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 상이로**번길 *-**, *층 (상동)",
+    "licensed_on": "2021-07-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493834,
+    "lon": 126.742892,
+    "nearest_vet": {
+     "name": "동물병원 왓슨",
+     "distance_m": 579
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0a1039aa-da67-4510-b3d0-61220833ab74",
+   "name": "오늘예쁘개 상동점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0a1039aa-da67-4510-b3d0-61220833ab74"
+   ],
+   "names": [
+    "오늘예쁘개 상동점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘, 예쁘개",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 소향로 **, 태영메디칼 ***호 (상동)",
+    "licensed_on": "2019-02-26",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504113,
+    "lon": 126.749398,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 50
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "67156382-7958-4163-9724-6d078bf93de1",
+   "name": "쭈니살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "67156382-7958-4163-9724-6d078bf93de1"
+   ],
+   "names": [
+    "쭈니살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쭈니살롱",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 조마루로***번길 **, ***호 (상동)",
+    "licensed_on": "2023-06-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501359,
+    "lon": 126.755931,
+    "nearest_vet": {
+     "name": "상동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3c400215-7001-4360-ab9a-446864d0739e",
+   "name": "캉스펫 애견미용 부천점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3c400215-7001-4360-ab9a-446864d0739e"
+   ],
+   "names": [
+    "캉스펫 애견미용 부천점"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "캉스펫 애견미용 부천점",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 길주로 **, 굿모닝오피스텔 ***호 (상동)",
+    "licensed_on": "2025-09-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505422,
+    "lon": 126.749149,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "f6fcb7e9-adc3-4702-bc2b-ed498980c42f",
+   "name": "커몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f6fcb7e9-adc3-4702-bc2b-ed498980c42f"
+   ],
+   "names": [
+    "커몽"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "커몽",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 소향로 ***, 디아뜨 * B동 ***호 (중동)",
+    "licensed_on": "2025-06-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.502507,
+    "lon": 126.761627,
+    "nearest_vet": {
+     "name": "포근한동물병원",
+     "distance_m": 142
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1c35d436-f269-488b-8520-40288bc02386",
+   "name": "큐티몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1c35d436-f269-488b-8520-40288bc02386"
+   ],
+   "names": [
+    "큐티몽"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "큐티몽",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 소안로 **, 동문밀리언상가 ***호 (소사본동)",
+    "licensed_on": "2025-06-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.475771,
+    "lon": 126.801176,
+    "nearest_vet": {
+     "name": "늘봄 동물병원",
+     "distance_m": 479
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b45d0a1b-0615-4123-9083-715717fe416f",
+   "name": "털친구",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b45d0a1b-0615-4123-9083-715717fe416f"
+   ],
+   "names": [
+    "털친구"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "털친구",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 소사로***번길 *, *동 *호 (원종동)",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.528245,
+    "lon": 126.805202,
+    "nearest_vet": {
+     "name": "리움 동물의료센터",
+     "distance_m": 85
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "984e9637-7464-4e40-bc08-dcae0bbab9e5",
+   "name": "호다닥쑥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "984e9637-7464-4e40-bc08-dcae0bbab9e5"
+   ],
+   "names": [
+    "호다닥쑥"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "호다닥쑥",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 중동로***번길 **, ***호 (삼정동, 파크 스토리)",
+    "licensed_on": "2023-05-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.519131,
+    "lon": 126.768144,
+    "nearest_vet": {
+     "name": "햇빛 동물병원",
+     "distance_m": 519
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "767136ce-0d70-4e96-a553-6f406df6f97f",
+   "name": "부티크멍 애견미용실",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "767136ce-0d70-4e96-a553-6f406df6f97f"
+   ],
+   "names": [
+    "부티크멍 애견미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "부티크멍 애견미용실",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 도약로***번길 **-**, *층 *호 (약대동, 스타파크리움)",
+    "licensed_on": "2023-10-19",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-10-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.511268,
+    "lon": 126.771728,
+    "nearest_vet": {
+     "name": "햇빛 동물병원",
+     "distance_m": 416
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "4f745dac-bc35-4eaf-9cbd-771a6ad92cbc",
+   "name": "프로펫애견미용실",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "4f745dac-bc35-4eaf-9cbd-771a6ad92cbc"
+   ],
+   "names": [
+    "프로펫애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "시흥시",
+    "name": "프로펫 애견 미용실",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 시흥시 도일로***번길 *-*, *층 ***호 (거모동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "1d679972-5781-439d-acb4-10167a24c397",
+   "name": "부천 애견미용 댕댕역",
+   "mentions_4w": 13,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕역",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 성주로 ***, *층 (송내동)",
+    "licensed_on": "2024-10-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479752,
+    "lon": 126.767664,
+    "nearest_vet": {
+     "name": "런던동물병원",
+     "distance_m": 454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1e850698-215b-43e6-9ec3-8031899b0f10",
+   "name": "글로시 퍼",
+   "mentions_4w": 12,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "글로시 퍼",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 부광로 ***, 더플랫폼R ***호 (옥길동)",
+    "licensed_on": "2025-09-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.467231,
+    "lon": 126.825924,
+    "nearest_vet": {
+     "name": "옥길아라동물의료센터",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "매장 측은 대형견 미용과 미용실 CCTV 확인을 안내하고 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **글로시 퍼 — 옥길동**: 가위컷이나 대형견 미용을 찾는다면 후보로 볼 만해요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 견종과 몸무게 (소형·중형·대형견 기준 및 추가금 확인용)"
+    }
+   ]
+  },
+  {
+   "id": "2286afde-a7f3-471f-b774-9f00f0fdc9fa",
+   "name": "아워몽",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아워몽",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 신흥로 ***, 굿모닝위너스텔*차 ***호 (중동)",
+    "licensed_on": "2025-08-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.498234,
+    "lon": 126.776973,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f6fcb7e9-adc3-4702-bc2b-ed498980c42f",
+   "name": "커몽",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "커몽",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 소향로 ***, 디아뜨 * B동 ***호 (중동)",
+    "licensed_on": "2025-06-16",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.502507,
+    "lon": 126.761627,
+    "nearest_vet": {
+     "name": "포근한동물병원",
+     "distance_m": 142
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c400215-7001-4360-ab9a-446864d0739e",
+   "name": "캉스펫 애견미용 부천점",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "캉스펫 애견미용 부천점",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 길주로 **, 굿모닝오피스텔 ***호 (상동)",
+    "licensed_on": "2025-09-18",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.505422,
+    "lon": 126.749149,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 169
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7f1a7514-f692-4448-a9af-54834ec5f9d9",
+   "name": "멍미살롱 부천상동",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "부천애견미용 멍미살롱",
+    "match_step": 4,
+    "address": "경기도 부천시 원미구 길주로 **, 에이플러스 *층 *호 (상동)",
+    "licensed_on": "2023-04-20",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.506326,
+    "lon": 126.751952,
+    "nearest_vet": {
+     "name": "위더스동물병원",
+     "distance_m": 40
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "767136ce-0d70-4e96-a553-6f406df6f97f",
+   "name": "부티크멍 애견미용실",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "부티크멍 애견미용실",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 도약로***번길 **-**, *층 *호 (약대동, 스타파크리움)",
+    "licensed_on": "2023-10-19",
+    "years": 3,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-10-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.511268,
+    "lon": 126.771728,
+    "nearest_vet": {
+     "name": "햇빛 동물병원",
+     "distance_m": 416
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **부티크멍 애견미용실** (도약로189번길 14-19): 대형견 전문 미용 서비스를 제공하고 자격증을 보유한 미용사가 있다고 합니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견이라면 살펴볼 만합니다."
+    }
+   ],
+   "location_check": "answer"
+  },
+  {
+   "id": "01301dd9-195a-4edc-91fe-932e306c122b",
+   "name": "블라썸펫",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "블라썸펫",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 송내대로***번길 **, 보람씨티프라자 ***호 (상동)",
+    "licensed_on": "2020-02-19",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.507133,
+    "lon": 126.755742,
+    "nearest_vet": {
+     "name": "채움동물병원",
+     "distance_m": 152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **블라썸펫** (상동): 1인샵이고 오픈미용실이며, 1:1 미용으로 아이의 성격과 성향에 맞춰 진행한다고 합니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **블라썸펫 — 상동**: **1인샵·1:1 미용**을 원하거나 아이가 예민한 편이면 상담해 볼 만해요."
+    }
+   ]
+  },
+  {
+   "id": "79df9ff2-7103-4f24-8033-47b048070e52",
+   "name": "이바우펫 부천상동점",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "96ca73ee-4fd8-47b8-bf1a-5fafcb855d6e",
+   "name": "루앤몽",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루앤몽",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 상동로 **, 영플러스 ***호 (상동)",
+    "licensed_on": "2021-02-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504495,
+    "lon": 126.753476,
+    "nearest_vet": {
+     "name": "S동물병원",
+     "distance_m": 70
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "73864bfe-0d90-4588-8763-78223d7c1f23",
+   "name": "블랑쉬펫",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5c59a337-6b6b-4005-8e0f-17485a7f176e",
+   "name": "도그아모르",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그아모르(DOGAMOR)",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 부흥로 ***, ***동 *-***호 (중동, 부천 중동 스타팰리움)",
+    "licensed_on": "2018-10-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0326611007",
+    "work_type": null,
+    "lat": 37.493957,
+    "lon": 126.780616,
+    "nearest_vet": {
+     "name": "미르 동물병원",
+     "distance_m": 471
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17f2666b-377b-4e42-869f-1fd30d1b0254",
+   "name": "마이뷰티독 부천점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "마이뷰티독 스타필드 부천점",
+    "match_step": 4,
+    "address": "경기도 부천시 소사구 옥길로 *, 스타필드시티 부천 *층 (옥길동)",
+    "licensed_on": "2023-02-01",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.461516,
+    "lon": 126.813942,
+    "nearest_vet": {
+     "name": "치즈동물병원",
+     "distance_m": 131
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "acac174e-0ea9-48d1-95fc-2c044b5a13b8",
+   "name": "메종드펫",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메종 드 펫",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 석천로 ** (중동)",
+    "licensed_on": "2020-06-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493957,
+    "lon": 126.761138,
+    "nearest_vet": {
+     "name": "하노바동물병원",
+     "distance_m": 359
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "db5c5c3e-a538-4bfb-846c-d5220b639176",
+   "name": "똥강아지 애견미용&호텔유치원",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1c35d436-f269-488b-8520-40288bc02386",
+   "name": "큐티몽",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "큐티몽",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 소안로 **, 동문밀리언상가 ***호 (소사본동)",
+    "licensed_on": "2025-06-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.475771,
+    "lon": 126.801176,
+    "nearest_vet": {
+     "name": "늘봄 동물병원",
+     "distance_m": 479
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7e8e0e02-8f92-4c5f-877f-2a48d966fe11",
+   "name": "더웃개",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더웃개",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 상동로***번길 **, 드라마 시티 ***호 (상동)",
+    "licensed_on": "2023-07-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.5078,
+    "lon": 126.750074,
+    "nearest_vet": {
+     "name": "위더스동물병원",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **더웃개** (상동로117번길 61 102호): 1:1 맞춤형 서비스와 스트레스 없는 미용을 내세웁니다."
+    }
+   ]
+  },
+  {
+   "id": "7430e660-c52f-4c71-9566-4974947610f2",
+   "name": "몽글댕글",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽글댕글",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 양지로***번길 **-**, *층 (옥길동)",
+    "licensed_on": "2023-10-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.469707,
+    "lon": 126.819867,
+    "nearest_vet": {
+     "name": "보우동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "613af938-cc57-4de1-b035-4ac54a877313",
+   "name": "오늘도이쁘개",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "78323de5-466f-4bb2-aed3-ec72343ecfb6",
+   "name": "개편한세상",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85059cb9-a429-47ac-bec4-d9bfa0f3fadf",
+   "name": "견국지색",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "견국지색",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 길주로***번가길 **-*, *층 (춘의동)",
+    "licensed_on": "2022-12-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.503996,
+    "lon": 126.785688,
+    "nearest_vet": {
+     "name": "온유동물병원",
+     "distance_m": 500
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a90ba586-45b1-4aec-a0bc-7fdf58e420b1",
+   "name": "댕샵",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "61c398b9-c6fb-4b7f-92e7-b93eb5e77782",
+   "name": "돌리샵",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "돌리샵",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 중동로***번길 **, ***호 (중동)",
+    "licensed_on": "2018-06-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501935,
+    "lon": 126.771521,
+    "nearest_vet": {
+     "name": "나음동물병원",
+     "distance_m": 157
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 특징: 100% 예약제로 운영되는 애견미용실로, 푸숑·소형견 스타일링 후기가 확인됩니다."
+    }
+   ]
+  },
+  {
+   "id": "a4bdf48f-ca0c-47d1-bfc2-bffea704d9c7",
+   "name": "딜라잇펫",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- **딜라잇펫** (오류1동): 100% 예약제이며, 가위컷 전문으로 소개되어 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "55ad4602-cb4e-4392-8f49-88bb0795b8a3",
+   "name": "뽀독",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀독 애견 미용",
+    "match_step": 0,
+    "address": "경기도 부천시 소사구 소삼로 **-*, 부천소사역 푸르지오 상가 B층 ***호 (소사본동)",
+    "licensed_on": "2021-02-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.479304,
+    "lon": 126.798103,
+    "nearest_vet": {
+     "name": "늘봄 동물병원",
+     "distance_m": 453
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "폐업 엿새 뒤 같은 건물에 \"뽀독 애견 미용\"으로 다시 등록해 영업 중이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "627ebf4c-235b-44cf-93e8-c6c56bf0b132",
+   "name": "아이러브독 부천점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아이러브독 강아지 부천점",
+    "match_step": 2,
+    "address": "경기도 부천시 원미구 소향로 **-**, 승재밀레니엄오피스텔 ***~***호 (상동)",
+    "licensed_on": "2020-10-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0323237417",
+    "work_type": null,
+    "lat": 37.504066,
+    "lon": 126.753675,
+    "nearest_vet": {
+     "name": "S동물병원",
+     "distance_m": 50
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a1039aa-da67-4510-b3d0-61220833ab74",
+   "name": "오늘예쁘개 상동점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오늘, 예쁘개",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 소향로 **, 태영메디칼 ***호 (상동)",
+    "licensed_on": "2019-02-26",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.504113,
+    "lon": 126.749398,
+    "nearest_vet": {
+     "name": "행복한동물병원",
+     "distance_m": 50
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "67156382-7958-4163-9724-6d078bf93de1",
+   "name": "쭈니살롱",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쭈니살롱",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 조마루로***번길 **, ***호 (상동)",
+    "licensed_on": "2023-06-05",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.501359,
+    "lon": 126.755931,
+    "nearest_vet": {
+     "name": "상동물병원",
+     "distance_m": 74
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "09d28eee-0be1-4fc4-8afb-6ebe59bb48b6",
+   "name": "MBC아카데미애견미용학원 부천점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "711bb11b-2347-407f-8267-260bdd1f2358",
+   "name": "구르몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "구르몽",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 소사로***번길 **, 제상가*동 *층 *호 (소사본동, 신일해피트리)",
+    "licensed_on": "2022-07-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.470306,
+    "lon": 126.797161,
+    "nearest_vet": {
+     "name": "소사프라임동물병원",
+     "distance_m": 494
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cd89bce9-f29a-43ad-bdcb-1b35abaae6a5",
+   "name": "네이버 지도",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "274d945f-b8ea-49e9-800a-0b63eb7650b7",
+   "name": "네이버 플레이스",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2aade766-29c7-452e-9f72-fb33520a97c3",
+   "name": "댕글하우스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕글하우스",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 길주로 ***, ***동 ****호 (중동, 힐스테이트 중동)",
+    "licensed_on": "2025-03-06",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07075761679",
+    "work_type": null,
+    "lat": 37.503204,
+    "lon": 126.768126,
+    "nearest_vet": {
+     "name": "부천24시SKY동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "95f531ff-fe4b-4e4b-beea-ee0d8a0302b8",
+   "name": "따숨",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "따숨",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 범안로 ***, 보람월드프라자 A동 ***호 (범박동)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.469798,
+    "lon": 126.809447,
+    "nearest_vet": {
+     "name": "노엘동물병원",
+     "distance_m": 372
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e27d2ba1-5de7-48e2-b53a-c9573bf0a1cd",
+   "name": "리틀댕레스트",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "리틀댕레스트",
+    "match_step": 1,
+    "address": "경기도 부천시 소사구 경인로 ***, 호암프라자 ***호 (송내동)",
+    "licensed_on": "2021-10-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.484285,
+    "lon": 126.766772,
+    "nearest_vet": {
+     "name": "런던동물병원",
+     "distance_m": 57
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6661ca2f-e680-4ae8-84a1-5d4137b1b1ea",
+   "name": "멍이발소",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍이발소",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 성지로 **-* (원종동)",
+    "licensed_on": "2024-02-13",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527106,
+    "lon": 126.811017,
+    "nearest_vet": {
+     "name": "고강동물병원",
+     "distance_m": 425
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e1a2fb17-27f8-4647-bc09-b46b849825e4",
+   "name": "베리독하우스 애견미용 부천점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "베리독하우스 애견유치원 & 애견호텔 부천점",
+    "match_step": 2,
+    "address": "경기도 부천시 소사구 안곡로**번길 *, *층 (괴안동)",
+    "licensed_on": "2025-05-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.47866,
+    "lon": 126.804083,
+    "nearest_vet": {
+     "name": "Be 동물병원",
+     "distance_m": 401
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "78105a7a-cf67-4abc-909c-a72135764023",
+   "name": "벨슈앙살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "벨슈앙살롱",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 원일로 *, S****동 *호 (원종동)",
+    "licensed_on": "2026-06-10",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.531303,
+    "lon": 126.798353,
+    "nearest_vet": {
+     "name": "리움 동물의료센터",
+     "distance_m": 649
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "block",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "*   글로시퍼는 대형견 전문 미용샵으로, 보호자가 외부에서 CCTV로 미용 과정을 확인할 수 있는 점이 특징입니다.[10]"
+    }
+   ]
+  },
+  {
+   "id": "fabb240d-da34-4d2b-bba6-53b14c039c7c",
+   "name": "봄강아지salon",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "봄,강아지 Salon",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 원종로**번길 **, *층 (원종동)",
+    "licensed_on": "2021-04-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.527368,
+    "lon": 126.802234,
+    "nearest_vet": {
+     "name": "원종동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3958a72d-5e19-448b-bd93-e8f87bfa73a2",
+   "name": "부천탑애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a439b36e-ef87-40d0-9c4e-22453c5886ef",
+   "name": "에이프릴펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "에이프릴펫",
+    "match_step": 1,
+    "address": "경기도 부천시 원미구 상이로**번길 *-**, *층 (상동)",
+    "licensed_on": "2021-07-08",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.493834,
+    "lon": 126.742892,
+    "nearest_vet": {
+     "name": "동물병원 왓슨",
+     "distance_m": 579
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "af8f6b56-1717-4c69-a422-17debe813507",
+   "name": "이바우펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "96230c97-6b4b-4d0c-90b1-46ee8ab30930",
+   "name": "이바우펫애견미용학원 부천아카데미",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c908655a-fc79-4313-8013-aaf2826ea2ac",
+   "name": "카카오 채널",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "댕댕역 | 부천 | 100% 예약제 미용 | 010-○○○○-○○○○ / 카카오 채널"
+    }
+   ]
+  },
+  {
+   "id": "55fe71ff-0192-486d-bb1b-a632dffe3608",
+   "name": "카카오맵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6c219d8a-16be-4675-8986-bfcc65b67a82",
+   "name": "케이디뷰티&펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b45d0a1b-0615-4123-9083-715717fe416f",
+   "name": "털친구",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "털친구",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 소사로***번길 *, *동 *호 (원종동)",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.528245,
+    "lon": 126.805202,
+    "nearest_vet": {
+     "name": "리움 동물의료센터",
+     "distance_m": 85
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4f745dac-bc35-4eaf-9cbd-771a6ad92cbc",
+   "name": "프로펫애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "시흥시",
+    "name": "프로펫 애견 미용실",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 시흥시 도일로***번길 *-*, *층 ***호 (거모동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "984e9637-7464-4e40-bc08-dcae0bbab9e5",
+   "name": "호다닥쑥",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "호다닥쑥",
+    "match_step": 1,
+    "address": "경기도 부천시 오정구 중동로***번길 **, ***호 (삼정동, 파크 스토리)",
+    "licensed_on": "2023-05-31",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.519131,
+    "lon": 126.768144,
+    "nearest_vet": {
+     "name": "햇빛 동물병원",
+     "distance_m": 519
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

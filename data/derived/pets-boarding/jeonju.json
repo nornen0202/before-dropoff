@@ -1,0 +1,2834 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "jeonju",
+  "name": "전주시",
+  "address_prefixes": [
+   "전북특별자치도 전주시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--jeonju",
+  "text": "전주 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 54,
+  "registered_open": 22,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 29,
+  "ambiguous": 3,
+  "not_in_ledger_detail": {
+   "human_lodging": 14,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 15
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 6,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 6,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 18,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 12,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 5,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 22,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 14,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 1
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "b0f406df-b76d-460c-8bdc-74f9bdc241f9",
+   "name": "개린이집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b0f406df-b76d-460c-8bdc-74f9bdc241f9"
+   ],
+   "names": [
+    "개린이집"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린이집",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 서원로 *** (효자동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639016002",
+    "work_type": null,
+    "lat": 35.813247,
+    "lon": 127.11283,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f0f699f1-577a-4f5c-b8bf-3c55751daaa2",
+   "name": "독타곤",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f0f699f1-577a-4f5c-b8bf-3c55751daaa2"
+   ],
+   "names": [
+    "독타곤"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독타곤",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 홍산중앙로 **, *층 (효자동*가)",
+    "licensed_on": "2018-04-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.816915,
+    "lon": 127.10874,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 550
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "8b40c639-102a-4384-a41d-a858d691f852",
+   "name": "독트럴파크",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8b40c639-102a-4384-a41d-a858d691f852"
+   ],
+   "names": [
+    "독트럴파크"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독트럴파크",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 평화*길 **-**, 피노키오어린이집 *층 (평화동*가)",
+    "licensed_on": "2024-02-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07078093818",
+    "work_type": null,
+    "lat": 35.784353,
+    "lon": 127.136197,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 693
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0de81ebb-2fc5-46df-ab66-7f2da51a13b3",
+   "name": "맘바이 전주점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0de81ebb-2fc5-46df-ab66-7f2da51a13b3"
+   ],
+   "names": [
+    "맘바이 전주점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 전주점",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 아중로 ***-*, *층 (인후동*가)",
+    "licensed_on": "2025-12-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.825674,
+    "lon": 127.164109,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "040e514a-53dc-45bd-ba4e-6164b91f583f",
+   "name": "멍스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "040e514a-53dc-45bd-ba4e-6164b91f583f"
+   ],
+   "names": [
+    "멍스쿨"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "전주애견유치원호텔 멍스쿨",
+    "match_step": 4,
+    "address": "전북특별자치도 전주시 완산구 홍산북로 **-**, *층 (효자동*가)",
+    "licensed_on": "2022-10-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.816742,
+    "lon": 127.110663,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 434
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6ba88218-8afd-4261-9891-5a87bc21b0e8",
+   "name": "멍하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6ba88218-8afd-4261-9891-5a87bc21b0e8",
+    "14364664-7b5a-4062-9705-fd9fbff6b9c7"
+   ],
+   "names": [
+    "멍하우스",
+    "멍하우스 에코점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍하우스",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 세병*길 **, ***호 (송천동*가)",
+    "licensed_on": "2023-08-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.872919,
+    "lon": 127.126156,
+    "nearest_vet": {
+     "name": "에코동물병원",
+     "distance_m": 401
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b12abce3-705f-4c0e-abac-473a35a9e233",
+   "name": "몽들",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b12abce3-705f-4c0e-abac-473a35a9e233",
+    "379e1296-01e8-4224-a126-f499976f4f62"
+   ],
+   "names": [
+    "몽들",
+    "몽들(Mongdle) 애견호텔·놀이방"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽들(MONGDLE)",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 전주천서로 ***, *층 (서서학동)",
+    "licensed_on": "2020-05-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.810146,
+    "lon": 127.149227,
+    "nearest_vet": {
+     "name": "박영재 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68e4226f-161f-4c8d-94f3-298293556011",
+   "name": "바미 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68e4226f-161f-4c8d-94f3-298293556011"
+   ],
+   "names": [
+    "바미 애견유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바미애견유치원",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 당산로 ***, 대봉빌딩 *층 (서신동)",
+    "licensed_on": "2024-05-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0637178236",
+    "work_type": null,
+    "lat": 35.831987,
+    "lon": 127.120968,
+    "nearest_vet": {
+     "name": "마루 동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0005b53e-1630-4c25-8116-1a0937a02734",
+   "name": "베러멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0005b53e-1630-4c25-8116-1a0937a02734"
+   ],
+   "names": [
+    "베러멍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "베러멍(Better멍)",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 중동로 ***-*, *층 ***호 (장동)",
+    "licensed_on": "2022-11-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.842758,
+    "lon": 127.064434,
+    "nearest_vet": {
+     "name": "혁신동물병원",
+     "distance_m": 656
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b866fb82-90ef-4aff-8a9e-f97a40178aa5",
+   "name": "사랑한다멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b866fb82-90ef-4aff-8a9e-f97a40178aa5"
+   ],
+   "names": [
+    "사랑한다멍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사랑한다, 멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 동부대로 ****, *층 (송천동*가)",
+    "licensed_on": "2023-09-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.869294,
+    "lon": 127.12215,
+    "nearest_vet": {
+     "name": "포레스트(4rest) 동물메디컬센터",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "63d15f3f-0933-41e6-ad39-188a909d3982",
+   "name": "아담하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "63d15f3f-0933-41e6-ad39-188a909d3982"
+   ],
+   "names": [
+    "아담하개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아담하개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 마전들로 ** (효자동*가)",
+    "licensed_on": "2019-12-19",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.821259,
+    "lon": 127.103309,
+    "nearest_vet": {
+     "name": "온동물병원",
+     "distance_m": 402
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "87c6757d-c72a-429b-8e73-f8e629014ce4",
+   "name": "안아줄개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "87c6757d-c72a-429b-8e73-f8e629014ce4",
+    "07218562-a384-419e-9fcf-e2336e0991b5"
+   ],
+   "names": [
+    "안아줄개",
+    "안아줄개(완산구 효자동)"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안아줄개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 우전*길 **-*, *층 ***호 (효자동*가)",
+    "licensed_on": "2023-12-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.808011,
+    "lon": 127.105512,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "dead7108-490f-47d2-82ab-d940fc91b031",
+   "name": "전주애견유치원 몽카롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dead7108-490f-47d2-82ab-d940fc91b031"
+   ],
+   "names": [
+    "전주애견유치원 몽카롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "전주애견유치원 몽카롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 인교*길 **-** (우아동*가)",
+    "licensed_on": "2018-10-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.826805,
+    "lon": 127.174122,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 1013
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "98fff323-a850-4be1-a9bd-2675aa35da01",
+   "name": "전주애견호텔 놀멍쉬멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "98fff323-a850-4be1-a9bd-2675aa35da01"
+   ],
+   "names": [
+    "전주애견호텔 놀멍쉬멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀멍쉬멍",
+    "match_step": 4,
+    "address": "전북특별자치도 전주시 덕진구 세병*길 **, *층 (송천동*가)",
+    "licensed_on": "2023-04-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.872818,
+    "lon": 127.126346,
+    "nearest_vet": {
+     "name": "에코동물병원",
+     "distance_m": 388
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5da63c1c-971e-48c3-9388-c6238188ad7d",
+   "name": "젠틀독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5da63c1c-971e-48c3-9388-c6238188ad7d"
+   ],
+   "names": [
+    "젠틀독"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "젠틀독",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 백제대로 ***, 효자동물병원 *층 (효자동*가)",
+    "licensed_on": "2018-09-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.803773,
+    "lon": 127.123722,
+    "nearest_vet": {
+     "name": "효자 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "777419a1-0429-4f6b-9e81-d6af804b9b71",
+   "name": "조이네집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "777419a1-0429-4f6b-9e81-d6af804b9b71"
+   ],
+   "names": [
+    "조이네집"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "조이네집",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 송천중앙로 **, *층 ***호 (송천동*가)",
+    "licensed_on": "2024-09-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.852457,
+    "lon": 127.120272,
+    "nearest_vet": {
+     "name": "하나 동물병원",
+     "distance_m": 432
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c88e71d4-4fd7-4a3f-852f-246f9f6e44a6",
+   "name": "쿠치로",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c88e71d4-4fd7-4a3f-852f-246f9f6e44a6"
+   ],
+   "names": [
+    "쿠치로"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿠치로",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 홍산*길 *, 쿠치로 *층 (효자동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0632220196",
+    "work_type": null,
+    "lat": 35.814885,
+    "lon": 127.108162,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 459
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "db76750f-621e-4d4d-9301-d867295b8b1f",
+   "name": "펫즈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "db76750f-621e-4d4d-9301-d867295b8b1f",
+    "8bb50402-ce29-4406-8df1-21af985b3fab"
+   ],
+   "names": [
+    "펫즈",
+    "펫즈(PETZZZ)"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫즈(PETZZZ)",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 백제대로 ***, ***호 (중화산동*가)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.822758,
+    "lon": 127.123259,
+    "nearest_vet": {
+     "name": "메이동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e9218d61-bacf-44db-9a00-d6becb7e2a6f",
+   "name": "나비잠 한옥 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e9218d61-bacf-44db-9a00-d6becb7e2a6f"
+   ],
+   "names": [
+    "나비잠 한옥 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "나비잠 한옥호텔",
+     "나비잠한옥호텔"
+    ],
+    "matches": 2,
+    "address": "전북특별자치도 전주시 완산구 팔달로 150-17 (전동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "56431121-0200-4238-8459-215835dcf23e",
+   "name": "다빈호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "56431121-0200-4238-8459-215835dcf23e"
+   ],
+   "names": [
+    "다빈호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "전주호텔다빈"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 팔달로 160, 2F,3F,4F 2,3,4층 (경원동1가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a6527839-cf73-4368-9c1a-3631ec5c9dad",
+   "name": "더키나 (the kina)",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a6527839-cf73-4368-9c1a-3631ec5c9dad"
+   ],
+   "names": [
+    "더키나 (the kina)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "더키나(The Kina)"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 신기마을길 31-1 (석구동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "965ffe1b-05db-45fd-ac47-d2ddb0a92257",
+   "name": "메종 드 온유 호텔 전주 한옥마을점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "965ffe1b-05db-45fd-ac47-d2ddb0a92257"
+   ],
+   "names": [
+    "메종 드 온유 호텔 전주 한옥마을점"
+   ],
+   "mentions_4w": 15,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "메종드온유호텔전주한옥마을점"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 아중4길 9-3 (우아동2가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "87a3a858-53e4-46fb-9fd2-2d3597b7ab3b",
+   "name": "베스트 웨스턴 플러스 전주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "87a3a858-53e4-46fb-9fd2-2d3597b7ab3b"
+   ],
+   "names": [
+    "베스트 웨스턴 플러스 전주"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주식회사베스트웨스턴플러스전주호텔"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 현무1길 41, 베스트웨스턴플러스 전주호텔 주건축물제1동 A동1층일부,2층일부(공동취사구역),3층~14층 (서노송동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0df95e5a-25b5-42b8-afc0-daebbdaec489",
+   "name": "아늑호텔 전주",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "0df95e5a-25b5-42b8-afc0-daebbdaec489",
+    "77a8b178-5268-4b2c-a53c-d8afc00a539f"
+   ],
+   "names": [
+    "아늑호텔 전주",
+    "아늑호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑료칸호텔전주점"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 용산2길 17 (금암동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8a9eb30c-e62b-48cd-99d7-a0779e073de5",
+   "name": "에비뉴호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "8a9eb30c-e62b-48cd-99d7-a0779e073de5"
+   ],
+   "names": [
+    "에비뉴호텔"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "에비뉴호텔"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 산정2길 12-16 (산정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6af714d1-7643-411c-a7ae-09da5cc95077",
+   "name": "전주 니어리스트 게스트하우스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "6af714d1-7643-411c-a7ae-09da5cc95077"
+   ],
+   "names": [
+    "전주 니어리스트 게스트하우스"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "외국인관광도시민박업"
+    ],
+    "names": [
+     "니어리스트"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 팔달로 202-14 (경원동3가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6c8e30a0-b899-40ba-bbca-1b51208a9af8",
+   "name": "전주 어반스테이 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "6c8e30a0-b899-40ba-bbca-1b51208a9af8",
+    "cb9f111e-6205-4f02-9140-a239fc0da8e4"
+   ],
+   "names": [
+    "전주 어반스테이 호텔",
+    "전주 호텔 어반스테이 아중점"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔어반스테이"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 정언신로 170 (우아동2가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f92c5e98-b2a0-494e-9e19-18e80e4eec51",
+   "name": "전주 한옥마을 별하 별빛하우스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "f92c5e98-b2a0-494e-9e19-18e80e4eec51"
+   ],
+   "names": [
+    "전주 한옥마을 별하 별빛하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "전주한옥마을호텔",
+     "전주한옥마을호텔주식회사"
+    ],
+    "matches": 2,
+    "address": "전북특별자치도 전주시 완산구 전주천서로 45, 1~4층 (동서학동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "83bc9e0b-9a42-484e-a91a-b5865e957aa2",
+   "name": "전주시그니처호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "83bc9e0b-9a42-484e-a91a-b5865e957aa2"
+   ],
+   "names": [
+    "전주시그니처호텔"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "전주시그니처호텔"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 백제대로 838, 7층, 8층(807,809,818,819,820,822호),9층(917~923호), 10~16층 (우아동3가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c6a7b81b-404e-470a-97a7-c9b9ce9c9da2",
+   "name": "하운드호텔 전주중화산점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "c6a7b81b-404e-470a-97a7-c9b9ce9c9da2"
+   ],
+   "names": [
+    "하운드호텔 전주중화산점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "하운드호텔전주중화산"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 한두평1길 14 (중화산동2가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "965ffe1b-05db-45fd-ac47-d2ddb0a92257",
+   "name": "메종 드 온유 호텔 전주 한옥마을점",
+   "mentions_4w": 15,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "메종드온유호텔전주한옥마을점"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 아중4길 9-3 (우아동2가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "87c6757d-c72a-429b-8e73-f8e629014ce4",
+   "name": "안아줄개",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안아줄개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 우전*길 **-*, *층 ***호 (효자동*가)",
+    "licensed_on": "2023-12-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.808011,
+    "lon": 127.105512,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견",
+      "픽업"
+     ],
+     "text": "- **안아줄개 (완산구 효자동)**: 픽업 서비스와 유치원, 호텔 등 다양한 서비스를 제공하며 대형견 미용도 가능합니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "- **안아줄개 — 효자동**: 개별룸과 룸별 CCTV가 있고, 호텔 이용 중 실시간으로 확인할 수 있어요."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "상주"
+     ],
+     "text": "상주 직원분이 케어해주며 소중한 반려견이 편안하게 휴식할 수 있는 환경을 제공합니다."
+    }
+   ]
+  },
+  {
+   "id": "83bc9e0b-9a42-484e-a91a-b5865e957aa2",
+   "name": "전주시그니처호텔",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "전주시그니처호텔"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 백제대로 838, 7층, 8층(807,809,818,819,820,822호),9층(917~923호), 10~16층 (우아동3가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f0f699f1-577a-4f5c-b8bf-3c55751daaa2",
+   "name": "독타곤",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독타곤",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 홍산중앙로 **, *층 (효자동*가)",
+    "licensed_on": "2018-04-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.816915,
+    "lon": 127.10874,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 550
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9e3c5faf-12e4-47c3-8db3-bf1be2fc5ae0",
+   "name": "아띠앤펫",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8a9eb30c-e62b-48cd-99d7-a0779e073de5",
+   "name": "에비뉴호텔",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "에비뉴호텔"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 산정2길 12-16 (산정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b12abce3-705f-4c0e-abac-473a35a9e233",
+   "name": "몽들",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽들(MONGDLE)",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 전주천서로 ***, *층 (서서학동)",
+    "licensed_on": "2020-05-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.810146,
+    "lon": 127.149227,
+    "nearest_vet": {
+     "name": "박영재 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cc0704d4-7365-485b-8388-f0931c0ce37f",
+   "name": "스타디움 오브 독스",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 스타디움 오브 독스: 24시간 상주 케어 및 천연 잔디 관련 후기가 있는 전주 애견 유치원·호텔로 알려져 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "6c8e30a0-b899-40ba-bbca-1b51208a9af8",
+   "name": "전주 어반스테이 호텔",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔어반스테이"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 정언신로 170 (우아동2가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5da63c1c-971e-48c3-9388-c6238188ad7d",
+   "name": "젠틀독",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "젠틀독",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 백제대로 ***, 효자동물병원 *층 (효자동*가)",
+    "licensed_on": "2018-09-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.803773,
+    "lon": 127.123722,
+    "nearest_vet": {
+     "name": "효자 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c6a727c-1a3f-4b09-857a-ed2317906560",
+   "name": "놀러오개 애견유치원·호텔 전주점",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68e4226f-161f-4c8d-94f3-298293556011",
+   "name": "바미 애견유치원",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바미애견유치원",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 당산로 ***, 대봉빌딩 *층 (서신동)",
+    "licensed_on": "2024-05-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0637178236",
+    "work_type": null,
+    "lat": 35.831987,
+    "lon": 127.120968,
+    "nearest_vet": {
+     "name": "마루 동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6af714d1-7643-411c-a7ae-09da5cc95077",
+   "name": "전주 니어리스트 게스트하우스",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "외국인관광도시민박업"
+    ],
+    "names": [
+     "니어리스트"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 팔달로 202-14 (경원동3가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0df95e5a-25b5-42b8-afc0-daebbdaec489",
+   "name": "아늑호텔 전주",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑료칸호텔전주점"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 용산2길 17 (금암동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c88e71d4-4fd7-4a3f-852f-246f9f6e44a6",
+   "name": "쿠치로",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿠치로",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 홍산*길 *, 쿠치로 *층 (효자동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0632220196",
+    "work_type": null,
+    "lat": 35.814885,
+    "lon": 127.108162,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 459
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "56431121-0200-4238-8459-215835dcf23e",
+   "name": "다빈호텔",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "전주호텔다빈"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 팔달로 160, 2F,3F,4F 2,3,4층 (경원동1가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0de81ebb-2fc5-46df-ab66-7f2da51a13b3",
+   "name": "맘바이 전주점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "맘바이 전주점",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 아중로 ***-*, *층 (인후동*가)",
+    "licensed_on": "2025-12-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.825674,
+    "lon": 127.164109,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 264
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b866fb82-90ef-4aff-8a9e-f97a40178aa5",
+   "name": "사랑한다멍",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사랑한다, 멍",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 동부대로 ****, *층 (송천동*가)",
+    "licensed_on": "2023-09-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.869294,
+    "lon": 127.12215,
+    "nearest_vet": {
+     "name": "포레스트(4rest) 동물메디컬센터",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63d15f3f-0933-41e6-ad39-188a909d3982",
+   "name": "아담하개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "아담하개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 마전들로 ** (효자동*가)",
+    "licensed_on": "2019-12-19",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.821259,
+    "lon": 127.103309,
+    "nearest_vet": {
+     "name": "온동물병원",
+     "distance_m": 402
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dead7108-490f-47d2-82ab-d940fc91b031",
+   "name": "전주애견유치원 몽카롱",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "전주애견유치원 몽카롱",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 인교*길 **-** (우아동*가)",
+    "licensed_on": "2018-10-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.826805,
+    "lon": 127.174122,
+    "nearest_vet": {
+     "name": "삼정동물병원",
+     "distance_m": 1013
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "db76750f-621e-4d4d-9301-d867295b8b1f",
+   "name": "펫즈",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫즈(PETZZZ)",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 백제대로 ***, ***호 (중화산동*가)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.822758,
+    "lon": 127.123259,
+    "nearest_vet": {
+     "name": "메이동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e9218d61-bacf-44db-9a00-d6becb7e2a6f",
+   "name": "나비잠 한옥 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "나비잠 한옥호텔",
+     "나비잠한옥호텔"
+    ],
+    "matches": 2,
+    "address": "전북특별자치도 전주시 완산구 팔달로 150-17 (전동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e26b3977-916d-4723-ba5c-f48bc4f23d0a",
+   "name": "뽀짝뽀짝 혁신점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0005b53e-1630-4c25-8116-1a0937a02734",
+   "name": "베러멍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "베러멍(Better멍)",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 중동로 ***-*, *층 ***호 (장동)",
+    "licensed_on": "2022-11-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.842758,
+    "lon": 127.064434,
+    "nearest_vet": {
+     "name": "혁신동물병원",
+     "distance_m": 656
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b5e2f80-ced7-4f63-8ce4-8be78b10746a",
+   "name": "Cupid Motel",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e8b31d7e-0399-4844-a94c-099be792dab3",
+   "name": "Elle House",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "475df9f5-9e9a-438b-acd8-7e70c596eb1d",
+   "name": "Jeonju Kkol Guest House",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "723098f7-a854-40ee-b260-6672df2ced94",
+   "name": "Made Boutique Motel",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a9ab61f0-9e05-4cc8-8199-d549b085d2b3",
+   "name": "Pungnam Tourist Hotel",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0f406df-b76d-460c-8bdc-74f9bdc241f9",
+   "name": "개린이집",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린이집",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 서원로 *** (효자동*가)",
+    "licensed_on": "2018-09-14",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0639016002",
+    "work_type": null,
+    "lat": 35.813247,
+    "lon": 127.11283,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f5ee8d1f-a7c6-48b2-b203-3b4210cde1c0",
+   "name": "고마워 복실아",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [
+    {
+     "name": "고마워복실아",
+     "address": "전북특별자치도 전주시 덕진구 인교*길 **-** (우아동*가)",
+     "open": false,
+     "status": "말소",
+     "closed_on": "2022-12-08"
+    },
+    {
+     "name": "전주애견유치원 고마워복실아",
+     "address": "전북특별자치도 전주시 덕진구 용소로 **-**, *층 (송천동*가)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "doubt",
+    "reason": "우아동의 미용업 \"고마워복실아\"는 2022-12-08에 말소됐고, 송천동에 위탁관리업 \"전주애견유치원 고마워복실아\"가 영업 중이다. 답에 위치가 없어 어느 곳인지 정할 수 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": []
+  },
+  {
+   "id": "557e8688-3aa8-4a71-985e-8293b305bfad",
+   "name": "꼴 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a6527839-cf73-4368-9c1a-3631ec5c9dad",
+   "name": "더키나 (the kina)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "더키나(The Kina)"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 신기마을길 31-1 (석구동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8b40c639-102a-4384-a41d-a858d691f852",
+   "name": "독트럴파크",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독트럴파크",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 평화*길 **-**, 피노키오어린이집 *층 (평화동*가)",
+    "licensed_on": "2024-02-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07078093818",
+    "work_type": null,
+    "lat": 35.784353,
+    "lon": 127.136197,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 693
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "040e514a-53dc-45bd-ba4e-6164b91f583f",
+   "name": "멍스쿨",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "전주애견유치원호텔 멍스쿨",
+    "match_step": 4,
+    "address": "전북특별자치도 전주시 완산구 홍산북로 **-**, *층 (효자동*가)",
+    "licensed_on": "2022-10-13",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.816742,
+    "lon": 127.110663,
+    "nearest_vet": {
+     "name": "데일리 동물병원",
+     "distance_m": 434
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6ba88218-8afd-4261-9891-5a87bc21b0e8",
+   "name": "멍하우스",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍하우스",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 세병*길 **, ***호 (송천동*가)",
+    "licensed_on": "2023-08-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.872919,
+    "lon": 127.126156,
+    "nearest_vet": {
+     "name": "에코동물병원",
+     "distance_m": 401
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "CCTV"
+     ],
+     "text": "**제일 먼저 볼 곳을 꼽자면** 개별룸·CCTV는 안아줄개, 넓은 놀이 공간과 사진 공유는 멍하우스 쪽이에요."
+    }
+   ]
+  },
+  {
+   "id": "14364664-7b5a-4062-9705-fd9fbff6b9c7",
+   "name": "멍하우스 에코점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍하우스",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 세병*길 **, ***호 (송천동*가)",
+    "licensed_on": "2023-08-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.872919,
+    "lon": 127.126156,
+    "nearest_vet": {
+     "name": "에코동물병원",
+     "distance_m": 401
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "379e1296-01e8-4224-a126-f499976f4f62",
+   "name": "몽들(Mongdle) 애견호텔·놀이방",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽들(MONGDLE)",
+    "match_step": 2,
+    "address": "전북특별자치도 전주시 완산구 전주천서로 ***, *층 (서서학동)",
+    "licensed_on": "2020-05-04",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.810146,
+    "lon": 127.149227,
+    "nearest_vet": {
+     "name": "박영재 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c84da75-ed47-45da-8e24-432d36ec174f",
+   "name": "미미몽몽",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "87a3a858-53e4-46fb-9fd2-2d3597b7ab3b",
+   "name": "베스트 웨스턴 플러스 전주",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "주식회사베스트웨스턴플러스전주호텔"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 현무1길 41, 베스트웨스턴플러스 전주호텔 주건축물제1동 A동1층일부,2층일부(공동취사구역),3층~14층 (서노송동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7ce49305-6a3f-43b7-9fe0-d9ffc453ec7d",
+   "name": "별둘 자쿠지 독채 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "77a8b178-5268-4b2c-a53c-d8afc00a539f",
+   "name": "아늑호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "아늑료칸호텔전주점"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 용산2길 17 (금암동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "07218562-a384-419e-9fcf-e2336e0991b5",
+   "name": "안아줄개(완산구 효자동)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "안아줄개",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 우전*길 **-*, *층 ***호 (효자동*가)",
+    "licensed_on": "2023-12-09",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.808011,
+    "lon": 127.105512,
+    "nearest_vet": {
+     "name": "웰동물병원",
+     "distance_m": 659
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "94eed2d2-0649-452e-9b3b-6699857f7ec5",
+   "name": "완주 디어마이펫",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "401ac18e-e04c-45f4-a1fe-3eda8391eb24",
+   "name": "전주 시골 독채 펜션(더키나)",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f92c5e98-b2a0-494e-9e19-18e80e4eec51",
+   "name": "전주 한옥마을 별하 별빛하우스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "전주한옥마을호텔",
+     "전주한옥마을호텔주식회사"
+    ],
+    "matches": 2,
+    "address": "전북특별자치도 전주시 완산구 전주천서로 45, 1~4층 (동서학동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cb9f111e-6205-4f02-9140-a239fc0da8e4",
+   "name": "전주 호텔 어반스테이 아중점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔어반스테이"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 덕진구 정언신로 170 (우아동2가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "98fff323-a850-4be1-a9bd-2675aa35da01",
+   "name": "전주애견호텔 놀멍쉬멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀멍쉬멍",
+    "match_step": 4,
+    "address": "전북특별자치도 전주시 덕진구 세병*길 **, *층 (송천동*가)",
+    "licensed_on": "2023-04-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.872818,
+    "lon": 127.126346,
+    "nearest_vet": {
+     "name": "에코동물병원",
+     "distance_m": 388
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "777419a1-0429-4f6b-9e81-d6af804b9b71",
+   "name": "조이네집",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "조이네집",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 덕진구 송천중앙로 **, *층 ***호 (송천동*가)",
+    "licensed_on": "2024-09-03",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.852457,
+    "lon": 127.120272,
+    "nearest_vet": {
+     "name": "하나 동물병원",
+     "distance_m": 432
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8bb50402-ce29-4406-8df1-21af985b3fab",
+   "name": "펫즈(PETZZZ)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "펫즈(PETZZZ)",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 백제대로 ***, ***호 (중화산동*가)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.822758,
+    "lon": 127.123259,
+    "nearest_vet": {
+     "name": "메이동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "99ce7cd5-767c-464b-84c3-22b2327dc65c",
+   "name": "픽케어",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c6a7b81b-404e-470a-97a7-c9b9ce9c9da2",
+   "name": "하운드호텔 전주중화산점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "하운드호텔전주중화산"
+    ],
+    "matches": 1,
+    "address": "전북특별자치도 전주시 완산구 한두평1길 14 (중화산동2가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "705c0371-0ff2-44e3-8d1c-a3a286cd6304",
+   "name": "향교길 선우가 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "eba11e50-249e-426d-a052-572533c75001",
+   "name": "힙독 애견카페/유치원/호텔/미용",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "힙독 애견카페",
+     "address": "전북특별자치도 전주시 완산구 홍산중앙로 **, *층 (효자동*가)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2026-01-13"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

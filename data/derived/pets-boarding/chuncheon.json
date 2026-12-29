@@ -1,0 +1,2668 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "chuncheon",
+  "name": "춘천시",
+  "address_prefixes": [
+   "강원특별자치도 춘천시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--chuncheon",
+  "text": "춘천 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 52,
+  "registered_open": 21,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 29,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 11,
+   "other_region": 0,
+   "not_business": 2,
+   "unverified": 16
+  },
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 2,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 17,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 10,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 21,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 11,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 0,
+  "link": 1,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "3fa6ff04-cae4-4577-ae1e-3295a7b41f01",
+   "name": "개편한 스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3fa6ff04-cae4-4577-ae1e-3295a7b41f01"
+   ],
+   "names": [
+    "개편한 스쿨"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한 스쿨",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 동내면 동내로 **",
+    "licensed_on": "2022-08-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332631473",
+    "work_type": null,
+    "lat": 37.848571,
+    "lon": 127.762523,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 1217
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e004c68-607f-4c2a-9db2-86b32644da8e",
+   "name": "도그도그애견카페 & 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3e004c68-607f-4c2a-9db2-86b32644da8e",
+    "39fa5e61-b84f-459f-aea7-de5e7f4646e6"
+   ],
+   "names": [
+    "도그도그애견카페 & 호텔",
+    "도그도그"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그도그",
+    "match_step": 2,
+    "address": "강원특별자치도 춘천시 우두*길 ***, HY프라자 *층 (우두동)",
+    "licensed_on": "2025-06-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332511253",
+    "work_type": null,
+    "lat": 37.911363,
+    "lon": 127.738833,
+    "nearest_vet": {
+     "name": "춘천한우진료소",
+     "distance_m": 45
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d4592c7b-9b7c-42e7-b1fe-ada0c47d38f7",
+   "name": "독스앤휴먼",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d4592c7b-9b7c-42e7-b1fe-ada0c47d38f7"
+   ],
+   "names": [
+    "독스앤휴먼"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독스앤휴먼",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 동면 만천로 ***",
+    "licensed_on": "2020-08-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332423636",
+    "work_type": null,
+    "lat": 37.884908,
+    "lon": 127.755731,
+    "nearest_vet": {
+     "name": "하나동물병원",
+     "distance_m": 1036
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d9c2eb88-0fdf-4e0a-9cf4-70537e5d7b8c",
+   "name": "루나독 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d9c2eb88-0fdf-4e0a-9cf4-70537e5d7b8c"
+   ],
+   "names": [
+    "루나독 호텔"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루나독 호텔",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 신북읍 맥국*길 **-*",
+    "licensed_on": "2026-07-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.960346,
+    "lon": 127.741261,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 2019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3930e049-4146-4200-8cfe-cfa7a0b5f361",
+   "name": "멍군 동행스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3930e049-4146-4200-8cfe-cfa7a0b5f361"
+   ],
+   "names": [
+    "멍군 동행스쿨"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍군 동행스쿨",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 동면 연산골길 ***",
+    "licensed_on": "2025-08-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.88997,
+    "lon": 127.791419,
+    "nearest_vet": {
+     "name": "춘천철원화천양구축산업협동조합",
+     "distance_m": 4152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "25d5765c-7f9d-49f5-b704-346631cd3f63",
+   "name": "멍데이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "25d5765c-7f9d-49f5-b704-346631cd3f63"
+   ],
+   "names": [
+    "멍데이"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍데이",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 남춘로**번길 **-*(퇴계동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.861178,
+    "lon": 127.735487,
+    "nearest_vet": {
+     "name": "다온동물의료센터",
+     "distance_m": 133
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b7e06114-9c2f-4ef4-839e-d9f2ed1c281c",
+   "name": "멍블리하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b7e06114-9c2f-4ef4-839e-d9f2ed1c281c"
+   ],
+   "names": [
+    "멍블리하우스"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블리하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 퇴계로 ***-*, *층 (석사동)",
+    "licensed_on": "2021-08-18",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332640282",
+    "work_type": null,
+    "lat": 37.856771,
+    "lon": 127.741843,
+    "nearest_vet": {
+     "name": "봄내동물병원",
+     "distance_m": 118
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c44c9401-3448-468d-b3db-68fe4f6d9a1e",
+   "name": "멍토피아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c44c9401-3448-468d-b3db-68fe4f6d9a1e"
+   ],
+   "names": [
+    "멍토피아"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍토피아",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 안마산로 ***-** (석사동)",
+    "licensed_on": "2019-09-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332647624",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ee0dc60a-2bd1-487c-be4f-89c4bcfc2f04",
+   "name": "모랑노랑 애견유치원&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ee0dc60a-2bd1-487c-be4f-89c4bcfc2f04",
+    "4603a333-9c3e-438a-b9d2-01c9ec6adb6b"
+   ],
+   "names": [
+    "모랑노랑 애견유치원&애견호텔",
+    "모랑노랑"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "모랑노랑",
+    "match_step": 2,
+    "address": "강원특별자치도 춘천시 온의로 **, ***호 (온의동)",
+    "licensed_on": "2026-04-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.859459,
+    "lon": 127.712735,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 787
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "012bdb72-3c27-41dd-ab4a-e1d2dc51a48d",
+   "name": "봄내 펫테라스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "012bdb72-3c27-41dd-ab4a-e1d2dc51a48d"
+   ],
+   "names": [
+    "봄내 펫테라스"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "봄내 펫 테라스",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 충열로***번길 **-**, *층 (우두동)",
+    "licensed_on": "2026-06-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.906373,
+    "lon": 127.742058,
+    "nearest_vet": {
+     "name": "춘천한우진료소",
+     "distance_m": 666
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6e24ac8c-2abf-4cf7-992d-91f473f0a55c",
+   "name": "예당앤다울펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6e24ac8c-2abf-4cf7-992d-91f473f0a55c"
+   ],
+   "names": [
+    "예당앤다울펫"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "예당 앤 다울",
+    "match_step": 3,
+    "address": "강원특별자치도 춘천시 신북읍 신북로 ***",
+    "licensed_on": "2021-10-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07077773820",
+    "work_type": null,
+    "lat": 37.939198,
+    "lon": 127.751376,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 536
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0e28fb4d-0af0-4827-927c-49a3d2d6d611",
+   "name": "조이 애견 유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0e28fb4d-0af0-4827-927c-49a3d2d6d611"
+   ],
+   "names": [
+    "조이 애견 유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "조이 애견 유치원",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 세실로 ***-** (석사동)",
+    "licensed_on": "2025-05-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332551152",
+    "work_type": null,
+    "lat": 37.868465,
+    "lon": 127.761489,
+    "nearest_vet": {
+     "name": "강원대학교부설 야생동물구조센터",
+     "distance_m": 1454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7284c88f-8e0c-45b5-b67c-1d1f5082f803",
+   "name": "준독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7284c88f-8e0c-45b5-b67c-1d1f5082f803",
+    "7c1826e9-7d25-4588-9ba2-8cc5eac5e293",
+    "59245f39-dc55-4a69-9ee2-7fed616b1051"
+   ],
+   "names": [
+    "준독",
+    "준독 (JUN DOG)",
+    "준독 트레이닝센터"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "준독",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 서면 노동길 **",
+    "licensed_on": "2018-04-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.840411,
+    "lon": 127.587981,
+    "nearest_vet": {
+     "name": "가평축산농협 동물병원",
+     "distance_m": 6682
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9631673f-8201-434b-87c1-8e5e91b84f0f",
+   "name": "준독라운지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9631673f-8201-434b-87c1-8e5e91b84f0f"
+   ],
+   "names": [
+    "준독라운지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "준독라운지",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 효자로***번길 **-*(효자동)",
+    "licensed_on": "2021-12-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332540045",
+    "work_type": null,
+    "lat": 37.875926,
+    "lon": 127.736516,
+    "nearest_vet": {
+     "name": "광장동물병원",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dfe0917d-bd5c-4620-83d0-9a295a27415f",
+   "name": "춘천애견호텔멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dfe0917d-bd5c-4620-83d0-9a295a27415f"
+   ],
+   "names": [
+    "춘천애견호텔멍"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "춘천애견호텔 멍",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 춘천로***번길 *, A동 (후평동)",
+    "licensed_on": "2026-05-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0338189595",
+    "work_type": null,
+    "lat": 37.880648,
+    "lon": 127.742927,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 62
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "176e9cc3-92bb-4945-b10b-c04c8249616a",
+   "name": "콩스키친",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "176e9cc3-92bb-4945-b10b-c04c8249616a"
+   ],
+   "names": [
+    "콩스키친"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "콩스키친",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 춘천로***번길 **, *층 (운교동)",
+    "licensed_on": "2024-11-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.877762,
+    "lon": 127.734012,
+    "nearest_vet": {
+     "name": "광장동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "951996d9-d23b-4d5c-9509-17b016f46742",
+   "name": "헬로우댕댕유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "951996d9-d23b-4d5c-9509-17b016f46742"
+   ],
+   "names": [
+    "헬로우댕댕유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우댕댕유치원",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 춘천순환로 **, ***호 (석사동)",
+    "licensed_on": "2022-05-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07080801886",
+    "work_type": null,
+    "lat": 37.855065,
+    "lon": 127.748581,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 270
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c65ddd45-2e3e-4daf-850b-14b83d95cfbb",
+   "name": "비다 펠리스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c65ddd45-2e3e-4daf-850b-14b83d95cfbb"
+   ],
+   "names": [
+    "비다 펠리스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "비다펠리스"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남산면 서백길 701, 1동"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bbe69b4b-f816-444f-abd6-9d2ede91dd6e",
+   "name": "서린춘천",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "bbe69b4b-f816-444f-abd6-9d2ede91dd6e"
+   ],
+   "names": [
+    "서린춘천"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "서린춘천"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남면 소주고개로 17-60"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e556d635-3f8e-47f4-9a6c-c220ba736fb6",
+   "name": "썸원스 페이지",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "e556d635-3f8e-47f4-9a6c-c220ba736fb6"
+   ],
+   "names": [
+    "썸원스 페이지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광펜션업"
+    ],
+    "names": [
+     "썸원스 페이지"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 신동면 삼포길 155"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b241ca8c-e845-47c7-9a01-a3a9d2cdc45f",
+   "name": "춘천 루체 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b241ca8c-e845-47c7-9a01-a3a9d2cdc45f"
+   ],
+   "names": [
+    "춘천 루체 호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "춘천루체호텔"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 방송길36번길 73-5 (근화동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "25fe407b-2753-4f3b-b977-a057b2931ebe",
+   "name": "춘천 리하우스",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "25fe407b-2753-4f3b-b977-a057b2931ebe"
+   ],
+   "names": [
+    "춘천 리하우스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "리하우스"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남산면 방하로 1150-7"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ad3861c6-54c1-4a89-bbe1-622eda29dd23",
+   "name": "춘천 홀인원 모텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ad3861c6-54c1-4a89-bbe1-622eda29dd23",
+    "430efdc7-dc01-440e-a9ed-4bed7ffbd0fd"
+   ],
+   "names": [
+    "춘천 홀인원 모텔",
+    "홀인원호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "모텔홀인원"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 강창골길 35 (삼천동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3c57cca4-17be-4d5d-ac53-91faa7eb1478",
+   "name": "해원의작은집",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "3c57cca4-17be-4d5d-ac53-91faa7eb1478"
+   ],
+   "names": [
+    "해원의작은집"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "해원의 작은집"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 동내면 거두길 284-4"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c12233a6-6f06-41f3-8ad3-baa806929302",
+   "name": "햅독",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "c12233a6-6f06-41f3-8ad3-baa806929302"
+   ],
+   "names": [
+    "햅독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "햅독"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남산면 동촌로 633-16"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2d0b372b-e3f0-4dd4-9854-d81dc5f87bfa",
+   "name": "헤이 춘천",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2d0b372b-e3f0-4dd4-9854-d81dc5f87bfa"
+   ],
+   "names": [
+    "헤이 춘천"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "헤이,춘천(Heyy,chuncheon)"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남춘로 49 (효자동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b5ed0ce1-32f5-4aa1-92e6-9b721910f192",
+   "name": "호텔 코지",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "b5ed0ce1-32f5-4aa1-92e6-9b721910f192"
+   ],
+   "names": [
+    "호텔 코지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔코지"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 금강로 31 (소양로3가)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "88ee89b7-91b5-463a-9e58-59aa8f4bb943",
+   "name": "애견펜션 도그인",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dfe0917d-bd5c-4620-83d0-9a295a27415f",
+   "name": "춘천애견호텔멍",
+   "mentions_4w": 9,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "춘천애견호텔 멍",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 춘천로***번길 *, A동 (후평동)",
+    "licensed_on": "2026-05-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0338189595",
+    "work_type": null,
+    "lat": 37.880648,
+    "lon": 127.742927,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 62
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "후평동에서 **24시간 운영**하는 애견호텔을 찾는다면 후보예요."
+    }
+   ]
+  },
+  {
+   "id": "9c40489e-db09-4f91-b728-0d450089c978",
+   "name": "춘천애견펜션 꽃길만 걷개",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d08a3e05-9b00-4d09-8c80-37d8d4708f4f",
+   "name": "도그앤스테이 애견 펜션",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "위탁 호텔이나 유치원은 24시간 상주 여부, 케이지 없는 자유 생활·분리 케어 방식, 예방접종 확인 및 견종·체중 제한이 업체마다 다르니 예약 전 전화로 꼭 확인하시는 걸 권해요."
+    }
+   ]
+  },
+  {
+   "id": "d9c2eb88-0fdf-4e0a-9cf4-70537e5d7b8c",
+   "name": "루나독 호텔",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루나독 호텔",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 신북읍 맥국*길 **-*",
+    "licensed_on": "2026-07-02",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.960346,
+    "lon": 127.741261,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 2019
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c29cf153-3599-45d3-82d7-0c0b1cd3e19a",
+   "name": "애견호텔맥시",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "애견호텔 맥시",
+     "address": "강원특별자치도 춘천시 동내면 사암길 **-**",
+     "open": false,
+     "status": "휴업",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "- 애견호텔맥시: 실외 잔디 운동장과 실내 놀이터 공간을 갖춘 애견호텔 겸 유치원으로, 맥시 24시 춘천애견호텔 인스타그램에서 시설 분위기를 확인할 수 있고 전화(033-262-4003)로 문의할 수 있어요."
+    },
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "동내면 학곡리에서 **24시간 운영**하는 애견호텔을 찾는다면 후보예요."
+    }
+   ]
+  },
+  {
+   "id": "2d0b372b-e3f0-4dd4-9854-d81dc5f87bfa",
+   "name": "헤이 춘천",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "헤이,춘천(Heyy,chuncheon)"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남춘로 49 (효자동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ee0dc60a-2bd1-487c-be4f-89c4bcfc2f04",
+   "name": "모랑노랑 애견유치원&애견호텔",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "모랑노랑",
+    "match_step": 2,
+    "address": "강원특별자치도 춘천시 온의로 **, ***호 (온의동)",
+    "licensed_on": "2026-04-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.859459,
+    "lon": 127.712735,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 787
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2593f05b-7a4f-4ec0-8d51-e035ad76a07f",
+   "name": "춘천 서린 애견펜션",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b7e06114-9c2f-4ef4-839e-d9f2ed1c281c",
+   "name": "멍블리하우스",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍블리하우스",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 퇴계로 ***-*, *층 (석사동)",
+    "licensed_on": "2021-08-18",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332640282",
+    "work_type": null,
+    "lat": 37.856771,
+    "lon": 127.741843,
+    "nearest_vet": {
+     "name": "봄내동물병원",
+     "distance_m": 118
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d4592c7b-9b7c-42e7-b1fe-ada0c47d38f7",
+   "name": "독스앤휴먼",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "독스앤휴먼",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 동면 만천로 ***",
+    "licensed_on": "2020-08-21",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332423636",
+    "work_type": null,
+    "lat": 37.884908,
+    "lon": 127.755731,
+    "nearest_vet": {
+     "name": "하나동물병원",
+     "distance_m": 1036
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c44c9401-3448-468d-b3db-68fe4f6d9a1e",
+   "name": "멍토피아",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍토피아",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 안마산로 ***-** (석사동)",
+    "licensed_on": "2019-09-04",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332647624",
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "56268abf-e4a3-43e0-b153-1e740fc18597",
+   "name": "춘천 강아지숲",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "19a65d04-c2ea-44c9-b180-5744372b0af9",
+   "name": "춘천 남이섬 해피스데이 애견펜션",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "25fe407b-2753-4f3b-b977-a057b2931ebe",
+   "name": "춘천 리하우스",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "리하우스"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남산면 방하로 1150-7"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c12233a6-6f06-41f3-8ad3-baa806929302",
+   "name": "햅독",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "햅독"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남산면 동촌로 633-16"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "남산면에 이름이 같은 \"햅독\" 농어촌민박이 영업 중이다. 이름에 \"독\"이 들어 규칙이 숙박 자료와 맞추지 않았다. 답에는 위치가 없다",
+    "date": "2026-12-28"
+   },
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "요금은 270,500원부터이며 픽업 서비스는 없습니다."
+    }
+   ]
+  },
+  {
+   "id": "3fa6ff04-cae4-4577-ae1e-3295a7b41f01",
+   "name": "개편한 스쿨",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개편한 스쿨",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 동내면 동내로 **",
+    "licensed_on": "2022-08-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332631473",
+    "work_type": null,
+    "lat": 37.848571,
+    "lon": 127.762523,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 1217
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "CCTV",
+      "대형견"
+     ],
+     "text": "소·중·대형견 이용 가능으로 안내되어 있고, CCTV와 야외 운동장, 수영장, 개별 산책 등이 있어 **활동량 많은 아이**에게 우선 추천해요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "다만 맡기기 전에는 아이 체중·성향에 맞는지, 밤에도 실제 직원이 상주하는지, 다른 강아지와 공간을 분리하는지, 사진이나 CCTV 확인이 가능한지 물어보세요."
+    }
+   ]
+  },
+  {
+   "id": "012bdb72-3c27-41dd-ab4a-e1d2dc51a48d",
+   "name": "봄내 펫테라스",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "봄내 펫 테라스",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 충열로***번길 **-**, *층 (우두동)",
+    "licensed_on": "2026-06-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.906373,
+    "lon": 127.742058,
+    "nearest_vet": {
+     "name": "춘천한우진료소",
+     "distance_m": 666
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "25d5765c-7f9d-49f5-b704-346631cd3f63",
+   "name": "멍데이",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍데이",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 남춘로**번길 **-*(퇴계동)",
+    "licensed_on": "2022-12-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.861178,
+    "lon": 127.735487,
+    "nearest_vet": {
+     "name": "다온동물의료센터",
+     "distance_m": 133
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6e24ac8c-2abf-4cf7-992d-91f473f0a55c",
+   "name": "예당앤다울펫",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "예당 앤 다울",
+    "match_step": 3,
+    "address": "강원특별자치도 춘천시 신북읍 신북로 ***",
+    "licensed_on": "2021-10-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07077773820",
+    "work_type": null,
+    "lat": 37.939198,
+    "lon": 127.751376,
+    "nearest_vet": {
+     "name": "도담동물병원",
+     "distance_m": 536
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7f9bd853-b235-4d3a-99ed-2f372f1eb0d4",
+   "name": "네이버 예약",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e004c68-607f-4c2a-9db2-86b32644da8e",
+   "name": "도그도그애견카페 & 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그도그",
+    "match_step": 2,
+    "address": "강원특별자치도 춘천시 우두*길 ***, HY프라자 *층 (우두동)",
+    "licensed_on": "2025-06-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332511253",
+    "work_type": null,
+    "lat": 37.911363,
+    "lon": 127.738833,
+    "nearest_vet": {
+     "name": "춘천한우진료소",
+     "distance_m": 45
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9f0cd746-7a7a-452b-b6f1-9230bacdc68b",
+   "name": "동물보육원 춘천지부",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e40dce86-a9cf-448c-aaa9-36934deb9452",
+   "name": "스테이 댕쥬르",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b241ca8c-e845-47c7-9a01-a3a9d2cdc45f",
+   "name": "춘천 루체 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "춘천루체호텔"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 방송길36번길 73-5 (근화동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "176e9cc3-92bb-4945-b10b-c04c8249616a",
+   "name": "콩스키친",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "콩스키친",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 춘천로***번길 **, *층 (운교동)",
+    "licensed_on": "2024-11-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.877762,
+    "lon": 127.734012,
+    "nearest_vet": {
+     "name": "광장동물병원",
+     "distance_m": 218
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c57cca4-17be-4d5d-ac53-91faa7eb1478",
+   "name": "해원의작은집",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "해원의 작은집"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 동내면 거두길 284-4"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2b6f206f-4f70-4760-ad5a-7edb6cd3a1ef",
+   "name": "Airbnb",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fc9b0d0d-a363-461e-be14-ee8e774d1ca5",
+   "name": "남이섬 호텔정관루",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a4d3936-dc99-4db1-aa34-c29230ad8e34",
+   "name": "넘버25남춘천",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "39fa5e61-b84f-459f-aea7-de5e7f4646e6",
+   "name": "도그도그",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그도그",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 우두*길 ***, HY프라자 *층 (우두동)",
+    "licensed_on": "2025-06-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332511253",
+    "work_type": null,
+    "lat": 37.911363,
+    "lon": 127.738833,
+    "nearest_vet": {
+     "name": "춘천한우진료소",
+     "distance_m": 45
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "CCTV"
+     ],
+     "text": "케이지 없이 사람과 함께 지내고 자는 호텔링, 24시간 CCTV를 안내하며, 체중 제한은 14.99kg까지예요."
+    }
+   ]
+  },
+  {
+   "id": "0dc6ec50-5547-4f37-91b5-390b84fdd551",
+   "name": "맥시 24시 춘천애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "애견호텔 맥시",
+     "address": "강원특별자치도 춘천시 동내면 사암길 **-**",
+     "open": false,
+     "status": "휴업",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "- 애견호텔맥시: 실외 잔디 운동장과 실내 놀이터 공간을 갖춘 애견호텔 겸 유치원으로, 맥시 24시 춘천애견호텔 인스타그램에서 시설 분위기를 확인할 수 있고 전화(033-262-4003)로 문의할 수 있어요."
+    }
+   ]
+  },
+  {
+   "id": "3930e049-4146-4200-8cfe-cfa7a0b5f361",
+   "name": "멍군 동행스쿨",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍군 동행스쿨",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 동면 연산골길 ***",
+    "licensed_on": "2025-08-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.88997,
+    "lon": 127.791419,
+    "nearest_vet": {
+     "name": "춘천철원화천양구축산업협동조합",
+     "distance_m": 4152
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b83582b0-dbb4-41d7-a421-c5f4ef8836fa",
+   "name": "메이트호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4603a333-9c3e-438a-b9d2-01c9ec6adb6b",
+   "name": "모랑노랑",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "모랑노랑",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 온의로 **, ***호 (온의동)",
+    "licensed_on": "2026-04-22",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.859459,
+    "lon": 127.712735,
+    "nearest_vet": {
+     "name": "햇살동물병원",
+     "distance_m": 787
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "상주"
+     ],
+     "text": "소형견이고 밤에도 직원이 상주하는 곳을 찾는다면 **모랑노랑**도 후보예요."
+    }
+   ]
+  },
+  {
+   "id": "f0b01453-9c14-4dc2-af03-0a76d2ed9eab",
+   "name": "반려생활",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c65ddd45-2e3e-4daf-850b-14b83d95cfbb",
+   "name": "비다 펠리스",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "비다펠리스"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남산면 서백길 701, 1동"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bbe69b4b-f816-444f-abd6-9d2ede91dd6e",
+   "name": "서린춘천",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "서린춘천"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 남면 소주고개로 17-60"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **서린춘천**: 대형견도 머물 수 있는 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "3f7aac35-82bc-4aa7-ba3d-41bf9e119a29",
+   "name": "소노펫 클럽앤리조트 비발디파크",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a6a91ded-5878-467e-80d3-382d2f90e2df",
+   "name": "수한예 장학리점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e556d635-3f8e-47f4-9a6c-c220ba736fb6",
+   "name": "썸원스 페이지",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광펜션업"
+    ],
+    "names": [
+     "썸원스 페이지"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 신동면 삼포길 155"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0e28fb4d-0af0-4827-927c-49a3d2d6d611",
+   "name": "조이 애견 유치원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "조이 애견 유치원",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 세실로 ***-** (석사동)",
+    "licensed_on": "2025-05-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332551152",
+    "work_type": null,
+    "lat": 37.868465,
+    "lon": 127.761489,
+    "nearest_vet": {
+     "name": "강원대학교부설 야생동물구조센터",
+     "distance_m": 1454
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7284c88f-8e0c-45b5-b67c-1d1f5082f803",
+   "name": "준독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "준독",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 서면 노동길 **",
+    "licensed_on": "2018-04-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.840411,
+    "lon": 127.587981,
+    "nearest_vet": {
+     "name": "가평축산농협 동물병원",
+     "distance_m": 6682
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c1826e9-7d25-4588-9ba2-8cc5eac5e293",
+   "name": "준독 (JUN DOG)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "준독",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 서면 노동길 **",
+    "licensed_on": "2018-04-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.840411,
+    "lon": 127.587981,
+    "nearest_vet": {
+     "name": "가평축산농협 동물병원",
+     "distance_m": 6682
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "59245f39-dc55-4a69-9ee2-7fed616b1051",
+   "name": "준독 트레이닝센터",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "준독",
+    "match_step": 4,
+    "address": "강원특별자치도 춘천시 서면 노동길 **",
+    "licensed_on": "2018-04-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.840411,
+    "lon": 127.587981,
+    "nearest_vet": {
+     "name": "가평축산농협 동물병원",
+     "distance_m": 6682
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9631673f-8201-434b-87c1-8e5e91b84f0f",
+   "name": "준독라운지",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "준독라운지",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 효자로***번길 **-*(효자동)",
+    "licensed_on": "2021-12-06",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0332540045",
+    "work_type": null,
+    "lat": 37.875926,
+    "lon": 127.736516,
+    "nearest_vet": {
+     "name": "광장동물병원",
+     "distance_m": 107
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "870de446-f92e-4661-9397-7f8ece5a2066",
+   "name": "춘천 리멤버 애견동반 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ad3861c6-54c1-4a89-bbe1-622eda29dd23",
+   "name": "춘천 홀인원 모텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "모텔홀인원"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 강창골길 35 (삼천동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "951996d9-d23b-4d5c-9509-17b016f46742",
+   "name": "헬로우댕댕유치원",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로우댕댕유치원",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 춘천순환로 **, ***호 (석사동)",
+    "licensed_on": "2022-05-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07080801886",
+    "work_type": null,
+    "lat": 37.855065,
+    "lon": 127.748581,
+    "nearest_vet": {
+     "name": "우리동물병원",
+     "distance_m": 270
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b5ed0ce1-32f5-4aa1-92e6-9b721910f192",
+   "name": "호텔 코지",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔코지"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 금강로 31 (소양로3가)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85b98858-0659-4b23-a39c-d2b96634e1cf",
+   "name": "호텔 큐",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "430efdc7-dc01-440e-a9ed-4bed7ffbd0fd",
+   "name": "홀인원호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "모텔홀인원"
+    ],
+    "matches": 1,
+    "address": "강원특별자치도 춘천시 강창골길 35 (삼천동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

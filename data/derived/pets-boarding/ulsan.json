@@ -1,0 +1,3914 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "ulsan",
+  "name": "울산광역시",
+  "address_prefixes": [
+   "울산광역시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--ulsan",
+  "text": "울산 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 61,
+  "registered_open": 35,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "not_in_ledger": 23,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 15,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 8
+  },
+  "partial": {
+   "registered_open": 9,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 4,
+   "ambiguous": 1,
+   "not_in_ledger_detail": {
+    "human_lodging": 4,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 28,
+  "registered_not_open": 2,
+  "other_pet_license": 0,
+  "human_lodging": 15,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 5,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 4,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 35,
+   "registered_not_open": 2,
+   "other_pet_license": 0,
+   "human_lodging": 15,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 0
+ },
+ "places": [
+  {
+   "id": "a2c00265-dc7e-4443-9a9c-8cfd24c688b0",
+   "name": "같이놀레오",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a2c00265-dc7e-4443-9a9c-8cfd24c688b0"
+   ],
+   "names": [
+    "같이놀레오"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "같이놀레오",
+    "match_step": 1,
+    "address": "울산광역시 북구 화암*길 **, 트리움오션뷰 ***호 (산하동)",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.633742,
+    "lon": 129.440181,
+    "nearest_vet": {
+     "name": "울산착한동물병원",
+     "distance_m": 7126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0db8d93a-a030-4432-a338-51a51c79454b",
+   "name": "개린이세상",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0db8d93a-a030-4432-a338-51a51c79454b"
+   ],
+   "names": [
+    "개린이세상"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린이세상",
+    "match_step": 1,
+    "address": "울산광역시 남구 삼산중로***번길 **, *층 (삼산동)",
+    "licensed_on": "2022-06-09",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.544444,
+    "lon": 129.332325,
+    "nearest_vet": {
+     "name": "숲동물병원",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "0c301232-979f-41ed-bf21-012163032030",
+   "name": "놀러오개 애견유치원 애견호텔 울산동구점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0c301232-979f-41ed-bf21-012163032030",
+    "426298ea-7fd0-4660-91d0-6dfc04c14b81",
+    "6b5b9090-0085-4a2c-bd4c-e69017b61ebe"
+   ],
+   "names": [
+    "놀러오개 애견유치원 애견호텔 울산동구점",
+    "놀러오개 (울산 동구점 등)",
+    "놀러오개 애견유치원 애견호텔"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 울산동구점",
+    "match_step": 1,
+    "address": "울산광역시 동구 등대로 **, ***호 (방어동)",
+    "licensed_on": "2025-04-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.491924,
+    "lon": 129.427577,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e80aa638-ac34-4a84-9bfa-f229897c72e0",
+   "name": "다온멍스쿨",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e80aa638-ac34-4a84-9bfa-f229897c72e0",
+    "971f18a6-d428-4072-8adb-74dbc2e7a102"
+   ],
+   "names": [
+    "다온멍스쿨",
+    "다온멍스쿨 애견유치원 & 24시 애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다온멍스쿨",
+    "match_step": 1,
+    "address": "울산광역시 남구 화합로 ***, *층 (삼산동)",
+    "licensed_on": "2022-09-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.540774,
+    "lon": 129.339621,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8391e493-f414-4f6f-bcf0-a6dcb12ca53a",
+   "name": "댕댕댕 멍치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8391e493-f414-4f6f-bcf0-a6dcb12ca53a"
+   ],
+   "names": [
+    "댕댕댕 멍치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕댕 멍치원",
+    "match_step": 1,
+    "address": "울산광역시 동구 동진*길 * (방어동)",
+    "licensed_on": "2022-08-31",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.487639,
+    "lon": 129.425858,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 336
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "26b1d24e-0128-42c8-8490-bed5a8cb2b80",
+   "name": "댕즈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "26b1d24e-0128-42c8-8490-bed5a8cb2b80"
+   ],
+   "names": [
+    "댕즈"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕즈",
+    "match_step": 1,
+    "address": "울산광역시 북구 당수골**길 ** (호계동)",
+    "licensed_on": "2021-05-24",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.631065,
+    "lon": 129.363074,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 677
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4dea42db-5249-4896-a847-dab8bf7f8f28",
+   "name": "도도펫 애견호텔 & 놀이터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4dea42db-5249-4896-a847-dab8bf7f8f28",
+    "2aaec5ea-b8d9-4996-96a1-0b3d4e70bdb6"
+   ],
+   "names": [
+    "도도펫 애견호텔 & 놀이터",
+    "도도펫"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도도펫",
+    "match_step": 2,
+    "address": "울산광역시 동구 문재*길 *, *층 (방어동)",
+    "licensed_on": "2021-11-10",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.482989,
+    "lon": 129.417021,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 1197
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3c72f279-2527-40ad-b93d-20980051acd0",
+   "name": "등교하개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3c72f279-2527-40ad-b93d-20980051acd0"
+   ],
+   "names": [
+    "등교하개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "등교하개",
+    "match_step": 1,
+    "address": "울산광역시 남구 삼산로 ***, *층 (삼산동)",
+    "licensed_on": "2025-02-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.540215,
+    "lon": 129.342417,
+    "nearest_vet": {
+     "name": "울산 강일웅동물메디컬센터",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "da53bcd2-e9f5-408b-ab15-5ca50c0530a3",
+   "name": "멍그루",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "da53bcd2-e9f5-408b-ab15-5ca50c0530a3"
+   ],
+   "names": [
+    "멍그루"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그루",
+    "match_step": 1,
+    "address": "울산광역시 남구 꽃대나리로 **, *층 (달동)",
+    "licensed_on": "2025-02-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.53378,
+    "lon": 129.336797,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 986
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "68efe0e4-9238-4afb-b329-3ee8439b77ea",
+   "name": "멍동댕애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "68efe0e4-9238-4afb-b329-3ee8439b77ea"
+   ],
+   "names": [
+    "멍동댕애견유치원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍동댕유치원",
+    "match_step": 2,
+    "address": "울산광역시 남구 문수로***번길 *, 로비층 ***호 (신정동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.533261,
+    "lon": 129.296468,
+    "nearest_vet": {
+     "name": "옥동종합 동물병원",
+     "distance_m": 385
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2921e671-e661-480c-a04f-79519f0bb876",
+   "name": "멍몽드 애견 유치원 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2921e671-e661-480c-a04f-79519f0bb876"
+   ],
+   "names": [
+    "멍몽드 애견 유치원 호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍몽드 애견유치원·호텔",
+    "match_step": 1,
+    "address": "울산광역시 남구 번영로***번길 **, ***호 (달동)",
+    "licensed_on": "2023-11-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.539842,
+    "lon": 129.322971,
+    "nearest_vet": {
+     "name": "울산동물영상센터",
+     "distance_m": 251
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e30e1bf3-82fa-4c96-bf23-2ba50a0639c9",
+   "name": "멍클라쓰",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e30e1bf3-82fa-4c96-bf23-2ba50a0639c9"
+   ],
+   "names": [
+    "멍클라쓰"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍클라쓰",
+    "match_step": 1,
+    "address": "울산광역시 동구 해수욕장*길 ** (일산동)",
+    "licensed_on": "2021-03-11",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.492459,
+    "lon": 129.428407,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 277
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5317af54-9d15-441a-ac60-b42b4479ffe6",
+   "name": "멍타임 애견미용 애견호텔&놀이터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5317af54-9d15-441a-ac60-b42b4479ffe6"
+   ],
+   "names": [
+    "멍타임 애견미용 애견호텔&놀이터"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍타임",
+    "match_step": 2,
+    "address": "울산광역시 남구 왕생로 **, *층 (달동)",
+    "licensed_on": "2021-06-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.54039,
+    "lon": 129.330387,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "cbde3bbb-9c98-4da8-9238-8854477645f5",
+   "name": "멍탑방",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cbde3bbb-9c98-4da8-9238-8854477645f5"
+   ],
+   "names": [
+    "멍탑방"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍탑방",
+    "match_step": 1,
+    "address": "울산광역시 동구 방어진순환도로 ****, *층 (서부동)",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.539603,
+    "lon": 129.425924,
+    "nearest_vet": {
+     "name": "본심동물병원",
+     "distance_m": 1961
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e0fff067-fee6-4102-bb75-f5d27cd6265b",
+   "name": "멍트리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "e0fff067-fee6-4102-bb75-f5d27cd6265b",
+    "c98863c7-0671-446e-b6e2-d1e4b6364679"
+   ],
+   "names": [
+    "멍트리",
+    "멍트리 울산애견유치원·호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍트리 울산애견유치원 울산애견호텔",
+    "match_step": 4,
+    "address": "울산광역시 북구 박상진**로 *, 인터메디타워 *층 ***호 (송정동)",
+    "licensed_on": "2025-07-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.600313,
+    "lon": 129.363814,
+    "nearest_vet": {
+     "name": "울산 잘하는동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "97471276-199f-4eca-b424-5105eb91336c",
+   "name": "미유펫 울산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "97471276-199f-4eca-b424-5105eb91336c"
+   ],
+   "names": [
+    "미유펫 울산점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "울산 강아지분양 미유펫",
+    "match_step": 4,
+    "address": "울산광역시 남구 번영로**번길 **, *층 (달동)",
+    "licensed_on": "2025-02-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.531514,
+    "lon": 129.327431,
+    "nearest_vet": {
+     "name": "울산에스동물메디컬센터",
+     "distance_m": 594
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6a9daa14-bb32-4f70-94a0-3214d09081ce",
+   "name": "바나고펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6a9daa14-bb32-4f70-94a0-3214d09081ce"
+   ],
+   "names": [
+    "바나고펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바나고펫",
+    "match_step": 1,
+    "address": "울산광역시 울주군 범서읍 장검길 **-**",
+    "licensed_on": "2023-09-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.553413,
+    "lon": 129.252948,
+    "nearest_vet": {
+     "name": "봄날한방재활동물병원",
+     "distance_m": 680
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7bd0c6a7-c7e6-468d-83f1-13358966af86",
+   "name": "쉬어가개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7bd0c6a7-c7e6-468d-83f1-13358966af86"
+   ],
+   "names": [
+    "쉬어가개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쉬어가개",
+    "match_step": 1,
+    "address": "울산광역시 남구 달삼로*번길 *, *층 (달동)",
+    "licensed_on": "2018-04-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.534258,
+    "lon": 129.330239,
+    "nearest_vet": {
+     "name": "메디펫우리동물병원",
+     "distance_m": 540
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "82770c7d-aea6-4ac0-81fc-e81244b63a9a",
+   "name": "신운미애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "82770c7d-aea6-4ac0-81fc-e81244b63a9a"
+   ],
+   "names": [
+    "신운미애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "신운미 애견 미용실",
+    "match_step": 1,
+    "address": "울산광역시 남구 팔등로 **, *층 (신정동)",
+    "licensed_on": "2018-08-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0529002500",
+    "work_type": null,
+    "lat": 35.544765,
+    "lon": 129.309823,
+    "nearest_vet": {
+     "name": "권오성동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "b91e700b-026a-4167-aa6b-14927684a793",
+   "name": "애견포레스트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "b91e700b-026a-4167-aa6b-14927684a793"
+   ],
+   "names": [
+    "애견포레스트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견 포레스트",
+    "match_step": 4,
+    "address": "울산광역시 북구 상연암길 **-*, 순하우스 ***호 (연암동)",
+    "licensed_on": "2026-06-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.578732,
+    "lon": 129.373734,
+    "nearest_vet": {
+     "name": "화봉GL동물병원",
+     "distance_m": 1611
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0b256249-0a11-4568-9c37-0ad0ebbaabd3",
+   "name": "어멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "0b256249-0a11-4568-9c37-0ad0ebbaabd3",
+    "c7155488-3da1-4603-b290-32c77cf173ca"
+   ],
+   "names": [
+    "어멍",
+    "어멍 애견유치원"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어멍 애견유치원 애견미용 애견호텔 울산",
+    "match_step": 4,
+    "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.554092,
+    "lon": 129.309496,
+    "nearest_vet": {
+     "name": "닥터강동물병원",
+     "distance_m": 115
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "57911b70-ff20-451e-b313-e42ea7a9dad6",
+   "name": "장수멍냥",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "57911b70-ff20-451e-b313-e42ea7a9dad6"
+   ],
+   "names": [
+    "장수멍냥"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "장수멍냥",
+    "match_step": 1,
+    "address": "울산광역시 북구 호계로 ***-*, *층 (신천동)",
+    "licensed_on": "2022-07-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.63608,
+    "lon": 129.347876,
+    "nearest_vet": {
+     "name": "호계동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7f9fa159-f532-4335-ab23-769b10756b30",
+   "name": "캐슬 애견호텔 애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "7f9fa159-f532-4335-ab23-769b10756b30",
+    "5076af6b-c040-4a3f-af7a-63d95b0fd582"
+   ],
+   "names": [
+    "캐슬 애견호텔 애견유치원",
+    "캐슬"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "캐슬앤제이펫살롱",
+    "match_step": 4,
+    "address": "울산광역시 남구 왕생로**번길 **-*, *층 (달동)",
+    "licensed_on": "2020-10-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0522568737",
+    "work_type": null,
+    "lat": 35.541497,
+    "lon": 129.332866,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 243
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "04c72f7e-5d3c-4c1f-84d1-551fd4b5cd51",
+   "name": "케어메이트 애견유치원·호텔·미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "04c72f7e-5d3c-4c1f-84d1-551fd4b5cd51"
+   ],
+   "names": [
+    "케어메이트 애견유치원·호텔·미용"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "케어메이트",
+    "match_step": 2,
+    "address": "울산광역시 남구 돋질로***번길 **, *층, *층 (삼산동)",
+    "licensed_on": "2021-04-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.542939,
+    "lon": 129.337753,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 139
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ea83b78d-26fe-44f6-add2-d4db48754d2f",
+   "name": "프로네앞마당",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ea83b78d-26fe-44f6-add2-d4db48754d2f"
+   ],
+   "names": [
+    "프로네앞마당"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프로네앞마당",
+    "match_step": 1,
+    "address": "울산광역시 남구 달삼로**번길 **, *층 (달동)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0522113164",
+    "work_type": null,
+    "lat": 35.535407,
+    "lon": 129.338704,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 783
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ed5fbc5f-9fba-4f22-8d00-443ba612e449",
+   "name": "하울리데이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ed5fbc5f-9fba-4f22-8d00-443ba612e449"
+   ],
+   "names": [
+    "하울리데이"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하울리데이",
+    "match_step": 1,
+    "address": "울산광역시 북구 매곡로 *** (매곡동)",
+    "licensed_on": "2025-03-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.645292,
+    "lon": 129.357749,
+    "nearest_vet": {
+     "name": "울산착한동물병원",
+     "distance_m": 766
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "2fb9ea49-d81e-4a4d-a863-35554ea4ed66",
+   "name": "핫도그애견유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2fb9ea49-d81e-4a4d-a863-35554ea4ed66"
+   ],
+   "names": [
+    "핫도그애견유치원"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "핫도그 반려견 유치원",
+    "match_step": 2,
+    "address": "울산광역시 남구 달삼로**번길 **-*, *층 (삼산동)",
+    "licensed_on": "2024-08-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.537709,
+    "lon": 129.336919,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 564
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b0b57464-9584-42c9-b048-9a5f3c760130",
+   "name": "휴독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b0b57464-9584-42c9-b048-9a5f3c760130"
+   ],
+   "names": [
+    "휴독"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "휴독",
+    "match_step": 1,
+    "address": "울산광역시 울주군 두동면 이전장성길 ***",
+    "licensed_on": "2020-03-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0522466515",
+    "work_type": null,
+    "lat": 35.644236,
+    "lon": 129.224357,
+    "nearest_vet": {
+     "name": "언양동물병원",
+     "distance_m": 6778
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a52d9617-9dd9-4fdf-9520-463095f84e52",
+   "name": "단테애견호텔&카페",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a52d9617-9dd9-4fdf-9520-463095f84e52"
+   ],
+   "names": [
+    "단테애견호텔&카페"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "단테",
+    "match_step": 2,
+    "address": "울산광역시 남구 팔등로 ***, *층 (신정동)",
+    "licensed_on": "2018-05-30",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-01-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.54654,
+    "lon": 129.318031,
+    "nearest_vet": {
+     "name": "권오성동물병원",
+     "distance_m": 717
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "60aaaaa8-5e4d-4d80-9798-d43599cd10a1",
+   "name": "도그하우스",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "60aaaaa8-5e4d-4d80-9798-d43599cd10a1"
+   ],
+   "names": [
+    "도그하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그하우스",
+    "match_step": 1,
+    "address": "울산광역시 남구 신남로 **, *층 (신정동)",
+    "licensed_on": "2018-05-04",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-19",
+    "phone": "0522277788",
+    "work_type": null,
+    "lat": 35.526247,
+    "lon": 129.313977,
+    "nearest_vet": {
+     "name": "수정동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "90508e4f-edc9-4d85-9a42-0c19486afd2e",
+   "name": "낫스탠다드호텔 울산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "90508e4f-edc9-4d85-9a42-0c19486afd2e"
+   ],
+   "names": [
+    "낫스탠다드호텔 울산"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "낫스탠다드호텔"
+    ],
+    "matches": 1,
+    "address": "울산광역시 중구 옥골샘1길 16 (학산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b490507c-b44c-4e99-af70-599ad09e2371",
+   "name": "롯데시티호텔 울산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "b490507c-b44c-4e99-af70-599ad09e2371"
+   ],
+   "names": [
+    "롯데시티호텔 울산"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔롯데 롯데시티호텔울산"
+    ],
+    "matches": 2,
+    "address": "울산광역시 남구 삼산로 204 (달동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ab08ced1-d196-4b78-81b7-c8217a55b176",
+   "name": "롯데호텔 울산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ab08ced1-d196-4b78-81b7-c8217a55b176"
+   ],
+   "names": [
+    "롯데호텔 울산"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "롯데호텔울산"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 삼산로 282 (삼산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bd59a3b3-8be9-4d21-9fb8-29bd6d721572",
+   "name": "머큐어 앰배서더 울산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "bd59a3b3-8be9-4d21-9fb8-29bd6d721572"
+   ],
+   "names": [
+    "머큐어 앰배서더 울산"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "머큐어 앰배서더 호텔 울산"
+    ],
+    "matches": 2,
+    "address": "울산광역시 북구 강동산하2로 7 (산하동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "bd6db614-81aa-4391-9909-e876b55c0c6f",
+   "name": "메르시펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "bd6db614-81aa-4391-9909-e876b55c0c6f"
+   ],
+   "names": [
+    "메르시펜션"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "메르시 펜션"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 상북면 삽재로 39, 나,마동"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d7d0131d-8aed-43ee-bd6d-b6ed1d675002",
+   "name": "베니스호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "d7d0131d-8aed-43ee-bd6d-b6ed1d675002"
+   ],
+   "names": [
+    "베니스호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업",
+     "숙박업"
+    ],
+    "names": [
+     "베니스 모텔",
+     "베니스모텔",
+     "베니스민박"
+    ],
+    "matches": 3,
+    "address": "울산광역시 중구 반구정11길 7 (반구동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6905d766-b1f0-49fd-add1-79ea843dadeb",
+   "name": "스타즈 호텔 울산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "6905d766-b1f0-49fd-add1-79ea843dadeb"
+   ],
+   "names": [
+    "스타즈 호텔 울산"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "스타즈호텔울산"
+    ],
+    "matches": 2,
+    "address": "울산광역시 남구 남중로 65, 지하3~지상1, 지상3~20층 (삼산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5854eeb4-ef04-4b6a-a30e-4628391fac8e",
+   "name": "신라스테이 울산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5854eeb4-ef04-4b6a-a30e-4628391fac8e"
+   ],
+   "names": [
+    "신라스테이 울산"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "신라스테이 울산"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 삼산로 200, 1층, 3~20층 (달동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0ea2a3ec-8530-4222-a5f7-c89ee241a61f",
+   "name": "울산 바담풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "0ea2a3ec-8530-4222-a5f7-c89ee241a61f"
+   ],
+   "names": [
+    "울산 바담풀빌라"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "바담풀빌라"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 서생면 평동길 29-2"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6fd4274f-59f7-40f7-ab78-e6db6fd62c07",
+   "name": "울산 삼산 호텔 치즈",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "6fd4274f-59f7-40f7-ab78-e6db6fd62c07"
+   ],
+   "names": [
+    "울산 삼산 호텔 치즈"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔치즈삼산점"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 정동로76번길 8 (삼산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "35554da0-ff7e-44c3-82b7-acd2db22f28e",
+   "name": "울산 오션블리스 풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "35554da0-ff7e-44c3-82b7-acd2db22f28e"
+   ],
+   "names": [
+    "울산 오션블리스 풀빌라"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "오션블리스 1",
+     "오션블리스 2"
+    ],
+    "matches": 2,
+    "address": "울산광역시 울주군 서생면 당물길 33-25"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5b9766c9-09c6-4950-9c46-cc1040d47be7",
+   "name": "울산 클럽33풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5b9766c9-09c6-4950-9c46-cc1040d47be7"
+   ],
+   "names": [
+    "울산 클럽33풀빌라"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "클럽33"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 상북면 삽재로 279-15"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2a606285-9194-4b39-82ee-94b265f369f3",
+   "name": "울산 호텔 701 풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2a606285-9194-4b39-82ee-94b265f369f3"
+   ],
+   "names": [
+    "울산 호텔 701 풀빌라"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔701풀빌라"
+    ],
+    "matches": 1,
+    "address": "울산광역시 동구 해수욕장8길 12, 2~4층 (일산동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "54eaf941-37bb-467b-a0a1-4b9ad150a6a8",
+   "name": "울산(배내골) 리베펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "54eaf941-37bb-467b-a0a1-4b9ad150a6a8"
+   ],
+   "names": [
+    "울산(배내골) 리베펜션"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "리베"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 상북면 배내로 1224"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "42566c98-8343-41bf-b4e9-54b221913530",
+   "name": "호텔 반디",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "42566c98-8343-41bf-b4e9-54b221913530"
+   ],
+   "names": [
+    "호텔 반디"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "반디호텔"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 봉월로8번길 54 (신정동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "b0b57464-9584-42c9-b048-9a5f3c760130",
+   "name": "휴독",
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "휴독",
+    "match_step": 1,
+    "address": "울산광역시 울주군 두동면 이전장성길 ***",
+    "licensed_on": "2020-03-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0522466515",
+    "work_type": null,
+    "lat": 35.644236,
+    "lon": 129.224357,
+    "nearest_vet": {
+     "name": "언양동물병원",
+     "distance_m": 6778
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 휴독: 좁은 케이지가 아닌 전원주택형 환경과 천연 잔디 운동장을 갖춘 곳으로, 전 직원이 반려동물 관련 자격증을 보유하고 있으며 24시간 상주하며 돌봅니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견도 이용 가능하며 유선 상담을 통해 아이의 성향과 호텔 경험 여부를 꼼꼼히 확인 후 예약을 진행합니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "* **추천 대상:** 24시간 상주 케어가 이루어지며, 자연 속에서 뛰어놀거나 답답한 실내 공간을 싫어하는 반려견에게 좋습니다."
+    }
+   ]
+  },
+  {
+   "id": "57911b70-ff20-451e-b313-e42ea7a9dad6",
+   "name": "장수멍냥",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "장수멍냥",
+    "match_step": 1,
+    "address": "울산광역시 북구 호계로 ***-*, *층 (신천동)",
+    "licensed_on": "2022-07-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.63608,
+    "lon": 129.347876,
+    "nearest_vet": {
+     "name": "호계동물병원",
+     "distance_m": 93
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "90508e4f-edc9-4d85-9a42-0c19486afd2e",
+   "name": "낫스탠다드호텔 울산",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "낫스탠다드호텔"
+    ],
+    "matches": 1,
+    "address": "울산광역시 중구 옥골샘1길 16 (학산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0c301232-979f-41ed-bf21-012163032030",
+   "name": "놀러오개 애견유치원 애견호텔 울산동구점",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 울산동구점",
+    "match_step": 1,
+    "address": "울산광역시 동구 등대로 **, ***호 (방어동)",
+    "licensed_on": "2025-04-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.491924,
+    "lon": 129.427577,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0b256249-0a11-4568-9c37-0ad0ebbaabd3",
+   "name": "어멍",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어멍 애견유치원 애견미용 애견호텔 울산",
+    "match_step": 4,
+    "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.554092,
+    "lon": 129.309496,
+    "nearest_vet": {
+     "name": "닥터강동물병원",
+     "distance_m": 115
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "04c72f7e-5d3c-4c1f-84d1-551fd4b5cd51",
+   "name": "케어메이트 애견유치원·호텔·미용",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "케어메이트",
+    "match_step": 2,
+    "address": "울산광역시 남구 돋질로***번길 **, *층, *층 (삼산동)",
+    "licensed_on": "2021-04-01",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.542939,
+    "lon": 129.337753,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 139
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4dea42db-5249-4896-a847-dab8bf7f8f28",
+   "name": "도도펫 애견호텔 & 놀이터",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도도펫",
+    "match_step": 2,
+    "address": "울산광역시 동구 문재*길 *, *층 (방어동)",
+    "licensed_on": "2021-11-10",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.482989,
+    "lon": 129.417021,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 1197
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b490507c-b44c-4e99-af70-599ad09e2371",
+   "name": "롯데시티호텔 울산",
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "(주)호텔롯데 롯데시티호텔울산"
+    ],
+    "matches": 2,
+    "address": "울산광역시 남구 삼산로 204 (달동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c9487ee-ff7f-4fa1-96aa-30de2cc5a848",
+   "name": "울산 바다소풍 애견펜션",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7f9fa159-f532-4335-ab23-769b10756b30",
+   "name": "캐슬 애견호텔 애견유치원",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "캐슬앤제이펫살롱",
+    "match_step": 4,
+    "address": "울산광역시 남구 왕생로**번길 **-*, *층 (달동)",
+    "licensed_on": "2020-10-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0522568737",
+    "work_type": null,
+    "lat": 35.541497,
+    "lon": 129.332866,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 243
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a2c00265-dc7e-4443-9a9c-8cfd24c688b0",
+   "name": "같이놀레오",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "같이놀레오",
+    "match_step": 1,
+    "address": "울산광역시 북구 화암*길 **, 트리움오션뷰 ***호 (산하동)",
+    "licensed_on": "2021-05-17",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.633742,
+    "lon": 129.440181,
+    "nearest_vet": {
+     "name": "울산착한동물병원",
+     "distance_m": 7126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "업체 안내상 24시간 매니저 상주 여부도 함께 확인해 보세요."
+    },
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "남구 달동의 **멍그루**는 24시간 운영으로 표시돼 있고, 북구 산하동의 **같이놀레오**는 일반 예약으로 이용할 수 있어요."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "네이버 리뷰가 공개되어 있고, 안내된 24시간 호텔링 요금은 **0~4.9kg 3만5천 원, 5~9.9kg 4만 원, 10~15kg 4만5천 원**이에요."
+    }
+   ]
+  },
+  {
+   "id": "54eaf941-37bb-467b-a0a1-4b9ad150a6a8",
+   "name": "울산(배내골) 리베펜션",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "리베"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 상북면 배내로 1224"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5317af54-9d15-441a-ac60-b42b4479ffe6",
+   "name": "멍타임 애견미용 애견호텔&놀이터",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍타임",
+    "match_step": 2,
+    "address": "울산광역시 남구 왕생로 **, *층 (달동)",
+    "licensed_on": "2021-06-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.54039,
+    "lon": 129.330387,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ed5fbc5f-9fba-4f22-8d00-443ba612e449",
+   "name": "하울리데이",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하울리데이",
+    "match_step": 1,
+    "address": "울산광역시 북구 매곡로 *** (매곡동)",
+    "licensed_on": "2025-03-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.645292,
+    "lon": 129.357749,
+    "nearest_vet": {
+     "name": "울산착한동물병원",
+     "distance_m": 766
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2a606285-9194-4b39-82ee-94b265f369f3",
+   "name": "울산 호텔 701 풀빌라",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔701풀빌라"
+    ],
+    "matches": 1,
+    "address": "울산광역시 동구 해수욕장8길 12, 2~4층 (일산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "35554da0-ff7e-44c3-82b7-acd2db22f28e",
+   "name": "울산 오션블리스 풀빌라",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "오션블리스 1",
+     "오션블리스 2"
+    ],
+    "matches": 2,
+    "address": "울산광역시 울주군 서생면 당물길 33-25"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 울산 오션블리스 풀빌라 | 동해 바다를 품은 프라이빗 숙소, 대형견 가능 | 울산 울주군 |"
+    }
+   ]
+  },
+  {
+   "id": "2921e671-e661-480c-a04f-79519f0bb876",
+   "name": "멍몽드 애견 유치원 호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍몽드 애견유치원·호텔",
+    "match_step": 1,
+    "address": "울산광역시 남구 번영로***번길 **, ***호 (달동)",
+    "licensed_on": "2023-11-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.539842,
+    "lon": 129.322971,
+    "nearest_vet": {
+     "name": "울산동물영상센터",
+     "distance_m": 251
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bd6db614-81aa-4391-9909-e876b55c0c6f",
+   "name": "메르시펜션",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "메르시 펜션"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 상북면 삽재로 39, 나,마동"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ab08ced1-d196-4b78-81b7-c8217a55b176",
+   "name": "롯데호텔 울산",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업"
+    ],
+    "names": [
+     "롯데호텔울산"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 삼산로 282 (삼산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bd59a3b3-8be9-4d21-9fb8-29bd6d721572",
+   "name": "머큐어 앰배서더 울산",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "머큐어 앰배서더 호텔 울산"
+    ],
+    "matches": 2,
+    "address": "울산광역시 북구 강동산하2로 7 (산하동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "da53bcd2-e9f5-408b-ab15-5ca50c0530a3",
+   "name": "멍그루",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍그루",
+    "match_step": 1,
+    "address": "울산광역시 남구 꽃대나리로 **, *층 (달동)",
+    "licensed_on": "2025-02-11",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.53378,
+    "lon": 129.336797,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 986
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "남구 달동의 **멍그루**는 24시간 운영으로 표시돼 있고, 북구 산하동의 **같이놀레오**는 일반 예약으로 이용할 수 있어요."
+    }
+   ]
+  },
+  {
+   "id": "7bd0c6a7-c7e6-468d-83f1-13358966af86",
+   "name": "쉬어가개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쉬어가개",
+    "match_step": 1,
+    "address": "울산광역시 남구 달삼로*번길 *, *층 (달동)",
+    "licensed_on": "2018-04-12",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.534258,
+    "lon": 129.330239,
+    "nearest_vet": {
+     "name": "메디펫우리동물병원",
+     "distance_m": 540
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "다른 강아지와 함께 자거나 밥 먹는 것에 예민한 아이, 남구 도심권 픽업/드롭이 편한 보호자."
+    }
+   ]
+  },
+  {
+   "id": "5854eeb4-ef04-4b6a-a30e-4628391fac8e",
+   "name": "신라스테이 울산",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "신라스테이 울산"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 삼산로 200, 1층, 3~20층 (달동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5b9766c9-09c6-4950-9c46-cc1040d47be7",
+   "name": "울산 클럽33풀빌라",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "클럽33"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 상북면 삽재로 279-15"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "42566c98-8343-41bf-b4e9-54b221913530",
+   "name": "호텔 반디",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "반디호텔"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 봉월로8번길 54 (신정동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a52d9617-9dd9-4fdf-9520-463095f84e52",
+   "name": "단테애견호텔&카페",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "단테",
+    "match_step": 2,
+    "address": "울산광역시 남구 팔등로 ***, *층 (신정동)",
+    "licensed_on": "2018-05-30",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2023-01-26",
+    "phone": null,
+    "work_type": null,
+    "lat": 35.54654,
+    "lon": 129.318031,
+    "nearest_vet": {
+     "name": "권오성동물병원",
+     "distance_m": 717
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "- 번개장터에 올라온 업체 게시글에는 남구 대학로 인근에서 24시간운영을 내세우는 애견호텔이 소개되어 있습니다."
+    }
+   ],
+   "location_check": "answer"
+  },
+  {
+   "id": "8391e493-f414-4f6f-bcf0-a6dcb12ca53a",
+   "name": "댕댕댕 멍치원",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕댕댕 멍치원",
+    "match_step": 1,
+    "address": "울산광역시 동구 동진*길 * (방어동)",
+    "licensed_on": "2022-08-31",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.487639,
+    "lon": 129.425858,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 336
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cbde3bbb-9c98-4da8-9238-8854477645f5",
+   "name": "멍탑방",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍탑방",
+    "match_step": 1,
+    "address": "울산광역시 동구 방어진순환도로 ****, *층 (서부동)",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.539603,
+    "lon": 129.425924,
+    "nearest_vet": {
+     "name": "본심동물병원",
+     "distance_m": 1961
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e0fff067-fee6-4102-bb75-f5d27cd6265b",
+   "name": "멍트리",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍트리 울산애견유치원 울산애견호텔",
+    "match_step": 4,
+    "address": "울산광역시 북구 박상진**로 *, 인터메디타워 *층 ***호 (송정동)",
+    "licensed_on": "2025-07-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.600313,
+    "lon": 129.363814,
+    "nearest_vet": {
+     "name": "울산 잘하는동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6905d766-b1f0-49fd-add1-79ea843dadeb",
+   "name": "스타즈 호텔 울산",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "스타즈호텔울산"
+    ],
+    "matches": 2,
+    "address": "울산광역시 남구 남중로 65, 지하3~지상1, 지상3~20층 (삼산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "13fa5794-b364-4572-bfd7-4e3d022c047d",
+   "name": "펫살롱JJ",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "26b1d24e-0128-42c8-8490-bed5a8cb2b80",
+   "name": "댕즈",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕즈",
+    "match_step": 1,
+    "address": "울산광역시 북구 당수골**길 ** (호계동)",
+    "licensed_on": "2021-05-24",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.631065,
+    "lon": 129.363074,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 677
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e30e1bf3-82fa-4c96-bf23-2ba50a0639c9",
+   "name": "멍클라쓰",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍클라쓰",
+    "match_step": 1,
+    "address": "울산광역시 동구 해수욕장*길 ** (일산동)",
+    "licensed_on": "2021-03-11",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.492459,
+    "lon": 129.428407,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 277
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "97471276-199f-4eca-b424-5105eb91336c",
+   "name": "미유펫 울산점",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "울산 강아지분양 미유펫",
+    "match_step": 4,
+    "address": "울산광역시 남구 번영로**번길 **, *층 (달동)",
+    "licensed_on": "2025-02-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.531514,
+    "lon": 129.327431,
+    "nearest_vet": {
+     "name": "울산에스동물메디컬센터",
+     "distance_m": 594
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2fb9ea49-d81e-4a4d-a863-35554ea4ed66",
+   "name": "핫도그애견유치원",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "핫도그 반려견 유치원",
+    "match_step": 2,
+    "address": "울산광역시 남구 달삼로**번길 **-*, *층 (삼산동)",
+    "licensed_on": "2024-08-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.537709,
+    "lon": 129.336919,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 564
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "10kg 이하 소형견 대상이고, 업체는 호텔링 중 **24시간 상주·사진/영상 전송**을 안내하고 있어요."
+    }
+   ]
+  },
+  {
+   "id": "604a83db-ae86-43b3-97b4-0b2dfc7e2568",
+   "name": "호텔현대 바이 라한",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ec3906b3-756f-450e-bb76-70e315d4151c",
+   "name": "가정애견호텔유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0db8d93a-a030-4432-a338-51a51c79454b",
+   "name": "개린이세상",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개린이세상",
+    "match_step": 1,
+    "address": "울산광역시 남구 삼산중로***번길 **, *층 (삼산동)",
+    "licensed_on": "2022-06-09",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.544444,
+    "lon": 129.332325,
+    "nearest_vet": {
+     "name": "숲동물병원",
+     "distance_m": 212
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "426298ea-7fd0-4660-91d0-6dfc04c14b81",
+   "name": "놀러오개 (울산 동구점 등)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 울산동구점",
+    "match_step": 2,
+    "address": "울산광역시 동구 등대로 **, ***호 (방어동)",
+    "licensed_on": "2025-04-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.491924,
+    "lon": 129.427577,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b5b9090-0085-4a2c-bd4c-e69017b61ebe",
+   "name": "놀러오개 애견유치원 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀러오개 애견유치원 애견호텔 울산동구점",
+    "match_step": 1,
+    "address": "울산광역시 동구 등대로 **, ***호 (방어동)",
+    "licensed_on": "2025-04-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.491924,
+    "lon": 129.427577,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 183
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e80aa638-ac34-4a84-9bfa-f229897c72e0",
+   "name": "다온멍스쿨",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다온멍스쿨",
+    "match_step": 1,
+    "address": "울산광역시 남구 화합로 ***, *층 (삼산동)",
+    "licensed_on": "2022-09-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.540774,
+    "lon": 129.339621,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "971f18a6-d428-4072-8adb-74dbc2e7a102",
+   "name": "다온멍스쿨 애견유치원 & 24시 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다온멍스쿨",
+    "match_step": 4,
+    "address": "울산광역시 남구 화합로 ***, *층 (삼산동)",
+    "licensed_on": "2022-09-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.540774,
+    "lon": 129.339621,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 191
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a9f7832-1192-4259-826a-e8e70033a607",
+   "name": "댕바이댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e3a5c427-9110-4fb4-aff0-1abd04be5b58",
+   "name": "도그스파 & 펫호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [
+    {
+     "name": "도그파우",
+     "address": "울산광역시 중구 백양로 **(성안동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "도그라움",
+     "address": "울산광역시 중구 종가**길 *-**, ***호 (장현동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "도그 포레스트",
+     "address": "울산광역시 남구 삼산로***번길 *, 도그 포레스트 (달동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "도그185 호텔&놀이방",
+     "address": "울산광역시 남구 수암로 ***, *층 (야음동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    },
+    {
+     "name": "도그185",
+     "address": "울산광역시 남구 수암로 ***, *층 (야음동)",
+     "open": true,
+     "status": "정상",
+     "closed_on": null
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "60aaaaa8-5e4d-4d80-9798-d43599cd10a1",
+   "name": "도그하우스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도그하우스",
+    "match_step": 1,
+    "address": "울산광역시 남구 신남로 **, *층 (신정동)",
+    "licensed_on": "2018-05-04",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2022-12-19",
+    "phone": "0522277788",
+    "work_type": null,
+    "lat": 35.526247,
+    "lon": 129.313977,
+    "nearest_vet": {
+     "name": "수정동물병원",
+     "distance_m": 495
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "2aaec5ea-b8d9-4996-96a1-0b3d4e70bdb6",
+   "name": "도도펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "도도펫",
+    "match_step": 1,
+    "address": "울산광역시 동구 문재*길 *, *층 (방어동)",
+    "licensed_on": "2021-11-10",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.482989,
+    "lon": 129.417021,
+    "nearest_vet": {
+     "name": "방어진 행복한 동물병원",
+     "distance_m": 1197
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c72f279-2527-40ad-b93d-20980051acd0",
+   "name": "등교하개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "등교하개",
+    "match_step": 1,
+    "address": "울산광역시 남구 삼산로 ***, *층 (삼산동)",
+    "licensed_on": "2025-02-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.540215,
+    "lon": 129.342417,
+    "nearest_vet": {
+     "name": "울산 강일웅동물메디컬센터",
+     "distance_m": 346
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "68efe0e4-9238-4afb-b329-3ee8439b77ea",
+   "name": "멍동댕애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍동댕유치원",
+    "match_step": 2,
+    "address": "울산광역시 남구 문수로***번길 *, 로비층 ***호 (신정동)",
+    "licensed_on": "2023-04-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.533261,
+    "lon": 129.296468,
+    "nearest_vet": {
+     "name": "옥동종합 동물병원",
+     "distance_m": 385
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c98863c7-0671-446e-b6e2-d1e4b6364679",
+   "name": "멍트리 울산애견유치원·호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍트리 울산애견유치원 울산애견호텔",
+    "match_step": 4,
+    "address": "울산광역시 북구 박상진**로 *, 인터메디타워 *층 ***호 (송정동)",
+    "licensed_on": "2025-07-25",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.600313,
+    "lon": 129.363814,
+    "nearest_vet": {
+     "name": "울산 잘하는동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6a9daa14-bb32-4f70-94a0-3214d09081ce",
+   "name": "바나고펫",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바나고펫",
+    "match_step": 1,
+    "address": "울산광역시 울주군 범서읍 장검길 **-**",
+    "licensed_on": "2023-09-25",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.553413,
+    "lon": 129.252948,
+    "nearest_vet": {
+     "name": "봄날한방재활동물병원",
+     "distance_m": 680
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d7d0131d-8aed-43ee-bd6d-b6ed1d675002",
+   "name": "베니스호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업",
+     "숙박업"
+    ],
+    "names": [
+     "베니스 모텔",
+     "베니스모텔",
+     "베니스민박"
+    ],
+    "matches": 3,
+    "address": "울산광역시 중구 반구정11길 7 (반구동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "82770c7d-aea6-4ac0-81fc-e81244b63a9a",
+   "name": "신운미애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "신운미 애견 미용실",
+    "match_step": 1,
+    "address": "울산광역시 남구 팔등로 **, *층 (신정동)",
+    "licensed_on": "2018-08-21",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0529002500",
+    "work_type": null,
+    "lat": 35.544765,
+    "lon": 129.309823,
+    "nearest_vet": {
+     "name": "권오성동물병원",
+     "distance_m": 126
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a830b840-66a9-4d16-b03e-a87d7dd3faef",
+   "name": "썸바디독스",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b91e700b-026a-4167-aa6b-14927684a793",
+   "name": "애견포레스트",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견 포레스트",
+    "match_step": 4,
+    "address": "울산광역시 북구 상연암길 **-*, 순하우스 ***호 (연암동)",
+    "licensed_on": "2026-06-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.578732,
+    "lon": 129.373734,
+    "nearest_vet": {
+     "name": "화봉GL동물병원",
+     "distance_m": 1611
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6f4b187b-c6ce-472b-8f61-40cd8c8cae1f",
+   "name": "애쉬튼 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c7155488-3da1-4603-b290-32c77cf173ca",
+   "name": "어멍 애견유치원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "어멍 애견유치원 애견미용 애견호텔 울산",
+    "match_step": 4,
+    "address": "울산광역시 중구 당산*길 *, *층 (우정동)",
+    "licensed_on": "2025-04-28",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.554092,
+    "lon": 129.309496,
+    "nearest_vet": {
+     "name": "닥터강동물병원",
+     "distance_m": 115
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0ea2a3ec-8530-4222-a5f7-c89ee241a61f",
+   "name": "울산 바담풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "바담풀빌라"
+    ],
+    "matches": 1,
+    "address": "울산광역시 울주군 서생면 평동길 29-2"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6fd4274f-59f7-40f7-ab78-e6db6fd62c07",
+   "name": "울산 삼산 호텔 치즈",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "호텔치즈삼산점"
+    ],
+    "matches": 1,
+    "address": "울산광역시 남구 정동로76번길 8 (삼산동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5076af6b-c040-4a3f-af7a-63d95b0fd582",
+   "name": "캐슬",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "캐슬앤제이펫살롱",
+    "match_step": 4,
+    "address": "울산광역시 남구 왕생로**번길 **-*, *층 (달동)",
+    "licensed_on": "2020-10-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0522568737",
+    "work_type": null,
+    "lat": 35.541497,
+    "lon": 129.332866,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 243
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2cc598c2-b7bd-4d5c-bffd-431e996ffdb3",
+   "name": "코모네 애견유치원 & 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ea83b78d-26fe-44f6-add2-d4db48754d2f",
+   "name": "프로네앞마당",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프로네앞마당",
+    "match_step": 1,
+    "address": "울산광역시 남구 달삼로**번길 **, *층 (달동)",
+    "licensed_on": "2021-07-07",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0522113164",
+    "work_type": null,
+    "lat": 35.535407,
+    "lon": 129.338704,
+    "nearest_vet": {
+     "name": "아너스 동물병원",
+     "distance_m": 783
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

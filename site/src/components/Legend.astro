@@ -1,0 +1,20 @@
+---
+// 목줄 막대의 칸 이름과 수
+import type { Counts, PlaceCounts } from '../lib/data.ts';
+import { strapParts } from '../lib/view.ts';
+
+interface Props { counts: Counts; places: PlaceCounts }
+const { counts, places } = Astro.props;
+---
+<ul>
+  {strapParts(counts, places).map((p) => <li class={p.key}>{p.label} <b>{p.text}</b></li>)}
+</ul>
+
+<style>
+  li { display: flex; align-items: center; gap: .5em; padding-block: .15rem; }
+  li::before { content: ''; flex: none; width: 1.5em; height: .8em; border-radius: 3px; background: var(--c); }
+  b { margin-left: .1em; }
+  .ok { --c: var(--strap); }
+  .lodging { --c: var(--tongue); }
+  .rest { --c: #9db5aa; }
+</style>

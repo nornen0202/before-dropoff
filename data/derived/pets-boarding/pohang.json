@@ -1,0 +1,3428 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "pohang",
+  "name": "포항시",
+  "address_prefixes": [
+   "경상북도 포항시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--pohang",
+  "text": "포항 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 59,
+  "registered_open": 23,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "not_in_ledger": 34,
+  "ambiguous": 2,
+  "not_in_ledger_detail": {
+   "human_lodging": 24,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 10
+  },
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 2,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 2,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 20,
+  "registered_not_open": 0,
+  "other_pet_license": 0,
+  "human_lodging": 21,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 0,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 2,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 23,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 24,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 4,
+  "cut": 2,
+  "link": 2,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "계약서": 0,
+  "CCTV": 1
+ },
+ "places": [
+  {
+   "id": "6b8593ad-bd6d-44bf-9f4d-7be40e3ce8f7",
+   "name": "개왕마마",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6b8593ad-bd6d-44bf-9f4d-7be40e3ce8f7"
+   ],
+   "names": [
+    "개왕마마"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개왕마마",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 천마로 **, *층 (양덕동)",
+    "licensed_on": "2023-05-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542321322",
+    "work_type": null,
+    "lat": 36.078912,
+    "lon": 129.396611,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 634
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4deeee68-ab05-48a4-a3fe-187b53a90ef6",
+   "name": "놀다가개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4deeee68-ab05-48a4-a3fe-187b53a90ef6"
+   ],
+   "names": [
+    "놀다가개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀다가개",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 연일읍 연지로**번길 *-**",
+    "licensed_on": "2024-10-24",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.026732,
+    "lon": 129.306166,
+    "nearest_vet": {
+     "name": "돌담 동물의료센터",
+     "distance_m": 2541
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "160abd48-c66b-47d3-9636-db1515124a14",
+   "name": "다올애견유치원&호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "160abd48-c66b-47d3-9636-db1515124a14",
+    "14ccc939-3c0f-4b31-a325-8f00f8b140f7",
+    "41315d9b-c886-4df8-842e-45634cf3967c"
+   ],
+   "names": [
+    "다올애견유치원&호텔",
+    "다올 애견 유치원",
+    "다올"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다올",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 흥해읍 신덕로 **-**, *층",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.089734,
+    "lon": 129.407399,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 955
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "194478bf-a50f-45e9-ab96-b886cf25a88a",
+   "name": "댕토피아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "194478bf-a50f-45e9-ab96-b886cf25a88a"
+   ],
+   "names": [
+    "댕토피아"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕토피아",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 오천읍 해병로 ***-**, *층",
+    "licensed_on": "2025-04-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.960603,
+    "lon": 129.410256,
+    "nearest_vet": {
+     "name": "굿모닝동물병원",
+     "distance_m": 730
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "02a147fe-c3f2-4183-a58a-d744bd2dbad7",
+   "name": "리버독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "02a147fe-c3f2-4183-a58a-d744bd2dbad7"
+   ],
+   "names": [
+    "리버독"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "리버독",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 흥해읍 초곡지구로***번길 **-*",
+    "licensed_on": "2021-10-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.092675,
+    "lon": 129.333093,
+    "nearest_vet": {
+     "name": "초곡나무동물병원",
+     "distance_m": 601
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "33807234-a999-4575-9fca-f1578d1a7677",
+   "name": "마마독스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "33807234-a999-4575-9fca-f1578d1a7677"
+   ],
+   "names": [
+    "마마독스"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마마독스 애견호텔",
+    "match_step": 2,
+    "address": "경상북도 포항시 남구 축항로 **-*, *,*층 (해도동)",
+    "licensed_on": "2019-07-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.028767,
+    "lon": 129.371149,
+    "nearest_vet": {
+     "name": "풍지동물병원",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "d93538f8-5af8-47a3-b470-0082bdfa9870",
+   "name": "멍뭉펫 유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d93538f8-5af8-47a3-b470-0082bdfa9870"
+   ],
+   "names": [
+    "멍뭉펫 유치원"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍뭉펫",
+    "match_step": 2,
+    "address": "경상북도 포항시 남구 대해로 ***, *층 (대도동)",
+    "licensed_on": "2023-07-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.021924,
+    "lon": 129.363869,
+    "nearest_vet": {
+     "name": "포항보담동물병원",
+     "distance_m": 487
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "09f129d0-2afa-4717-9963-68a916855fdd",
+   "name": "몽글하개 애견미용실&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "09f129d0-2afa-4717-9963-68a916855fdd",
+    "1210a57a-c7d6-4334-a98b-5ad2deba4b67"
+   ],
+   "names": [
+    "몽글하개 애견미용실&애견호텔",
+    "몽글하개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽글하개",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 양학로**번길 *-* (학잠동)",
+    "licensed_on": "2025-08-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.025603,
+    "lon": 129.351571,
+    "nearest_vet": {
+     "name": "청운동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "2cd6034b-2157-4232-9f49-282491bdd3b0",
+   "name": "보르미네 애견미용실 & 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2cd6034b-2157-4232-9f49-282491bdd3b0"
+   ],
+   "names": [
+    "보르미네 애견미용실 & 애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "보르미네",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 흥해읍 도음로***번길 **-**",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.079433,
+    "lon": 129.33441,
+    "nearest_vet": {
+     "name": "초곡나무동물병원",
+     "distance_m": 1892
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6fbc8943-ed2e-46a3-b66b-0ad3b985e3d7",
+   "name": "뽀도독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6fbc8943-ed2e-46a3-b66b-0ad3b985e3d7"
+   ],
+   "names": [
+    "뽀도독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀도독",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 양학로**번길 **, *층 (학잠동)",
+    "licensed_on": "2026-04-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.027929,
+    "lon": 129.350746,
+    "nearest_vet": {
+     "name": "홍경태동물병원",
+     "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e88eb6b3-d358-4b37-9fce-e81a58d9bcb3",
+   "name": "애견카페 펍 곰곰",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e88eb6b3-d358-4b37-9fce-e81a58d9bcb3"
+   ],
+   "names": [
+    "애견카페 펍 곰곰"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견카페 펍 곰곰",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 장량로***번길 *-** (양덕동)",
+    "licensed_on": "2020-03-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.081021,
+    "lon": 129.39839,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 384
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6e37419c-1fb1-49ae-bec1-d8e5fc45faf7",
+   "name": "온유 애견미용실&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6e37419c-1fb1-49ae-bec1-d8e5fc45faf7"
+   ],
+   "names": [
+    "온유 애견미용실&애견호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "온유",
+    "match_step": 2,
+    "address": "경상북도 포항시 남구 효성로**번길 **-** (효자동)",
+    "licensed_on": "2025-05-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.00696,
+    "lon": 129.342494,
+    "nearest_vet": {
+     "name": "24시 포항 이음동물의료센터",
+     "distance_m": 167
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "f1847ce0-d7f2-4cf5-b4c4-d385848f3043",
+   "name": "컴피 포항점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f1847ce0-d7f2-4cf5-b4c4-d385848f3043"
+   ],
+   "names": [
+    "컴피 포항점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "컴피 포항점",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 장량로 *** (양덕동)",
+    "licensed_on": "2024-06-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.081605,
+    "lon": 129.403328,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "95982972-c734-43db-ba0c-338195bdfbbe",
+   "name": "쿠치올로",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "95982972-c734-43db-ba0c-338195bdfbbe"
+   ],
+   "names": [
+    "쿠치올로"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿠치올로",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 천마로**번길 ** (양덕동)",
+    "licensed_on": "2020-08-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542549994",
+    "work_type": null,
+    "lat": 36.08283,
+    "lon": 129.398097,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "32cbf81a-7844-4b63-81d9-78a0a29c98a8",
+   "name": "태담이네하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "32cbf81a-7844-4b63-81d9-78a0a29c98a8"
+   ],
+   "names": [
+    "태담이네하우스"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "태담이네 하우스",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 연일읍 자명로***번길 **",
+    "licensed_on": "2019-01-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.026135,
+    "lon": 129.298286,
+    "nearest_vet": {
+     "name": "돌담 동물의료센터",
+     "distance_m": 3249
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "e5edc907-4d40-40aa-b16d-b854974e7805",
+   "name": "털빨샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e5edc907-4d40-40aa-b16d-b854974e7805"
+   ],
+   "names": [
+    "털빨샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털빨샵",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 오천읍 냉천로***번길 *",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.967604,
+    "lon": 129.409144,
+    "nearest_vet": {
+     "name": "굿모닝동물병원",
+     "distance_m": 54
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "051f7457-ef7b-4acd-86a3-6338624d888f",
+   "name": "퍼니퍼피",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "051f7457-ef7b-4acd-86a3-6338624d888f"
+   ],
+   "names": [
+    "퍼니퍼피"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼니퍼피",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 양덕남로 ** (양덕동)",
+    "licensed_on": "2019-08-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542428287",
+    "work_type": null,
+    "lat": 36.078736,
+    "lon": 129.401484,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 387
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fd1a990c-2e73-4b0f-9a42-5e66494ad93b",
+   "name": "포인애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fd1a990c-2e73-4b0f-9a42-5e66494ad93b"
+   ],
+   "names": [
+    "포인애견호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포인애견호텔",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 대곡로**번길 **-*, *층,*층 (두호동)",
+    "licensed_on": "2026-07-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.066366,
+    "lon": 129.372754,
+    "nearest_vet": {
+     "name": "이선동물병원",
+     "distance_m": 229
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "875633bc-3956-43df-9755-01f7236bbf36",
+   "name": "하비애견호텔유치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "875633bc-3956-43df-9755-01f7236bbf36"
+   ],
+   "names": [
+    "하비애견호텔유치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하비애견호텔",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 법원로***번길 **, *층 (장성동)",
+    "licensed_on": "2025-08-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.08539,
+    "lon": 129.381869,
+    "nearest_vet": {
+     "name": "리봄동물의료센터",
+     "distance_m": 455
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7b6e5084-90ae-40f4-aa16-d4e109563263",
+   "name": "헬로독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b6e5084-90ae-40f4-aa16-d4e109563263"
+   ],
+   "names": [
+    "헬로독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로독",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 용당로 ** (대흥동)",
+    "licensed_on": "2019-07-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542835675",
+    "work_type": null,
+    "lat": 36.035405,
+    "lon": 129.361506,
+    "nearest_vet": {
+     "name": "최영준동물병원",
+     "distance_m": 347
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "ed1d65ad-55ed-43ea-836b-f9392ca85529",
+   "name": "다온호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ed1d65ad-55ed-43ea-836b-f9392ca85529"
+   ],
+   "names": [
+    "다온호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "다온호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 중앙로12번길 12 (해도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2c1fe077-baee-4d93-b140-cceb0e6bdccf",
+   "name": "더세븐호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2c1fe077-baee-4d93-b140-cceb0e6bdccf"
+   ],
+   "names": [
+    "더세븐호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더세븐호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 중흥로113번길 7-4 (죽도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fc491dcc-b23a-438d-ab7d-82d9f34feb29",
+   "name": "데이토나 풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "fc491dcc-b23a-438d-ab7d-82d9f34feb29",
+    "32afd637-debd-4d95-a943-778ebf11d7a4"
+   ],
+   "names": [
+    "데이토나 풀빌라",
+    "포항 데이토나풀빌라"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "데이토나풀빌라"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 장기면 동해안로3936번길 25-6, B동 2~3층"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9b539cb8-826b-41f5-922d-1607a3709c5b",
+   "name": "르네상스 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "9b539cb8-826b-41f5-922d-1607a3709c5b",
+    "1ce7a99b-2ee1-420c-a7b8-6b3ebee1fd22"
+   ],
+   "names": [
+    "르네상스 호텔",
+    "르네상스호텔 포항"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "르네상스"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 중흥로57번길 6 (상도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ad94a730-2433-463c-8c06-49f82d1498af",
+   "name": "리틀포레스트풀빌라펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ad94a730-2433-463c-8c06-49f82d1498af"
+   ],
+   "names": [
+    "리틀포레스트풀빌라펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "리틀 포레스트"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 기계면 새마을발상지길 142-2"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5e5b2881-23f3-41c2-9ffb-737f025ab269",
+   "name": "발렌타인 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5e5b2881-23f3-41c2-9ffb-737f025ab269"
+   ],
+   "names": [
+    "발렌타인 호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "발렌타인"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 해안로 131 (두호동,외6)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ff750d43-fd57-4acf-a8f2-8a2c7bad344e",
+   "name": "브라운도트",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "ff750d43-fd57-4acf-a8f2-8a2c7bad344e"
+   ],
+   "names": [
+    "브라운도트"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트 영일대해수욕장점",
+     "브라운도트(쌍사점)"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 북구 상대로 57 (죽도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "04b1ac1b-b202-454f-881c-b5983b6082bc",
+   "name": "브라운도트호텔 포항 여객터미널점",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "manual",
+   "name_ids": [
+    "04b1ac1b-b202-454f-881c-b5983b6082bc",
+    "a47601f1-1e77-4d66-bc77-e8c0bea43408"
+   ],
+   "names": [
+    "브라운도트호텔 포항 여객터미널점",
+    "포항여객터미널점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트 호텔(테라스)"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 삼호로 166-1 (항구동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c0146333-5769-41d0-8ad4-877423c3d53c",
+   "name": "스타모텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "c0146333-5769-41d0-8ad4-877423c3d53c"
+   ],
+   "names": [
+    "스타모텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스타모텔"
+    ],
+    "matches": 3,
+    "address": "경상북도 포항시 남구 송도로 55-1 (송도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f5f2e25c-009f-4423-b40f-5fec869b1cdf",
+   "name": "스테이호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "f5f2e25c-009f-4423-b40f-5fec869b1cdf"
+   ],
+   "names": [
+    "스테이호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "포항 스테이 호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 중앙로131번길 1 (해도동,A동(2-6층))"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ceb06cb1-39f7-46b3-b706-f188a419736d",
+   "name": "씨엔242",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "ceb06cb1-39f7-46b3-b706-f188a419736d"
+   ],
+   "names": [
+    "씨엔242"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "씨엔242펜션"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 청하면 해안로1918번길 34"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9d9ce531-2aa0-46ea-8262-107de57b881d",
+   "name": "유니의바다풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "9d9ce531-2aa0-46ea-8262-107de57b881d"
+   ],
+   "names": [
+    "유니의바다풀빌라"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "유니의 바다 풀빌라"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 남구 호미곶면 호미로 1500"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "edf78ab9-ecb3-4204-a308-6184f15b2dbf",
+   "name": "이데아 호텔",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "edf78ab9-ecb3-4204-a308-6184f15b2dbf"
+   ],
+   "names": [
+    "이데아 호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "이데아호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 칠성천길 98-5, 1-10층 (죽도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "12b5202b-2438-4353-b927-6380936d964a",
+   "name": "코모도 호텔 포항",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "12b5202b-2438-4353-b927-6380936d964a"
+   ],
+   "names": [
+    "코모도 호텔 포항"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "코모도호텔 포항 송도",
+     "코모도호텔포항송도"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 남구 송도로 71, 코모도호텔포항송도 A동 (송도동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2fc900c3-f5b4-4792-b0bb-6bdbe24c2b1e",
+   "name": "포항 마담아네뜨풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "2fc900c3-f5b4-4792-b0bb-6bdbe24c2b1e"
+   ],
+   "names": [
+    "포항 마담아네뜨풀빌라"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "마담아네뜨"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 장기면 영암길 14"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5f0d2ee9-45c6-4b78-9e76-505a0f3701b4",
+   "name": "포항 유니풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "5f0d2ee9-45c6-4b78-9e76-505a0f3701b4"
+   ],
+   "names": [
+    "포항 유니풀빌라"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "유니 풀빌라"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 송라면 해안로 2841"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "21cfe549-38b5-48f9-ae63-b20bfcbde5c4",
+   "name": "포항 케이스풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "21cfe549-38b5-48f9-ae63-b20bfcbde5c4"
+   ],
+   "names": [
+    "포항 케이스풀빌라"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "케이스풀빌라"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 구룡포읍 일출로 16"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "04d8f7b0-00b7-40a8-8715-7a9f447cd0ac",
+   "name": "포항 프레젠트풀빌라",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "04d8f7b0-00b7-40a8-8715-7a9f447cd0ac"
+   ],
+   "names": [
+    "포항 프레젠트풀빌라"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "포항 펜션 프레젠트",
+     "포항 풀빌라 프레젠트",
+     "프레젠트 포항 펜션"
+    ],
+    "matches": 5,
+    "address": "경상북도 포항시 북구 송라면 해안로 2836, B동"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a998dce8-ae72-4884-814f-59027c6f19d0",
+   "name": "해피투게더펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "a998dce8-ae72-4884-814f-59027c6f19d0"
+   ],
+   "names": [
+    "해피투게더펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "해피투게더"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 청하면 해안로1918번길 85"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4d7e710e-b785-4d84-be05-49f5e04c9064",
+   "name": "화이트7",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4d7e710e-b785-4d84-be05-49f5e04c9064"
+   ],
+   "names": [
+    "화이트7"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "화이트7"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 구룡포읍 일출로 348"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6d0e2663-d1fd-4da4-8c80-7e09f08239d4",
+   "name": "화진별장펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "6d0e2663-d1fd-4da4-8c80-7e09f08239d4"
+   ],
+   "names": [
+    "화진별장펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "화진별장펜션 1",
+     "화진별장펜션 A"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 북구 송라면 해안로 2973-43"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "4d7e710e-b785-4d84-be05-49f5e04c9064",
+   "name": "화이트7",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "화이트7"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 구룡포읍 일출로 348"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 대형견 보호자 후기도 있어서 큰 강아지와 가기에도 괜찮아 보입니다 (20키로대형견 동반 후기)."
+    }
+   ]
+  },
+  {
+   "id": "32cbf81a-7844-4b63-81d9-78a0a29c98a8",
+   "name": "태담이네하우스",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "태담이네 하우스",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 연일읍 자명로***번길 **",
+    "licensed_on": "2019-01-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.026135,
+    "lon": 129.298286,
+    "nearest_vet": {
+     "name": "돌담 동물의료센터",
+     "distance_m": 3249
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2fc900c3-f5b4-4792-b0bb-6bdbe24c2b1e",
+   "name": "포항 마담아네뜨풀빌라",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "마담아네뜨"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 장기면 영암길 14"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "대형견, 10kg 이상 견종, 닥스훈트, 단모종은 출입이 안 될 수 있고, 10kg 이하 소형견은 객실당 2마리까지입니다."
+    }
+   ]
+  },
+  {
+   "id": "d53c8114-8b4c-4833-8c53-160dd0efafc4",
+   "name": "더원",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "cut",
+    "reason": "답의 주소는 연일읍 유강길17번길 16-2인데 청하면의 사람 숙소 \"더원(1동)\"에 이어졌다. 다른 곳이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "02a147fe-c3f2-4183-a58a-d744bd2dbad7",
+   "name": "리버독",
+   "mentions_4w": 6,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "리버독",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 흥해읍 초곡지구로***번길 **-*",
+    "licensed_on": "2021-10-27",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.092675,
+    "lon": 129.333093,
+    "nearest_vet": {
+     "name": "초곡나무동물병원",
+     "distance_m": 601
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "160abd48-c66b-47d3-9636-db1515124a14",
+   "name": "다올애견유치원&호텔",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다올",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 흥해읍 신덕로 **-**, *층",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.089734,
+    "lon": 129.407399,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 955
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4deeee68-ab05-48a4-a3fe-187b53a90ef6",
+   "name": "놀다가개",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "놀다가개",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 연일읍 연지로**번길 *-**",
+    "licensed_on": "2024-10-24",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.026732,
+    "lon": 129.306166,
+    "nearest_vet": {
+     "name": "돌담 동물의료센터",
+     "distance_m": 2541
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "| 놀다가개 | 경북 포항시 남구 연일읍 | 넓은 천연잔디 운동장 및 실내외 수영장 보유, 복합 공간 운영, 24시간 상주 |"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "24시간 관리자 상주·픽드랍 조율 등 조건이 알려져 있으나, 중·소형견 위주 이용 제한과 진입로 관리에 대한 리뷰가 섞여 있으니 사전 확인이 필요합니다."
+    }
+   ]
+  },
+  {
+   "id": "d93538f8-5af8-47a3-b470-0082bdfa9870",
+   "name": "멍뭉펫 유치원",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍뭉펫",
+    "match_step": 2,
+    "address": "경상북도 포항시 남구 대해로 ***, *층 (대도동)",
+    "licensed_on": "2023-07-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.021924,
+    "lon": 129.363869,
+    "nearest_vet": {
+     "name": "포항보담동물병원",
+     "distance_m": 487
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9b539cb8-826b-41f5-922d-1607a3709c5b",
+   "name": "르네상스 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "르네상스"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 중흥로57번길 6 (상도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "09f129d0-2afa-4717-9963-68a916855fdd",
+   "name": "몽글하개 애견미용실&애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽글하개",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 양학로**번길 *-* (학잠동)",
+    "licensed_on": "2025-08-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.025603,
+    "lon": 129.351571,
+    "nearest_vet": {
+     "name": "청운동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "edf78ab9-ecb3-4204-a308-6184f15b2dbf",
+   "name": "이데아 호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "이데아호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 칠성천길 98-5, 1-10층 (죽도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "051f7457-ef7b-4acd-86a3-6338624d888f",
+   "name": "퍼니퍼피",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "퍼니퍼피",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 양덕남로 ** (양덕동)",
+    "licensed_on": "2019-08-13",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542428287",
+    "work_type": null,
+    "lat": 36.078736,
+    "lon": 129.401484,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 387
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "875633bc-3956-43df-9755-01f7236bbf36",
+   "name": "하비애견호텔유치원",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하비애견호텔",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 법원로***번길 **, *층 (장성동)",
+    "licensed_on": "2025-08-22",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.08539,
+    "lon": 129.381869,
+    "nearest_vet": {
+     "name": "리봄동물의료센터",
+     "distance_m": 455
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "21cfe549-38b5-48f9-ae63-b20bfcbde5c4",
+   "name": "포항 케이스풀빌라",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "케이스풀빌라"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 구룡포읍 일출로 16"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b6e5084-90ae-40f4-aa16-d4e109563263",
+   "name": "헬로독",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "헬로독",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 용당로 ** (대흥동)",
+    "licensed_on": "2019-07-31",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542835675",
+    "work_type": null,
+    "lat": 36.035405,
+    "lon": 129.361506,
+    "nearest_vet": {
+     "name": "최영준동물병원",
+     "distance_m": 347
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fd1a990c-2e73-4b0f-9a42-5e66494ad93b",
+   "name": "포인애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "포인애견호텔",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 대곡로**번길 **-*, *층,*층 (두호동)",
+    "licensed_on": "2026-07-31",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.066366,
+    "lon": 129.372754,
+    "nearest_vet": {
+     "name": "이선동물병원",
+     "distance_m": 229
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "04d8f7b0-00b7-40a8-8715-7a9f447cd0ac",
+   "name": "포항 프레젠트풀빌라",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "포항 펜션 프레젠트",
+     "포항 풀빌라 프레젠트",
+     "프레젠트 포항 펜션"
+    ],
+    "matches": 5,
+    "address": "경상북도 포항시 북구 송라면 해안로 2836, B동"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2c1fe077-baee-4d93-b140-cceb0e6bdccf",
+   "name": "더세븐호텔",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "더세븐호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 중흥로113번길 7-4 (죽도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "33807234-a999-4575-9fca-f1578d1a7677",
+   "name": "마마독스",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "마마독스 애견호텔",
+    "match_step": 2,
+    "address": "경상북도 포항시 남구 축항로 **-*, *,*층 (해도동)",
+    "licensed_on": "2019-07-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.028767,
+    "lon": 129.371149,
+    "nearest_vet": {
+     "name": "풍지동물병원",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2bba346c-e4df-44f6-a17f-de0574f788bf",
+   "name": "봉봉",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e88eb6b3-d358-4b37-9fce-e81a58d9bcb3",
+   "name": "애견카페 펍 곰곰",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "애견카페 펍 곰곰",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 장량로***번길 *-** (양덕동)",
+    "licensed_on": "2020-03-31",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.081021,
+    "lon": 129.39839,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 384
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ed1d65ad-55ed-43ea-836b-f9392ca85529",
+   "name": "다온호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "다온호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 중앙로12번길 12 (해도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "| 다온호텔 | 경상북도 포항시 남구 해도동 | 대형견 동반 가능, 1박당 2만원 추가요금 발생, 산책 코스 인접 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "*   다온호텔은 대형견 동반이 가능하며, 방문 전 세부 동반 조건 확인이 필요합니다.[2]"
+    }
+   ]
+  },
+  {
+   "id": "14ccc939-3c0f-4b31-a325-8f00f8b140f7",
+   "name": "다올 애견 유치원",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다올",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 흥해읍 신덕로 **-**, *층",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.089734,
+    "lon": 129.407399,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 955
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "| 다올 애견 유치원 | 경상북도 포항시 북구 흥해읍 | 24시간 상주, 야외 잔디 공간 보유, 알림장 전송, 유치원 이용 시 할인 |"
+    },
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "*   다올 애견 유치원은 24시간 상주하며, 예민한 반려견이나 위생 관리를 중요하게 생각하는 분들께 추천됩니다.[3]"
+    }
+   ]
+  },
+  {
+   "id": "1ce7a99b-2ee1-420c-a7b8-6b3ebee1fd22",
+   "name": "르네상스호텔 포항",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "르네상스"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 중흥로57번길 6 (상도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6fbc8943-ed2e-46a3-b66b-0ad3b985e3d7",
+   "name": "뽀도독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "뽀도독",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 양학로**번길 **, *층 (학잠동)",
+    "licensed_on": "2026-04-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.027929,
+    "lon": 129.350746,
+    "nearest_vet": {
+     "name": "홍경태동물병원",
+     "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3ad2432d-329b-4142-86b4-bd530e3e7987",
+   "name": "쇼도그애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f5f2e25c-009f-4423-b40f-5fec869b1cdf",
+   "name": "스테이호텔",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "포항 스테이 호텔"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 중앙로131번길 1 (해도동,A동(2-6층))"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6e37419c-1fb1-49ae-bec1-d8e5fc45faf7",
+   "name": "온유 애견미용실&애견호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "온유",
+    "match_step": 2,
+    "address": "경상북도 포항시 남구 효성로**번길 **-** (효자동)",
+    "licensed_on": "2025-05-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.00696,
+    "lon": 129.342494,
+    "nearest_vet": {
+     "name": "24시 포항 이음동물의료센터",
+     "distance_m": 167
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f1847ce0-d7f2-4cf5-b4c4-d385848f3043",
+   "name": "컴피 포항점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "컴피 포항점",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 장량로 *** (양덕동)",
+    "licensed_on": "2024-06-10",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.081605,
+    "lon": 129.403328,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce016ede-9b1f-4b50-bc68-5d900a307fa2",
+   "name": "포항브라운도트테라스호텔",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5ae95dc5-95b4-4e0c-8caf-91f9403b2bf1",
+   "name": "포항올레애견펜션",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "18dadcf2-55a9-4cd9-bd1b-94edf0aa286e",
+   "name": "Booking.com",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6b8593ad-bd6d-44bf-9f4d-7be40e3ce8f7",
+   "name": "개왕마마",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개왕마마",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 천마로 **, *층 (양덕동)",
+    "licensed_on": "2023-05-10",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542321322",
+    "work_type": null,
+    "lat": 36.078912,
+    "lon": 129.396611,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 634
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "41315d9b-c886-4df8-842e-45634cf3967c",
+   "name": "다올",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "다올",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 흥해읍 신덕로 **-**, *층",
+    "licensed_on": "2024-05-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.089734,
+    "lon": 129.407399,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 955
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "194478bf-a50f-45e9-ab96-b886cf25a88a",
+   "name": "댕토피아",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕토피아",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 오천읍 해병로 ***-**, *층",
+    "licensed_on": "2025-04-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.960603,
+    "lon": 129.410256,
+    "nearest_vet": {
+     "name": "굿모닝동물병원",
+     "distance_m": 730
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "01937a2c-d9ee-482f-9673-ee7a031c2b08",
+   "name": "더원(THE 1)",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "cut",
+    "reason": "답의 주소는 연일읍 유강길17번길 16-2인데 청하면의 사람 숙소 \"더원(1동)\"에 이어졌다. 다른 곳이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "fc491dcc-b23a-438d-ab7d-82d9f34feb29",
+   "name": "데이토나 풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "데이토나풀빌라"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 장기면 동해안로3936번길 25-6, B동 2~3층"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ad94a730-2433-463c-8c06-49f82d1498af",
+   "name": "리틀포레스트풀빌라펜션",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "리틀 포레스트"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 기계면 새마을발상지길 142-2"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "739fe21b-da43-45a1-9fa0-56825779c7ee",
+   "name": "마오네 애견카페",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1210a57a-c7d6-4334-a98b-5ad2deba4b67",
+   "name": "몽글하개",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽글하개",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 양학로**번길 *-* (학잠동)",
+    "licensed_on": "2025-08-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.025603,
+    "lon": 129.351571,
+    "nearest_vet": {
+     "name": "청운동물병원",
+     "distance_m": 161
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5e5b2881-23f3-41c2-9ffb-737f025ab269",
+   "name": "발렌타인 호텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "발렌타인"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 해안로 131 (두호동,외6)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2cd6034b-2157-4232-9f49-282491bdd3b0",
+   "name": "보르미네 애견미용실 & 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "보르미네",
+    "match_step": 2,
+    "address": "경상북도 포항시 북구 흥해읍 도음로***번길 **-**",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.079433,
+    "lon": 129.33441,
+    "nearest_vet": {
+     "name": "초곡나무동물병원",
+     "distance_m": 1892
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "24시간",
+      "상주"
+     ],
+     "text": "- 업체 소개에는 **24시간 상주**한다고 적혀 있습니다."
+    },
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "야간에도 실제로 직원이 상주하는지, CCTV 확인이 가능한지는 전화로 확인해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "ff750d43-fd57-4acf-a8f2-8a2c7bad344e",
+   "name": "브라운도트",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트 영일대해수욕장점",
+     "브라운도트(쌍사점)"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 북구 상대로 57 (죽도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "04b1ac1b-b202-454f-881c-b5983b6082bc",
+   "name": "브라운도트호텔 포항 여객터미널점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트 호텔(테라스)"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 삼호로 166-1 (항구동)"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "죽도동의 다른 브라운도트가 함께 이어져 그 주소가 나왔다. 여객터미널점은 삼호로 166-1의 \"브라운도트 호텔(테라스)\"이다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "c0146333-5769-41d0-8ad4-877423c3d53c",
+   "name": "스타모텔",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "스타모텔"
+    ],
+    "matches": 3,
+    "address": "경상북도 포항시 남구 송도로 55-1 (송도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ceb06cb1-39f7-46b3-b706-f188a419736d",
+   "name": "씨엔242",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "씨엔242펜션"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 청하면 해안로1918번길 34"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9d9ce531-2aa0-46ea-8262-107de57b881d",
+   "name": "유니의바다풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "유니의 바다 풀빌라"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 남구 호미곶면 호미로 1500"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "12b5202b-2438-4353-b927-6380936d964a",
+   "name": "코모도 호텔 포항",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광숙박업",
+     "숙박업"
+    ],
+    "names": [
+     "코모도호텔 포항 송도",
+     "코모도호텔포항송도"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 남구 송도로 71, 코모도호텔포항송도 A동 (송도동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "95982972-c734-43db-ba0c-338195bdfbbe",
+   "name": "쿠치올로",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "쿠치올로",
+    "match_step": 1,
+    "address": "경상북도 포항시 북구 천마로**번길 ** (양덕동)",
+    "licensed_on": "2020-08-12",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0542549994",
+    "work_type": null,
+    "lat": 36.08283,
+    "lon": 129.398097,
+    "nearest_vet": {
+     "name": "양덕동물병원",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e5edc907-4d40-40aa-b16d-b854974e7805",
+   "name": "털빨샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털빨샵",
+    "match_step": 1,
+    "address": "경상북도 포항시 남구 오천읍 냉천로***번길 *",
+    "licensed_on": "2018-04-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.967604,
+    "lon": 129.409144,
+    "nearest_vet": {
+     "name": "굿모닝동물병원",
+     "distance_m": 54
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a7181ba3-19b7-4431-ad4e-c4fb121373d9",
+   "name": "포항 더원 애견호텔",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "32afd637-debd-4d95-a943-778ebf11d7a4",
+   "name": "포항 데이토나풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "데이토나풀빌라"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 남구 장기면 동해안로3936번길 25-6, B동 2~3층"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3cdb6e40-43e6-4ade-a412-fcaf254825ea",
+   "name": "포항 올레애견글램핑펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5f0d2ee9-45c6-4b78-9e76-505a0f3701b4",
+   "name": "포항 유니풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "유니 풀빌라"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 송라면 해안로 2841"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "884aace9-7947-412a-8136-5bb51a32f437",
+   "name": "포항 항사리91풀빌라",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a47601f1-1e77-4d66-bc77-e8c0bea43408",
+   "name": "포항여객터미널점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "manual",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "브라운도트 호텔(테라스)"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 삼호로 166-1 (항구동)"
+   },
+   "other_region": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 브라운도트 테라스(삼호로 166-1)이고 같은 주소에 \"브라운도트 호텔(테라스)\"가 영업 중이다. 지점 이름만 겹친 옆 건물 호텔은 이제 규칙이 잇지 않는다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "0da4fa67-86fd-46fe-951f-6ef6e18c5a5c",
+   "name": "포항죽도점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a998dce8-ae72-4884-814f-59027c6f19d0",
+   "name": "해피투게더펜션",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "숙박업"
+    ],
+    "names": [
+     "해피투게더"
+    ],
+    "matches": 1,
+    "address": "경상북도 포항시 북구 청하면 해안로1918번길 85"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6d0e2663-d1fd-4da4-8c80-7e09f08239d4",
+   "name": "화진별장펜션",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "화진별장펜션 1",
+     "화진별장펜션 A"
+    ],
+    "matches": 2,
+    "address": "경상북도 포항시 북구 송라면 해안로 2973-43"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

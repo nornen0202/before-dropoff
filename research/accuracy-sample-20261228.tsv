@@ -1,0 +1,61 @@
+kind	stage	region	name	class	detail	match_step	seen_before	record_ledger	record_name	record_address	record_phone	record_status	closed_on	verdict	reason
+grooming	exact	seoul-nowon	이플	registered_open		1		미용업	이플	서울특별시 노원구 상계로*가길 **, *층 (상계동)		정상		맞음	답의 상계동 389-50 1층과 등록 동·지번 자릿수·층이 맞다
+grooming	exact	seoul-nowon	뭉투샵	registered_open		1		미용업	뭉투샵	서울특별시 노원구 공릉로**나길 **-*, *층 (하계동)		정상		맞음	답의 하계동 공릉로58나길 20-5와 등록 도로·동이 맞다
+grooming	exact	yangsan	펫미나무	registered_open		1		미용업	펫미나무	경상남도 양산시 물금읍 버들*길 **		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	exact	gg-guri	이쁘당개	registered_open		2		미용업	이쁘당개 애견샵	경기도 구리시 갈매중앙로 **, 이룸넘버원리치안 ***호 (갈매동)		정상		맞음	답은 갈매동, 등록도 갈매동
+grooming	exact	yangsan	동글하개반려견미용실	registered_open		2		미용업	동글하개	경상남도 양산시 물금읍 범어로 **, ***호		정상		맞음	답의 물금읍 범어로32와 등록 도로가 맞다
+grooming	exact	yangsan	사랑할개	registered_open		1		미용업	사랑할개	경상남도 양산시 양주*길 **, 사랑할개 (중부동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	exact	yangsan	도꾸도꾸	registered_open		1		미용업	도꾸도꾸	경상남도 양산시 평산회야로 ***, 선우*차아파트 상가동 *층 (평산동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	exact	seoul-nowon	쪼이네	registered_open		1		미용업	쪼이네	서울특별시 노원구 한글비석로 ***, 대동속셈학원 *층 (상계동)		정상		맞음	답은 상계동, 등록도 상계동
+grooming	exact	gg-hanam	아마리 애견미용	registered_open		2		미용업	아마리	경기도 하남시 신장로***번길 **(덕풍동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	exact	gg-hanam	옐레드 애견유치원 & 애견호텔 (하남미사점)	registered_open		1		미용업	옐레드 애견유치원 애견호텔 하남미사점	경기도 하남시 미사강변중앙로 ***, 우성미사타워 *층 ***호 (망월동)		정상		맞음	답의 미사강변중앙로 220 6층과 등록 도로·층이 맞고 지점 이름도 같다
+grooming	exact	gg-siheung	몽몽미용실	registered_open		1		미용업	몽몽미용실	경기도 시흥시 비둘기공원*길 **, *층 (대야동)		정상		맞음	답은 대야동, 등록도 대야동
+grooming	exact	gg-siheung	그루밍이즈	registered_open		1		미용업	그루밍이즈 시흥장현지구점	경기도 시흥시 장현서*길 *, ***호 (장현동)		정상		맞음	답의 장현서2길 1 101호와 등록 도로·호가 맞고 지점 이름도 같다
+grooming	exact	seoul-yangcheon	땡큐 펫 살롱	registered_open		1		미용업	땡큐 펫 살롱	서울특별시 양천구 목동중앙남로 ** (목동)		정상		맞음	답은 목동, 등록도 목동
+grooming	exact	gg-namyangju	허숙희네 애견미용실	registered_open		2		미용업	허숙희네	경기도 남양주시 경춘로 ***, 힐스테이트 지금디포레 *층 ****호 (다산동)		정상		확인 못 함	답에 이 가게의 위치가 없다
+grooming	exact	gg-guri	내강아지	registered_open		1		미용업	내강아지	경기도 구리시 갈매순환로***번길 **-*, ***호 (갈매동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	exact	busan-seomyeon	퍼피스	registered_open		1	예	미용업	퍼피스	부산광역시 부산진구 부전로 **, *층 (부전동)		정상		확인 못 함	답은 질문의 서면을 되풀이했을 뿐 이 가게의 동·주소가 없다
+grooming	exact	gg-siheung	실이그루밍	registered_open		1		미용업	실이 그루밍	경기도 시흥시 서울대학로***번길 **, 서영베니스스퀘어 C동 *층 **호 (배곧동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	exact	seoul-nowon	멍뭉	registered_open		1		미용업	멍뭉(MUNGMOONG)	서울특별시 노원구 한글비석로**길 **, *층 중간호 (상계동)		정상		확인 못 함	답은 노원구라고만 적었다
+grooming	exact	gg-siheung	멍구르르	registered_open		1		미용업	멍구르르	경기도 시흥시 배곧*로 **-**, 파크뷰 ***호 (배곧동)		정상		맞음	답은 배곧동, 등록도 배곧동
+grooming	exact	yeosu	마마살롱	registered_open		3		미용업	마마펫살롱	전남광주통합특별시 여수시 여문*로 ***, 세종캐슬하임 상가동 *층 (문수동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	partial	gg-namyangju	프로큐트 다산애견미용실	registered_open		4		미용업	프로큐트(PROCUTE)	경기도 남양주시 다산중앙로***번길 **-*, 리더스퀘어 ***호 (다산동)		정상		맞음	이름의 다산과 등록(다산동)이 맞다. 이번 주 답 원문은 없다
+grooming	partial	gg-namyangju	우리집강아지미용실	registered_open		4		미용업	퍼핏(우리집강아지미용실)	경기도 남양주시 다산중앙로**번안길 ***-**, 다산지금지구 F*-**-* ***호 (다산동)		정상		맞음	답의 다산중앙로82번안길 132-58과 등록 도로가 맞다
+grooming	partial	seoul-gwanak	도그넷애견미용실	registered_open		4		미용업	정훈넷(도그넷애견미용실)	서울특별시 관악구 장군봉*길 **, *층 (봉천동)		정상		맞음	답의 장군봉1길 36과 등록 도로·동(봉천동)이 맞다
+grooming	partial	seoul-nowon	꼬순내 그루밍	registered_open		4		미용업	꼬순내 Grooming	서울특별시 노원구 한글비석로 ***, 사랑샘유치원 *층 ***호 (중계동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	partial	gg-guri	갈매 다드멍	registered_open		4		미용업	다드멍	경기도 구리시 갈매중앙로 ***, 상가 *층 ***호 (갈매동, 한라비발디)		정상		맞음	답의 갈매동 갈매중앙로 131 상가와 등록 도로·동이 맞다
+grooming	partial	seoul-nowon	상계동 꽃개미용실	registered_open		4		미용업	꽃개미용실	서울특별시 노원구 한글비석로**가길 *(상계동)		정상		맞음	이름의 상계동과 등록(상계동)이 맞다. 이번 주 답 원문은 없다
+grooming	partial	gg-siheung	배곧 일리오애견미용	registered_open		4		미용업	배곧 일리오 애견미용	경기도 시흥시 배곧전원로 **-*, *층 ***호 (배곧동)		정상		맞음	답은 배곧동, 등록도 배곧동
+grooming	partial	yangsan	보라애견 보라펫살롱	registered_open		4		미용업	보라애견	경상남도 양산시 서일동*길 **, *층 (중부동)		정상		맞음	답은 중부동, 등록도 중부동
+grooming	partial	yangsan	그루밍안나	registered_open		4		미용업	그루밍, 안나	경상남도 양산시 동면 금오**길 **, 채움리더스 ***호		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	partial	yangsan	코지도기 (물금)	registered_open		4		미용업	Cozy Doggie (코지도기)	경상남도 양산시 물금읍 물금로 **, ***호		정상		맞음	이름의 물금과 등록(물금읍)이 맞다. 이번 주 답 원문은 없다
+grooming	partial	gg-guri	해피트리	registered_open		4		미용업	HAPPY TREE(해피트리)	경기도 구리시 이문안로 **, *층 *호 (교문동, 한성아파트)		정상		맞음	답의 교문동 이문안로 51과 등록 도로·동이 맞다
+grooming	partial	seoul-yangcheon	파마네	registered_open		4		미용업	파마네 Dog Salon	서울특별시 양천구 목동동로**길 **(목동)		정상		확인 못 함	답에 이 가게의 위치가 없다
+grooming	partial	gg-guri	라앤도그	registered_open		4		미용업	RANDOG(라앤도그)	경기도 구리시 장자대로**번길 **, *층 ***호 (교문동)		정상		맞음	답은 교문동, 등록도 교문동
+grooming	partial	gg-namyangju	왓츠그루멍	registered_open		4		미용업	왓츠그루멍 다산 애견미용실	경기도 남양주시 다산중앙로**번길 **-**, *층 (다산동)		정상		확인 못 함	이번 주 답 본문에 이름이 없다(지난 3주에만 나옴)
+grooming	partial	gg-namyangju	몽벨르 다산애견미용실	registered_open		4		미용업	몽벨르	경기도 남양주시 다산중앙로***번길 **-**, 다산 헤리움 그랑비스타 *차 ***호 (다산동)		정상		맞음	답의 다산동 다산중앙로 인근과 등록 도로·동이 맞다
+grooming	partial	seoul-gwanak	펫밀리가든	registered_open		4		미용업	Petmily garden(펫밀리 가든)	서울특별시 관악구 남부순환로 ****, *층 (신림동)		정상		확인 못 함	답은 질문의 신림을 되풀이했을 뿐 이 가게의 동·주소가 없다
+grooming	partial	gg-hanam	위례딤플	registered_open		4		미용업	딤플	경기도 하남시 위례순환로 ***, *층 ***호 (학암동, 위례그린파크 푸르지오)		정상		맞음	이름의 위례와 등록(위례순환로, 학암동)이 맞다. 이번 주 답 원문은 없다
+grooming	partial	yangsan	양산애견미용 하트몽	registered_open		4		미용업	하트몽	경상남도 양산시 물금읍 증산역로 ***, 플러스시티 *층 ***호		정상		맞음	"""하트몽""을 적은 답의 물금읍 증산역로 139와 등록 도로가 맞다"
+grooming	partial	busan-seomyeon	Dog dream(도그드림)	registered_open		4		미용업	독(DOG)도	부산광역시 부산진구 새싹로 ***, 세동한신아파트 상가동 ***-*호 (연지동)		정상		틀림	"도그드림이 상호가 다른 ""독(DOG)도""(연지동)에 이어졌다. 영문을 떼고 남은 ""독""만 겹쳤다. 도그드림은 부전동에 두 곳이 따로 등록돼 있다"
+grooming	partial	gg-namyangju	맘스펫 다산애견미용 호텔 가위컷	registered_open		4		미용업	맘스펫살롱 강아지미용 애견샵	경기도 남양주시 다산순환로 ***, 다산 아이파크 상가 ***호 (다산동)		정상		맞음	"이름의 다산과 등록(다산동)이 맞고, 같은 상가의 판매업 등록 이름이 ""맘스펫 다산애견미용 호텔 분양""이다"
+grooming	missing	yangsan	MBC아카데미애견미용 양산점	not_in_ledger	unverified									맞음	애견미용학원이다. 양산의 동물 업종 등록에 이 이름이 없다
+grooming	missing	seoul-nowon	이바우펫 노원점	not_in_ledger	unverified									맞음	"애견미용학원이다. 전국의 동물 업종 등록에 ""이바우""가 없다"
+grooming	missing	yeosu	멍실장	not_in_ledger	unverified									확인 못 함	"여수 등록에는 없다. 답은 ""멍실장(멍멍살롱)""이라고 적었는데 멍멍살롱은 여수에, 멍실장은 원주에 등록돼 있어 어느 곳을 말하는지 모른다"
+grooming	missing	busan-seomyeon	이바우펫 서면 캠퍼스	not_in_ledger	unverified									맞음	"애견미용학원이다. 전국의 동물 업종 등록에 ""이바우""가 없다"
+grooming	missing	yeosu	1:탑샵	not_in_ledger	unverified									맞음	여수의 등록 이름을 모두 봐도 없다
+grooming	missing	yeosu	똘또네	not_in_ledger	unverified									맞음	여수의 등록 이름을 모두 봐도 없다. 답의 여문1로 37은 등록 주소의 번지가 가려져 있어 견주지 못했다
+grooming	missing	yangsan	핸즈독스쿨	not_in_ledger	unverified									틀림	"물금읍에 ""핸즈독(HANDSDOG)""이 미용업과 위탁관리업으로 영업 중이다. 상호 뒤의 ""스쿨"" 때문에 놓쳤다"
+grooming	missing	yangsan	(사람 이름으로 보여 적지 않음)	not_in_ledger	unverified									맞음	이름 조각으로 찾아도 전국 등록에 없다
+grooming	missing	gg-guri	댕그레	not_in_ledger	unverified									맞음	구리의 등록 이름을 모두 봐도 없다
+grooming	missing	gg-guri	미쓰멍	not_in_ledger	unverified									맞음	구리의 등록 이름을 모두 봐도 없다
+grooming	missing	gg-namyangju	쌀강아지 다산애견미용실	not_in_ledger	unverified									틀림	"답의 다산중앙로123번길 22-24와 도로가 같은 ""쌀강아지""가 영업 중이다. 상호 뒤의 ""다산애견미용실"" 때문에 놓쳤다"
+grooming	missing	gg-namyangju	깎을건댕	not_in_ledger	unverified									확인 못 함	"이 이름의 등록은 없다. 답의 다산지금로16번길 86 상가에 이름이 다른 ""꽃단장 펫 살롱""이 등록돼 있어 바뀐 이름인지 모른다"
+grooming	missing	yangsan	(사람 이름으로 보여 적지 않음)	not_in_ledger	unverified									맞음	사람 이름으로 보인다. 양산 등록에 없다
+grooming	missing	gg-hanam	카카오톡 채널	not_in_ledger	unverified									맞음	업체 이름이 아니다. 등록에 없다
+grooming	missing	busan-seomyeon	디어댕	not_in_ledger	unverified									틀림	"답은 부전동이고 같은 부전동에 ""Dear Daeng""이 영업 중이다. 영문과 한글 표기만 다르다"
+grooming	missing	seoul-yangcheon	정글살롱 애견미용실	not_in_ledger	unverified									맞음	"서울의 미용업 등록에 ""정글""이 든 이름이 없다"
+grooming	missing	seoul-gwanak	차르도르애견카페앤펫살롱	not_in_ledger	unverified									틀림	"관악구에 ""차르도르 애견카페""가 미용업으로 영업 중이고 이 상호는 서울에 이곳뿐이다. 상호 뒤의 말이 달라 놓쳤다"
+grooming	missing	busan-seomyeon	두지	not_in_ledger	unverified									틀림	"답은 전포동 357-60 1층이고 같은 전포동에 ""DOOZY""가 영업 중이다. 영문과 한글 표기만 다르다"
+grooming	missing	yeosu	반짝	not_in_ledger	unverified									맞음	여수의 등록 이름을 모두 봐도 없다
+grooming	missing	seoul-nowon	CHOP헤어 노원점	not_in_ledger	unverified									맞음	강아지를 데려갈 수 있는 사람 미용실이다. 등록에 없다

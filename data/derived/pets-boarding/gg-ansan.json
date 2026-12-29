@@ -1,0 +1,2442 @@
+{
+ "schema": 9,
+ "region": {
+  "slug": "gg-ansan",
+  "name": "안산시",
+  "address_prefixes": [
+   "경기도 안산시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-boarding--gg-ansan",
+  "text": "안산 애견호텔 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 36,
+  "registered_open": 20,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "not_in_ledger": 12,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 6,
+   "other_region": 0,
+   "not_business": 1,
+   "unverified": 5
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 3,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 3,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 18,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "human_lodging": 6,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 1,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 3,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 20,
+   "registered_not_open": 4,
+   "other_pet_license": 0,
+   "human_lodging": 6,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 2,
+  "계약서": 0,
+  "CCTV": 2
+ },
+ "places": [
+  {
+   "id": "6fcc6839-1364-4c86-b5ca-b4cd75f289a3",
+   "name": "4U 동물호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6fcc6839-1364-4c86-b5ca-b4cd75f289a3"
+   ],
+   "names": [
+    "4U 동물호텔"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "4u동물호텔",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 크리스탈빌딩 ***.***호 (고잔동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.309024,
+    "lon": 126.830639,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a623bbc2-6d03-4bda-a2d2-586911ba2394",
+   "name": "개꿀잠 잘고양",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a623bbc2-6d03-4bda-a2d2-586911ba2394"
+   ],
+   "names": [
+    "개꿀잠 잘고양"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개꿀잠잘고양",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 한양대학로 **, *층 ***호 (사동)",
+    "licensed_on": "2018-09-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.302036,
+    "lon": 126.841663,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 917
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "03d0143e-cadc-4e02-b9c0-30c28d96cb8f",
+   "name": "개스트룸 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "03d0143e-cadc-4e02-b9c0-30c28d96cb8f"
+   ],
+   "names": [
+    "개스트룸 애견호텔"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개스트룸",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 광덕*로 ***-**, 유니프라자 *층 ***호 (고잔동)",
+    "licensed_on": "2023-05-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "aab38464-2b27-4161-80ef-7459d0443608",
+   "name": "루프앤독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aab38464-2b27-4161-80ef-7459d0443608"
+   ],
+   "names": [
+    "루프앤독"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루프앤독",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 중보로 **, ***호 (이동)",
+    "licensed_on": "2019-07-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.306198,
+    "lon": 126.849923,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "678b04fe-3e3c-456c-be10-000f674a700d",
+   "name": "멍쓰홀릭",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "678b04fe-3e3c-456c-be10-000f674a700d",
+    "082ba118-e980-4633-acdf-a852f68949c3"
+   ],
+   "names": [
+    "멍쓰홀릭",
+    "멍쓰홀릭 반려견 웰니스 센터"
+   ],
+   "mentions_4w": 13,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍쓰홀릭",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 해양*로 **, ****호 (사동)",
+    "licensed_on": "2024-07-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284095,
+    "lon": 126.829071,
+    "nearest_vet": {
+     "name": "톰과 제니 동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "df8b6ab4-0040-40b4-b523-2699aa59bc76",
+   "name": "바우밸리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "df8b6ab4-0040-40b4-b523-2699aa59bc76",
+    "6b0e67d0-73bc-480c-aa6c-a5323d3ff0bb"
+   ],
+   "names": [
+    "바우밸리",
+    "바우밸리애견호텔"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바우밸리",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 안산천서로 ***-* (월피동)",
+    "licensed_on": "2018-08-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.33383,
+    "lon": 126.846942,
+    "nearest_vet": {
+     "name": "지인동물병원",
+     "distance_m": 509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "96b5ebe9-e9be-4d68-9c9d-b3c88a933035",
+   "name": "부미네댕치원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "96b5ebe9-e9be-4d68-9c9d-b3c88a933035"
+   ],
+   "names": [
+    "부미네댕치원"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "부미네 댕치원",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 충장로 ***, *층 (이동)",
+    "licensed_on": "2024-12-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.306639,
+    "lon": 126.857696,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 651
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "71116ae9-47f3-41b5-92fd-dc186c2544b0",
+   "name": "사랑네 애견미용 호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "71116ae9-47f3-41b5-92fd-dc186c2544b0"
+   ],
+   "names": [
+    "사랑네 애견미용 호텔"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사랑네 애견미용 호텔",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 폴리타운 A동 ***호 (고잔동)",
+    "licensed_on": "2021-10-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308114,
+    "lon": 126.830648,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "9786b90f-dd83-4f0f-a041-6980d8ce4168",
+   "name": "사랑해 댕댕아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9786b90f-dd83-4f0f-a041-6980d8ce4168"
+   ],
+   "names": [
+    "사랑해 댕댕아"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사랑해 댕댕아",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 달미로 ***, *층 (선부동)",
+    "licensed_on": "2026-01-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.345167,
+    "lon": 126.81512,
+    "nearest_vet": {
+     "name": "동물사랑동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d886f9bc-5779-4001-98c2-23f5bef30150",
+   "name": "얼렁오시개 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d886f9bc-5779-4001-98c2-23f5bef30150"
+   ],
+   "names": [
+    "얼렁오시개 애견호텔"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "얼렁오시개",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 화랑로 ***, 라성프라자 C동 ***,***호 (원곡동)",
+    "licensed_on": "2022-06-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.3272,
+    "lon": 126.801026,
+    "nearest_vet": {
+     "name": "조이동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "31718b6c-1c29-42bc-ba4f-f8ff31f7408e",
+   "name": "옐레드 애견유치원 안산고잔점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "31718b6c-1c29-42bc-ba4f-f8ff31f7408e"
+   ],
+   "names": [
+    "옐레드 애견유치원 안산고잔점"
+   ],
+   "mentions_4w": 22,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원 & 애견호텔, 미용 안산고잔점",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 밀레니엄 * *층 ***호 (고잔동)",
+    "licensed_on": "2023-11-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308784,
+    "lon": 126.828925,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "5ab89b47-1dd9-4bb8-88b6-0d86f6ef1b60",
+   "name": "웃는강아지",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5ab89b47-1dd9-4bb8-88b6-0d86f6ef1b60"
+   ],
+   "names": [
+    "웃는강아지"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웃는강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 각골로 ***, ***호 (본오동, 대한빌라)",
+    "licensed_on": "2023-07-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299404,
+    "lon": 126.873118,
+    "nearest_vet": {
+     "name": "온즈동물의료센터",
+     "distance_m": 580
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "6f0d19c3-0164-4bc3-9e57-fc6ead9cb56b",
+   "name": "웜웜",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6f0d19c3-0164-4bc3-9e57-fc6ead9cb56b"
+   ],
+   "names": [
+    "웜웜"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웜웜",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 이삭*길 **, *층 (고잔동)",
+    "licensed_on": "2021-03-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.312337,
+    "lon": 126.840313,
+    "nearest_vet": {
+     "name": "스타동물병원",
+     "distance_m": 345
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "1ffb8bbd-3fef-4c4d-bd25-b1b4a90bf6b1",
+   "name": "털로덮인친구들 안산반달섬점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ffb8bbd-3fef-4c4d-bd25-b1b4a90bf6b1"
+   ],
+   "names": [
+    "털로덮인친구들 안산반달섬점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털로덮인친구들 안산반달섬점",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 반달섬*로 ***, 반달섬 루미니 by 롯데캐슬 *층 ***,***,***,***호 (성곡동)",
+    "licensed_on": "2026-03-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.302121,
+    "lon": 126.736002,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 4759
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "40c58aa9-f23c-44df-9e60-760e0c1010d2",
+   "name": "톰과제니동물메디컬센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "40c58aa9-f23c-44df-9e60-760e0c1010d2"
+   ],
+   "names": [
+    "톰과제니동물메디컬센터"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "톰과제니 동물메디컬센터",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 해양*로 **, ***,***,***,***호 (사동)",
+    "licensed_on": "2020-05-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313654542",
+    "work_type": null,
+    "lat": 37.284095,
+    "lon": 126.829071,
+    "nearest_vet": {
+     "name": "톰과 제니 동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "17d0ec2a-ef28-4dec-99c5-61a047730f97",
+   "name": "프리댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "17d0ec2a-ef28-4dec-99c5-61a047730f97"
+   ],
+   "names": [
+    "프리댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프리댕",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 고잔*길 **, 리치프라자 ***,***호 (고잔동)",
+    "licensed_on": "2021-09-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.317659,
+    "lon": 126.841732,
+    "nearest_vet": {
+     "name": "24시 온누리동물메디컬센터",
+     "distance_m": 65
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7fd548f3-e17d-4492-874f-bd9b18ed4672",
+   "name": "하비멍 애견카페·미용·호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "7fd548f3-e17d-4492-874f-bd9b18ed4672"
+   ],
+   "names": [
+    "하비멍 애견카페·미용·호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하비멍 루프탑",
+    "match_step": 4,
+    "address": "경기도 안산시 단원구 광덕*로 **-**, 국제프라자 *층 (초지동)",
+    "licensed_on": "2018-10-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.309573,
+    "lon": 126.81636,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 125
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "7085768a-65c0-49f1-9ad3-3f8829e4cb1d",
+   "name": "호두네 맡겨보개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7085768a-65c0-49f1-9ad3-3f8829e4cb1d"
+   ],
+   "names": [
+    "호두네 맡겨보개"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호두네 맡겨보개",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 선부광장*로 **, 동양빌딩 *층 ***호 (선부동)",
+    "licensed_on": "2022-12-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.335521,
+    "lon": 126.807212,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 448
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "131f61dd-29ef-4f11-8be6-cb407f4deb6a",
+   "name": "멍냥하숙집",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "131f61dd-29ef-4f11-8be6-cb407f4deb6a"
+   ],
+   "names": [
+    "멍냥하숙집"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍냥하숙집",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 항가울로 **, *층 (사동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-19",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284676,
+    "lon": 126.847159,
+    "nearest_vet": {
+     "name": "톰과 제니 동물메디컬센터",
+     "distance_m": 1605
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "ce252bfb-4773-4e60-87d6-bded6e17b430",
+   "name": "소중하개사랑하개",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ce252bfb-4773-4e60-87d6-bded6e17b430"
+   ],
+   "names": [
+    "소중하개사랑하개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소중하개 사랑하개",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 정재로 ***, ***호 (부곡동)",
+    "licensed_on": "2018-05-17",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-06-12",
+    "phone": "0315069943",
+    "work_type": null,
+    "lat": 37.336454,
+    "lon": 126.864092,
+    "nearest_vet": {
+     "name": "지인동물병원",
+     "distance_m": 1378
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "b0039a84-0600-47ec-bc57-a24290e5b277",
+   "name": "우리똥강아지",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b0039a84-0600-47ec-bc57-a24290e5b277"
+   ],
+   "names": [
+    "우리똥강아지"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리똥강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 원포공원*로 **, ****호 (초지동)",
+    "licensed_on": "2021-04-14",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-22",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.301159,
+    "lon": 126.811212,
+    "nearest_vet": {
+     "name": "24시 아프리카동물병원",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "910b584a-3c9d-4410-a254-ae035999a9aa",
+   "name": "하이멍멍",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "910b584a-3c9d-4410-a254-ae035999a9aa"
+   ],
+   "names": [
+    "하이멍멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이멍멍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕*로 **, 로얄프라자 ***호 (초지동)",
+    "licensed_on": "2020-10-06",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-04-17",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308187,
+    "lon": 126.815778,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "4551484f-a183-410f-bfba-7ce1a80787e6",
+   "name": "까치섬펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "4551484f-a183-410f-bfba-7ce1a80787e6"
+   ],
+   "names": [
+    "까치섬펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "까치섬펜션"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 까치섬길 112, 까치섬펜션 (대부동동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "176c3d0a-8835-485c-b364-bca121da7578",
+   "name": "대부도 폴라리스 펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "176c3d0a-8835-485c-b364-bca121da7578"
+   ],
+   "names": [
+    "대부도 폴라리스 펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "폴라리스"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 참살이1길 4 (선감동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8bde1085-eb75-4070-a1a7-c42c3072225c",
+   "name": "바다랑포도펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "8bde1085-eb75-4070-a1a7-c42c3072225c"
+   ],
+   "names": [
+    "바다랑포도펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "바다랑 포도펜션",
+     "바다랑포도펜션"
+    ],
+    "matches": 2,
+    "address": "경기도 안산시 단원구 선감로 258-7 (선감동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "121345d6-5757-4cdf-9524-fb0d0eec7fe6",
+   "name": "솔치펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "121345d6-5757-4cdf-9524-fb0d0eec7fe6"
+   ],
+   "names": [
+    "솔치펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "솔치팬션"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 대남로 182-13 (대부남동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a3a4388f-ed0c-484a-ba68-fd808f1a922d",
+   "name": "엘림하우스 안산",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "partial",
+   "name_ids": [
+    "a3a4388f-ed0c-484a-ba68-fd808f1a922d"
+   ],
+   "names": [
+    "엘림하우스 안산"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "외국인관광도시민박업"
+    ],
+    "names": [
+     "엘림하우스 202",
+     "엘림하우스 203호",
+     "엘림하우스 B101"
+    ],
+    "matches": 6,
+    "address": "경기도 안산시 상록구 항호4길 14, 1층 101호 (사동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7d5d3d9d-4fa8-4ec2-845d-e497fde273ef",
+   "name": "포도향기펜션",
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "match_level": "exact",
+   "name_ids": [
+    "7d5d3d9d-4fa8-4ec2-845d-e497fde273ef"
+   ],
+   "names": [
+    "포도향기펜션"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "포도향기"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 구봉길 102-6 (대부북동)"
+   },
+   "other_region": null,
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "31718b6c-1c29-42bc-ba4f-f8ff31f7408e",
+   "name": "옐레드 애견유치원 안산고잔점",
+   "mentions_4w": 22,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "옐레드 애견유치원 & 애견호텔, 미용 안산고잔점",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 밀레니엄 * *층 ***호 (고잔동)",
+    "licensed_on": "2023-11-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308784,
+    "lon": 126.828925,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "03d0143e-cadc-4e02-b9c0-30c28d96cb8f",
+   "name": "개스트룸 애견호텔",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개스트룸",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 광덕*로 ***-**, 유니프라자 *층 ***호 (고잔동)",
+    "licensed_on": "2023-05-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "082ba118-e980-4633-acdf-a852f68949c3",
+   "name": "멍쓰홀릭 반려견 웰니스 센터",
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍쓰홀릭",
+    "match_step": 4,
+    "address": "경기도 안산시 상록구 해양*로 **, ****호 (사동)",
+    "licensed_on": "2024-07-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284095,
+    "lon": 126.829071,
+    "nearest_vet": {
+     "name": "톰과 제니 동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "- 요금 기준: 1~5kg 미만 40,000원, 5~10kg 50,000원(1박 기준, 입실 시각으로부터 24시간), 데이케어 시간당 4,500원"
+    }
+   ]
+  },
+  {
+   "id": "71116ae9-47f3-41b5-92fd-dc186c2544b0",
+   "name": "사랑네 애견미용 호텔",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사랑네 애견미용 호텔",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 폴리타운 A동 ***호 (고잔동)",
+    "licensed_on": "2021-10-29",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308114,
+    "lon": 126.830648,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "픽업"
+     ],
+     "text": "| 사랑네 애견미용 호텔 | 미용 및 호텔 서비스 제공, 픽업/야간 미용 가능 | 통창 오픈형 미용실 운영 |"
+    }
+   ]
+  },
+  {
+   "id": "d886f9bc-5779-4001-98c2-23f5bef30150",
+   "name": "얼렁오시개 애견호텔",
+   "mentions_4w": 6,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "얼렁오시개",
+    "match_step": 2,
+    "address": "경기도 안산시 단원구 화랑로 ***, 라성프라자 C동 ***,***호 (원곡동)",
+    "licensed_on": "2022-06-21",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.3272,
+    "lon": 126.801026,
+    "nearest_vet": {
+     "name": "조이동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7085768a-65c0-49f1-9ad3-3f8829e4cb1d",
+   "name": "호두네 맡겨보개",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "호두네 맡겨보개",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 선부광장*로 **, 동양빌딩 *층 ***호 (선부동)",
+    "licensed_on": "2022-12-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.335521,
+    "lon": 126.807212,
+    "nearest_vet": {
+     "name": "유동물병원",
+     "distance_m": 448
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aab38464-2b27-4161-80ef-7459d0443608",
+   "name": "루프앤독",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "루프앤독",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 중보로 **, ***호 (이동)",
+    "licensed_on": "2019-07-18",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.306198,
+    "lon": 126.849923,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "df8b6ab4-0040-40b4-b523-2699aa59bc76",
+   "name": "바우밸리",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바우밸리",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 안산천서로 ***-* (월피동)",
+    "licensed_on": "2018-08-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.33383,
+    "lon": 126.846942,
+    "nearest_vet": {
+     "name": "지인동물병원",
+     "distance_m": 509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1ffb8bbd-3fef-4c4d-bd25-b1b4a90bf6b1",
+   "name": "털로덮인친구들 안산반달섬점",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "털로덮인친구들 안산반달섬점",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 반달섬*로 ***, 반달섬 루미니 by 롯데캐슬 *층 ***,***,***,***호 (성곡동)",
+    "licensed_on": "2026-03-18",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.302121,
+    "lon": 126.736002,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 4759
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "block",
+     "terms": [
+      "24시간"
+     ],
+     "text": "옐레드는 네이버 예약을 지원하고, 개스트룸은 24시간 운영하며, 털로덮인친구들은 네이버 예약을 지원합니다."
+    }
+   ]
+  },
+  {
+   "id": "131f61dd-29ef-4f11-8be6-cb407f4deb6a",
+   "name": "멍냥하숙집",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍냥하숙집",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 항가울로 **, *층 (사동)",
+    "licensed_on": "2021-01-13",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-19",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284676,
+    "lon": 126.847159,
+    "nearest_vet": {
+     "name": "톰과 제니 동물메디컬센터",
+     "distance_m": 1605
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "9786b90f-dd83-4f0f-a041-6980d8ce4168",
+   "name": "사랑해 댕댕아",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "사랑해 댕댕아",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 달미로 ***, *층 (선부동)",
+    "licensed_on": "2026-01-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.345167,
+    "lon": 126.81512,
+    "nearest_vet": {
+     "name": "동물사랑동물병원",
+     "distance_m": 395
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6fcc6839-1364-4c86-b5ca-b4cd75f289a3",
+   "name": "4U 동물호텔",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "4u동물호텔",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕대로 ***, 크리스탈빌딩 ***.***호 (고잔동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.309024,
+    "lon": 126.830639,
+    "nearest_vet": {
+     "name": "4u동물메디컬센타",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5ab89b47-1dd9-4bb8-88b6-0d86f6ef1b60",
+   "name": "웃는강아지",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웃는강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 각골로 ***, ***호 (본오동, 대한빌라)",
+    "licensed_on": "2023-07-28",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.299404,
+    "lon": 126.873118,
+    "nearest_vet": {
+     "name": "온즈동물의료센터",
+     "distance_m": 580
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6f0d19c3-0164-4bc3-9e57-fc6ead9cb56b",
+   "name": "웜웜",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "웜웜",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 이삭*길 **, *층 (고잔동)",
+    "licensed_on": "2021-03-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.312337,
+    "lon": 126.840313,
+    "nearest_vet": {
+     "name": "스타동물병원",
+     "distance_m": 345
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1657e745-761f-475f-b7d3-7b9d25e2c0ec",
+   "name": "리몽애견펜션",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 다만 10kg 미만 소형견만 이용 가능하다고 적혀 있어, 중대형견이라면 제외해야 합니다."
+    }
+   ]
+  },
+  {
+   "id": "6b0e67d0-73bc-480c-aa6c-a5323d3ff0bb",
+   "name": "바우밸리애견호텔",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "바우밸리",
+    "match_step": 2,
+    "address": "경기도 안산시 상록구 안산천서로 ***-* (월피동)",
+    "licensed_on": "2018-08-22",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.33383,
+    "lon": 126.846942,
+    "nearest_vet": {
+     "name": "지인동물병원",
+     "distance_m": 509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "96b5ebe9-e9be-4d68-9c9d-b3c88a933035",
+   "name": "부미네댕치원",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "부미네 댕치원",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 충장로 ***, *층 (이동)",
+    "licensed_on": "2024-12-30",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.306639,
+    "lon": 126.857696,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 651
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d14e6a88-fd6c-4970-95c3-f73db53ffa3d",
+   "name": "네이버 예약",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "not_business",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-mode",
+     "scope": "same_sentence",
+     "terms": [
+      "24시간"
+     ],
+     "text": "옐레드는 네이버 예약을 지원하고, 개스트룸은 24시간 운영하며, 털로덮인친구들은 네이버 예약을 지원합니다."
+    }
+   ]
+  },
+  {
+   "id": "3bfcf97d-16fc-437d-bfe4-d3bc9395e640",
+   "name": "Mer Bleue Daebudo",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a623bbc2-6d03-4bda-a2d2-586911ba2394",
+   "name": "개꿀잠 잘고양",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "개꿀잠잘고양",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 한양대학로 **, *층 ***호 (사동)",
+    "licensed_on": "2018-09-04",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.302036,
+    "lon": 126.841663,
+    "nearest_vet": {
+     "name": "도란도란동물병원",
+     "distance_m": 917
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4551484f-a183-410f-bfba-7ce1a80787e6",
+   "name": "까치섬펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "까치섬펜션"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 까치섬길 112, 까치섬펜션 (대부동동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "176c3d0a-8835-485c-b364-bca121da7578",
+   "name": "대부도 폴라리스 펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "폴라리스"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 참살이1길 4 (선감동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fdd2072d-b1e0-4b69-802b-ee037db512e9",
+   "name": "동물보육원 안산본부",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "690efbae-f606-4a6c-8c85-61c254d56ef0",
+   "name": "멍쓰런",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "678b04fe-3e3c-456c-be10-000f674a700d",
+   "name": "멍쓰홀릭",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "멍쓰홀릭",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 해양*로 **, ****호 (사동)",
+    "licensed_on": "2024-07-25",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.284095,
+    "lon": 126.829071,
+    "nearest_vet": {
+     "name": "톰과 제니 동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "상주",
+      "CCTV"
+     ],
+     "text": "맡기기 전에는 야간 상주 여부, CCTV·사진 공유, 분리 공간, 예방접종 기준, 응급 시 병원 연계, 추가요금을 확인하고 가능하면 짧은 사전 방문도 권해요."
+    }
+   ]
+  },
+  {
+   "id": "8bde1085-eb75-4070-a1a7-c42c3072225c",
+   "name": "바다랑포도펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "관광펜션업",
+     "농어촌민박업"
+    ],
+    "names": [
+     "바다랑 포도펜션",
+     "바다랑포도펜션"
+    ],
+    "matches": 2,
+    "address": "경기도 안산시 단원구 선감로 258-7 (선감동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ce252bfb-4773-4e60-87d6-bded6e17b430",
+   "name": "소중하개사랑하개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "소중하개 사랑하개",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 정재로 ***, ***호 (부곡동)",
+    "licensed_on": "2018-05-17",
+    "years": 8,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-06-12",
+    "phone": "0315069943",
+    "work_type": null,
+    "lat": 37.336454,
+    "lon": 126.864092,
+    "nearest_vet": {
+     "name": "지인동물병원",
+     "distance_m": 1378
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "121345d6-5757-4cdf-9524-fb0d0eec7fe6",
+   "name": "솔치펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "솔치팬션"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 대남로 182-13 (대부남동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a3a4388f-ed0c-484a-ba68-fd808f1a922d",
+   "name": "엘림하우스 안산",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "외국인관광도시민박업"
+    ],
+    "names": [
+     "엘림하우스 202",
+     "엘림하우스 203호",
+     "엘림하우스 B101"
+    ],
+    "matches": 6,
+    "address": "경기도 안산시 상록구 항호4길 14, 1층 101호 (사동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0039a84-0600-47ec-bc57-a24290e5b277",
+   "name": "우리똥강아지",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "우리똥강아지",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 원포공원*로 **, ****호 (초지동)",
+    "licensed_on": "2021-04-14",
+    "years": 5,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-06-22",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.301159,
+    "lon": 126.811212,
+    "nearest_vet": {
+     "name": "24시 아프리카동물병원",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "70435559-d768-4500-bcdd-8faf0f2acf6e",
+   "name": "지켜줄개 (애견호텔)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "40c58aa9-f23c-44df-9e60-760e0c1010d2",
+   "name": "톰과제니동물메디컬센터",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "톰과제니 동물메디컬센터",
+    "match_step": 1,
+    "address": "경기도 안산시 상록구 해양*로 **, ***,***,***,***호 (사동)",
+    "licensed_on": "2020-05-22",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0313654542",
+    "work_type": null,
+    "lat": 37.284095,
+    "lon": 126.829071,
+    "nearest_vet": {
+     "name": "톰과 제니 동물메디컬센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7d5d3d9d-4fa8-4ec2-845d-e497fde273ef",
+   "name": "포도향기펜션",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "human_lodging",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": {
+    "ledgers": [
+     "농어촌민박업"
+    ],
+    "names": [
+     "포도향기"
+    ],
+    "matches": 1,
+    "address": "경기도 안산시 단원구 구봉길 102-6 (대부북동)"
+   },
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "17d0ec2a-ef28-4dec-99c5-61a047730f97",
+   "name": "프리댕",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "프리댕",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 고잔*길 **, 리치프라자 ***,***호 (고잔동)",
+    "licensed_on": "2021-09-16",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.317659,
+    "lon": 126.841732,
+    "nearest_vet": {
+     "name": "24시 온누리동물메디컬센터",
+     "distance_m": 65
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7fd548f3-e17d-4492-874f-bd9b18ed4672",
+   "name": "하비멍 애견카페·미용·호텔",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하비멍 루프탑",
+    "match_step": 4,
+    "address": "경기도 안산시 단원구 광덕*로 **-**, 국제프라자 *층 (초지동)",
+    "licensed_on": "2018-10-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.309573,
+    "lon": 126.81636,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 125
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "910b584a-3c9d-4410-a254-ae035999a9aa",
+   "name": "하이멍멍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하이멍멍",
+    "match_step": 1,
+    "address": "경기도 안산시 단원구 광덕*로 **, 로얄프라자 ***호 (초지동)",
+    "licensed_on": "2020-10-06",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-04-17",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.308187,
+    "lon": 126.815778,
+    "nearest_vet": {
+     "name": "세온동물병원",
+     "distance_m": 83
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  }
+ ]
+}

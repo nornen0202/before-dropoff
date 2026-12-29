@@ -1,0 +1,4154 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-ilsan",
+  "name": "고양시",
+  "address_prefixes": [
+   "경기도 고양시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-ilsan",
+  "text": "일산 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 64,
+  "registered_open": 47,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "not_in_ledger": 14,
+  "ambiguous": 1,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 2,
+   "not_business": 0,
+   "unverified": 12
+  },
+  "partial": {
+   "registered_open": 5,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 42,
+  "registered_not_open": 1,
+  "other_pet_license": 1,
+  "human_lodging": 0,
+  "other_region": 2,
+  "partial": {
+   "registered_open": 3,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 47,
+   "registered_not_open": 1,
+   "other_pet_license": 1,
+   "human_lodging": 0,
+   "other_region": 2
+  }
+ },
+ "overrides": {
+  "total": 1,
+  "cut": 1,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "248824dd-a85b-4d6a-a0a7-5bf015be637c",
+   "name": "Walcome 왈컴",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "248824dd-a85b-4d6a-a0a7-5bf015be637c"
+   ],
+   "names": [
+    "Walcome 왈컴"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "(WALCOME)왈컴",
+    "match_step": 4,
+    "address": "경기도 고양시 일산서구 산현로***번길 **-**, 동익빌 *층 ***호 (일산동)",
+    "licensed_on": "2023-02-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.689521,
+    "lon": 126.776282,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5aec1e37-fbb0-4cd9-949c-20e9de694bd0",
+   "name": "hygge 휘게",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "5aec1e37-fbb0-4cd9-949c-20e9de694bd0"
+   ],
+   "names": [
+    "hygge 휘게"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "휘게",
+    "match_step": 4,
+    "address": "경기도 고양시 일산동구 대산로**번길 **-**, *층 (정발산동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.668349,
+    "lon": 126.772078,
+    "nearest_vet": {
+     "name": "김 S 동물병원",
+     "distance_m": 226
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7cc3e57b-928d-4dd4-8077-075754419bc6",
+   "name": "the 예쁘개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7cc3e57b-928d-4dd4-8077-075754419bc6"
+   ],
+   "names": [
+    "the 예쁘개"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "the 예쁘개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로***번길 **(정발산동)",
+    "licensed_on": "2022-07-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.671453,
+    "lon": 126.774063,
+    "nearest_vet": {
+     "name": "이창훈 동물병원",
+     "distance_m": 302
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1a12f6fd-4b84-4fa9-bc29-04c2e9f851b8",
+   "name": "강아지를미용하는여자",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1a12f6fd-4b84-4fa9-bc29-04c2e9f851b8"
+   ],
+   "names": [
+    "강아지를미용하는여자"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지를 미용하는 여자",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 *-** (정발산동)",
+    "licensed_on": "2018-04-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319012058",
+    "work_type": null,
+    "lat": 37.669964,
+    "lon": 126.781438,
+    "nearest_vet": {
+     "name": "Dr.dog동물의료센터",
+     "distance_m": 81
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "c0f95271-d3fd-4d4a-b93d-8ddccb3bc2d4",
+   "name": "개와 집사의 시간 일산점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c0f95271-d3fd-4d4a-b93d-8ddccb3bc2d4"
+   ],
+   "names": [
+    "개와 집사의 시간 일산점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개와 집사의 시간 애견유치원&애견호텔",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 숲속마을*로 **-*, *층 ***호 (풍동)",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.663354,
+    "lon": 126.799544,
+    "nearest_vet": {
+     "name": "풍동동물병원",
+     "distance_m": 477
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e7a36c9c-b619-4ceb-8637-1d970839b052",
+   "name": "개좋은세상",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e7a36c9c-b619-4ceb-8637-1d970839b052"
+   ],
+   "names": [
+    "개좋은세상"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개 좋은 세상",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **, 한라밀라트 B동 ***호 (장항동)",
+    "licensed_on": "2023-02-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661995,
+    "lon": 126.766099,
+    "nearest_vet": {
+     "name": "거부기 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "14e11e31-3d42-4efd-973d-9247c8c05169",
+   "name": "견생의하루 펫살롱 일산본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "14e11e31-3d42-4efd-973d-9247c8c05169"
+   ],
+   "names": [
+    "견생의하루 펫살롱 일산본점"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "견생의하루 펫살롱 일산본점",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 위시티*로 **-*, ***호 (식사동)",
+    "licensed_on": "2022-06-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.67461,
+    "lon": 126.813796,
+    "nearest_vet": {
+     "name": "소망 동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "65520dac-c253-466c-a512-fb7f99d25e48",
+   "name": "그루밍데이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "65520dac-c253-466c-a512-fb7f99d25e48"
+   ],
+   "names": [
+    "그루밍데이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍데이",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 호수로 ***, 브라운스톤 ***동 ***호 (백석동)",
+    "licensed_on": "2018-07-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319012105",
+    "work_type": null,
+    "lat": 37.637515,
+    "lon": 126.787787,
+    "nearest_vet": {
+     "name": "새로이동물병원",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4979330d-f3cb-48d5-a087-8f5e9108fcf5",
+   "name": "늘함개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4979330d-f3cb-48d5-a087-8f5e9108fcf5"
+   ],
+   "names": [
+    "늘함개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "늘함개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 산현로**번길 *, 부건*차 ***호 (탄현동)",
+    "licensed_on": "2025-12-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.690154,
+    "lon": 126.763362,
+    "nearest_vet": {
+     "name": "해맑은 동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "02e1f5f7-9d60-46a6-af97-58d89dbb7a89",
+   "name": "다온펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "02e1f5f7-9d60-46a6-af97-58d89dbb7a89"
+   ],
+   "names": [
+    "다온펫살롱"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다온펫살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **-**, *층 (마두동)",
+    "licensed_on": "2024-02-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.664436,
+    "lon": 126.78761,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 324
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e13f4021-42a4-430e-86cb-dc97cc3339ff",
+   "name": "달개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e13f4021-42a4-430e-86cb-dc97cc3339ff"
+   ],
+   "names": [
+    "달개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "달개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 웅비로 *-**, *층 (대화동)",
+    "licensed_on": "2023-03-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.682931,
+    "lon": 126.757339,
+    "nearest_vet": {
+     "name": "일산동물의료원",
+     "distance_m": 313
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "255d2b7c-963d-4fc5-8f39-0d36983c7020",
+   "name": "댕댕하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "255d2b7c-963d-4fc5-8f39-0d36983c7020"
+   ],
+   "names": [
+    "댕댕하우스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕 하우스",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 백석로**번길 **, *층 (백석동)",
+    "licensed_on": "2024-09-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319021259",
+    "work_type": null,
+    "lat": 37.647242,
+    "lon": 126.788234,
+    "nearest_vet": {
+     "name": "봄꽃동물병원",
+     "distance_m": 51
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3a6f51f1-9079-4295-94a3-dc9125eda661",
+   "name": "더도그살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3a6f51f1-9079-4295-94a3-dc9125eda661"
+   ],
+   "names": [
+    "더도그살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더도그 살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 현중로 **, 탄현마을 상가동 *층 ***호 (탄현동)",
+    "licensed_on": "2025-07-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.696088,
+    "lon": 126.766194,
+    "nearest_vet": {
+     "name": "탄현 동물병원",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b0b8304d-bdf2-460b-a373-7cdd56c5c7dc",
+   "name": "도그어스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b0b8304d-bdf2-460b-a373-7cdd56c5c7dc"
+   ],
+   "names": [
+    "도그어스"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그어스",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 강송로**번길 **-**, *층 우측호 (백석동)",
+    "licensed_on": "2026-05-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.648542,
+    "lon": 126.790778,
+    "nearest_vet": {
+     "name": "봄꽃동물병원",
+     "distance_m": 233
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "63d21b1e-89cf-4106-8ea6-174c4a158e3b",
+   "name": "리사앤루이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "63d21b1e-89cf-4106-8ea6-174c4a158e3b"
+   ],
+   "names": [
+    "리사앤루이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "리사앤루이",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 위시티*로 **-*, *층 (식사동)",
+    "licensed_on": "2018-06-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.676314,
+    "lon": 126.81486,
+    "nearest_vet": {
+     "name": "페로페라동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bab97a70-b056-4fd1-bebb-2805d8d676ee",
+   "name": "마이뷰티독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bab97a70-b056-4fd1-bebb-2805d8d676ee"
+   ],
+   "names": [
+    "마이뷰티독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "마이뷰티독",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 한류월드로 ***, 고양 원마운트 *층 ****호 (대화동)",
+    "licensed_on": "2020-12-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.664458,
+    "lon": 126.754483,
+    "nearest_vet": {
+     "name": "오엠동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "226d948f-ff74-4142-83a8-cb073ff30d96",
+   "name": "멍냥이네 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "226d948f-ff74-4142-83a8-cb073ff30d96"
+   ],
+   "names": [
+    "멍냥이네 애견미용"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍냥이네 가위컷",
+    "match_step": 4,
+    "address": "경기도 고양시 일산서구 원일로**번길 *, *층 일부호 (일산동)",
+    "licensed_on": "2022-06-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.687225,
+    "lon": 126.767721,
+    "nearest_vet": {
+     "name": "더오래 동물병원",
+     "distance_m": 233
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7037b9e9-375b-429c-88a0-b900c0d67b08",
+   "name": "멍댕샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7037b9e9-375b-429c-88a0-b900c0d67b08"
+   ],
+   "names": [
+    "멍댕샵"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍댕샵",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 중산로 **, 하늘마을*단지  ***호 (중산동)",
+    "licensed_on": "2022-07-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.68048,
+    "lon": 126.779769,
+    "nearest_vet": {
+     "name": "해온동물의료센터",
+     "distance_m": 181
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3250590b-1f8d-4ce9-b6ed-0b3ce2b57bbe",
+   "name": "멍멍아또와 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3250590b-1f8d-4ce9-b6ed-0b3ce2b57bbe",
+    "8790cf3a-b64a-4226-bcb1-94f33e0722c6"
+   ],
+   "names": [
+    "멍멍아또와 애견미용실",
+    "멍멍아또"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍아 또 와",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 중앙로 ****, B동 ***호 (주엽동, 한양상가)",
+    "licensed_on": "2024-10-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.667412,
+    "lon": 126.767065,
+    "nearest_vet": {
+     "name": "로하스 동물병원",
+     "distance_m": 271
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c2920bc6-9589-4a77-8bee-e1505c2df426",
+   "name": "멍부띠끄",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c2920bc6-9589-4a77-8bee-e1505c2df426"
+   ],
+   "names": [
+    "멍부띠끄"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍 부띠끄",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **, *층 ***호 (정발산동)",
+    "licensed_on": "2025-02-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.672394,
+    "lon": 126.777157,
+    "nearest_vet": {
+     "name": "토베스트 동물병원",
+     "distance_m": 84
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c7a6903f-76f2-48c6-91f5-3ba11a189ce1",
+   "name": "멍스타일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c7a6903f-76f2-48c6-91f5-3ba11a189ce1"
+   ],
+   "names": [
+    "멍스타일"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스타일",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 강선로 **, 강선마을**단지 주상가동 *층 ***, ***호 (주엽동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.667995,
+    "lon": 126.7613,
+    "nearest_vet": {
+     "name": "반딧불 동물병원",
+     "distance_m": 301
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bf8c58b4-f322-4a7b-8231-14b7863d4fab",
+   "name": "멍스테이 애견미용&애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bf8c58b4-f322-4a7b-8231-14b7863d4fab"
+   ],
+   "names": [
+    "멍스테이 애견미용&애견호텔"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스테이",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 백마로 ***, *층 (풍동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662487,
+    "lon": 126.802225,
+    "nearest_vet": {
+     "name": "풍동 라파엘 동물병원",
+     "distance_m": 653
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bd9aae25-3abc-42ea-ac09-b9f140727ae4",
+   "name": "멍페스타",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bd9aae25-3abc-42ea-ac09-b9f140727ae4"
+   ],
+   "names": [
+    "멍페스타"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍페스타",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 강송로**번길 *-**, ***호 (백석동)",
+    "licensed_on": "2023-12-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647786,
+    "lon": 126.788238,
+    "nearest_vet": {
+     "name": "봄꽃동물병원",
+     "distance_m": 15
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8b7b2aee-ee87-4bac-a8f4-599a7726cf7a",
+   "name": "메리마리 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8b7b2aee-ee87-4bac-a8f4-599a7726cf7a",
+    "5af37c92-dcd5-432a-96d7-8eb51165c33d"
+   ],
+   "names": [
+    "메리마리 애견미용실",
+    "메리마리"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메리마리",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 강성로***번길 *-**, *층 (대화동)",
+    "licensed_on": "2025-04-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.674837,
+    "lon": 126.754289,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a85fce1a-3bbb-4bc3-8d0d-942424c69b61",
+   "name": "몽그린",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a85fce1a-3bbb-4bc3-8d0d-942424c69b61",
+    "342156ba-8818-4283-a611-cd7ff4747a7c"
+   ],
+   "names": [
+    "몽그린",
+    "몽그린 (에듀그루밍센터)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽그린",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 산두로 **-**, *층 (마두동)",
+    "licensed_on": "2025-09-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661569,
+    "lon": 126.789571,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 293
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b1144928-2cd6-4445-a79c-bc90c4068946",
+   "name": "몽쁘띠 슈",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1144928-2cd6-4445-a79c-bc90c4068946"
+   ],
+   "names": [
+    "몽쁘띠 슈"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쁘띠슈",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 송포로 ***, *층 (가좌동)",
+    "licensed_on": "2025-06-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319122979",
+    "work_type": null,
+    "lat": 37.68611,
+    "lon": 126.724106,
+    "nearest_vet": {
+     "name": "벳케어 동물병원",
+     "distance_m": 444
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2c4e197f-0afc-4173-a028-bbedc260071b",
+   "name": "몽슈슈 애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2c4e197f-0afc-4173-a028-bbedc260071b"
+   ],
+   "names": [
+    "몽슈슈 애견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽슈슈 애견미용실",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 대산로 ***, 문촌마을*단지 상가동 *층 ***호 (주엽동)",
+    "licensed_on": "2023-07-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.676292,
+    "lon": 126.757416,
+    "nearest_vet": {
+     "name": "토론토 동물병원",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1f5a8373-099b-4ec1-809d-344e1e6a7ad9",
+   "name": "몽실몽실반려동물미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1f5a8373-099b-4ec1-809d-344e1e6a7ad9",
+    "911ae426-9350-40a1-9885-f3a5955501b1"
+   ],
+   "names": [
+    "몽실몽실반려동물미용",
+    "몽실몽실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실몽실",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 일청로**번길 **, *층 ***호 (일산동)",
+    "licensed_on": "2024-11-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.691201,
+    "lon": 126.770585,
+    "nearest_vet": {
+     "name": "마리동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5d74aa02-7000-4f5e-93ef-6d8361a8f070",
+   "name": "발렌티몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5d74aa02-7000-4f5e-93ef-6d8361a8f070"
+   ],
+   "names": [
+    "발렌티몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "발렌티몽",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 정발산로**번길 **, 웨스턴*** *층 ***호 (장항동)",
+    "licensed_on": "2023-10-11",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.655385,
+    "lon": 126.773608,
+    "nearest_vet": {
+     "name": "24시 나음동물의료센터",
+     "distance_m": 87
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7bdcc2da-9d11-41e9-b50c-d29942ae935a",
+   "name": "버블펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7bdcc2da-9d11-41e9-b50c-d29942ae935a"
+   ],
+   "names": [
+    "버블펫"
+   ],
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "버블펫",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 정발산로 **, 웨스턴돔* A동 *층 ***호 (장항동)",
+    "licensed_on": "2023-07-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654776,
+    "lon": 126.772642,
+    "nearest_vet": {
+     "name": "24시 나음동물의료센터",
+     "distance_m": 167
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5e18130b-644d-4c53-9857-262a4eb266a5",
+   "name": "사랑스럽개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5e18130b-644d-4c53-9857-262a4eb266a5"
+   ],
+   "names": [
+    "사랑스럽개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑스럽개",
+    "match_step": 1,
+    "address": "경기도 고양시 덕양구 중앙로 ***, 희성프라자 ***호 (행신동)",
+    "licensed_on": "2025-01-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.623694,
+    "lon": 126.83589,
+    "nearest_vet": {
+     "name": "디엔씨",
+     "distance_m": 38
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d89db967-71e7-45f9-833a-903b0d0bf1fd",
+   "name": "솔랑솔랑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d89db967-71e7-45f9-833a-903b0d0bf1fd"
+   ],
+   "names": [
+    "솔랑솔랑"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "솔랑솔랑",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 일산로***번길 **-* (대화동)",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.682777,
+    "lon": 126.759099,
+    "nearest_vet": {
+     "name": "일산동물의료원",
+     "distance_m": 465
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "328c2f31-0561-43bc-8f01-081d90d61c61",
+   "name": "스타덤펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "328c2f31-0561-43bc-8f01-081d90d61c61"
+   ],
+   "names": [
+    "스타덤펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "스타덤 펫살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 라페스타C *층 ***호 (장항동)",
+    "licensed_on": "2021-10-12",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661568,
+    "lon": 126.768587,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f8e67e8b-d1ec-4139-bfcc-dad0f8310a9a",
+   "name": "임옥빈그루밍 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f8e67e8b-d1ec-4139-bfcc-dad0f8310a9a"
+   ],
+   "names": [
+    "임옥빈그루밍 애견미용"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "임옥빈 그루밍",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 무궁화로 *-**, 양우로데오시티플러스 *층 ***호 (장항동)",
+    "licensed_on": "2018-09-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319151515",
+    "work_type": null,
+    "lat": 37.663465,
+    "lon": 126.76418,
+    "nearest_vet": {
+     "name": "수 동물병원",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fdbc7bb4-b763-4812-a8b7-1953637db429",
+   "name": "코코반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "fdbc7bb4-b763-4812-a8b7-1953637db429"
+   ],
+   "names": [
+    "코코반려견미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "코코 반려견미용실",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 *-**, 양우로데오시티플러스 ***호 (장항동)",
+    "licensed_on": "2023-09-26",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.663465,
+    "lon": 126.76418,
+    "nearest_vet": {
+     "name": "수 동물병원",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "83f4c8f4-7c2c-4102-9135-a95b1b462b29",
+   "name": "털개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "83f4c8f4-7c2c-4102-9135-a95b1b462b29"
+   ],
+   "names": [
+    "털개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "털개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **, *층 (정발산동)",
+    "licensed_on": "2025-11-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.667956,
+    "lon": 126.784325,
+    "nearest_vet": {
+     "name": "Dr. dog 동물영상의료센터",
+     "distance_m": 408
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "e8760c70-25b0-4793-a8ed-10898603f533",
+   "name": "털래털래애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e8760c70-25b0-4793-a8ed-10898603f533"
+   ],
+   "names": [
+    "털래털래애견미용실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "털래털래 애견미용실",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 호수로***번길 **, *층 (백석동)",
+    "licensed_on": "2020-07-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.646368,
+    "lon": 126.780533,
+    "nearest_vet": {
+     "name": "일산 클래식 동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "43093fb2-a4d5-40eb-9263-7173eaf9a2f0",
+   "name": "토론토동물병원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "43093fb2-a4d5-40eb-9263-7173eaf9a2f0"
+   ],
+   "names": [
+    "토론토동물병원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "토론토 동물병원",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 대산로***번길 *-**, *층 (대화동)",
+    "licensed_on": "2018-09-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319237533",
+    "work_type": null,
+    "lat": 37.678225,
+    "lon": 126.755913,
+    "nearest_vet": {
+     "name": "토론토 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "abba8299-2f3a-40ba-8179-a58a4a6a9cf7",
+   "name": "펫 살롱 파밀리에",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "abba8299-2f3a-40ba-8179-a58a4a6a9cf7"
+   ],
+   "names": [
+    "펫 살롱 파밀리에"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 살롱 파밀리에",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 하이파크*로**번길 *-*, *층 ***호 (덕이동)",
+    "licensed_on": "2021-05-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f3d724ee-3eae-4f73-853c-a62d9a7807a3",
+   "name": "펫트리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "f3d724ee-3eae-4f73-853c-a62d9a7807a3"
+   ],
+   "names": [
+    "펫트리"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "펫트리",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 숲속마을*로 **, *층 (풍동)",
+    "licensed_on": "2020-05-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319070522",
+    "work_type": null,
+    "lat": 37.66541,
+    "lon": 126.800129,
+    "nearest_vet": {
+     "name": "풍동 라파엘 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8d1e29a8-f141-47ff-b803-f91741cbb5d2",
+   "name": "하나살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8d1e29a8-f141-47ff-b803-f91741cbb5d2"
+   ],
+   "names": [
+    "하나살롱"
+   ],
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하나살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 킨텍스로 ***-**, 일산 더샵 그라비스타 ***동 *층 *호 (대화동)",
+    "licensed_on": "2026-07-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319947986",
+    "work_type": null,
+    "lat": 37.663301,
+    "lon": 126.745284,
+    "nearest_vet": {
+     "name": "쿨펫외과동물병원 킨텍스로점",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0c7b1a7c-4a6d-4bbc-b7d9-3787fe971c43",
+   "name": "하이멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0c7b1a7c-4a6d-4bbc-b7d9-3787fe971c43",
+    "14edb142-c57f-4df7-b232-7704fadd96bc"
+   ],
+   "names": [
+    "하이멍",
+    "일산하이멍애견미용"
+   ],
+   "mentions_4w": 12,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이멍 애견미용",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 중앙로****번길 **-**, 트루엘 파크스테이 *층 ***호 (장항동)",
+    "licensed_on": "2023-09-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.659415,
+    "lon": 126.768095,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 326
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "76ffc338-f211-4a27-8066-56cadf0d694a",
+   "name": "그루밍솔루션 일산중산점",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "76ffc338-f211-4a27-8066-56cadf0d694a"
+   ],
+   "names": [
+    "그루밍솔루션 일산중산점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍솔루션 일산중산점",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 고봉로***번길 **, 대림프라자 *층 ***호 (중산동)",
+    "licensed_on": "2025-01-10",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-16",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.683689,
+    "lon": 126.778579,
+    "nearest_vet": {
+     "name": "더독",
+     "distance_m": 51
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "56bbb4e1-5427-49a9-8170-a81f72fda344",
+   "name": "플레이독",
+   "class": "other_pet_license",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "56bbb4e1-5427-49a9-8170-a81f72fda344"
+   ],
+   "names": [
+    "플레이독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "판매업",
+    "name": "플레이독 일산점",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 ***-*, ***동 *층 ***호 (식사동, 삼성캐슬)",
+    "licensed_on": "2021-03-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.678151,
+    "lon": 126.800218,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 582
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "886ae5d2-9c08-48dd-8712-f24dbf3d8146",
+   "name": "3J DOGS",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "886ae5d2-9c08-48dd-8712-f24dbf3d8146"
+   ],
+   "names": [
+    "3J DOGS"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "파주시",
+    "name": "3J DOGS",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 파주시 하우*길 **, *층 *~*호 (야당동)"
+   },
+   "also_registered": []
+  },
+  {
+   "id": "c082a16c-a6c6-48df-9fb2-59b7c7bea8f3",
+   "name": "노노펫",
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "match_level": "exact",
+   "name_ids": [
+    "c082a16c-a6c6-48df-9fb2-59b7c7bea8f3"
+   ],
+   "names": [
+    "노노펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": null,
+   "lodging": null,
+   "other_region": {
+    "area": "파주시",
+    "name": "노노펫",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 파주시 동패로**번길 **-*, ***호 (동패동)"
+   },
+   "also_registered": []
+  }
+ ],
+ "names": [
+  {
+   "id": "8d1e29a8-f141-47ff-b803-f91741cbb5d2",
+   "name": "하나살롱",
+   "mentions_4w": 11,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하나살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 킨텍스로 ***-**, 일산 더샵 그라비스타 ***동 *층 *호 (대화동)",
+    "licensed_on": "2026-07-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319947986",
+    "work_type": null,
+    "lat": 37.663301,
+    "lon": 126.745284,
+    "nearest_vet": {
+     "name": "쿨펫외과동물병원 킨텍스로점",
+     "distance_m": 219
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7bdcc2da-9d11-41e9-b50c-d29942ae935a",
+   "name": "버블펫",
+   "mentions_4w": 10,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "버블펫",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 정발산로 **, 웨스턴돔* A동 *층 ***호 (장항동)",
+    "licensed_on": "2023-07-24",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.654776,
+    "lon": 126.772642,
+    "nearest_vet": {
+     "name": "24시 나음동물의료센터",
+     "distance_m": 167
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14e11e31-3d42-4efd-973d-9247c8c05169",
+   "name": "견생의하루 펫살롱 일산본점",
+   "mentions_4w": 11,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "견생의하루 펫살롱 일산본점",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 위시티*로 **-*, ***호 (식사동)",
+    "licensed_on": "2022-06-10",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.67461,
+    "lon": 126.813796,
+    "nearest_vet": {
+     "name": "소망 동물병원",
+     "distance_m": 266
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1",
+      "대형견"
+     ],
+     "text": "- **식사동 — 견생의하루 펫살롱 일산본점**: 공개 후기 67개가 있고, **가위컷·대형견 미용·스파**와 1:1 상담을 안내하고 있어요."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 특화 프로그램: 100% 예약제로 운영되며, 가위컷과 스파 케어 외에도 세심한 주의가 필요한 노령견이나 기저질환이 있는 반려견(고위험성 질병 제외)도 사전 상담을 통해 맞춤형 케어를 받을 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "ec17aa0f-2de3-449c-a755-f6791eca7ffa",
+   "name": "이바우펫 애견미용학원 일산점",
+   "mentions_4w": 9,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "226d948f-ff74-4142-83a8-cb073ff30d96",
+   "name": "멍냥이네 애견미용",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍냥이네 가위컷",
+    "match_step": 4,
+    "address": "경기도 고양시 일산서구 원일로**번길 *, *층 일부호 (일산동)",
+    "licensed_on": "2022-06-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.687225,
+    "lon": 126.767721,
+    "nearest_vet": {
+     "name": "더오래 동물병원",
+     "distance_m": 233
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "02e1f5f7-9d60-46a6-af97-58d89dbb7a89",
+   "name": "다온펫살롱",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다온펫살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **-**, *층 (마두동)",
+    "licensed_on": "2024-02-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.664436,
+    "lon": 126.78761,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 324
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "14edb142-c57f-4df7-b232-7704fadd96bc",
+   "name": "일산하이멍애견미용",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이멍 애견미용",
+    "match_step": 4,
+    "address": "경기도 고양시 일산동구 중앙로****번길 **-**, 트루엘 파크스테이 *층 ***호 (장항동)",
+    "licensed_on": "2023-09-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.659415,
+    "lon": 126.768095,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 326
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- **컴피포우 (야당동)**: 국가 공인 반려견 스타일리스트 자격을 가진 미용사가 있고, 대형견 미용과 동시 미용이 가능하며, 미용 과정을 볼 수 있는 오픈형 공간입니다."
+    }
+   ]
+  },
+  {
+   "id": "e8760c70-25b0-4793-a8ed-10898603f533",
+   "name": "털래털래애견미용실",
+   "mentions_4w": 5,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "털래털래 애견미용실",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 호수로***번길 **, *층 (백석동)",
+    "licensed_on": "2020-07-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.646368,
+    "lon": 126.780533,
+    "nearest_vet": {
+     "name": "일산 클래식 동물병원",
+     "distance_m": 246
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0c7b1a7c-4a6d-4bbc-b7d9-3787fe971c43",
+   "name": "하이멍",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이멍 애견미용",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 중앙로****번길 **-**, 트루엘 파크스테이 *층 ***호 (장항동)",
+    "licensed_on": "2023-09-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.659415,
+    "lon": 126.768095,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 326
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d89db967-71e7-45f9-833a-903b0d0bf1fd",
+   "name": "솔랑솔랑",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "솔랑솔랑",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 일산로***번길 **-* (대화동)",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.682777,
+    "lon": 126.759099,
+    "nearest_vet": {
+     "name": "일산동물의료원",
+     "distance_m": 465
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **솔랑솔랑 (대화동)**: 10년 경력의 미용사가 천연 제품을 쓰고 1:1로 케어한다고 소개합니다."
+    }
+   ]
+  },
+  {
+   "id": "fdbc7bb4-b763-4812-a8b7-1953637db429",
+   "name": "코코반려견미용실",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "코코 반려견미용실",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 *-**, 양우로데오시티플러스 ***호 (장항동)",
+    "licensed_on": "2023-09-26",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.663465,
+    "lon": 126.76418,
+    "nearest_vet": {
+     "name": "수 동물병원",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "소형견부터 대형견까지 폭넓은 미용: 코코반려견미용실"
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 추천 포인트: 일산 내에서 드물게 대형견 미용 시설과 경험을 갖추고 있어 중·대형견 보호자에게 좋은 선택지입니다."
+    }
+   ]
+  },
+  {
+   "id": "e7a36c9c-b619-4ceb-8637-1d970839b052",
+   "name": "개좋은세상",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개 좋은 세상",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **, 한라밀라트 B동 ***호 (장항동)",
+    "licensed_on": "2023-02-22",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661995,
+    "lon": 126.766099,
+    "nearest_vet": {
+     "name": "거부기 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1a12f6fd-4b84-4fa9-bc29-04c2e9f851b8",
+   "name": "강아지를미용하는여자",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지를 미용하는 여자",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 *-** (정발산동)",
+    "licensed_on": "2018-04-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319012058",
+    "work_type": null,
+    "lat": 37.669964,
+    "lon": 126.781438,
+    "nearest_vet": {
+     "name": "Dr.dog동물의료센터",
+     "distance_m": 81
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a5f8d5da-cb49-44c0-9326-09936229a4a0",
+   "name": "그룸빌 애견미용전문학원 일산 정발산점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bd9aae25-3abc-42ea-ac09-b9f140727ae4",
+   "name": "멍페스타",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍페스타",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 강송로**번길 *-**, ***호 (백석동)",
+    "licensed_on": "2023-12-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647786,
+    "lon": 126.788238,
+    "nearest_vet": {
+     "name": "봄꽃동물병원",
+     "distance_m": 15
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "412a023a-2a31-484c-bc86-31d09af3a75c",
+   "name": "올리스24 일산백석점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c2920bc6-9589-4a77-8bee-e1505c2df426",
+   "name": "멍부띠끄",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍 부띠끄",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **, *층 ***호 (정발산동)",
+    "licensed_on": "2025-02-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.672394,
+    "lon": 126.777157,
+    "nearest_vet": {
+     "name": "토베스트 동물병원",
+     "distance_m": 84
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5e18130b-644d-4c53-9857-262a4eb266a5",
+   "name": "사랑스럽개",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "사랑스럽개",
+    "match_step": 1,
+    "address": "경기도 고양시 덕양구 중앙로 ***, 희성프라자 ***호 (행신동)",
+    "licensed_on": "2025-01-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.623694,
+    "lon": 126.83589,
+    "nearest_vet": {
+     "name": "디엔씨",
+     "distance_m": 38
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4979330d-f3cb-48d5-a087-8f5e9108fcf5",
+   "name": "늘함개",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "늘함개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 산현로**번길 *, 부건*차 ***호 (탄현동)",
+    "licensed_on": "2025-12-17",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.690154,
+    "lon": 126.763362,
+    "nearest_vet": {
+     "name": "해맑은 동물병원",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e13f4021-42a4-430e-86cb-dc97cc3339ff",
+   "name": "달개",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "달개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 웅비로 *-**, *층 (대화동)",
+    "licensed_on": "2023-03-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.682931,
+    "lon": 126.757339,
+    "nearest_vet": {
+     "name": "일산동물의료원",
+     "distance_m": 313
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bf8c58b4-f322-4a7b-8231-14b7863d4fab",
+   "name": "멍스테이 애견미용&애견호텔",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스테이",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 백마로 ***, *층 (풍동)",
+    "licensed_on": "2026-06-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.662487,
+    "lon": 126.802225,
+    "nearest_vet": {
+     "name": "풍동 라파엘 동물병원",
+     "distance_m": 653
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "83f4c8f4-7c2c-4102-9135-a95b1b462b29",
+   "name": "털개",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "털개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 일산로***번길 **, *층 (정발산동)",
+    "licensed_on": "2025-11-10",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.667956,
+    "lon": 126.784325,
+    "nearest_vet": {
+     "name": "Dr. dog 동물영상의료센터",
+     "distance_m": 408
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "76ffc338-f211-4a27-8066-56cadf0d694a",
+   "name": "그루밍솔루션 일산중산점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍솔루션 일산중산점",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 고봉로***번길 **, 대림프라자 *층 ***호 (중산동)",
+    "licensed_on": "2025-01-10",
+    "years": 1,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-16",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.683689,
+    "lon": 126.778579,
+    "nearest_vet": {
+     "name": "더독",
+     "distance_m": 51
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "3a6f51f1-9079-4295-94a3-dc9125eda661",
+   "name": "더도그살롱",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더도그 살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 현중로 **, 탄현마을 상가동 *층 ***호 (탄현동)",
+    "licensed_on": "2025-07-08",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.696088,
+    "lon": 126.766194,
+    "nearest_vet": {
+     "name": "탄현 동물병원",
+     "distance_m": 240
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7037b9e9-375b-429c-88a0-b900c0d67b08",
+   "name": "멍댕샵",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍댕샵",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 중산로 **, 하늘마을*단지  ***호 (중산동)",
+    "licensed_on": "2022-07-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.68048,
+    "lon": 126.779769,
+    "nearest_vet": {
+     "name": "해온동물의료센터",
+     "distance_m": 181
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8b7b2aee-ee87-4bac-a8f4-599a7726cf7a",
+   "name": "메리마리 애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리마리",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 강성로***번길 *-**, *층 (대화동)",
+    "licensed_on": "2025-04-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.674837,
+    "lon": 126.754289,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1f5a8373-099b-4ec1-809d-344e1e6a7ad9",
+   "name": "몽실몽실반려동물미용",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실몽실",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 일청로**번길 **, *층 ***호 (일산동)",
+    "licensed_on": "2024-11-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.691201,
+    "lon": 126.770585,
+    "nearest_vet": {
+     "name": "마리동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0155d726-a7c8-475a-8df1-1b38463362d6",
+   "name": "일산 백석 애견미용 올리스24",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "abba8299-2f3a-40ba-8179-a58a4a6a9cf7",
+   "name": "펫 살롱 파밀리에",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫 살롱 파밀리에",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 하이파크*로**번길 *-*, *층 ***호 (덕이동)",
+    "licensed_on": "2021-05-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fd41e5a4-1429-4c51-88d3-82d3aab94362",
+   "name": "하울팟케어클럽 일산점",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "ambiguous",
+   "detail": null,
+   "ambiguous_reason": "closed_branch_unclear",
+   "match_level": "exact",
+   "record": null,
+   "candidates": [
+    {
+     "name": "(주)하울팟케어클럽",
+     "address": "경기도 고양시 일산동구 산두로 *-**, *층 (마두동)",
+     "open": false,
+     "status": "폐업",
+     "closed_on": "2024-11-01"
+    }
+   ],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "886ae5d2-9c08-48dd-8712-f24dbf3d8146",
+   "name": "3J DOGS",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "파주시",
+    "name": "3J DOGS",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 파주시 하우*길 **, *층 *~*호 (야당동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "248824dd-a85b-4d6a-a0a7-5bf015be637c",
+   "name": "Walcome 왈컴",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "(WALCOME)왈컴",
+    "match_step": 4,
+    "address": "경기도 고양시 일산서구 산현로***번길 **-**, 동익빌 *층 ***호 (일산동)",
+    "licensed_on": "2023-02-15",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.689521,
+    "lon": 126.776282,
+    "nearest_vet": {
+     "name": "현대동물병원",
+     "distance_m": 232
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5aec1e37-fbb0-4cd9-949c-20e9de694bd0",
+   "name": "hygge 휘게",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "휘게",
+    "match_step": 4,
+    "address": "경기도 고양시 일산동구 대산로**번길 **-**, *층 (정발산동)",
+    "licensed_on": "2024-05-20",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.668349,
+    "lon": 126.772078,
+    "nearest_vet": {
+     "name": "김 S 동물병원",
+     "distance_m": 226
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7cc3e57b-928d-4dd4-8077-075754419bc6",
+   "name": "the 예쁘개",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "the 예쁘개",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로***번길 **(정발산동)",
+    "licensed_on": "2022-07-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.671453,
+    "lon": 126.774063,
+    "nearest_vet": {
+     "name": "이창훈 동물병원",
+     "distance_m": 302
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "245e0924-d40e-4885-8b11-531983f0862b",
+   "name": "개블리 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c0f95271-d3fd-4d4a-b93d-8ddccb3bc2d4",
+   "name": "개와 집사의 시간 일산점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개와 집사의 시간 애견유치원&애견호텔",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 숲속마을*로 **-*, *층 ***호 (풍동)",
+    "licensed_on": "2023-06-27",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.663354,
+    "lon": 126.799544,
+    "nearest_vet": {
+     "name": "풍동동물병원",
+     "distance_m": 477
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "65520dac-c253-466c-a512-fb7f99d25e48",
+   "name": "그루밍데이",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍데이",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 호수로 ***, 브라운스톤 ***동 ***호 (백석동)",
+    "licensed_on": "2018-07-13",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319012105",
+    "work_type": null,
+    "lat": 37.637515,
+    "lon": 126.787787,
+    "nearest_vet": {
+     "name": "새로이동물병원",
+     "distance_m": 154
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c082a16c-a6c6-48df-9fb2-59b7c7bea8f3",
+   "name": "노노펫",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "other_region",
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": {
+    "area": "파주시",
+    "name": "노노펫",
+    "open": true,
+    "status": "정상",
+    "address": "경기도 파주시 동패로**번길 **-*, ***호 (동패동)"
+   },
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1427186f-a122-4738-8ac3-092abeb2c222",
+   "name": "노노펫 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "255d2b7c-963d-4fc5-8f39-0d36983c7020",
+   "name": "댕댕하우스",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕댕 하우스",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 백석로**번길 **, *층 (백석동)",
+    "licensed_on": "2024-09-05",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319021259",
+    "work_type": null,
+    "lat": 37.647242,
+    "lon": 126.788234,
+    "nearest_vet": {
+     "name": "봄꽃동물병원",
+     "distance_m": 51
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7298e94d-890e-4461-aa8e-71af76e5ffcc",
+   "name": "더예쁘개",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b0b8304d-bdf2-460b-a373-7cdd56c5c7dc",
+   "name": "도그어스",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그어스",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 강송로**번길 **-**, *층 우측호 (백석동)",
+    "licensed_on": "2026-05-14",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.648542,
+    "lon": 126.790778,
+    "nearest_vet": {
+     "name": "봄꽃동물병원",
+     "distance_m": 233
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "63d21b1e-89cf-4106-8ea6-174c4a158e3b",
+   "name": "리사앤루이",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "리사앤루이",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 위시티*로 **-*, *층 (식사동)",
+    "licensed_on": "2018-06-01",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.676314,
+    "lon": 126.81486,
+    "nearest_vet": {
+     "name": "페로페라동물병원",
+     "distance_m": 231
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bab97a70-b056-4fd1-bebb-2805d8d676ee",
+   "name": "마이뷰티독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "마이뷰티독",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 한류월드로 ***, 고양 원마운트 *층 ****호 (대화동)",
+    "licensed_on": "2020-12-15",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.664458,
+    "lon": 126.754483,
+    "nearest_vet": {
+     "name": "오엠동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8790cf3a-b64a-4226-bcb1-94f33e0722c6",
+   "name": "멍멍아또",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍아 또 와",
+    "match_step": 4,
+    "address": "경기도 고양시 일산서구 중앙로 ****, B동 ***호 (주엽동, 한양상가)",
+    "licensed_on": "2024-10-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.667412,
+    "lon": 126.767065,
+    "nearest_vet": {
+     "name": "로하스 동물병원",
+     "distance_m": 271
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3250590b-1f8d-4ce9-b6ed-0b3ce2b57bbe",
+   "name": "멍멍아또와 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍아 또 와",
+    "match_step": 2,
+    "address": "경기도 고양시 일산서구 중앙로 ****, B동 ***호 (주엽동, 한양상가)",
+    "licensed_on": "2024-10-02",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.667412,
+    "lon": 126.767065,
+    "nearest_vet": {
+     "name": "로하스 동물병원",
+     "distance_m": 271
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c7a6903f-76f2-48c6-91f5-3ba11a189ce1",
+   "name": "멍스타일",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스타일",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 강선로 **, 강선마을**단지 주상가동 *층 ***, ***호 (주엽동)",
+    "licensed_on": "2018-04-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.667995,
+    "lon": 126.7613,
+    "nearest_vet": {
+     "name": "반딧불 동물병원",
+     "distance_m": 301
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5af37c92-dcd5-432a-96d7-8eb51165c33d",
+   "name": "메리마리",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리마리",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 강성로***번길 *-**, *층 (대화동)",
+    "licensed_on": "2025-04-29",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.674837,
+    "lon": 126.754289,
+    "nearest_vet": {
+     "name": "하루동물병원",
+     "distance_m": 24
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a85fce1a-3bbb-4bc3-8d0d-942424c69b61",
+   "name": "몽그린",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽그린",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 산두로 **-**, *층 (마두동)",
+    "licensed_on": "2025-09-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661569,
+    "lon": 126.789571,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 293
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "**후기 많은 곳부터 보고 싶다면 털래털래**, 대형견이나 가위컷이면 **견생의하루**, 예민한 아이면 **몽그린**부터 문의해 보세요."
+    }
+   ]
+  },
+  {
+   "id": "342156ba-8818-4283-a611-cd7ff4747a7c",
+   "name": "몽그린 (에듀그루밍센터)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽그린",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 산두로 **-**, *층 (마두동)",
+    "licensed_on": "2025-09-05",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661569,
+    "lon": 126.789571,
+    "nearest_vet": {
+     "name": "이솝동물병원",
+     "distance_m": 293
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "스트레스 없는 행동학 기반 1:1 케어: 몽그린 (에듀그루밍센터)"
+    }
+   ]
+  },
+  {
+   "id": "b1144928-2cd6-4445-a79c-bc90c4068946",
+   "name": "몽쁘띠 슈",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽쁘띠슈",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 송포로 ***, *층 (가좌동)",
+    "licensed_on": "2025-06-19",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319122979",
+    "work_type": null,
+    "lat": 37.68611,
+    "lon": 126.724106,
+    "nearest_vet": {
+     "name": "벳케어 동물병원",
+     "distance_m": 444
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2c4e197f-0afc-4173-a028-bbedc260071b",
+   "name": "몽슈슈 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽슈슈 애견미용실",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 대산로 ***, 문촌마을*단지 상가동 *층 ***호 (주엽동)",
+    "licensed_on": "2023-07-07",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.676292,
+    "lon": 126.757416,
+    "nearest_vet": {
+     "name": "토론토 동물병원",
+     "distance_m": 252
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "911ae426-9350-40a1-9885-f3a5955501b1",
+   "name": "몽실몽실",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실몽실",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 일청로**번길 **, *층 ***호 (일산동)",
+    "licensed_on": "2024-11-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.691201,
+    "lon": 126.770585,
+    "nearest_vet": {
+     "name": "마리동물병원",
+     "distance_m": 398
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5d74aa02-7000-4f5e-93ef-6d8361a8f070",
+   "name": "발렌티몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "발렌티몽",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 정발산로**번길 **, 웨스턴*** *층 ***호 (장항동)",
+    "licensed_on": "2023-10-11",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.655385,
+    "lon": 126.773608,
+    "nearest_vet": {
+     "name": "24시 나음동물의료센터",
+     "distance_m": 87
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "328c2f31-0561-43bc-8f01-081d90d61c61",
+   "name": "스타덤펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "스타덤 펫살롱",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 **-**, 라페스타C *층 ***호 (장항동)",
+    "licensed_on": "2021-10-12",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.661568,
+    "lon": 126.768587,
+    "nearest_vet": {
+     "name": "일산스마트동물메디컬센터",
+     "distance_m": 110
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c38a63c-b6e2-4e6d-9f8e-65c32f995cbc",
+   "name": "에이스애견미용학원 일산점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b53639eb-0e85-4d28-89df-38656d56922d",
+   "name": "이바우펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f8e67e8b-d1ec-4139-bfcc-dad0f8310a9a",
+   "name": "임옥빈그루밍 애견미용",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "임옥빈 그루밍",
+    "match_step": 2,
+    "address": "경기도 고양시 일산동구 무궁화로 *-**, 양우로데오시티플러스 *층 ***호 (장항동)",
+    "licensed_on": "2018-09-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319151515",
+    "work_type": null,
+    "lat": 37.663465,
+    "lon": 126.76418,
+    "nearest_vet": {
+     "name": "수 동물병원",
+     "distance_m": 68
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "70065bdb-86bb-4ec2-9da0-b11a9f2fddac",
+   "name": "지우그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ab4115f8-3ca0-4030-9e74-c2ed625f05ff",
+   "name": "캣독",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "496b5650-c456-40ec-a23c-7fc2c041c1f0",
+   "name": "컴피 포우",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": {
+    "action": "cut",
+    "reason": "답은 야당동의 미용실인데 백석동의 사람 숙소 \"컴피백석\"에 이어졌다. 상호가 다르다",
+    "date": "2026-12-27"
+   },
+   "quotes": []
+  },
+  {
+   "id": "43093fb2-a4d5-40eb-9263-7173eaf9a2f0",
+   "name": "토론토동물병원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "토론토 동물병원",
+    "match_step": 1,
+    "address": "경기도 고양시 일산서구 대산로***번길 *-**, *층 (대화동)",
+    "licensed_on": "2018-09-19",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319237533",
+    "work_type": null,
+    "lat": 37.678225,
+    "lon": 126.755913,
+    "nearest_vet": {
+     "name": "토론토 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "f3d724ee-3eae-4f73-853c-a62d9a7807a3",
+   "name": "펫트리",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "펫트리",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 숲속마을*로 **, *층 (풍동)",
+    "licensed_on": "2020-05-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319070522",
+    "work_type": null,
+    "lat": 37.66541,
+    "lon": 126.800129,
+    "nearest_vet": {
+     "name": "풍동 라파엘 동물병원",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "56bbb4e1-5427-49a9-8170-a81f72fda344",
+   "name": "플레이독",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "other_pet_license",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "판매업",
+    "name": "플레이독 일산점",
+    "match_step": 1,
+    "address": "경기도 고양시 일산동구 무궁화로 ***-*, ***동 *층 ***호 (식사동, 삼성캐슬)",
+    "licensed_on": "2021-03-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.678151,
+    "lon": 126.800218,
+    "nearest_vet": {
+     "name": "펫스티벌 동물병원",
+     "distance_m": 582
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

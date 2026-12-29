@@ -1,0 +1,4108 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-pyeongtaek",
+  "name": "평택시",
+  "address_prefixes": [
+   "경기도 평택시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-pyeongtaek",
+  "text": "평택 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 59,
+  "registered_open": 44,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "not_in_ledger": 11,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 11
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 43,
+  "registered_not_open": 4,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 44,
+   "registered_not_open": 4,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 1
+ },
+ "places": [
+  {
+   "id": "2412274e-17d4-48aa-ac86-ccfd33d6739b",
+   "name": "개떼월드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2412274e-17d4-48aa-ac86-ccfd33d6739b"
+   ],
+   "names": [
+    "개떼월드"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개떼월드",
+    "match_step": 1,
+    "address": "경기도 평택시 우곡길 **-** (지산동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073605,
+    "lon": 127.079467,
+    "nearest_vet": {
+     "name": "맑은숲동물병원",
+     "distance_m": 1514
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a1bc9fc0-2b99-4582-8770-596e9d6a7a8e",
+   "name": "견미가",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a1bc9fc0-2b99-4582-8770-596e9d6a7a8e"
+   ],
+   "names": [
+    "견미가"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "견미가",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **-**, 퀸즈타워 ***호 (비전동)",
+    "licensed_on": "2023-04-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.00262,
+    "lon": 127.109848,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "00d35de9-3aa0-4df9-81f6-00f8fad0ff59",
+   "name": "견생견샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "00d35de9-3aa0-4df9-81f6-00f8fad0ff59"
+   ],
+   "names": [
+    "견생견샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "견생견샵",
+    "match_step": 1,
+    "address": "경기도 평택시 동부공원로 **, *층 ***호 (비전동, 신명나리아파트)",
+    "licensed_on": "2018-10-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.99314,
+    "lon": 127.119416,
+    "nearest_vet": {
+     "name": "마루동물병원",
+     "distance_m": 575
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ff578a43-a73b-4758-a268-3ebb9a1a63fb",
+   "name": "골드독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ff578a43-a73b-4758-a268-3ebb9a1a63fb"
+   ],
+   "names": [
+    "골드독"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "골드독",
+    "match_step": 1,
+    "address": "경기도 평택시 평택로 **, *층 (평택동)",
+    "licensed_on": "2018-06-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.993184,
+    "lon": 127.085713,
+    "nearest_vet": {
+     "name": "PET25시동물병원",
+     "distance_m": 46
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ad144b8d-5e75-41b0-ab88-1d03908f507e",
+   "name": "그루미펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ad144b8d-5e75-41b0-ab88-1d03908f507e"
+   ],
+   "names": [
+    "그루미펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루미펫(Groomi Pet)",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 신흥북로**번길 **, 엠에스타워 *층 ***호",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.964311,
+    "lon": 127.049191,
+    "nearest_vet": {
+     "name": "미래동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d8dd4449-bc54-4f3f-9584-bf96b2a9d609",
+   "name": "꽃개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d8dd4449-bc54-4f3f-9584-bf96b2a9d609"
+   ],
+   "names": [
+    "꽃개"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃개 애견미용 강아지미용",
+    "match_step": 2,
+    "address": "경기도 평택시 고덕면 고덕갈평*길 **, ***호",
+    "licensed_on": "2020-02-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.059494,
+    "lon": 127.051212,
+    "nearest_vet": {
+     "name": "괜찮아동물병원",
+     "distance_m": 470
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e089f60b-1bff-4178-af9f-234792391a3b",
+   "name": "내강아지 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e089f60b-1bff-4178-af9f-234792391a3b"
+   ],
+   "names": [
+    "내강아지 미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "내 강아지 미용실",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 안현로서*길 **, 대풍빌딩 *층 ***호",
+    "licensed_on": "2018-04-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.987383,
+    "lon": 126.92193,
+    "nearest_vet": {
+     "name": "현화동물병원",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d6a5e86e-6b4b-48dd-a43e-7a3f400acb9f",
+   "name": "네발클로버애견미용학원",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d6a5e86e-6b4b-48dd-a43e-7a3f400acb9f"
+   ],
+   "names": [
+    "네발클로버애견미용학원"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "네발클로버 애견미용실",
+    "match_step": 2,
+    "address": "경기도 평택시 비전*로 **-**, 와이제이타워 *층 ***호 (비전동)",
+    "licensed_on": "2026-09-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999347,
+    "lon": 127.114624,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 79
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7b842cc2-03a6-44b7-bade-3507e4c619fc",
+   "name": "댕그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7b842cc2-03a6-44b7-bade-3507e4c619fc"
+   ],
+   "names": [
+    "댕그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루밍",
+    "match_step": 1,
+    "address": "경기도 평택시 매봉산*길 **, *층 (비전동)",
+    "licensed_on": "2026-10-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.997177,
+    "lon": 127.103789,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 605
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c517dcd0-9051-4da1-a894-a669ed98f678",
+   "name": "도그레스트",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c517dcd0-9051-4da1-a894-a669ed98f678"
+   ],
+   "names": [
+    "도그레스트"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그레스트",
+    "match_step": 1,
+    "address": "경기도 평택시 고덕갈평*길 **, ***호 (고덕동)",
+    "licensed_on": "2023-08-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.057303,
+    "lon": 127.04823,
+    "nearest_vet": {
+     "name": "괜찮아동물병원",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0f40af72-e393-47fc-ba08-5a7685bc5d97",
+   "name": "도그뷰티",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0f40af72-e393-47fc-ba08-5a7685bc5d97"
+   ],
+   "names": [
+    "도그뷰티"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도그뷰티",
+    "match_step": 1,
+    "address": "경기도 평택시 현신*길 *-***, ***호 (용이동)",
+    "licensed_on": "2022-04-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.998171,
+    "lon": 127.136485,
+    "nearest_vet": {
+     "name": "아프리카동물병원",
+     "distance_m": 563
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "9323e7d0-284e-4fbe-9a43-31db7702ed2e",
+   "name": "동그리아",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "9323e7d0-284e-4fbe-9a43-31db7702ed2e"
+   ],
+   "names": [
+    "동그리아"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "동그리아",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **, 센트럴돔 *층 ****호 (비전동)",
+    "licensed_on": "2023-11-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999176,
+    "lon": 127.112516,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1ce1bdca-fe79-4259-abf6-d515ee9506e6",
+   "name": "두르밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ce1bdca-fe79-4259-abf6-d515ee9506e6"
+   ],
+   "names": [
+    "두르밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "두르밍",
+    "match_step": 1,
+    "address": "경기도 평택시 경기대로 ***, 나상가동동 ***호 (비전동, 휴먼시아*단지)",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.004537,
+    "lon": 127.096855,
+    "nearest_vet": {
+     "name": "봄날동물의료센터",
+     "distance_m": 572
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "73fb81d4-619b-4dd5-9bcb-0167067ddcb6",
+   "name": "딩굴댕굴 애견미용 송탄점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "73fb81d4-619b-4dd5-9bcb-0167067ddcb6"
+   ],
+   "names": [
+    "딩굴댕굴 애견미용 송탄점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "딩굴댕굴 애견미용 송탄점",
+    "match_step": 1,
+    "address": "경기도 평택시 탄현로 ***-*, *층 (신장동)",
+    "licensed_on": "2022-06-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073793,
+    "lon": 127.055699,
+    "nearest_vet": {
+     "name": "안창선동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a0f6b1ca-69d1-47c1-9373-4a6f40446c5b",
+   "name": "라이블리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a0f6b1ca-69d1-47c1-9373-4a6f40446c5b"
+   ],
+   "names": [
+    "라이블리"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "라이블리(Lively)",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **, ***호 (고덕동)",
+    "licensed_on": "2024-05-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.041675,
+    "lon": 127.038682,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 888
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "473cc488-3703-4a7f-bc3f-ad1adf34b53a",
+   "name": "멋멍이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "473cc488-3703-4a7f-bc3f-ad1adf34b53a"
+   ],
+   "names": [
+    "멋멍이"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멋멍이",
+    "match_step": 1,
+    "address": "경기도 평택시 문화촌로**번길 *, *층 (비전동)",
+    "licensed_on": "2026-06-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.996764,
+    "lon": 127.114178,
+    "nearest_vet": {
+     "name": "믿음동물병원(출장진료 전문)",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "beb211a3-324d-45cb-968e-b50f1013ab3b",
+   "name": "멋진댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "beb211a3-324d-45cb-968e-b50f1013ab3b"
+   ],
+   "names": [
+    "멋진댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멋진댕",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 송담*길 **-*, ***호",
+    "licensed_on": "2026-04-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.97789,
+    "lon": 126.925976,
+    "nearest_vet": {
+     "name": "안중동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "791aef35-db4e-45f6-9b36-93a55026fd1a",
+   "name": "멍데이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "791aef35-db4e-45f6-9b36-93a55026fd1a"
+   ],
+   "names": [
+    "멍데이"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍데이",
+    "match_step": 1,
+    "address": "경기도 평택시 현신로 ***, ***호 (용이동)",
+    "licensed_on": "2026-02-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.000478,
+    "lon": 127.149299,
+    "nearest_vet": {
+     "name": "웰니스동물병원",
+     "distance_m": 695
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7ffb5f41-3260-42a5-b2fa-3257c6e23c2a",
+   "name": "멍멍미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7ffb5f41-3260-42a5-b2fa-3257c6e23c2a"
+   ],
+   "names": [
+    "멍멍미용실"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍미용실",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **, ****호 (비전동)",
+    "licensed_on": "2026-12-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999176,
+    "lon": 127.112516,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "221f922c-4f0c-49ce-95a2-87442eb0252a",
+   "name": "멍멍플라워",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "221f922c-4f0c-49ce-95a2-87442eb0252a"
+   ],
+   "names": [
+    "멍멍플라워"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍플라워",
+    "match_step": 1,
+    "address": "경기도 평택시 현신*길 *, *층 (용이동)",
+    "licensed_on": "2022-07-20",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.994504,
+    "lon": 127.136145,
+    "nearest_vet": {
+     "name": "아프리카동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "44e5167d-b3b8-4e5a-9341-185a4a74c84a",
+   "name": "멍브라운",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "44e5167d-b3b8-4e5a-9341-185a4a74c84a"
+   ],
+   "names": [
+    "멍브라운"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍 브라운",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **, ***호 (비전동)",
+    "licensed_on": "2022-02-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.003221,
+    "lon": 127.113469,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3c79f22f-f670-44f4-a95d-d717443a3f3d",
+   "name": "멍스테일살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3c79f22f-f670-44f4-a95d-d717443a3f3d"
+   ],
+   "names": [
+    "멍스테일살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스테일살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 세교*길 **, 세움프라자 ***호 (세교동)",
+    "licensed_on": "2026-08-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.005998,
+    "lon": 127.089187,
+    "nearest_vet": {
+     "name": "블리스 동물의료센터",
+     "distance_m": 18
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "98ccf487-1014-4141-820c-4328757ab319",
+   "name": "멍풀하우스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "98ccf487-1014-4141-820c-4328757ab319"
+   ],
+   "names": [
+    "멍풀하우스"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍풀하우스",
+    "match_step": 1,
+    "address": "경기도 평택시 모산영신*길 **, *층 (동삭동)",
+    "licensed_on": "2024-11-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "ec7089bc-489c-461a-bf12-88970771a5a9",
+   "name": "멍했냥 평택본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ec7089bc-489c-461a-bf12-88970771a5a9"
+   ],
+   "names": [
+    "멍했냥 평택본점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍했냥 평택본점",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **-*, *층 (고덕동)",
+    "licensed_on": "2019-04-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.03832,
+    "lon": 127.031785,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1583
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e5404f8c-cb1b-4aa7-bac2-2e1a37c59531",
+   "name": "모모 반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e5404f8c-cb1b-4aa7-bac2-2e1a37c59531"
+   ],
+   "names": [
+    "모모 반려견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "모모",
+    "match_step": 2,
+    "address": "경기도 평택시 고덕면 서동대로 ****, *층 ***호, ***호호 (태평아파트)",
+    "licensed_on": "2023-11-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.016572,
+    "lon": 127.033732,
+    "nearest_vet": {
+     "name": "에쿠스종합동물병원(출장진료 전문)",
+     "distance_m": 1989
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "667e56ce-a869-49b7-bb6b-e998f8d7fa25",
+   "name": "반하다몽몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "667e56ce-a869-49b7-bb6b-e998f8d7fa25"
+   ],
+   "names": [
+    "반하다몽몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "반하다몽몽",
+    "match_step": 1,
+    "address": "경기도 평택시 고덕중앙*로 **, 로자벨*차 *층 ***호 (고덕동)",
+    "licensed_on": "2024-06-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.045196,
+    "lon": 127.044964,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 300
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6671ff07-1076-42e8-ad53-88b3c0685982",
+   "name": "보라애견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6671ff07-1076-42e8-ad53-88b3c0685982"
+   ],
+   "names": [
+    "보라애견미용실"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "보라애견미용실",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 송담*길 *-**, ***호",
+    "licensed_on": "2018-04-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.983551,
+    "lon": 126.931054,
+    "nearest_vet": {
+     "name": "현화동물병원",
+     "distance_m": 545
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1328053e-c469-491a-b12d-bd00144762f9",
+   "name": "살롱 드 몽뚜",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "1328053e-c469-491a-b12d-bd00144762f9"
+   ],
+   "names": [
+    "살롱 드 몽뚜"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드몽뚜",
+    "match_step": 4,
+    "address": "경기도 평택시 함박산*길 **-*, 준하우스 ***호 (고덕동)",
+    "licensed_on": "2025-11-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.037691,
+    "lon": 127.032962,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1557
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "1ea8cd06-af67-42d5-9005-c8336cec4aab",
+   "name": "샤네리",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "1ea8cd06-af67-42d5-9005-c8336cec4aab"
+   ],
+   "names": [
+    "샤네리"
+   ],
+   "mentions_4w": 15,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샤네리",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **, *층 (비전동)",
+    "licensed_on": "2019-03-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.003668,
+    "lon": 127.111528,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 338
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a49b15b4-b087-41be-bc1f-ac37b85526ef",
+   "name": "샤샤살롱 용죽점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a49b15b4-b087-41be-bc1f-ac37b85526ef"
+   ],
+   "names": [
+    "샤샤살롱 용죽점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샤샤살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 용죽*로 **(용이동)",
+    "licensed_on": "2018-12-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.994796,
+    "lon": 127.127485,
+    "nearest_vet": {
+     "name": "마루동물병원",
+     "distance_m": 248
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8ee87331-22c8-4933-be53-c2cac2c56831",
+   "name": "샤샤살롱 지제동삭점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8ee87331-22c8-4933-be53-c2cac2c56831"
+   ],
+   "names": [
+    "샤샤살롱 지제동삭점"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샤샤살롱 지제동삭점",
+    "match_step": 1,
+    "address": "경기도 평택시 모산*길 **, *층 (동삭동)",
+    "licensed_on": "2025-05-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "8f85f959-8f29-4388-b246-d693afa488cb",
+   "name": "샵세데이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8f85f959-8f29-4388-b246-d693afa488cb"
+   ],
+   "names": [
+    "샵세데이"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "샵세데이(#Sedei)",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **-*, ***호 (고덕동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.037691,
+    "lon": 127.03363,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1517
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "115b848f-3544-47ad-a318-95561ac5320a",
+   "name": "소온 그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "115b848f-3544-47ad-a318-95561ac5320a"
+   ],
+   "names": [
+    "소온 그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "소온 그루밍",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **, ***호 (고덕동)",
+    "licensed_on": "2026-03-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.038565,
+    "lon": 127.032959,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1488
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2bcab08a-e091-4826-b9f8-30ff12344402",
+   "name": "쉐이크테일",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2bcab08a-e091-4826-b9f8-30ff12344402"
+   ],
+   "names": [
+    "쉐이크테일"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쉐이크테일 애견미용 살롱",
+    "match_step": 2,
+    "address": "경기도 평택시 비전*로 **, 트러스트원 빌딩 *층 ***호 (비전동)",
+    "licensed_on": "2022-11-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.000558,
+    "lon": 127.114271,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d4d90b69-6afb-44a0-ac0a-b0382b70127b",
+   "name": "슈가펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d4d90b69-6afb-44a0-ac0a-b0382b70127b"
+   ],
+   "names": [
+    "슈가펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "슈가 펫살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 지산*로 **-*, *층 *호 (지산동)",
+    "licensed_on": "2021-04-12",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.07935,
+    "lon": 127.061553,
+    "nearest_vet": {
+     "name": "필립동물병원",
+     "distance_m": 258
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "aca368d5-9170-4867-964b-78c4f6e5045c",
+   "name": "쑝이네애견샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "aca368d5-9170-4867-964b-78c4f6e5045c"
+   ],
+   "names": [
+    "쑝이네애견샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "쑝이네 애견샵",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 안정순환로***번길 **, *층",
+    "licensed_on": "2018-04-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.961344,
+    "lon": 127.04499,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0bc9a6bc-1565-425e-8194-e29ac65f605a",
+   "name": "아지독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0bc9a6bc-1565-425e-8194-e29ac65f605a"
+   ],
+   "names": [
+    "아지독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아지독",
+    "match_step": 1,
+    "address": "경기도 평택시 목천로 **-* (신장동)",
+    "licensed_on": "2020-03-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.087179,
+    "lon": 127.055663,
+    "nearest_vet": {
+     "name": "베스트 프렌즈 동물병원",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a63ba7c0-c235-439d-9509-57df29e43f1c",
+   "name": "안다펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a63ba7c0-c235-439d-9509-57df29e43f1c"
+   ],
+   "names": [
+    "안다펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "안다펫살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 오좌동길 **-**, *층 (독곡동)",
+    "licensed_on": "2022-04-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.086083,
+    "lon": 127.066947,
+    "nearest_vet": {
+     "name": "필립동물병원",
+     "distance_m": 1080
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "2d917410-cbe9-4feb-ae9a-be8acf70cdfd",
+   "name": "오쥬쥬베",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "2d917410-cbe9-4feb-ae9a-be8acf70cdfd"
+   ],
+   "names": [
+    "오쥬쥬베"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Oh! jujube(오쥬쥬베)",
+    "match_step": 4,
+    "address": "경기도 평택시 고덕로*길 **, 애플타워 *층 ***호 (고덕동)",
+    "licensed_on": "2025-02-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6fc1058e-48dc-4bc6-9a8b-7b2c63b271c5",
+   "name": "올포독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6fc1058e-48dc-4bc6-9a8b-7b2c63b271c5"
+   ],
+   "names": [
+    "올포독"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "올포독",
+    "match_step": 1,
+    "address": "경기도 평택시 평남로 ***-*, ***호 (비전동)",
+    "licensed_on": "2023-10-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.00138,
+    "lon": 127.110942,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 116
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "671ef418-fc05-4127-b0a5-e0bffd51d253",
+   "name": "캉스펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "671ef418-fc05-4127-b0a5-e0bffd51d253"
+   ],
+   "names": [
+    "캉스펫"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "캉스펫",
+    "match_step": 1,
+    "address": "경기도 평택시 서재로 *, *층 (동삭동)",
+    "licensed_on": "2024-07-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.010414,
+    "lon": 127.098573,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 352
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "dd9405bf-6063-448d-902c-879cc9ce7365",
+   "name": "퍼스트독앤캣",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dd9405bf-6063-448d-902c-879cc9ce7365",
+    "99d4fe2b-b5fe-4c64-83e5-6360ce4bdff9"
+   ],
+   "names": [
+    "퍼스트독앤캣",
+    "퍼스트독앤캣 안중점"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼스트 독 앤 캣",
+    "match_step": 1,
+    "address": "경기도 평택시 현덕면 송담*로 **, *층",
+    "licensed_on": "2018-07-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.975584,
+    "lon": 126.925599,
+    "nearest_vet": {
+     "name": "안중동물병원",
+     "distance_m": 226
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "7e7ada0b-55dd-45f0-88e2-639155bcfec5",
+   "name": "하이뭉치 지제동삭점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7e7ada0b-55dd-45f0-88e2-639155bcfec5"
+   ],
+   "names": [
+    "하이뭉치 지제동삭점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이뭉치(Hi Moongchi)",
+    "match_step": 1,
+    "address": "경기도 평택시 지제동삭*로 ***, 상가A동 ***호 (동삭동, The Sharp 지제역 센트럴파크 *BL)",
+    "licensed_on": "2022-05-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.018918,
+    "lon": 127.092104,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 1022
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "34c68398-eb43-4a74-b297-318ad647c915",
+   "name": "개in샵",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "34c68398-eb43-4a74-b297-318ad647c915"
+   ],
+   "names": [
+    "개in샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개in샵(개in#)",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **, *층 (비전동)",
+    "licensed_on": "2022-04-21",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-01-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.005045,
+    "lon": 127.101211,
+    "nearest_vet": {
+     "name": "봄날동물의료센터",
+     "distance_m": 185
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "7c1c2991-ecab-4371-b11a-fa0aab5aee88",
+   "name": "디어마이펫 (애견미용샵)",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7c1c2991-ecab-4371-b11a-fa0aab5aee88"
+   ],
+   "names": [
+    "디어마이펫 (애견미용샵)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "디어마이펫",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **-** (비전동)",
+    "licensed_on": "2019-12-10",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-22",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.002469,
+    "lon": 127.111734,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "e90264a7-2454-41e6-859f-fefc392f5280",
+   "name": "멍스타그램",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e90264a7-2454-41e6-859f-fefc392f5280"
+   ],
+   "names": [
+    "멍스타그램"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스타그램",
+    "match_step": 1,
+    "address": "경기도 평택시 용죽*로 **, ***호 (용이동)",
+    "licensed_on": "2020-07-24",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-05-13",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.992973,
+    "lon": 127.125875,
+    "nearest_vet": {
+     "name": "마루동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  },
+  {
+   "id": "31024dcf-643d-428a-9045-75fdc0618044",
+   "name": "청담펫살롱",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "31024dcf-643d-428a-9045-75fdc0618044"
+   ],
+   "names": [
+    "청담펫살롱"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "청담펫살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **, 가로수센트럴돔상가 *층 ****호 (비전동)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-04-02",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999176,
+    "lon": 127.112516,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  }
+ ],
+ "names": [
+  {
+   "id": "1ea8cd06-af67-42d5-9005-c8336cec4aab",
+   "name": "샤네리",
+   "mentions_4w": 15,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샤네리",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **, *층 (비전동)",
+    "licensed_on": "2019-03-14",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.003668,
+    "lon": 127.111528,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 338
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "샤네리 | 비전9길 1층 | 놀이방·지역화폐 지원 안내 | 예약 마감 및 대형견·특수견 가능 여부"
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "100% 예약제로 운영되며, 투명하고 안전한 안심 케어와 독립된 공간 설계로 반려견들이 편안하게 휴식하며 미용을 받을 수 있도록 신경 쓰는 곳입니다."
+    }
+   ]
+  },
+  {
+   "id": "44e5167d-b3b8-4e5a-9341-185a4a74c84a",
+   "name": "멍브라운",
+   "mentions_4w": 8,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍 브라운",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **, ***호 (비전동)",
+    "licensed_on": "2022-02-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.003221,
+    "lon": 127.113469,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 321
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "- 멍브라운: 비전동·소사벌 권역에서 가위컷·긍정애견미용·스파를 내세우는 예약제 샵이에요(10:00~19:00)."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "예약제"
+     ],
+     "text": "멍브라운 | 비전·소사벌 권역 | 가위컷·스파 중심 예약제 | 상세 주소·휴무일·털 엉킴 추가금"
+    }
+   ]
+  },
+  {
+   "id": "72a065c5-cbe4-4f98-91a0-fed2703249b2",
+   "name": "이바우펫 애견미용학원 평택점",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "98ccf487-1014-4141-820c-4328757ab319",
+   "name": "멍풀하우스",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍풀하우스",
+    "match_step": 1,
+    "address": "경기도 평택시 모산영신*길 **, *층 (동삭동)",
+    "licensed_on": "2024-11-26",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d8dd4449-bc54-4f3f-9584-bf96b2a9d609",
+   "name": "꽃개",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "꽃개 애견미용 강아지미용",
+    "match_step": 2,
+    "address": "경기도 평택시 고덕면 고덕갈평*길 **, ***호",
+    "licensed_on": "2020-02-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.059494,
+    "lon": 127.051212,
+    "nearest_vet": {
+     "name": "괜찮아동물병원",
+     "distance_m": 470
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **꽃개 (고덕)**: 10년간의 경험을 바탕으로 1:1 맞춤 케어를 제공합니다."
+    },
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "예약제로 운영돼요."
+    }
+   ]
+  },
+  {
+   "id": "9323e7d0-284e-4fbe-9a43-31db7702ed2e",
+   "name": "동그리아",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "동그리아",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **, 센트럴돔 *층 ****호 (비전동)",
+    "licensed_on": "2023-11-29",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999176,
+    "lon": 127.112516,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c517dcd0-9051-4da1-a894-a669ed98f678",
+   "name": "도그레스트",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그레스트",
+    "match_step": 1,
+    "address": "경기도 평택시 고덕갈평*길 **, ***호 (고덕동)",
+    "licensed_on": "2023-08-04",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.057303,
+    "lon": 127.04823,
+    "nearest_vet": {
+     "name": "괜찮아동물병원",
+     "distance_m": 111
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "791aef35-db4e-45f6-9b36-93a55026fd1a",
+   "name": "멍데이",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍데이",
+    "match_step": 1,
+    "address": "경기도 평택시 현신로 ***, ***호 (용이동)",
+    "licensed_on": "2026-02-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.000478,
+    "lon": 127.149299,
+    "nearest_vet": {
+     "name": "웰니스동물병원",
+     "distance_m": 695
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "anthropic/claude-haiku-5.5",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **멍데이 (용이동)**: 1:1 맞춤 미용으로 피부 건강과 모질을 중시한다고 해요."
+    }
+   ]
+  },
+  {
+   "id": "b8117a15-9f70-44c3-9700-a79b7940caf4",
+   "name": "산책간다며",
+   "mentions_4w": 5,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "671ef418-fc05-4127-b0a5-e0bffd51d253",
+   "name": "캉스펫",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "캉스펫",
+    "match_step": 1,
+    "address": "경기도 평택시 서재로 *, *층 (동삭동)",
+    "licensed_on": "2024-07-23",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.010414,
+    "lon": 127.098573,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 352
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7e7ada0b-55dd-45f0-88e2-639155bcfec5",
+   "name": "하이뭉치 지제동삭점",
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이뭉치(Hi Moongchi)",
+    "match_step": 1,
+    "address": "경기도 평택시 지제동삭*로 ***, 상가A동 ***호 (동삭동, The Sharp 지제역 센트럴파크 *BL)",
+    "licensed_on": "2022-05-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.018918,
+    "lon": 127.092104,
+    "nearest_vet": {
+     "name": "two현동물병원",
+     "distance_m": 1022
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d0157520-479f-4395-b0e8-91faa6f5c34f",
+   "name": "HEY MI",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a0f6b1ca-69d1-47c1-9373-4a6f40446c5b",
+   "name": "라이블리",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "라이블리(Lively)",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **, ***호 (고덕동)",
+    "licensed_on": "2024-05-29",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.041675,
+    "lon": 127.038682,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 888
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7ffb5f41-3260-42a5-b2fa-3257c6e23c2a",
+   "name": "멍멍미용실",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍미용실",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **, ****호 (비전동)",
+    "licensed_on": "2026-12-08",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999176,
+    "lon": 127.112516,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "* **특징:** 소사벌 중앙분수대 인근에 위치한 100% 예약제 미용실입니다."
+    },
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "반려견의 미용 스트레스를 최소화하는 **논스트레스 & 1:1 교감 미용**을 지향하여, 예민하거나 미용 트라우마가 있는 아이들도 안심하고 맡길 수 있다는 평이 많습니다."
+    }
+   ]
+  },
+  {
+   "id": "ec7089bc-489c-461a-bf12-88970771a5a9",
+   "name": "멍했냥 평택본점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍했냥 평택본점",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **-*, *층 (고덕동)",
+    "licensed_on": "2019-04-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.03832,
+    "lon": 127.031785,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1583
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a49b15b4-b087-41be-bc1f-ac37b85526ef",
+   "name": "샤샤살롱 용죽점",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샤샤살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 용죽*로 **(용이동)",
+    "licensed_on": "2018-12-27",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.994796,
+    "lon": 127.127485,
+    "nearest_vet": {
+     "name": "마루동물병원",
+     "distance_m": 248
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8ee87331-22c8-4933-be53-c2cac2c56831",
+   "name": "샤샤살롱 지제동삭점",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샤샤살롱 지제동삭점",
+    "match_step": 1,
+    "address": "경기도 평택시 모산*길 **, *층 (동삭동)",
+    "licensed_on": "2025-05-21",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1ce1bdca-fe79-4259-abf6-d515ee9506e6",
+   "name": "두르밍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "두르밍",
+    "match_step": 1,
+    "address": "경기도 평택시 경기대로 ***, 나상가동동 ***호 (비전동, 휴먼시아*단지)",
+    "licensed_on": "2025-01-09",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.004537,
+    "lon": 127.096855,
+    "nearest_vet": {
+     "name": "봄날동물의료센터",
+     "distance_m": 572
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3c79f22f-f670-44f4-a95d-d717443a3f3d",
+   "name": "멍스테일살롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스테일살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 세교*길 **, 세움프라자 ***호 (세교동)",
+    "licensed_on": "2026-08-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.005998,
+    "lon": 127.089187,
+    "nearest_vet": {
+     "name": "블리스 동물의료센터",
+     "distance_m": 18
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e5404f8c-cb1b-4aa7-bac2-2e1a37c59531",
+   "name": "모모 반려견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "모모",
+    "match_step": 2,
+    "address": "경기도 평택시 고덕면 서동대로 ****, *층 ***호, ***호호 (태평아파트)",
+    "licensed_on": "2023-11-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.016572,
+    "lon": 127.033732,
+    "nearest_vet": {
+     "name": "에쿠스종합동물병원(출장진료 전문)",
+     "distance_m": 1989
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "- **고덕 — 모모 반려견미용실**: 1:1 맞춤 케어를 안내하고, 공개된 당근 후기에는 예민한 강아지도 편안하게 맡겼다는 내용이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "115b848f-3544-47ad-a318-95561ac5320a",
+   "name": "소온 그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "소온 그루밍",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **, ***호 (고덕동)",
+    "licensed_on": "2026-03-30",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.038565,
+    "lon": 127.032959,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1488
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e7dbb951-894e-4aac-baf3-0e4ad8670465",
+   "name": "평택애견미용학원 (평택본점)",
+   "mentions_4w": 2,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8f85f959-8f29-4388-b246-d693afa488cb",
+   "name": "샵세데이",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "샵세데이(#Sedei)",
+    "match_step": 1,
+    "address": "경기도 평택시 함박산*길 **-*, ***호 (고덕동)",
+    "licensed_on": "2024-04-09",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.037691,
+    "lon": 127.03363,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1517
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d472fe49-27a1-4330-8240-dd9927cbcc4e",
+   "name": "야콩카페&애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6fc1058e-48dc-4bc6-9a8b-7b2c63b271c5",
+   "name": "올포독",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "올포독",
+    "match_step": 1,
+    "address": "경기도 평택시 평남로 ***-*, ***호 (비전동)",
+    "licensed_on": "2023-10-23",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.00138,
+    "lon": 127.110942,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 116
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ff578a43-a73b-4758-a268-3ebb9a1a63fb",
+   "name": "골드독",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "골드독",
+    "match_step": 1,
+    "address": "경기도 평택시 평택로 **, *층 (평택동)",
+    "licensed_on": "2018-06-11",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.993184,
+    "lon": 127.085713,
+    "nearest_vet": {
+     "name": "PET25시동물병원",
+     "distance_m": 46
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "473cc488-3703-4a7f-bc3f-ad1adf34b53a",
+   "name": "멋멍이",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멋멍이",
+    "match_step": 1,
+    "address": "경기도 평택시 문화촌로**번길 *, *층 (비전동)",
+    "licensed_on": "2026-06-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.996764,
+    "lon": 127.114178,
+    "nearest_vet": {
+     "name": "믿음동물병원(출장진료 전문)",
+     "distance_m": 147
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e90264a7-2454-41e6-859f-fefc392f5280",
+   "name": "멍스타그램",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍스타그램",
+    "match_step": 1,
+    "address": "경기도 평택시 용죽*로 **, ***호 (용이동)",
+    "licensed_on": "2020-07-24",
+    "years": 6,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-05-13",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.992973,
+    "lon": 127.125875,
+    "nearest_vet": {
+     "name": "마루동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "6671ff07-1076-42e8-ad53-88b3c0685982",
+   "name": "보라애견미용실",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "보라애견미용실",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 송담*길 *-**, ***호",
+    "licensed_on": "2018-04-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.983551,
+    "lon": 126.931054,
+    "nearest_vet": {
+     "name": "현화동물병원",
+     "distance_m": 545
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a63ba7c0-c235-439d-9509-57df29e43f1c",
+   "name": "안다펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "안다펫살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 오좌동길 **-**, *층 (독곡동)",
+    "licensed_on": "2022-04-29",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.086083,
+    "lon": 127.066947,
+    "nearest_vet": {
+     "name": "필립동물병원",
+     "distance_m": 1080
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "58856c04-76c6-4d81-86d5-a5558c33d889",
+   "name": "오독",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2d917410-cbe9-4feb-ae9a-be8acf70cdfd",
+   "name": "오쥬쥬베",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "Oh! jujube(오쥬쥬베)",
+    "match_step": 4,
+    "address": "경기도 평택시 고덕로*길 **, 애플타워 *층 ***호 (고덕동)",
+    "licensed_on": "2025-02-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "34c68398-eb43-4a74-b297-318ad647c915",
+   "name": "개in샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개in샵(개in#)",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **, *층 (비전동)",
+    "licensed_on": "2022-04-21",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-01-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.005045,
+    "lon": 127.101211,
+    "nearest_vet": {
+     "name": "봄날동물의료센터",
+     "distance_m": 185
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "2412274e-17d4-48aa-ac86-ccfd33d6739b",
+   "name": "개떼월드",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개떼월드",
+    "match_step": 1,
+    "address": "경기도 평택시 우곡길 **-** (지산동)",
+    "licensed_on": "2025-03-13",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073605,
+    "lon": 127.079467,
+    "nearest_vet": {
+     "name": "맑은숲동물병원",
+     "distance_m": 1514
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a1bc9fc0-2b99-4582-8770-596e9d6a7a8e",
+   "name": "견미가",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "견미가",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **-**, 퀸즈타워 ***호 (비전동)",
+    "licensed_on": "2023-04-13",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.00262,
+    "lon": 127.109848,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 283
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "00d35de9-3aa0-4df9-81f6-00f8fad0ff59",
+   "name": "견생견샵",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "견생견샵",
+    "match_step": 1,
+    "address": "경기도 평택시 동부공원로 **, *층 ***호 (비전동, 신명나리아파트)",
+    "licensed_on": "2018-10-23",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.99314,
+    "lon": 127.119416,
+    "nearest_vet": {
+     "name": "마루동물병원",
+     "distance_m": 575
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ad144b8d-5e75-41b0-ab88-1d03908f507e",
+   "name": "그루미펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루미펫(Groomi Pet)",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 신흥북로**번길 **, 엠에스타워 *층 ***호",
+    "licensed_on": "2024-02-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.964311,
+    "lon": 127.049191,
+    "nearest_vet": {
+     "name": "미래동물병원",
+     "distance_m": 236
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e089f60b-1bff-4178-af9f-234792391a3b",
+   "name": "내강아지 미용실",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "내 강아지 미용실",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 안현로서*길 **, 대풍빌딩 *층 ***호",
+    "licensed_on": "2018-04-27",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.987383,
+    "lon": 126.92193,
+    "nearest_vet": {
+     "name": "현화동물병원",
+     "distance_m": 403
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d6a5e86e-6b4b-48dd-a43e-7a3f400acb9f",
+   "name": "네발클로버애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "네발클로버 애견미용실",
+    "match_step": 2,
+    "address": "경기도 평택시 비전*로 **-**, 와이제이타워 *층 ***호 (비전동)",
+    "licensed_on": "2026-09-15",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999347,
+    "lon": 127.114624,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 79
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7b842cc2-03a6-44b7-bade-3507e4c619fc",
+   "name": "댕그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "댕그루밍",
+    "match_step": 1,
+    "address": "경기도 평택시 매봉산*길 **, *층 (비전동)",
+    "licensed_on": "2026-10-29",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.997177,
+    "lon": 127.103789,
+    "nearest_vet": {
+     "name": "튼튼동물병원",
+     "distance_m": 605
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0f40af72-e393-47fc-ba08-5a7685bc5d97",
+   "name": "도그뷰티",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도그뷰티",
+    "match_step": 1,
+    "address": "경기도 평택시 현신*길 *-***, ***호 (용이동)",
+    "licensed_on": "2022-04-11",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.998171,
+    "lon": 127.136485,
+    "nearest_vet": {
+     "name": "아프리카동물병원",
+     "distance_m": 563
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7c1c2991-ecab-4371-b11a-fa0aab5aee88",
+   "name": "디어마이펫 (애견미용샵)",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "디어마이펫",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*길 **-** (비전동)",
+    "licensed_on": "2019-12-10",
+    "years": 7,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2026-12-22",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.002469,
+    "lon": 127.111734,
+    "nearest_vet": {
+     "name": "타잔동물병원",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "answer"
+  },
+  {
+   "id": "73fb81d4-619b-4dd5-9bcb-0167067ddcb6",
+   "name": "딩굴댕굴 애견미용 송탄점",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "딩굴댕굴 애견미용 송탄점",
+    "match_step": 1,
+    "address": "경기도 평택시 탄현로 ***-*, *층 (신장동)",
+    "licensed_on": "2022-06-27",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.073793,
+    "lon": 127.055699,
+    "nearest_vet": {
+     "name": "안창선동물병원",
+     "distance_m": 363
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0a2c242c-0176-46da-a93b-c40160ba1c8a",
+   "name": "마이티애견미용평택점학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "beb211a3-324d-45cb-968e-b50f1013ab3b",
+   "name": "멋진댕",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멋진댕",
+    "match_step": 1,
+    "address": "경기도 평택시 안중읍 송담*길 **-*, ***호",
+    "licensed_on": "2026-04-06",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.97789,
+    "lon": 126.925976,
+    "nearest_vet": {
+     "name": "안중동물병원",
+     "distance_m": 250
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "221f922c-4f0c-49ce-95a2-87442eb0252a",
+   "name": "멍멍플라워",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍멍플라워",
+    "match_step": 1,
+    "address": "경기도 평택시 현신*길 *, *층 (용이동)",
+    "licensed_on": "2022-07-20",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.994504,
+    "lon": 127.136145,
+    "nearest_vet": {
+     "name": "아프리카동물병원",
+     "distance_m": 206
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "667e56ce-a869-49b7-bb6b-e998f8d7fa25",
+   "name": "반하다몽몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "반하다몽몽",
+    "match_step": 1,
+    "address": "경기도 평택시 고덕중앙*로 **, 로자벨*차 *층 ***호 (고덕동)",
+    "licensed_on": "2024-06-17",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.045196,
+    "lon": 127.044964,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 300
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "85599b36-5f53-4709-a0d7-f15173e495ae",
+   "name": "뻬띠양",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "1328053e-c469-491a-b12d-bd00144762f9",
+   "name": "살롱 드 몽뚜",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "살롱드몽뚜",
+    "match_step": 4,
+    "address": "경기도 평택시 함박산*길 **-*, 준하우스 ***호 (고덕동)",
+    "licensed_on": "2025-11-04",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.037691,
+    "lon": 127.032962,
+    "nearest_vet": {
+     "name": "24시 고덕동물의료센터",
+     "distance_m": 1557
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2bcab08a-e091-4826-b9f8-30ff12344402",
+   "name": "쉐이크테일",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쉐이크테일 애견미용 살롱",
+    "match_step": 2,
+    "address": "경기도 평택시 비전*로 **, 트러스트원 빌딩 *층 ***호 (비전동)",
+    "licensed_on": "2022-11-22",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.000558,
+    "lon": 127.114271,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 188
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d4d90b69-6afb-44a0-ac0a-b0382b70127b",
+   "name": "슈가펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "슈가 펫살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 지산*로 **-*, *층 *호 (지산동)",
+    "licensed_on": "2021-04-12",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.07935,
+    "lon": 127.061553,
+    "nearest_vet": {
+     "name": "필립동물병원",
+     "distance_m": 258
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "60437dd4-56cd-4d9b-af13-9c05be4cfdeb",
+   "name": "스위프트 애견미용학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "aca368d5-9170-4867-964b-78c4f6e5045c",
+   "name": "쑝이네애견샵",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "쑝이네 애견샵",
+    "match_step": 1,
+    "address": "경기도 평택시 팽성읍 안정순환로***번길 **, *층",
+    "licensed_on": "2018-04-16",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.961344,
+    "lon": 127.04499,
+    "nearest_vet": {
+     "name": "강남동물병원",
+     "distance_m": 285
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0bc9a6bc-1565-425e-8194-e29ac65f605a",
+   "name": "아지독",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아지독",
+    "match_step": 1,
+    "address": "경기도 평택시 목천로 **-* (신장동)",
+    "licensed_on": "2020-03-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.087179,
+    "lon": 127.055663,
+    "nearest_vet": {
+     "name": "베스트 프렌즈 동물병원",
+     "distance_m": 378
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "31024dcf-643d-428a-9045-75fdc0618044",
+   "name": "청담펫살롱",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "청담펫살롱",
+    "match_step": 1,
+    "address": "경기도 평택시 비전*로 **, 가로수센트럴돔상가 *층 ****호 (비전동)",
+    "licensed_on": "2022-05-30",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2024-04-02",
+    "phone": null,
+    "work_type": null,
+    "lat": 36.999176,
+    "lon": 127.112516,
+    "nearest_vet": {
+     "name": "24시 라움동물의료센터",
+     "distance_m": 132
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "dd9405bf-6063-448d-902c-879cc9ce7365",
+   "name": "퍼스트독앤캣",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼스트 독 앤 캣",
+    "match_step": 1,
+    "address": "경기도 평택시 현덕면 송담*로 **, *층",
+    "licensed_on": "2018-07-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.975584,
+    "lon": 126.925599,
+    "nearest_vet": {
+     "name": "안중동물병원",
+     "distance_m": 226
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "99d4fe2b-b5fe-4c64-83e5-6360ce4bdff9",
+   "name": "퍼스트독앤캣 안중점",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "퍼스트 독 앤 캣",
+    "match_step": 1,
+    "address": "경기도 평택시 현덕면 송담*로 **, *층",
+    "licensed_on": "2018-07-05",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.975584,
+    "lon": 126.925599,
+    "nearest_vet": {
+     "name": "안중동물병원",
+     "distance_m": 226
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "848aa97f-7d10-4c1c-9037-963eecd915fd",
+   "name": "평택애견미용학원 송탄점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a70e1bec-c63c-4f16-a17e-cb9302443f78",
+   "name": "함께고양이아카데미학원",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}

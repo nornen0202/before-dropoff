@@ -1,0 +1,3578 @@
+{
+ "schema": 9,
+ "kind": "grooming",
+ "region": {
+  "slug": "gg-siheung",
+  "name": "시흥시",
+  "address_prefixes": [
+   "경기도 시흥시"
+  ]
+ },
+ "question": {
+  "slug": "services-pets-grooming--gg-siheung",
+  "text": "시흥 애견미용 추천해 줘"
+ },
+ "week": "2026-12-27",
+ "from_week": "2026-12-06",
+ "counts": {
+  "total": 48,
+  "registered_open": 43,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "not_in_ledger": 4,
+  "ambiguous": 0,
+  "not_in_ledger_detail": {
+   "human_lodging": 0,
+   "other_region": 0,
+   "not_business": 0,
+   "unverified": 4
+  },
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "not_in_ledger": 0,
+   "ambiguous": 0,
+   "not_in_ledger_detail": {
+    "human_lodging": 0,
+    "other_region": 0,
+    "not_business": 0,
+    "unverified": 0
+   }
+  }
+ },
+ "place_counts": {
+  "registered_open": 40,
+  "registered_not_open": 1,
+  "other_pet_license": 0,
+  "human_lodging": 0,
+  "other_region": 0,
+  "partial": {
+   "registered_open": 2,
+   "registered_not_open": 0,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  },
+  "names": {
+   "registered_open": 43,
+   "registered_not_open": 1,
+   "other_pet_license": 0,
+   "human_lodging": 0,
+   "other_region": 0
+  }
+ },
+ "overrides": {
+  "total": 0,
+  "cut": 0,
+  "link": 0,
+  "unlink": 0,
+  "doubt": 0
+ },
+ "withheld": 0,
+ "answer_terms": {
+  "answers": 6,
+  "등록": 0,
+  "CCTV": 0,
+  "요금표": 0,
+  "자격": 0
+ },
+ "places": [
+  {
+   "id": "7a360699-ab24-44cf-8a6f-a57861ed40e2",
+   "name": "강아지와산책",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7a360699-ab24-44cf-8a6f-a57861ed40e2"
+   ],
+   "names": [
+    "강아지와산책"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지와 산책",
+    "match_step": 1,
+    "address": "경기도 시흥시 옥구천동로 ***, 영남아파트 상가동 *층 ***호 (정왕동)",
+    "licensed_on": "2022-03-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.357276,
+    "lon": 126.732279,
+    "nearest_vet": {
+     "name": "배곧코코동물병원",
+     "distance_m": 772
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e9de331-3a45-43c7-bc6d-46bc250f5a6c",
+   "name": "개들의집",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3e9de331-3a45-43c7-bc6d-46bc250f5a6c"
+   ],
+   "names": [
+    "개들의집"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개들의 집 펫살롱",
+    "match_step": 2,
+    "address": "경기도 시흥시 은계중앙로 ***, 호수의 아침 ***호 (은행동)",
+    "licensed_on": "2022-05-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.445353,
+    "lon": 126.804175,
+    "nearest_vet": {
+     "name": "시흥탑동물의료센터",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "8c06bcf3-2d42-49f1-98d3-a97b162aa333",
+   "name": "그루밍이즈 시흥장현지구점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8c06bcf3-2d42-49f1-98d3-a97b162aa333",
+    "e5188f4d-d8bb-4bd2-92bf-ecc764a16a21"
+   ],
+   "names": [
+    "그루밍이즈 시흥장현지구점",
+    "그루밍이즈"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍이즈 시흥장현지구점",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현서*길 *, ***호 (장현동)",
+    "licensed_on": "2025-06-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.371345,
+    "lon": 126.797606,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 934
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "3b4643e3-e230-4db7-931b-8aaa0f6422ab",
+   "name": "다나한애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "3b4643e3-e230-4db7-931b-8aaa0f6422ab"
+   ],
+   "names": [
+    "다나한애견미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다나한애견미용",
+    "match_step": 1,
+    "address": "경기도 시흥시 중심상가로 ***, 한일프라자 ***호 (정왕동)",
+    "licensed_on": "2018-08-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.346747,
+    "lon": 126.731943,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "42c7ceb1-4eb6-4571-8a1d-a3d4c9012f7f",
+   "name": "다독다독 (정왕점)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "42c7ceb1-4eb6-4571-8a1d-a3d4c9012f7f"
+   ],
+   "names": [
+    "다독다독 (정왕점)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "다독다독",
+    "match_step": 1,
+    "address": "경기도 시흥시 오동마을로*번길 **-*, ***호 (정왕동)",
+    "licensed_on": "2019-12-10",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314975525",
+    "work_type": null,
+    "lat": 37.352685,
+    "lon": 126.745277,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 1048
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "177bfa88-7ac9-48c7-89df-3e3cc3b2a6b1",
+   "name": "댕실몽실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "177bfa88-7ac9-48c7-89df-3e3cc3b2a6b1"
+   ],
+   "names": [
+    "댕실몽실"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "시흥애견미용 댕실몽실",
+    "match_step": 4,
+    "address": "경기도 시흥시 장현천로 **, ***호 (능곡동)",
+    "licensed_on": "2025-12-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.375141,
+    "lon": 126.806807,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "6fc1a048-1cb3-4431-9b93-f83fbd9ba860",
+   "name": "더독그루머스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "6fc1a048-1cb3-4431-9b93-f83fbd9ba860"
+   ],
+   "names": [
+    "더독그루머스"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "더독그루머스",
+    "match_step": 1,
+    "address": "경기도 시흥시 거북섬*로 *, *층 ***호 (정왕동)",
+    "licensed_on": "2024-07-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.327464,
+    "lon": 126.673991,
+    "nearest_vet": {
+     "name": "시화종합동물병원",
+     "distance_m": 5291
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "d07389b7-4a58-4901-a7cc-e0fe48e80749",
+   "name": "도노앤뚜뚜",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d07389b7-4a58-4901-a7cc-e0fe48e80749"
+   ],
+   "names": [
+    "도노앤뚜뚜"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "도노앤뚜뚜",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계중앙로 **, 상가동 ***호 (은행동, 은계파크자이)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.436421,
+    "lon": 126.799689,
+    "nearest_vet": {
+     "name": "24시 위드유 동물의료센터",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c0f7cb4-5a41-4aaa-9ee6-0772727fe559",
+   "name": "루비펫살롱 시흥점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c0f7cb4-5a41-4aaa-9ee6-0772727fe559"
+   ],
+   "names": [
+    "루비펫살롱 시흥점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "루비펫살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 시청로**번길 **, *층 (장현동, 이즈라이프)",
+    "licensed_on": "2019-09-09",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.382093,
+    "lon": 126.802241,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 1151
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "b1539c53-53bb-4309-a279-36831f80bf38",
+   "name": "르블랑펫살롱 배곧점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b1539c53-53bb-4309-a279-36831f80bf38"
+   ],
+   "names": [
+    "르블랑펫살롱 배곧점"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "르블랑펫살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-**, A동 ***호 (배곧동, 시흥배곧 C* 호반 써밋플레이스)",
+    "licensed_on": "2024-11-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370738,
+    "lon": 126.727343,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "a8d18e62-10aa-4801-bf49-027e47a50b0b",
+   "name": "망쿠애견샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a8d18e62-10aa-4801-bf49-027e47a50b0b"
+   ],
+   "names": [
+    "망쿠애견샵"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "망쿠애견샵",
+    "match_step": 1,
+    "address": "경기도 시흥시 정왕대로***번길 *, 금강아파트 상가동동 ***호 (정왕동)",
+    "licensed_on": "2021-07-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.343399,
+    "lon": 126.739751,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "97274185-6020-46fb-9038-d496e55a4e60",
+   "name": "멍구르르",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "97274185-6020-46fb-9038-d496e55a4e60"
+   ],
+   "names": [
+    "멍구르르"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍구르르",
+    "match_step": 1,
+    "address": "경기도 시흥시 배곧*로 **-**, 파크뷰 ***호 (배곧동)",
+    "licensed_on": "2025-06-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.377898,
+    "lon": 126.72523,
+    "nearest_vet": {
+     "name": "비타민 동물병원",
+     "distance_m": 34
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a4fc6548-b059-4862-b3d2-8e7f916ae9af",
+   "name": "멍뭉당 (배곧)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a4fc6548-b059-4862-b3d2-8e7f916ae9af"
+   ],
+   "names": [
+    "멍뭉당 (배곧)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉당",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-*, 다인 로얄팰리스 배곧*차 ***호 (배곧동)",
+    "licensed_on": "2026-09-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.367399,
+    "lon": 126.726905,
+    "nearest_vet": {
+     "name": "내친구동물병원",
+     "distance_m": 343
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "a39eb24a-6eec-41dc-ad46-5e59455ed541",
+   "name": "메리그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "a39eb24a-6eec-41dc-ad46-5e59455ed541"
+   ],
+   "names": [
+    "메리그루밍"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메리그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-**, ***동 *층 ***,***,***호 (정왕동, 시흥배곧 C*블럭 호반 써밋플레이스 아파트)",
+    "licensed_on": "2020-09-16",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370738,
+    "lon": 126.727343,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "062ef615-6a83-4db8-bf21-58928c24f099",
+   "name": "메종드로이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "062ef615-6a83-4db8-bf21-58928c24f099"
+   ],
+   "names": [
+    "메종드로이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "메종드 로이",
+    "match_step": 1,
+    "address": "경기도 시흥시 목감전원로 **, 레이크문 *층 (산현동)",
+    "licensed_on": "2022-04-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.376951,
+    "lon": 126.843248,
+    "nearest_vet": {
+     "name": "목감준동물병원",
+     "distance_m": 815
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "bc83deba-753f-4b2d-a143-1418c0bc9733",
+   "name": "몽몽미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "bc83deba-753f-4b2d-a143-1418c0bc9733"
+   ],
+   "names": [
+    "몽몽미용실"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽미용실",
+    "match_step": 1,
+    "address": "경기도 시흥시 비둘기공원*길 **, *층 (대야동)",
+    "licensed_on": "2024-04-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.44058,
+    "lon": 126.792509,
+    "nearest_vet": {
+     "name": "시흥i동물병원",
+     "distance_m": 241
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c9952872-6189-47c3-bbfe-1ce108c8ed07",
+   "name": "몽실뜰",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c9952872-6189-47c3-bbfe-1ce108c8ed07"
+   ],
+   "names": [
+    "몽실뜰"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실뜰",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로 지하***, 상가동 ***호 (배곧동)",
+    "licensed_on": "2026-02-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.358655,
+    "lon": 126.714266,
+    "nearest_vet": {
+     "name": "배곧도담동물병원",
+     "distance_m": 431
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "9a2b206e-2718-42f4-a8c5-5163bf80eb71",
+   "name": "배곧 일리오애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "9a2b206e-2718-42f4-a8c5-5163bf80eb71"
+   ],
+   "names": [
+    "배곧 일리오애견미용"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "배곧 일리오 애견미용",
+    "match_step": 4,
+    "address": "경기도 시흥시 배곧전원로 **-*, *층 ***호 (배곧동)",
+    "licensed_on": "2022-12-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.377146,
+    "lon": 126.730583,
+    "nearest_vet": {
+     "name": "만세동물병원",
+     "distance_m": 440
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e399403a-c098-49bd-b4c1-aeec4629a8a3",
+   "name": "블루밍 펫 살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e399403a-c098-49bd-b4c1-aeec4629a8a3"
+   ],
+   "names": [
+    "블루밍 펫 살롱"
+   ],
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "블루밍 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 승지로**번길 *-*, ***호 (능곡동)",
+    "licensed_on": "2021-04-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370834,
+    "lon": 126.809816,
+    "nearest_vet": {
+     "name": "바른마음동물병원",
+     "distance_m": 140
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "06f664b0-63db-4745-b4e2-06ccca03136e",
+   "name": "뽀독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "06f664b0-63db-4745-b4e2-06ccca03136e",
+    "83623d8a-462c-46f8-b0cd-04ff5f478230"
+   ],
+   "names": [
+    "뽀독",
+    "뽀독 시흥정왕점"
+   ],
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀독",
+    "match_step": 1,
+    "address": "경기도 시흥시 정왕천로 ***, *층 (정왕동)",
+    "licensed_on": "2022-04-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.34612,
+    "lon": 126.754049,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 1386
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "0b7d6242-8a83-45bb-a4e4-2d456061d608",
+   "name": "뽀숑뽀숑",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "0b7d6242-8a83-45bb-a4e4-2d456061d608"
+   ],
+   "names": [
+    "뽀숑뽀숑"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀숑뽀숑",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계번영길 **, ***호 (은행동)",
+    "licensed_on": "2019-05-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.437423,
+    "lon": 126.802195,
+    "nearest_vet": {
+     "name": "고래 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "81698023-30c0-4abe-baf8-6de9384ba768",
+   "name": "슈슈펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "81698023-30c0-4abe-baf8-6de9384ba768"
+   ],
+   "names": [
+    "슈슈펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "슈슈펫(CHOU CHOU PET)",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-**, ***동 *층 A***호 (배곧동, 시흥배곧 C* 호반 써밋플레이스)",
+    "licensed_on": "2026-07-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370738,
+    "lon": 126.727343,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "5fc65d5e-d8ed-4788-afdb-b82eabdcdd3a",
+   "name": "시스터펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "5fc65d5e-d8ed-4788-afdb-b82eabdcdd3a"
+   ],
+   "names": [
+    "시스터펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "시스터펫살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현순환로 *, 메인프라자 *층 (장현동)",
+    "licensed_on": "2026-03-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.380662,
+    "lon": 126.793752,
+    "nearest_vet": {
+     "name": "동그라미 동물의료센터",
+     "distance_m": 509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "476c2a88-1138-4468-9a8f-20ae5f393f07",
+   "name": "실이그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "476c2a88-1138-4468-9a8f-20ae5f393f07"
+   ],
+   "names": [
+    "실이그루밍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "실이 그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **, 서영베니스스퀘어 C동 *층 **호 (배곧동)",
+    "licensed_on": "2025-05-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.368178,
+    "lon": 126.730673,
+    "nearest_vet": {
+     "name": "더좋은 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "72bf6759-64ef-4e2f-9bdb-b5a2ae76b58e",
+   "name": "아꼬아펫살롱",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "72bf6759-64ef-4e2f-9bdb-b5a2ae76b58e"
+   ],
+   "names": [
+    "아꼬아펫살롱"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "아꼬아 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현능곡로 ***, 시흥 플랑드르 *층 ****호 (능곡동)",
+    "licensed_on": "2024-02-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.371025,
+    "lon": 126.807342,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2de51053-7985-4534-9901-14924a75df0d",
+   "name": "에이미그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "2de51053-7985-4534-9901-14924a75df0d"
+   ],
+   "names": [
+    "에이미그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "에이미 그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 비둘기공원*길 **, 디아망타운 ***호 (대야동)",
+    "licensed_on": "2022-07-05",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.443182,
+    "lon": 126.792825,
+    "nearest_vet": {
+     "name": "이지 동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "4c633c04-eb3d-4491-8c7f-089b6b4aac47",
+   "name": "옐레드 애견유치원 & 애견호텔 (시흥은계호수점)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "4c633c04-eb3d-4491-8c7f-089b6b4aac47"
+   ],
+   "names": [
+    "옐레드 애견유치원 & 애견호텔 (시흥은계호수점)"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "옐레드 시흥은계호수점",
+    "match_step": 2,
+    "address": "경기도 시흥시 은계중앙로 ***, 은계호수타운 *동 *층 ***,***호 (은행동)",
+    "licensed_on": "2023-11-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.444758,
+    "lon": 126.804546,
+    "nearest_vet": {
+     "name": "시흥탑동물의료센터",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "adbdff4a-3620-42e6-bd51-5bf19d72fc66",
+   "name": "오&pet",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "adbdff4a-3620-42e6-bd51-5bf19d72fc66"
+   ],
+   "names": [
+    "오&pet"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오&Pet",
+    "match_step": 1,
+    "address": "경기도 시흥시 정왕대로 ***, 광개토빌딩* ***호 (정왕동)",
+    "licensed_on": "2024-07-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.348053,
+    "lon": 126.733461,
+    "nearest_vet": {
+     "name": "시흥24시센트럴동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dff640cc-33f2-4dbc-a5ad-4be1de11dd60",
+   "name": "오렌지펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dff640cc-33f2-4dbc-a5ad-4be1de11dd60"
+   ],
+   "names": [
+    "오렌지펫"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "오렌지펫",
+    "match_step": 1,
+    "address": "경기도 시흥시 배곧전원로 **-** (배곧동)",
+    "licensed_on": "2019-05-21",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314325115",
+    "work_type": null,
+    "lat": 37.377952,
+    "lon": 126.728271,
+    "nearest_vet": {
+     "name": "비타민 동물병원",
+     "distance_m": 243
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "cb1ea3bb-1c68-4681-a580-e03a6918769b",
+   "name": "와와리 애견미용",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cb1ea3bb-1c68-4681-a580-e03a6918769b"
+   ],
+   "names": [
+    "와와리 애견미용"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "와와리 애견미용",
+    "match_step": 1,
+    "address": "경기도 시흥시 배곧*로 ***-**, 정문상가동 ***호 (배곧동, 호반베르디움 센트로하임아파트)",
+    "licensed_on": "2020-05-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.369898,
+    "lon": 126.735554,
+    "nearest_vet": {
+     "name": "더좋은 동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "c1a3ef1e-49a8-480a-a8d0-5053c464622c",
+   "name": "우아댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "c1a3ef1e-49a8-480a-a8d0-5053c464622c"
+   ],
+   "names": [
+    "우아댕댕"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우아댕댕",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **, *층 B***호 (배곧동, 시흥배곧 C*블럭 호반 써밋플레이스 아파트)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.368207,
+    "lon": 126.72497,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 351
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b83ac005-2a8d-4873-92d6-388544fa5667",
+   "name": "우주개스타",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b83ac005-2a8d-4873-92d6-388544fa5667"
+   ],
+   "names": [
+    "우주개스타"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "우주개스타",
+    "match_step": 1,
+    "address": "경기도 시흥시 봉우재로**번길 **, ***호 (정왕동)",
+    "licensed_on": "2020-09-16",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.349054,
+    "lon": 126.745634,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 780
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "dfea9f72-c6b4-44ba-9960-f18e42cac1cf",
+   "name": "월곶쁘띠댕댕",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "dfea9f72-c6b4-44ba-9960-f18e42cac1cf"
+   ],
+   "names": [
+    "월곶쁘띠댕댕"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "월곶 쁘띠댕댕",
+    "match_step": 1,
+    "address": "경기도 시흥시 월곶중앙로 **, 성신프라자 ***호 (월곶동)",
+    "licensed_on": "2026-09-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.388272,
+    "lon": 126.739291,
+    "nearest_vet": {
+     "name": "윤슬동물병원",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "903cd64e-447c-4e7d-9a20-24abae74ae21",
+   "name": "은동이네",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "903cd64e-447c-4e7d-9a20-24abae74ae21"
+   ],
+   "names": [
+    "은동이네"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "은동이네",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계중앙로 **, 상가동 ***호 (은행동, 시흥은계엘에이치*단지)",
+    "licensed_on": "2021-05-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.433944,
+    "lon": 126.799952,
+    "nearest_vet": {
+     "name": "24시 위드유 동물의료센터",
+     "distance_m": 328
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ebb53d83-0b2e-4ca1-900b-3b8113d6a35d",
+   "name": "이리오개",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ebb53d83-0b2e-4ca1-900b-3b8113d6a35d"
+   ],
+   "names": [
+    "이리오개"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "이리오개",
+    "match_step": 1,
+    "address": "경기도 시흥시 시청로 **, 새재마을대동아파트 상가동 *층 ***호 (장현동)",
+    "licensed_on": "2024-06-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.37974,
+    "lon": 126.799325,
+    "nearest_vet": {
+     "name": "동그라미 동물의료센터",
+     "distance_m": 914
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "7a500014-50e0-4c7e-80b4-dbe20e236ba5",
+   "name": "젤리펫살롱 with아로마 배곧점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "7a500014-50e0-4c7e-80b4-dbe20e236ba5",
+    "7329207f-3cbb-4c5c-852a-c21ce35d0705"
+   ],
+   "names": [
+    "젤리펫살롱 with아로마 배곧점",
+    "젤리펫살롱with아로마"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "젤리펫살롱 with 아로마",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **, 배곧헤리움 어반크로스 *차 A동 *층 ***호 (배곧동)",
+    "licensed_on": "2023-02-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.366122,
+    "lon": 126.728468,
+    "nearest_vet": {
+     "name": "배곧코코동물병원",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "d650d785-7255-4046-b894-1997a13241ad",
+   "name": "코지그루밍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "d650d785-7255-4046-b894-1997a13241ad"
+   ],
+   "names": [
+    "코지그루밍"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "코지그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 함송로**번길 **, 상가동 ***호 (정왕동, 대림*차아파트)",
+    "licensed_on": "2025-10-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.365654,
+    "lon": 126.736744,
+    "nearest_vet": {
+     "name": "배곧코코동물병원",
+     "distance_m": 601
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e33a48af-48b3-4df1-af25-2fe90f1b95ff",
+   "name": "프로펫 애견 미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e33a48af-48b3-4df1-af25-2fe90f1b95ff"
+   ],
+   "names": [
+    "프로펫 애견 미용실"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "프로펫 애견 미용실",
+    "match_step": 1,
+    "address": "경기도 시흥시 도일로***번길 *-*, *층 ***호 (거모동)",
+    "licensed_on": "2022-10-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339622,
+    "lon": 126.78431,
+    "nearest_vet": {
+     "name": "굿모닝동물병원",
+     "distance_m": 546
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b512d882-1a91-44fc-b5aa-d8f6994e8aa4",
+   "name": "하리스펫",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "b512d882-1a91-44fc-b5aa-d8f6994e8aa4"
+   ],
+   "names": [
+    "하리스펫"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하리스펫",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현장곡로 **, 상가동 ***호 (장곡동, 유승한내들퍼스트파크)",
+    "licensed_on": "2026-04-28",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.37798,
+    "lon": 126.791129,
+    "nearest_vet": {
+     "name": "동그라미 동물의료센터",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "e364117f-17b7-4c33-9457-4f672d830d9b",
+   "name": "하이몽몽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "e364117f-17b7-4c33-9457-4f672d830d9b"
+   ],
+   "names": [
+    "하이몽몽"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "하이몽몽",
+    "match_step": 1,
+    "address": "경기도 시흥시 은행로***번길 *, 시흥성원아파트 상가동 *층 ***호 (은행동)",
+    "licensed_on": "2024-08-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.443244,
+    "lon": 126.79914,
+    "nearest_vet": {
+     "name": "푸른동물종합병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ff5e2b2a-dd0b-4e17-b435-ccb3b9af53d2",
+   "name": "센트럴독",
+   "class": "registered_not_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ff5e2b2a-dd0b-4e17-b435-ccb3b9af53d2"
+   ],
+   "names": [
+    "센트럴독"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "센트럴 독",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계호수로 **, 시흥 센트럴돔 그랑트리 캐슬 *층 ****호 (은행동)",
+    "licensed_on": "2022-07-11",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-05-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.44586,
+    "lon": 126.802033,
+    "nearest_vet": {
+     "name": "시흥탑동물의료센터",
+     "distance_m": 193
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [],
+   "location_check": "none"
+  }
+ ],
+ "names": [
+  {
+   "id": "b1539c53-53bb-4309-a279-36831f80bf38",
+   "name": "르블랑펫살롱 배곧점",
+   "mentions_4w": 8,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "르블랑펫살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-**, A동 ***호 (배곧동, 시흥배곧 C* 호반 써밋플레이스)",
+    "licensed_on": "2024-11-08",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370738,
+    "lon": 126.727343,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a39eb24a-6eec-41dc-ad46-5e59455ed541",
+   "name": "메리그루밍",
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메리그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-**, ***동 *층 ***,***,***호 (정왕동, 시흥배곧 C*블럭 호반 써밋플레이스 아파트)",
+    "licensed_on": "2020-09-16",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370738,
+    "lon": 126.727343,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b83ac005-2a8d-4873-92d6-388544fa5667",
+   "name": "우주개스타",
+   "mentions_4w": 7,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "우주개스타",
+    "match_step": 1,
+    "address": "경기도 시흥시 봉우재로**번길 **, ***호 (정왕동)",
+    "licensed_on": "2020-09-16",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.349054,
+    "lon": 126.745634,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 780
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "8c06bcf3-2d42-49f1-98d3-a97b162aa333",
+   "name": "그루밍이즈 시흥장현지구점",
+   "mentions_4w": 6,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍이즈 시흥장현지구점",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현서*길 *, ***호 (장현동)",
+    "licensed_on": "2025-06-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.371345,
+    "lon": 126.797606,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 934
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "bc83deba-753f-4b2d-a143-1418c0bc9733",
+   "name": "몽몽미용실",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽몽미용실",
+    "match_step": 1,
+    "address": "경기도 시흥시 비둘기공원*길 **, *층 (대야동)",
+    "licensed_on": "2024-04-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.44058,
+    "lon": 126.792509,
+    "nearest_vet": {
+     "name": "시흥i동물병원",
+     "distance_m": 241
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "177bfa88-7ac9-48c7-89df-3e3cc3b2a6b1",
+   "name": "댕실몽실",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "시흥애견미용 댕실몽실",
+    "match_step": 4,
+    "address": "경기도 시흥시 장현천로 **, ***호 (능곡동)",
+    "licensed_on": "2025-12-15",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.375141,
+    "lon": 126.806807,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 281
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "- 댕실몽실: 시흥능곡역 도보 5분 내외의 가위컷·미용 전문 샵으로, 인스타그램 계정에 대형견 kg당 7,000원 및 위생목욕 프로모션 정보가 올라와 있습니다."
+    },
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "대형견"
+     ],
+     "text": "역세권·대형견 | 댕실몽실 | 시흥능곡역 인근, 가위컷·운동장 | 대형견 요금·이벤트 적용 기간"
+    }
+   ]
+  },
+  {
+   "id": "a8d18e62-10aa-4801-bf49-027e47a50b0b",
+   "name": "망쿠애견샵",
+   "mentions_4w": 5,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "망쿠애견샵",
+    "match_step": 1,
+    "address": "경기도 시흥시 정왕대로***번길 *, 금강아파트 상가동동 ***호 (정왕동)",
+    "licensed_on": "2021-07-05",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.343399,
+    "lon": 126.739751,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 207
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/google-ai-overview",
+     "scope": "block",
+     "terms": [
+      "픽업"
+     ],
+     "text": "돌봄 연계 | 멍365 시흥본점 | 구 댕봄 시흥점, 유치원·호텔·미용 | 미용 단독 예약 여부 및 픽업·대기 방식"
+    }
+   ]
+  },
+  {
+   "id": "dfea9f72-c6b4-44ba-9960-f18e42cac1cf",
+   "name": "월곶쁘띠댕댕",
+   "mentions_4w": 7,
+   "services": [
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "월곶 쁘띠댕댕",
+    "match_step": 1,
+    "address": "경기도 시흥시 월곶중앙로 **, 성신프라자 ***호 (월곶동)",
+    "licensed_on": "2026-09-11",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.388272,
+    "lon": 126.739291,
+    "nearest_vet": {
+     "name": "윤슬동물병원",
+     "distance_m": 356
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "serpapi/naver-ai-overview",
+     "scope": "same_sentence",
+     "terms": [
+      "1:1"
+     ],
+     "text": "| 월곶쁘띠댕댕 | 1:1 맞춤 미용, 나노수소스파, 24시간 호텔링 | 시흥/월곶 |"
+    }
+   ]
+  },
+  {
+   "id": "9a2b206e-2718-42f4-a8c5-5163bf80eb71",
+   "name": "배곧 일리오애견미용",
+   "mentions_4w": 6,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "배곧 일리오 애견미용",
+    "match_step": 4,
+    "address": "경기도 시흥시 배곧전원로 **-*, *층 ***호 (배곧동)",
+    "licensed_on": "2022-12-23",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.377146,
+    "lon": 126.730583,
+    "nearest_vet": {
+     "name": "만세동물병원",
+     "distance_m": 440
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "6fc1a048-1cb3-4431-9b93-f83fbd9ba860",
+   "name": "더독그루머스",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "더독그루머스",
+    "match_step": 1,
+    "address": "경기도 시흥시 거북섬*로 *, *층 ***호 (정왕동)",
+    "licensed_on": "2024-07-01",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.327464,
+    "lon": 126.673991,
+    "nearest_vet": {
+     "name": "시화종합동물병원",
+     "distance_m": 5291
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e399403a-c098-49bd-b4c1-aeec4629a8a3",
+   "name": "블루밍 펫 살롱",
+   "mentions_4w": 5,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "블루밍 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 승지로**번길 *-*, ***호 (능곡동)",
+    "licensed_on": "2021-04-15",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370834,
+    "lon": 126.809816,
+    "nearest_vet": {
+     "name": "바른마음동물병원",
+     "distance_m": 140
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "97274185-6020-46fb-9038-d496e55a4e60",
+   "name": "멍구르르",
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍구르르",
+    "match_step": 1,
+    "address": "경기도 시흥시 배곧*로 **-**, 파크뷰 ***호 (배곧동)",
+    "licensed_on": "2025-06-27",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.377898,
+    "lon": 126.72523,
+    "nearest_vet": {
+     "name": "비타민 동물병원",
+     "distance_m": 34
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "dff640cc-33f2-4dbc-a5ad-4be1de11dd60",
+   "name": "오렌지펫",
+   "mentions_4w": 4,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오렌지펫",
+    "match_step": 1,
+    "address": "경기도 시흥시 배곧전원로 **-** (배곧동)",
+    "licensed_on": "2019-05-21",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314325115",
+    "work_type": null,
+    "lat": 37.377952,
+    "lon": 126.728271,
+    "nearest_vet": {
+     "name": "비타민 동물병원",
+     "distance_m": 243
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ebb53d83-0b2e-4ca1-900b-3b8113d6a35d",
+   "name": "이리오개",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "이리오개",
+    "match_step": 1,
+    "address": "경기도 시흥시 시청로 **, 새재마을대동아파트 상가동 *층 ***호 (장현동)",
+    "licensed_on": "2024-06-27",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.37974,
+    "lon": 126.799325,
+    "nearest_vet": {
+     "name": "동그라미 동물의료센터",
+     "distance_m": 914
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "예약제"
+     ],
+     "text": "예민한 아이나 첫 미용에 세심했다는 후기가 있고, 예약제로 운영한다고 안내돼 있어요."
+    }
+   ]
+  },
+  {
+   "id": "bc968a64-88f1-4325-824f-ff6d7e74dd93",
+   "name": "멍샵",
+   "mentions_4w": 3,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "openai/gpt-6-luna",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "1:1 미용을 안내하고 있고 무료 주차가 가능해요."
+    }
+   ]
+  },
+  {
+   "id": "83623d8a-462c-46f8-b0cd-04ff5f478230",
+   "name": "뽀독 시흥정왕점",
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀독",
+    "match_step": 1,
+    "address": "경기도 시흥시 정왕천로 ***, *층 (정왕동)",
+    "licensed_on": "2022-04-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.34612,
+    "lon": 126.754049,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 1386
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "adbdff4a-3620-42e6-bd51-5bf19d72fc66",
+   "name": "오&pet",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "오&Pet",
+    "match_step": 1,
+    "address": "경기도 시흥시 정왕대로 ***, 광개토빌딩* ***호 (정왕동)",
+    "licensed_on": "2024-07-31",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.348053,
+    "lon": 126.733461,
+    "nearest_vet": {
+     "name": "시흥24시센트럴동물의료센터",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "cb1ea3bb-1c68-4681-a580-e03a6918769b",
+   "name": "와와리 애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "와와리 애견미용",
+    "match_step": 1,
+    "address": "경기도 시흥시 배곧*로 ***-**, 정문상가동 ***호 (배곧동, 호반베르디움 센트로하임아파트)",
+    "licensed_on": "2020-05-01",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.369898,
+    "lon": 126.735554,
+    "nearest_vet": {
+     "name": "더좋은 동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a360699-ab24-44cf-8a6f-a57861ed40e2",
+   "name": "강아지와산책",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "강아지와 산책",
+    "match_step": 1,
+    "address": "경기도 시흥시 옥구천동로 ***, 영남아파트 상가동 *층 ***호 (정왕동)",
+    "licensed_on": "2022-03-25",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.357276,
+    "lon": 126.732279,
+    "nearest_vet": {
+     "name": "배곧코코동물병원",
+     "distance_m": 772
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3e9de331-3a45-43c7-bc6d-46bc250f5a6c",
+   "name": "개들의집",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개들의 집 펫살롱",
+    "match_step": 2,
+    "address": "경기도 시흥시 은계중앙로 ***, 호수의 아침 ***호 (은행동)",
+    "licensed_on": "2022-05-12",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.445353,
+    "lon": 126.804175,
+    "nearest_vet": {
+     "name": "시흥탑동물의료센터",
+     "distance_m": 114
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d07389b7-4a58-4901-a7cc-e0fe48e80749",
+   "name": "도노앤뚜뚜",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "도노앤뚜뚜",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계중앙로 **, 상가동 ***호 (은행동, 은계파크자이)",
+    "licensed_on": "2018-09-20",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.436421,
+    "lon": 126.799689,
+    "nearest_vet": {
+     "name": "24시 위드유 동물의료센터",
+     "distance_m": 172
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "72bf6759-64ef-4e2f-9bdb-b5a2ae76b58e",
+   "name": "아꼬아펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "아꼬아 펫 살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현능곡로 ***, 시흥 플랑드르 *층 ****호 (능곡동)",
+    "licensed_on": "2024-02-14",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.371025,
+    "lon": 126.807342,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 204
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "2de51053-7985-4534-9901-14924a75df0d",
+   "name": "에이미그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "에이미 그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 비둘기공원*길 **, 디아망타운 ***호 (대야동)",
+    "licensed_on": "2022-07-05",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.443182,
+    "lon": 126.792825,
+    "nearest_vet": {
+     "name": "이지 동물병원",
+     "distance_m": 101
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e33a48af-48b3-4df1-af25-2fe90f1b95ff",
+   "name": "프로펫 애견 미용실",
+   "mentions_4w": 4,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "프로펫 애견 미용실",
+    "match_step": 1,
+    "address": "경기도 시흥시 도일로***번길 *-*, *층 ***호 (거모동)",
+    "licensed_on": "2022-10-19",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.339622,
+    "lon": 126.78431,
+    "nearest_vet": {
+     "name": "굿모닝동물병원",
+     "distance_m": 546
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "3b4643e3-e230-4db7-931b-8aaa0f6422ab",
+   "name": "다나한애견미용",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다나한애견미용",
+    "match_step": 1,
+    "address": "경기도 시흥시 중심상가로 ***, 한일프라자 ***호 (정왕동)",
+    "licensed_on": "2018-08-28",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.346747,
+    "lon": 126.731943,
+    "nearest_vet": {
+     "name": "정다운동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "06f664b0-63db-4745-b4e2-06ccca03136e",
+   "name": "뽀독",
+   "mentions_4w": 3,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀독",
+    "match_step": 1,
+    "address": "경기도 시흥시 정왕천로 ***, *층 (정왕동)",
+    "licensed_on": "2022-04-06",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.34612,
+    "lon": 126.754049,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 1386
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "42c7ceb1-4eb6-4571-8a1d-a3d4c9012f7f",
+   "name": "다독다독 (정왕점)",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "다독다독",
+    "match_step": 1,
+    "address": "경기도 시흥시 오동마을로*번길 **-*, ***호 (정왕동)",
+    "licensed_on": "2019-12-10",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0314975525",
+    "work_type": null,
+    "lat": 37.352685,
+    "lon": 126.745277,
+    "nearest_vet": {
+     "name": "24시위드동물병원(정왕동동물의료센터)",
+     "distance_m": 1048
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c9952872-6189-47c3-bbfe-1ce108c8ed07",
+   "name": "몽실뜰",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽실뜰",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로 지하***, 상가동 ***호 (배곧동)",
+    "licensed_on": "2026-02-04",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.358655,
+    "lon": 126.714266,
+    "nearest_vet": {
+     "name": "배곧도담동물병원",
+     "distance_m": 431
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "5fc65d5e-d8ed-4788-afdb-b82eabdcdd3a",
+   "name": "시스터펫살롱",
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "시스터펫살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현순환로 *, 메인프라자 *층 (장현동)",
+    "licensed_on": "2026-03-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.380662,
+    "lon": 126.793752,
+    "nearest_vet": {
+     "name": "동그라미 동물의료센터",
+     "distance_m": 509
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7a500014-50e0-4c7e-80b4-dbe20e236ba5",
+   "name": "젤리펫살롱 with아로마 배곧점",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "젤리펫살롱 with 아로마",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **, 배곧헤리움 어반크로스 *차 A동 *층 ***호 (배곧동)",
+    "licensed_on": "2023-02-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.366122,
+    "lon": 126.728468,
+    "nearest_vet": {
+     "name": "배곧코코동물병원",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "7329207f-3cbb-4c5c-852a-c21ce35d0705",
+   "name": "젤리펫살롱with아로마",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "젤리펫살롱 with 아로마",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **, 배곧헤리움 어반크로스 *차 A동 *층 ***호 (배곧동)",
+    "licensed_on": "2023-02-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.366122,
+    "lon": 126.728468,
+    "nearest_vet": {
+     "name": "배곧코코동물병원",
+     "distance_m": 280
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "d650d785-7255-4046-b894-1997a13241ad",
+   "name": "코지그루밍",
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "코지그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 함송로**번길 **, 상가동 ***호 (정왕동, 대림*차아파트)",
+    "licensed_on": "2025-10-24",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.365654,
+    "lon": 126.736744,
+    "nearest_vet": {
+     "name": "배곧코코동물병원",
+     "distance_m": 601
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e5188f4d-d8bb-4bd2-92bf-ecc764a16a21",
+   "name": "그루밍이즈",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "그루밍이즈 시흥장현지구점",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현서*길 *, ***호 (장현동)",
+    "licensed_on": "2025-06-12",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.371345,
+    "lon": 126.797606,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 934
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "9c82ed71-c015-446f-9bcd-205e4aa561cc",
+   "name": "댕샵 애견미용실",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c0f7cb4-5a41-4aaa-9ee6-0772727fe559",
+   "name": "루비펫살롱 시흥점",
+   "mentions_4w": 1,
+   "services": [
+    "anthropic/claude-haiku-5.5"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "루비펫살롱",
+    "match_step": 1,
+    "address": "경기도 시흥시 시청로**번길 **, *층 (장현동, 이즈라이프)",
+    "licensed_on": "2019-09-09",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.382093,
+    "lon": 126.802241,
+    "nearest_vet": {
+     "name": "이산동물의료센터",
+     "distance_m": 1151
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "fd14ebf3-8fa8-42a3-9939-98aafd024bba",
+   "name": "멍365 애견호텔 시흥점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "a4fc6548-b059-4862-b3d2-8e7f916ae9af",
+   "name": "멍뭉당 (배곧)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "멍뭉당",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-*, 다인 로얄팰리스 배곧*차 ***호 (배곧동)",
+    "licensed_on": "2026-09-17",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.367399,
+    "lon": 126.726905,
+    "nearest_vet": {
+     "name": "내친구동물병원",
+     "distance_m": 343
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [
+    {
+     "service": "google/gemini-3.5-flash-lite",
+     "scope": "block",
+     "terms": [
+      "1:1"
+     ],
+     "text": "* **특징:** 프라이빗한 1:1 교감 케어를 지향하는 프리미엄 샵입니다."
+    }
+   ]
+  },
+  {
+   "id": "062ef615-6a83-4db8-bf21-58928c24f099",
+   "name": "메종드로이",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "메종드 로이",
+    "match_step": 1,
+    "address": "경기도 시흥시 목감전원로 **, 레이크문 *층 (산현동)",
+    "licensed_on": "2022-04-08",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.376951,
+    "lon": 126.843248,
+    "nearest_vet": {
+     "name": "목감준동물병원",
+     "distance_m": 815
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "0b7d6242-8a83-45bb-a4e4-2d456061d608",
+   "name": "뽀숑뽀숑",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "뽀숑뽀숑",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계번영길 **, ***호 (은행동)",
+    "licensed_on": "2019-05-28",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.437423,
+    "lon": 126.802195,
+    "nearest_vet": {
+     "name": "고래 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "ff5e2b2a-dd0b-4e17-b435-ccb3b9af53d2",
+   "name": "센트럴독",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_not_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "센트럴 독",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계호수로 **, 시흥 센트럴돔 그랑트리 캐슬 *층 ****호 (은행동)",
+    "licensed_on": "2022-07-11",
+    "years": 4,
+    "open": false,
+    "status": "폐업",
+    "closed_on": "2025-05-31",
+    "phone": null,
+    "work_type": null,
+    "lat": 37.44586,
+    "lon": 126.802033,
+    "nearest_vet": {
+     "name": "시흥탑동물의료센터",
+     "distance_m": 193
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": [],
+   "location_check": "none"
+  },
+  {
+   "id": "81698023-30c0-4abe-baf8-6de9384ba768",
+   "name": "슈슈펫",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "슈슈펫(CHOU CHOU PET)",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **-**, ***동 *층 A***호 (배곧동, 시흥배곧 C* 호반 써밋플레이스)",
+    "licensed_on": "2026-07-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.370738,
+    "lon": 126.727343,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "476c2a88-1138-4468-9a8f-20ae5f393f07",
+   "name": "실이그루밍",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "실이 그루밍",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **, 서영베니스스퀘어 C동 *층 **호 (배곧동)",
+    "licensed_on": "2025-05-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.368178,
+    "lon": 126.730673,
+    "nearest_vet": {
+     "name": "더좋은 동물병원",
+     "distance_m": 0
+    },
+    "closed_boarding_within_30m": 3
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "4c633c04-eb3d-4491-8c7f-089b6b4aac47",
+   "name": "옐레드 애견유치원 & 애견호텔 (시흥은계호수점)",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "옐레드 시흥은계호수점",
+    "match_step": 2,
+    "address": "경기도 시흥시 은계중앙로 ***, 은계호수타운 *동 *층 ***,***호 (은행동)",
+    "licensed_on": "2023-11-21",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.444758,
+    "lon": 126.804546,
+    "nearest_vet": {
+     "name": "시흥탑동물의료센터",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "c1a3ef1e-49a8-480a-a8d0-5053c464622c",
+   "name": "우아댕댕",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "우아댕댕",
+    "match_step": 1,
+    "address": "경기도 시흥시 서울대학로***번길 **, *층 B***호 (배곧동, 시흥배곧 C*블럭 호반 써밋플레이스 아파트)",
+    "licensed_on": "2024-03-21",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.368207,
+    "lon": 126.72497,
+    "nearest_vet": {
+     "name": "닥터원동물병원",
+     "distance_m": 351
+    },
+    "closed_boarding_within_30m": 1
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "903cd64e-447c-4e7d-9a20-24abae74ae21",
+   "name": "은동이네",
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "은동이네",
+    "match_step": 1,
+    "address": "경기도 시흥시 은계중앙로 **, 상가동 ***호 (은행동, 시흥은계엘에이치*단지)",
+    "licensed_on": "2021-05-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.433944,
+    "lon": 126.799952,
+    "nearest_vet": {
+     "name": "24시 위드유 동물의료센터",
+     "distance_m": 328
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "60baa88c-af63-4443-b127-91a8fc705edc",
+   "name": "탑 애견미용학원 신천점",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "class": "not_in_ledger",
+   "detail": "unverified",
+   "ambiguous_reason": null,
+   "match_level": null,
+   "record": null,
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "b512d882-1a91-44fc-b5aa-d8f6994e8aa4",
+   "name": "하리스펫",
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하리스펫",
+    "match_step": 1,
+    "address": "경기도 시흥시 장현장곡로 **, 상가동 ***호 (장곡동, 유승한내들퍼스트파크)",
+    "licensed_on": "2026-04-28",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.37798,
+    "lon": 126.791129,
+    "nearest_vet": {
+     "name": "동그라미 동물의료센터",
+     "distance_m": 163
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  },
+  {
+   "id": "e364117f-17b7-4c33-9457-4f672d830d9b",
+   "name": "하이몽몽",
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "class": "registered_open",
+   "detail": null,
+   "ambiguous_reason": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "하이몽몽",
+    "match_step": 1,
+    "address": "경기도 시흥시 은행로***번길 *, 시흥성원아파트 상가동 *층 ***호 (은행동)",
+    "licensed_on": "2024-08-28",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.443244,
+    "lon": 126.79914,
+    "nearest_vet": {
+     "name": "푸른동물종합병원",
+     "distance_m": 103
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
+   "lodging": null,
+   "other_region": null,
+   "override": null,
+   "quotes": []
+  }
+ ]
+}
