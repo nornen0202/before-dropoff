@@ -16,19 +16,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 58,
-  "registered_open": 40,
+  "registered_open": 42,
   "registered_not_open": 0,
   "other_pet_license": 1,
-  "not_in_ledger": 15,
+  "not_in_ledger": 13,
   "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 3,
-   "unverified": 12
+   "unverified": 10
   },
   "partial": {
-   "registered_open": 2,
+   "registered_open": 3,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 35,
+  "registered_open": 36,
   "registered_not_open": 0,
   "other_pet_license": 1,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 1,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 40,
+   "registered_open": 42,
    "registered_not_open": 0,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -85,14 +85,17 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "53e0f5ee-03d4-4c5b-b3c8-2fd94fb46c48"
+    "53e0f5ee-03d4-4c5b-b3c8-2fd94fb46c48",
+    "50dad0f0-2574-4b5a-a0ad-35f39931ecc4"
    ],
    "names": [
-    "YoYo Land"
+    "YoYo Land",
+    "요요랜드"
    ],
-   "mentions_4w": 1,
+   "mentions_4w": 2,
    "services": [
-    "google/gemini-3.5-flash-lite"
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview"
    ],
    "record": {
     "ledger": "미용업",
@@ -1437,6 +1440,48 @@
    "lodging": null,
    "other_region": null,
    "also_registered": []
+  },
+  {
+   "id": "bc351165-0a11-4a57-a310-954514ea30c5",
+   "name": "하이댕댕 애견미용 & 애견호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "bc351165-0a11-4a57-a310-954514ea30c5"
+   ],
+   "names": [
+    "하이댕댕 애견미용 & 애견호텔"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Hi 댕댕",
+    "match_step": 4,
+    "address": "경상남도 양산시 삼호로 ** (명동)",
+    "licensed_on": "2021-03-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.409667,
+    "lon": 129.167781,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
   },
   {
    "id": "3579b3c1-374a-42f3-a8bb-bb789fdf84c1",
@@ -3118,11 +3163,27 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "YoYo Land",
+    "match_step": 1,
+    "address": "경상남도 양산시 동면 내송로 ***, ***호",
+    "licensed_on": "2025-04-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -3431,11 +3492,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "Hi 댕댕",
+    "match_step": 4,
+    "address": "경상남도 양산시 삼호로 ** (명동)",
+    "licensed_on": "2021-03-26",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.409667,
+    "lon": 129.167781,
+    "nearest_vet": {
+     "name": "서창사랑동물의료센터",
+     "distance_m": 397
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

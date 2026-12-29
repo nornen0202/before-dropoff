@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 55,
-  "registered_open": 42,
+  "registered_open": 43,
   "registered_not_open": 4,
   "other_pet_license": 1,
-  "not_in_ledger": 7,
+  "not_in_ledger": 6,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 1,
    "not_business": 0,
-   "unverified": 6
+   "unverified": 5
   },
   "partial": {
    "registered_open": 2,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 37,
+  "registered_open": 38,
   "registered_not_open": 4,
   "other_pet_license": 1,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 42,
+   "registered_open": 43,
    "registered_not_open": 4,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 2,
   "cut": 1,
-  "link": 0,
+  "link": 1,
   "unlink": 0,
   "doubt": 0
  },
@@ -520,6 +520,48 @@
     "nearest_vet": {
      "name": "사랑동물병원",
      "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "1d858da9-19ba-4ae2-bff3-dc73ca39441d",
+   "name": "르시앙본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "1d858da9-19ba-4ae2-bff3-dc73ca39441d"
+   ],
+   "names": [
+    "르시앙본점"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "르시앙",
+    "match_step": 0,
+    "address": "대구광역시 수성구 희망로 ***-*, *,*층 (황금동)",
+    "licensed_on": "2026-08-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.846072,
+    "lon": 128.620893,
+    "nearest_vet": {
+     "name": "그래픽 동물병원",
+     "distance_m": 300
     },
     "closed_boarding_within_30m": 0
    },
@@ -3384,15 +3426,38 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "르시앙",
+    "match_step": 0,
+    "address": "대구광역시 수성구 희망로 ***-*, *,*층 (황금동)",
+    "licensed_on": "2026-08-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.846072,
+    "lon": 128.620893,
+    "nearest_vet": {
+     "name": "그래픽 동물병원",
+     "distance_m": 300
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 황금동. 르시앙 세 곳 가운데 황금동은 이 기록뿐이다",
+    "date": "2026-12-30"
+   },
    "quotes": []
   },
   {

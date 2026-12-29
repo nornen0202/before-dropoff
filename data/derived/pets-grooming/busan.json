@@ -16,19 +16,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 79,
-  "registered_open": 54,
+  "registered_open": 55,
   "registered_not_open": 1,
   "other_pet_license": 0,
-  "not_in_ledger": 19,
+  "not_in_ledger": 18,
   "ambiguous": 5,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 3,
-   "unverified": 16
+   "unverified": 15
   },
   "partial": {
-   "registered_open": 6,
+   "registered_open": 7,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 51,
+  "registered_open": 52,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 3,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 54,
+   "registered_open": 55,
    "registered_not_open": 1,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -1803,6 +1803,46 @@
      "distance_m": 183
     },
     "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "f1937c8e-9ba9-41d9-837b-c769d1961f82",
+   "name": "앤(ANNE) 반려견미용실",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "f1937c8e-9ba9-41d9-837b-c769d1961f82"
+   ],
+   "names": [
+    "앤(ANNE) 반려견미용실"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "앤(ANNE)",
+    "match_step": 4,
+    "address": "부산광역시 수영구 연수로***번길 *, *층 (망미동)",
+    "licensed_on": "2023-08-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172934,
+    "lon": 129.098176,
+    "nearest_vet": {
+     "name": "연제종합동물병원",
+     "distance_m": 97
+    },
+    "closed_boarding_within_30m": 1
    },
    "lodging": null,
    "other_region": null,
@@ -4578,11 +4618,30 @@
    "services": [
     "openai/gpt-6-luna"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "앤(ANNE)",
+    "match_step": 4,
+    "address": "부산광역시 수영구 연수로***번길 *, *층 (망미동)",
+    "licensed_on": "2023-08-14",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.172934,
+    "lon": 129.098176,
+    "nearest_vet": {
+     "name": "연제종합동물병원",
+     "distance_m": 97
+    },
+    "closed_boarding_within_30m": 1
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

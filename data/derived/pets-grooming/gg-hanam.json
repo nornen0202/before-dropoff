@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 41,
-  "registered_open": 30,
+  "registered_open": 31,
   "registered_not_open": 2,
   "other_pet_license": 1,
-  "not_in_ledger": 7,
+  "not_in_ledger": 6,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 1,
-   "unverified": 6
+   "unverified": 5
   },
   "partial": {
    "registered_open": 2,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 30,
+  "registered_open": 31,
   "registered_not_open": 2,
   "other_pet_license": 1,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 30,
+   "registered_open": 31,
    "registered_not_open": 2,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -650,6 +650,48 @@
    "lodging": null,
    "other_region": null,
    "also_registered": []
+  },
+  {
+   "id": "31fde5eb-5213-4ea1-87d7-7554ab3477fd",
+   "name": "바두기",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "31fde5eb-5213-4ea1-87d7-7554ab3477fd"
+   ],
+   "names": [
+    "바두기"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "BADUGI",
+    "match_step": 1,
+    "address": "경기도 하남시 감일순환로 ***-*, *호 (감일동, 하남감일 스윗시티 행복주택*단지)",
+    "licensed_on": "2021-08-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512543,
+    "lon": 127.16006,
+    "nearest_vet": {
+     "name": "다정한 동물병원",
+     "distance_m": 595
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
   },
   {
    "id": "578dc5de-035f-44ce-a045-437207eacd49",
@@ -2082,11 +2124,30 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "BADUGI",
+    "match_step": 1,
+    "address": "경기도 하남시 감일순환로 ***-*, *호 (감일동, 하남감일 스윗시티 행복주택*단지)",
+    "licensed_on": "2021-08-02",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.512543,
+    "lon": 127.16006,
+    "nearest_vet": {
+     "name": "다정한 동물병원",
+     "distance_m": 595
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

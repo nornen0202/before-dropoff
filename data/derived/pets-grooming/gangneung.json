@@ -16,19 +16,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 50,
-  "registered_open": 40,
+  "registered_open": 42,
   "registered_not_open": 1,
   "other_pet_license": 2,
-  "not_in_ledger": 6,
+  "not_in_ledger": 4,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 6
+   "unverified": 4
   },
   "partial": {
-   "registered_open": 1,
+   "registered_open": 2,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 40,
+   "registered_open": 42,
    "registered_not_open": 1,
    "other_pet_license": 2,
    "human_lodging": 0,
@@ -86,14 +86,17 @@
    "match_level": "exact",
    "name_ids": [
     "fb5c8ceb-3be6-4f7f-a1c8-40ae4d8b62de",
+    "b9677ab8-80c0-45aa-9c7a-b93c911a0f64",
     "6b96cbb0-78c6-4b19-8914-7c4ec78d3fd7"
    ],
    "names": [
     "HOT DOG",
+    "핫도그 애견미용실",
     "핫도그(HOTDOG)"
    ],
-   "mentions_4w": 5,
+   "mentions_4w": 7,
    "services": [
+    "google/gemini-3.5-flash-lite",
     "openai/gpt-6-luna",
     "serpapi/naver-ai-mode"
    ],
@@ -1204,20 +1207,23 @@
    "also_registered": []
   },
   {
-   "id": "a126ca20-2b52-4fc5-b81c-a18427d2f015",
-   "name": "엘사theDog",
+   "id": "b5ccf296-4cc8-4cdf-99d0-da6295f8c71a",
+   "name": "엘사더독",
    "class": "registered_open",
    "detail": null,
    "match_level": "exact",
    "name_ids": [
+    "b5ccf296-4cc8-4cdf-99d0-da6295f8c71a",
     "a126ca20-2b52-4fc5-b81c-a18427d2f015"
    ],
    "names": [
+    "엘사더독",
     "엘사theDog"
    ],
-   "mentions_4w": 1,
+   "mentions_4w": 4,
    "services": [
-    "anthropic/claude-haiku-5.5"
+    "anthropic/claude-haiku-5.5",
+    "openai/gpt-6-luna"
    ],
    "record": {
     "ledger": "미용업",
@@ -2753,11 +2759,30 @@
    "services": [
     "openai/gpt-6-luna"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "엘사theDog",
+    "match_step": 1,
+    "address": "강원특별자치도 강릉시 옥가로 **, *층 *호 (옥천동)",
+    "licensed_on": "2020-03-06",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.75735,
+    "lon": 128.898785,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 55
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -3034,11 +3059,30 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "HOT DOG",
+    "match_step": 4,
+    "address": "강원특별자치도 강릉시 강변로 *** (내곡동)",
+    "licensed_on": "2026-02-19",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.746753,
+    "lon": 128.888699,
+    "nearest_vet": {
+     "name": "곰곰동물병원",
+     "distance_m": 554
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

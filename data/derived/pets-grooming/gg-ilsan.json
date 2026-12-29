@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 64,
-  "registered_open": 46,
+  "registered_open": 47,
   "registered_not_open": 1,
   "other_pet_license": 1,
-  "not_in_ledger": 14,
+  "not_in_ledger": 13,
   "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 2,
    "not_business": 0,
-   "unverified": 12
+   "unverified": 11
   },
   "partial": {
    "registered_open": 4,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 41,
+  "registered_open": 42,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 46,
+   "registered_open": 47,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 0,
+  "total": 1,
   "cut": 0,
-  "link": 0,
+  "link": 1,
   "unlink": 0,
   "doubt": 0
  },
@@ -1391,6 +1391,46 @@
      "distance_m": 110
     },
     "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0155d726-a7c8-475a-8df1-1b38463362d6",
+   "name": "일산 백석 애견미용 올리스24",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "0155d726-a7c8-475a-8df1-1b38463362d6"
+   ],
+   "names": [
+    "일산 백석 애견미용 올리스24"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "올리스 일산백석점",
+    "match_step": 0,
+    "address": "경기도 고양시 일산동구 일산로 **-**, 대방 샤인밸리 *층 ***호 (백석동)",
+    "licensed_on": "2021-03-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644175,
+    "lon": 126.790936,
+    "nearest_vet": {
+     "name": "Wiz-Pet 동물병원",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 0
    },
    "lodging": null,
    "other_region": null,
@@ -2928,15 +2968,38 @@
    "services": [
     "serpapi/naver-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "올리스 일산백석점",
+    "match_step": 0,
+    "address": "경기도 고양시 일산동구 일산로 **-**, 대방 샤인밸리 *층 ***호 (백석동)",
+    "licensed_on": "2021-03-09",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.644175,
+    "lon": 126.790936,
+    "nearest_vet": {
+     "name": "Wiz-Pet 동물병원",
+     "distance_m": 151
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "이름과 답의 백석동이 등록 주소와 맞다. 일산의 올리스 기록은 이것뿐이다",
+    "date": "2026-12-30"
+   },
    "quotes": []
   },
   {

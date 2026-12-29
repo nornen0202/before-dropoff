@@ -15,19 +15,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 38,
-  "registered_open": 23,
+  "registered_open": 26,
   "registered_not_open": 0,
   "other_pet_license": 1,
-  "not_in_ledger": 11,
+  "not_in_ledger": 8,
   "ambiguous": 3,
   "not_in_ledger_detail": {
    "human_lodging": 2,
    "other_region": 0,
    "not_business": 1,
-   "unverified": 8
+   "unverified": 5
   },
   "partial": {
-   "registered_open": 3,
+   "registered_open": 5,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -41,20 +41,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 19,
+  "registered_open": 21,
   "registered_not_open": 0,
   "other_pet_license": 1,
   "human_lodging": 2,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 3,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 23,
+   "registered_open": 26,
    "registered_not_open": 0,
    "other_pet_license": 1,
    "human_lodging": 2,
@@ -277,6 +277,46 @@
     "nearest_vet": {
      "name": "서창사랑동물의료센터",
      "distance_m": 1986
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "3e12e3c8-7c11-4762-aab9-02a0b0fb460a",
+   "name": "디엠 다우리 강아지유치원 도그 센터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "3e12e3c8-7c11-4762-aab9-02a0b0fb460a"
+   ],
+   "names": [
+    "디엠 다우리 강아지유치원 도그 센터"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "디엠 다우리 도그 센터",
+    "match_step": 4,
+    "address": "경상남도 양산시 동면 금오**길 **, 센텀빌딩 ***,***호",
+    "licensed_on": "2022-12-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.317512,
+    "lon": 129.025761,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 22
     },
     "closed_boarding_within_30m": 0
    },
@@ -633,6 +673,45 @@
    ]
   },
   {
+   "id": "50dad0f0-2574-4b5a-a0ad-35f39931ecc4",
+   "name": "요요랜드",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "50dad0f0-2574-4b5a-a0ad-35f39931ecc4"
+   ],
+   "names": [
+    "요요랜드"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "YoYo Land",
+    "match_step": 1,
+    "address": "경상남도 양산시 동면 내송로 ***, ***호",
+    "licensed_on": "2025-04-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
    "id": "ff6bde29-86fe-4c60-b4a8-e235645254fc",
    "name": "우리집첫째",
    "class": "registered_open",
@@ -808,15 +887,19 @@
    "match_level": "exact",
    "name_ids": [
     "b45e6988-d942-4c80-a5b6-50e3b7ef7099",
-    "60999a85-ef71-4d93-a67f-0b4540c3a5d9"
+    "60999a85-ef71-4d93-a67f-0b4540c3a5d9",
+    "5a320b38-b36d-43ca-87ad-98f703e1bdcd"
    ],
    "names": [
     "핸즈독 (HANDSDOG)",
-    "핸즈독"
+    "핸즈독",
+    "핸즈독스쿨"
    ],
-   "mentions_4w": 3,
+   "mentions_4w": 11,
    "services": [
-    "google/gemini-3.5-flash-lite"
+    "google/gemini-3.5-flash-lite",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
    ],
    "record": {
     "ledger": "위탁관리업",
@@ -1216,11 +1299,30 @@
     "serpapi/google-ai-overview",
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "핸즈독(HANDSDOG)",
+    "match_step": 4,
+    "address": "경상남도 양산시 물금읍 야리로 **-**, 행복빌딩 *층",
+    "licensed_on": "2020-04-28",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "07082871091",
+    "work_type": null,
+    "lat": 35.317684,
+    "lon": 129.001432,
+    "nearest_vet": {
+     "name": "신세계동물의료센터",
+     "distance_m": 379
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -1454,11 +1556,27 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "YoYo Land",
+    "match_step": 1,
+    "address": "경상남도 양산시 동면 내송로 ***, ***호",
+    "licensed_on": "2025-04-23",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": null,
+    "lon": null,
+    "nearest_vet": null,
+    "closed_boarding_within_30m": null
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -1654,11 +1772,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "디엠 다우리 도그 센터",
+    "match_step": 4,
+    "address": "경상남도 양산시 동면 금오**길 **, 센텀빌딩 ***,***호",
+    "licensed_on": "2022-12-14",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.317512,
+    "lon": 129.025761,
+    "nearest_vet": {
+     "name": "수동물병원",
+     "distance_m": 22
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

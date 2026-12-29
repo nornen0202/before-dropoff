@@ -15,11 +15,11 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 42,
-  "registered_open": 19,
+  "registered_open": 20,
   "registered_not_open": 4,
   "other_pet_license": 0,
   "not_in_ledger": 16,
-  "ambiguous": 3,
+  "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 4,
    "other_region": 0,
@@ -31,7 +31,7 @@
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
-   "ambiguous": 1,
+   "ambiguous": 0,
    "not_in_ledger_detail": {
     "human_lodging": 0,
     "other_region": 0,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 17,
+  "registered_open": 18,
   "registered_not_open": 3,
   "other_pet_license": 0,
   "human_lodging": 3,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 19,
+   "registered_open": 20,
    "registered_not_open": 4,
    "other_pet_license": 0,
    "human_lodging": 4,
@@ -62,9 +62,9 @@
   }
  },
  "overrides": {
-  "total": 2,
+  "total": 3,
   "cut": 0,
-  "link": 1,
+  "link": 2,
   "unlink": 0,
   "doubt": 1
  },
@@ -206,6 +206,46 @@
    "also_registered": [
     "grooming"
    ]
+  },
+  {
+   "id": "e8b2dcfe-0b1e-466c-ab9e-12a3cf7c0039",
+   "name": "댕봄 본점",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "e8b2dcfe-0b1e-466c-ab9e-12a3cf7c0039"
+   ],
+   "names": [
+    "댕봄 본점"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕봄 유치원 애견스쿨",
+    "match_step": 0,
+    "address": "경기도 고양시 일산서구 송산로 ***-**, *동 (덕이동)",
+    "licensed_on": "2024-12-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.689618,
+    "lon": 126.732478,
+    "nearest_vet": {
+     "name": "벳케어 동물병원",
+     "distance_m": 1198
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
   },
   {
    "id": "407f4617-07bb-4572-be72-d4009219ad76",
@@ -1551,30 +1591,38 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "ambiguous",
+   "class": "registered_open",
    "detail": null,
    "ambiguous_reason": null,
-   "match_level": "partial",
-   "record": null,
-   "candidates": [
-    {
-     "name": "댕봄 유치원 애견스쿨",
-     "address": "경기도 고양시 일산서구 송산로 ***-**, *동 (덕이동)",
-     "open": true,
-     "status": "정상",
-     "closed_on": null
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "댕봄 유치원 애견스쿨",
+    "match_step": 0,
+    "address": "경기도 고양시 일산서구 송산로 ***-**, *동 (덕이동)",
+    "licensed_on": "2024-12-31",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.689618,
+    "lon": 126.732478,
+    "nearest_vet": {
+     "name": "벳케어 동물병원",
+     "distance_m": 1198
     },
-    {
-     "name": "애견유치원 애견호텔 댕봄 소수케어센터",
-     "address": "경기도 고양시 일산서구 가좌*로 **, 가좌마을*단지 상가동 *층 ***호 (가좌동)",
-     "open": true,
-     "status": "정상",
-     "closed_on": null
-    }
-   ],
+    "closed_boarding_within_30m": 0
+   },
+   "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 덕이동. 댕봄 두 곳 가운데 덕이동은 이 기록뿐이다",
+    "date": "2026-12-30"
+   },
    "quotes": [
     {
      "service": "serpapi/naver-ai-mode",

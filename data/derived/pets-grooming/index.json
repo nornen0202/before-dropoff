@@ -5,19 +5,19 @@
  "as_of": "2026-12-24",
  "counts": {
   "total": 2509,
-  "registered_open": 1890,
+  "registered_open": 1913,
   "registered_not_open": 95,
   "other_pet_license": 28,
-  "not_in_ledger": 423,
+  "not_in_ledger": 400,
   "ambiguous": 73,
   "not_in_ledger_detail": {
    "human_lodging": 1,
-   "other_region": 16,
+   "other_region": 15,
    "not_business": 40,
-   "unverified": 366
+   "unverified": 344
   },
   "partial": {
-   "registered_open": 107,
+   "registered_open": 110,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -31,49 +31,49 @@
   }
  },
  "place_counts": {
-  "registered_open": 1745,
+  "registered_open": 1760,
   "registered_not_open": 93,
   "other_pet_license": 28,
   "human_lodging": 1,
-  "other_region": 16,
+  "other_region": 15,
   "partial": {
-   "registered_open": 77,
+   "registered_open": 78,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 1890,
+   "registered_open": 1913,
    "registered_not_open": 95,
    "other_pet_license": 28,
    "human_lodging": 1,
-   "other_region": 16
+   "other_region": 15
   }
  },
  "overrides": {
-  "total": 50,
-  "cut": 6,
-  "link": 32,
+  "total": 58,
+  "cut": 7,
+  "link": 39,
   "unlink": 0,
   "doubt": 12
  },
  "simple_sum": {
   "counts": {
    "total": 2567,
-   "registered_open": 1923,
+   "registered_open": 1945,
    "registered_not_open": 95,
    "other_pet_license": 28,
-   "not_in_ledger": 448,
+   "not_in_ledger": 426,
    "ambiguous": 73,
    "not_in_ledger_detail": {
     "human_lodging": 1,
     "other_region": 20,
     "not_business": 50,
-    "unverified": 377
+    "unverified": 355
    },
    "partial": {
-    "registered_open": 110,
+    "registered_open": 113,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "not_in_ledger": 0,
@@ -87,20 +87,20 @@
    }
   },
   "place_counts": {
-   "registered_open": 1792,
+   "registered_open": 1808,
    "registered_not_open": 93,
    "other_pet_license": 28,
    "human_lodging": 1,
    "other_region": 20,
    "partial": {
-    "registered_open": 82,
+    "registered_open": 83,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "human_lodging": 0,
     "other_region": 0
    },
    "names": {
-    "registered_open": 1923,
+    "registered_open": 1945,
     "registered_not_open": 95,
     "other_pet_license": 28,
     "human_lodging": 1,
@@ -108,9 +108,9 @@
    }
   },
   "overrides": {
-   "total": 50,
-   "cut": 6,
-   "link": 32,
+   "total": 58,
+   "cut": 7,
+   "link": 39,
    "unlink": 0,
    "doubt": 12
   }
@@ -121,9 +121,9 @@
  },
  "overlap": {
   "names": 58,
-  "places": 51
+  "places": 53
  },
- "also_registered": 551,
+ "also_registered": 555,
  "fixed": [
   {
    "name": "모모펫살롱",
@@ -175,6 +175,13 @@
    ]
   },
   {
+   "name": "모아 (애견미용샵)",
+   "action": "link",
+   "regions": [
+    "changwon"
+   ]
+  },
+  {
    "name": "헤이멍",
    "action": "link",
    "regions": [
@@ -186,6 +193,13 @@
    "action": "doubt",
    "regions": [
     "chuncheon"
+   ]
+  },
+  {
+   "name": "르시앙본점 애견미용/유치원/호텔",
+   "action": "link",
+   "regions": [
+    "daegu"
    ]
   },
   {
@@ -224,6 +238,13 @@
    ]
   },
   {
+   "name": "르시앙본점",
+   "action": "link",
+   "regions": [
+    "daegu-suseong"
+   ]
+  },
+  {
    "name": "개까까유",
    "action": "doubt",
    "regions": [
@@ -242,6 +263,13 @@
    "action": "link",
    "regions": [
     "gangneung"
+   ]
+  },
+  {
+   "name": "LOVEDIG Pet salon",
+   "action": "cut",
+   "regions": [
+    "gg-ansan"
    ]
   },
   {
@@ -280,6 +308,13 @@
    ]
   },
   {
+   "name": "일산 백석 애견미용 올리스24",
+   "action": "link",
+   "regions": [
+    "gg-ilsan"
+   ]
+  },
+  {
    "name": "쌀강아지 다산애견미용실",
    "action": "link",
    "regions": [
@@ -287,7 +322,21 @@
    ]
   },
   {
+   "name": "쓰리제이도그스",
+   "action": "link",
+   "regions": [
+    "gg-paju"
+   ]
+  },
+  {
    "name": "펫인쥬",
+   "action": "link",
+   "regions": [
+    "gg-uijeongbu"
+   ]
+  },
+  {
+   "name": "헤이 줄라이",
    "action": "link",
    "regions": [
     "gg-uijeongbu"
@@ -366,6 +415,13 @@
   {
    "name": "더원",
    "action": "cut",
+   "regions": [
+    "pohang"
+   ]
+  },
+  {
+   "name": "퍼피팝",
+   "action": "link",
    "regions": [
     "pohang"
    ]
@@ -546,19 +602,19 @@
    "question": "부산 애견미용 추천해 줘",
    "counts": {
     "total": 79,
-    "registered_open": 54,
+    "registered_open": 55,
     "registered_not_open": 1,
     "other_pet_license": 0,
-    "not_in_ledger": 19,
+    "not_in_ledger": 18,
     "ambiguous": 5,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 3,
-     "unverified": 16
+     "unverified": 15
     },
     "partial": {
-     "registered_open": 6,
+     "registered_open": 7,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -572,20 +628,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 51,
+    "registered_open": 52,
     "registered_not_open": 1,
     "other_pet_license": 0,
     "human_lodging": 0,
     "other_region": 0,
     "partial": {
-     "registered_open": 3,
+     "registered_open": 4,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 54,
+     "registered_open": 55,
      "registered_not_open": 1,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -729,16 +785,16 @@
    "question": "창원 애견미용 추천해 줘",
    "counts": {
     "total": 55,
-    "registered_open": 40,
+    "registered_open": 41,
     "registered_not_open": 1,
     "other_pet_license": 0,
-    "not_in_ledger": 14,
+    "not_in_ledger": 13,
     "ambiguous": 0,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 2,
-     "unverified": 12
+     "unverified": 11
     },
     "partial": {
      "registered_open": 2,
@@ -755,7 +811,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 38,
+    "registered_open": 39,
     "registered_not_open": 1,
     "other_pet_license": 0,
     "human_lodging": 0,
@@ -768,7 +824,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 40,
+     "registered_open": 41,
      "registered_not_open": 1,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -912,16 +968,16 @@
    "question": "춘천 애견미용 추천해 줘",
    "counts": {
     "total": 48,
-    "registered_open": 34,
+    "registered_open": 35,
     "registered_not_open": 1,
     "other_pet_license": 1,
-    "not_in_ledger": 11,
+    "not_in_ledger": 10,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 1,
      "other_region": 0,
      "not_business": 5,
-     "unverified": 5
+     "unverified": 4
     },
     "partial": {
      "registered_open": 0,
@@ -951,7 +1007,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 34,
+     "registered_open": 35,
      "registered_not_open": 1,
      "other_pet_license": 1,
      "human_lodging": 1,
@@ -973,16 +1029,16 @@
    "question": "대구 애견미용 추천해 줘",
    "counts": {
     "total": 77,
-    "registered_open": 62,
+    "registered_open": 64,
     "registered_not_open": 0,
     "other_pet_license": 3,
-    "not_in_ledger": 9,
+    "not_in_ledger": 7,
     "ambiguous": 3,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 9
+     "unverified": 7
     },
     "partial": {
      "registered_open": 3,
@@ -999,7 +1055,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 59,
+    "registered_open": 61,
     "registered_not_open": 0,
     "other_pet_license": 3,
     "human_lodging": 0,
@@ -1012,7 +1068,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 62,
+     "registered_open": 64,
      "registered_not_open": 0,
      "other_pet_license": 3,
      "human_lodging": 0,
@@ -1034,16 +1090,16 @@
    "question": "수성구 애견미용 추천해 줘",
    "counts": {
     "total": 55,
-    "registered_open": 42,
+    "registered_open": 43,
     "registered_not_open": 4,
     "other_pet_license": 1,
-    "not_in_ledger": 7,
+    "not_in_ledger": 6,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 1,
      "not_business": 0,
-     "unverified": 6
+     "unverified": 5
     },
     "partial": {
      "registered_open": 2,
@@ -1060,7 +1116,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 37,
+    "registered_open": 38,
     "registered_not_open": 4,
     "other_pet_license": 1,
     "human_lodging": 0,
@@ -1073,7 +1129,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 42,
+     "registered_open": 43,
      "registered_not_open": 4,
      "other_pet_license": 1,
      "human_lodging": 0,
@@ -1156,19 +1212,19 @@
    "question": "강릉 애견미용 추천해 줘",
    "counts": {
     "total": 50,
-    "registered_open": 40,
+    "registered_open": 42,
     "registered_not_open": 1,
     "other_pet_license": 2,
-    "not_in_ledger": 6,
+    "not_in_ledger": 4,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 6
+     "unverified": 4
     },
     "partial": {
-     "registered_open": 1,
+     "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -1195,7 +1251,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 40,
+     "registered_open": 42,
      "registered_not_open": 1,
      "other_pet_license": 2,
      "human_lodging": 0,
@@ -1217,19 +1273,19 @@
    "question": "안산 애견미용 추천해 줘",
    "counts": {
     "total": 46,
-    "registered_open": 36,
+    "registered_open": 35,
     "registered_not_open": 0,
     "other_pet_license": 0,
-    "not_in_ledger": 9,
+    "not_in_ledger": 10,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 9
+     "unverified": 10
     },
     "partial": {
-     "registered_open": 1,
+     "registered_open": 0,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -1243,20 +1299,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 35,
+    "registered_open": 34,
     "registered_not_open": 0,
     "other_pet_license": 0,
     "human_lodging": 0,
     "other_region": 0,
     "partial": {
-     "registered_open": 1,
+     "registered_open": 0,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 36,
+     "registered_open": 35,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -1461,16 +1517,16 @@
    "question": "김포 애견미용 추천해 줘",
    "counts": {
     "total": 54,
-    "registered_open": 44,
+    "registered_open": 45,
     "registered_not_open": 3,
     "other_pet_license": 0,
-    "not_in_ledger": 6,
+    "not_in_ledger": 5,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 6
+     "unverified": 5
     },
     "partial": {
      "registered_open": 7,
@@ -1493,14 +1549,14 @@
     "human_lodging": 0,
     "other_region": 0,
     "partial": {
-     "registered_open": 6,
+     "registered_open": 5,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 44,
+     "registered_open": 45,
      "registered_not_open": 3,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -1583,16 +1639,16 @@
    "question": "하남 애견미용 추천해 줘",
    "counts": {
     "total": 41,
-    "registered_open": 30,
+    "registered_open": 31,
     "registered_not_open": 2,
     "other_pet_license": 1,
-    "not_in_ledger": 7,
+    "not_in_ledger": 6,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 1,
-     "unverified": 6
+     "unverified": 5
     },
     "partial": {
      "registered_open": 2,
@@ -1609,7 +1665,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 30,
+    "registered_open": 31,
     "registered_not_open": 2,
     "other_pet_license": 1,
     "human_lodging": 0,
@@ -1622,7 +1678,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 30,
+     "registered_open": 31,
      "registered_not_open": 2,
      "other_pet_license": 1,
      "human_lodging": 0,
@@ -1644,16 +1700,16 @@
    "question": "일산 애견미용 추천해 줘",
    "counts": {
     "total": 64,
-    "registered_open": 46,
+    "registered_open": 47,
     "registered_not_open": 1,
     "other_pet_license": 1,
-    "not_in_ledger": 14,
+    "not_in_ledger": 13,
     "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 2,
      "not_business": 0,
-     "unverified": 12
+     "unverified": 11
     },
     "partial": {
      "registered_open": 4,
@@ -1670,7 +1726,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 41,
+    "registered_open": 42,
     "registered_not_open": 1,
     "other_pet_license": 1,
     "human_lodging": 0,
@@ -1683,7 +1739,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 46,
+     "registered_open": 47,
      "registered_not_open": 1,
      "other_pet_license": 1,
      "human_lodging": 0,
@@ -1766,16 +1822,16 @@
    "question": "파주 애견미용 추천해 줘",
    "counts": {
     "total": 41,
-    "registered_open": 32,
+    "registered_open": 33,
     "registered_not_open": 2,
     "other_pet_license": 0,
-    "not_in_ledger": 7,
+    "not_in_ledger": 6,
     "ambiguous": 0,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 7
+     "unverified": 6
     },
     "partial": {
      "registered_open": 1,
@@ -1792,7 +1848,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 31,
+    "registered_open": 32,
     "registered_not_open": 2,
     "other_pet_license": 0,
     "human_lodging": 0,
@@ -1805,7 +1861,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 32,
+     "registered_open": 33,
      "registered_not_open": 2,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -2010,16 +2066,16 @@
    "question": "의정부 애견미용 추천해 줘",
    "counts": {
     "total": 52,
-    "registered_open": 41,
+    "registered_open": 42,
     "registered_not_open": 1,
     "other_pet_license": 1,
-    "not_in_ledger": 5,
+    "not_in_ledger": 4,
     "ambiguous": 4,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 5
+     "unverified": 4
     },
     "partial": {
      "registered_open": 4,
@@ -2036,7 +2092,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 40,
+    "registered_open": 41,
     "registered_not_open": 1,
     "other_pet_license": 1,
     "human_lodging": 0,
@@ -2049,7 +2105,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 41,
+     "registered_open": 42,
      "registered_not_open": 1,
      "other_pet_license": 1,
      "human_lodging": 0,
@@ -2254,19 +2310,19 @@
    "question": "광주 애견미용 추천해 줘",
    "counts": {
     "total": 75,
-    "registered_open": 60,
+    "registered_open": 63,
     "registered_not_open": 1,
     "other_pet_license": 1,
-    "not_in_ledger": 12,
+    "not_in_ledger": 9,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 12
+     "unverified": 9
     },
     "partial": {
-     "registered_open": 0,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -2280,20 +2336,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 53,
+    "registered_open": 56,
     "registered_not_open": 1,
     "other_pet_license": 1,
     "human_lodging": 0,
     "other_region": 0,
     "partial": {
-     "registered_open": 0,
+     "registered_open": 1,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 60,
+     "registered_open": 63,
      "registered_not_open": 1,
      "other_pet_license": 1,
      "human_lodging": 0,
@@ -2315,16 +2371,16 @@
    "question": "익산 애견미용 추천해 줘",
    "counts": {
     "total": 36,
-    "registered_open": 25,
+    "registered_open": 27,
     "registered_not_open": 0,
     "other_pet_license": 1,
-    "not_in_ledger": 10,
+    "not_in_ledger": 8,
     "ambiguous": 0,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 3,
-     "unverified": 7
+     "unverified": 5
     },
     "partial": {
      "registered_open": 0,
@@ -2341,7 +2397,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 24,
+    "registered_open": 26,
     "registered_not_open": 0,
     "other_pet_license": 1,
     "human_lodging": 0,
@@ -2354,7 +2410,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 25,
+     "registered_open": 27,
      "registered_not_open": 0,
      "other_pet_license": 1,
      "human_lodging": 0,
@@ -2620,16 +2676,16 @@
    "question": "전주 애견미용 추천해 줘",
    "counts": {
     "total": 52,
-    "registered_open": 43,
+    "registered_open": 44,
     "registered_not_open": 1,
     "other_pet_license": 0,
-    "not_in_ledger": 7,
+    "not_in_ledger": 6,
     "ambiguous": 1,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 2,
-     "unverified": 5
+     "unverified": 4
     },
     "partial": {
      "registered_open": 3,
@@ -2646,7 +2702,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 39,
+    "registered_open": 40,
     "registered_not_open": 1,
     "other_pet_license": 0,
     "human_lodging": 0,
@@ -2659,7 +2715,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 43,
+     "registered_open": 44,
      "registered_not_open": 1,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -2803,16 +2859,16 @@
    "question": "포항 애견미용 추천해 줘",
    "counts": {
     "total": 45,
-    "registered_open": 30,
+    "registered_open": 31,
     "registered_not_open": 1,
     "other_pet_license": 2,
-    "not_in_ledger": 10,
+    "not_in_ledger": 9,
     "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 2,
-     "unverified": 8
+     "unverified": 7
     },
     "partial": {
      "registered_open": 0,
@@ -2842,7 +2898,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 30,
+     "registered_open": 31,
      "registered_not_open": 1,
      "other_pet_license": 2,
      "human_lodging": 0,
@@ -3291,16 +3347,16 @@
    "question": "원주 애견미용 추천해 줘",
    "counts": {
     "total": 54,
-    "registered_open": 41,
+    "registered_open": 42,
     "registered_not_open": 3,
     "other_pet_license": 0,
-    "not_in_ledger": 10,
+    "not_in_ledger": 9,
     "ambiguous": 0,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 0,
-     "unverified": 10
+     "unverified": 9
     },
     "partial": {
      "registered_open": 2,
@@ -3317,7 +3373,7 @@
     }
    },
    "place_counts": {
-    "registered_open": 38,
+    "registered_open": 39,
     "registered_not_open": 3,
     "other_pet_license": 0,
     "human_lodging": 0,
@@ -3330,7 +3386,7 @@
      "other_region": 0
     },
     "names": {
-     "registered_open": 41,
+     "registered_open": 42,
      "registered_not_open": 3,
      "other_pet_license": 0,
      "human_lodging": 0,
@@ -3352,19 +3408,19 @@
    "question": "양산 애견미용 추천해 줘",
    "counts": {
     "total": 58,
-    "registered_open": 40,
+    "registered_open": 42,
     "registered_not_open": 0,
     "other_pet_license": 1,
-    "not_in_ledger": 15,
+    "not_in_ledger": 13,
     "ambiguous": 2,
     "not_in_ledger_detail": {
      "human_lodging": 0,
      "other_region": 0,
      "not_business": 3,
-     "unverified": 12
+     "unverified": 10
     },
     "partial": {
-     "registered_open": 2,
+     "registered_open": 3,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "not_in_ledger": 0,
@@ -3378,20 +3434,20 @@
     }
    },
    "place_counts": {
-    "registered_open": 35,
+    "registered_open": 36,
     "registered_not_open": 0,
     "other_pet_license": 1,
     "human_lodging": 0,
     "other_region": 0,
     "partial": {
-     "registered_open": 1,
+     "registered_open": 2,
      "registered_not_open": 0,
      "other_pet_license": 0,
      "human_lodging": 0,
      "other_region": 0
     },
     "names": {
-     "registered_open": 40,
+     "registered_open": 42,
      "registered_not_open": 0,
      "other_pet_license": 1,
      "human_lodging": 0,

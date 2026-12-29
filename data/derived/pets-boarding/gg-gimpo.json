@@ -15,16 +15,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 47,
-  "registered_open": 31,
+  "registered_open": 32,
   "registered_not_open": 1,
   "other_pet_license": 1,
-  "not_in_ledger": 14,
+  "not_in_ledger": 13,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 3,
    "other_region": 1,
    "not_business": 1,
-   "unverified": 9
+   "unverified": 8
   },
   "partial": {
    "registered_open": 4,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 21,
+  "registered_open": 22,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "human_lodging": 3,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 31,
+   "registered_open": 32,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 3,
@@ -62,9 +62,9 @@
   }
  },
  "overrides": {
-  "total": 2,
+  "total": 3,
   "cut": 0,
-  "link": 2,
+  "link": 3,
   "unlink": 0,
   "doubt": 0
  },
@@ -161,6 +161,46 @@
    "also_registered": [
     "grooming"
    ]
+  },
+  {
+   "id": "3200f8eb-4af6-4521-bb56-61e52537b66f",
+   "name": "강아지유치원&애견호텔&강아지교육 락",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "3200f8eb-4af6-4521-bb56-61e52537b66f"
+   ],
+   "names": [
+    "강아지유치원&애견호텔&강아지교육 락"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "락",
+    "match_step": 0,
+    "address": "경기도 김포시 통진읍 서암로 ***",
+    "licensed_on": "2018-10-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319876669",
+    "work_type": null,
+    "lat": 37.705508,
+    "lon": 126.610921,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 1958
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
   },
   {
    "id": "08054c00-36e7-4240-b228-8bbc15408f65",
@@ -1898,15 +1938,38 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "락",
+    "match_step": 0,
+    "address": "경기도 김포시 통진읍 서암로 ***",
+    "licensed_on": "2018-10-08",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0319876669",
+    "work_type": null,
+    "lat": 37.705508,
+    "lon": 126.610921,
+    "nearest_vet": {
+     "name": "마송동물병원",
+     "distance_m": 1958
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 통진이 등록 주소(통진읍)와 맞다",
+    "date": "2026-12-30"
+   },
    "quotes": []
   },
   {

@@ -15,16 +15,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 54,
-  "registered_open": 22,
+  "registered_open": 23,
   "registered_not_open": 0,
   "other_pet_license": 0,
-  "not_in_ledger": 29,
+  "not_in_ledger": 28,
   "ambiguous": 3,
   "not_in_ledger_detail": {
    "human_lodging": 14,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 15
+   "unverified": 14
   },
   "partial": {
    "registered_open": 2,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 18,
+  "registered_open": 19,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "human_lodging": 13,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 22,
+   "registered_open": 23,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 14,
@@ -496,6 +496,47 @@
    "also_registered": [
     "grooming"
    ]
+  },
+  {
+   "id": "cc0704d4-7365-485b-8388-f0931c0ce37f",
+   "name": "스타디움 오브 독스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "cc0704d4-7365-485b-8388-f0931c0ce37f"
+   ],
+   "names": [
+    "스타디움 오브 독스"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "stadium of dogs",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 원효자길 **-**, *층 (효자동*가)",
+    "licensed_on": "2022-10-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.797621,
+    "lon": 127.090411,
+    "nearest_vet": {
+     "name": "효천동물병원",
+     "distance_m": 1489
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
   },
   {
    "id": "63d15f3f-0933-41e6-ad39-188a909d3982",
@@ -1484,11 +1525,30 @@
     "openai/gpt-6-luna",
     "serpapi/google-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "stadium of dogs",
+    "match_step": 1,
+    "address": "전북특별자치도 전주시 완산구 원효자길 **-**, *층 (효자동*가)",
+    "licensed_on": "2022-10-04",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.797621,
+    "lon": 127.090411,
+    "nearest_vet": {
+     "name": "효천동물병원",
+     "distance_m": 1489
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

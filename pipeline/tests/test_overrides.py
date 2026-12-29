@@ -207,8 +207,8 @@ class Output(unittest.TestCase):
               # 아래는 다른 업종·다른 지역을 이름 전체가 같을 때만 잇게 된 뒤로 규칙이 잇지 않는다
               ("boarding", "seoul-gangnam", "독핏 웰니스센터"): GONE,
               ("boarding", "jinju", "하루 집사"): GONE,
-              ("boarding", "iksan", "헬로멍"): GONE,
-              ("grooming", "iksan", "헬로멍"): GONE,
+              ("boarding", "iksan", "헬로멍"): ("registered_open", None, "Hello멍"),
+              ("grooming", "iksan", "헬로멍"): ("registered_open", None, "Hello멍"),
               ("grooming", "daegu-suseong", "더예쁘개미용실& 플레이독 유치원"): GONE,
               ("grooming", "gg-bucheon", "딜라잇펫"): GONE,
               ("grooming", "gg-paju", "컴피 포우"): GONE,

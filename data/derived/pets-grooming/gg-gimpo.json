@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 54,
-  "registered_open": 44,
+  "registered_open": 45,
   "registered_not_open": 3,
   "other_pet_license": 0,
-  "not_in_ledger": 6,
+  "not_in_ledger": 5,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 6
+   "unverified": 5
   },
   "partial": {
    "registered_open": 7,
@@ -48,14 +48,14 @@
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 6,
+   "registered_open": 5,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 44,
+   "registered_open": 45,
    "registered_not_open": 3,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -481,6 +481,52 @@
    "lodging": null,
    "other_region": null,
    "also_registered": []
+  },
+  {
+   "id": "984b20b1-31f4-4b48-8fcb-1e579847fdb3",
+   "name": "더쇼독",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "984b20b1-31f4-4b48-8fcb-1e579847fdb3",
+    "70900f09-0f15-4af5-87ab-2dbe30e87471"
+   ],
+   "names": [
+    "더쇼독",
+    "쇼독"
+   ],
+   "mentions_4w": 8,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "The 쇼독",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 **-** (장기동)",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647455,
+    "lon": 126.672835,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
   },
   {
    "id": "2b019de3-0101-40f1-87f8-cfe36fcb8645",
@@ -1259,48 +1305,6 @@
    "also_registered": []
   },
   {
-   "id": "70900f09-0f15-4af5-87ab-2dbe30e87471",
-   "name": "쇼독",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "70900f09-0f15-4af5-87ab-2dbe30e87471"
-   ],
-   "names": [
-    "쇼독"
-   ],
-   "mentions_4w": 2,
-   "services": [
-    "serpapi/google-ai-overview"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "The 쇼독",
-    "match_step": 4,
-    "address": "경기도 김포시 김포한강*로**번길 **-** (장기동)",
-    "licensed_on": "2019-01-29",
-    "years": 7,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.647455,
-    "lon": 126.672835,
-    "nearest_vet": {
-     "name": "이리온",
-     "distance_m": 195
-    },
-    "closed_boarding_within_30m": 2
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": [
-    "boarding"
-   ]
-  },
-  {
    "id": "8e6d0a18-8757-4403-a6a4-119018eb4739",
    "name": "아틀리에 독독독",
    "class": "registered_open",
@@ -2012,11 +2016,30 @@
     "serpapi/google-ai-overview",
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "The 쇼독",
+    "match_step": 1,
+    "address": "경기도 김포시 김포한강*로**번길 **-** (장기동)",
+    "licensed_on": "2019-01-29",
+    "years": 7,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.647455,
+    "lon": 126.672835,
+    "nearest_vet": {
+     "name": "이리온",
+     "distance_m": 195
+    },
+    "closed_boarding_within_30m": 2
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

@@ -15,19 +15,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 41,
-  "registered_open": 24,
+  "registered_open": 25,
   "registered_not_open": 1,
   "other_pet_license": 0,
-  "not_in_ledger": 14,
+  "not_in_ledger": 13,
   "ambiguous": 2,
   "not_in_ledger_detail": {
    "human_lodging": 10,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 4
+   "unverified": 3
   },
   "partial": {
-   "registered_open": 0,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 1,
@@ -41,20 +41,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 20,
+  "registered_open": 21,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "human_lodging": 10,
   "other_region": 0,
   "partial": {
-   "registered_open": 0,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 1,
    "other_region": 0
   },
   "names": {
-   "registered_open": 24,
+   "registered_open": 25,
    "registered_not_open": 1,
    "other_pet_license": 0,
    "human_lodging": 10,
@@ -574,6 +574,46 @@
      "distance_m": 194
     },
     "closed_boarding_within_30m": 2
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "34862799-0647-4134-87f3-ffcddc7b153f",
+   "name": "몽이랑애견스쿨 애견유치원호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "34862799-0647-4134-87f3-ffcddc7b153f"
+   ],
+   "names": [
+    "몽이랑애견스쿨 애견유치원호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽이랑",
+    "match_step": 4,
+    "address": "충청남도 천안시 서북구 도원*길 ** (성정동)",
+    "licensed_on": "2020-11-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.822033,
+    "lon": 127.134688,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
    },
    "lodging": null,
    "other_region": null,
@@ -1856,11 +1896,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "몽이랑",
+    "match_step": 4,
+    "address": "충청남도 천안시 서북구 도원*길 ** (성정동)",
+    "licensed_on": "2020-11-20",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.822033,
+    "lon": 127.134688,
+    "nearest_vet": {
+     "name": "늘푸른동물병원두정의료센터",
+     "distance_m": 411
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

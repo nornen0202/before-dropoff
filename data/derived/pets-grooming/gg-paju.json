@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 41,
-  "registered_open": 32,
+  "registered_open": 33,
   "registered_not_open": 2,
   "other_pet_license": 0,
-  "not_in_ledger": 7,
+  "not_in_ledger": 6,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 7
+   "unverified": 6
   },
   "partial": {
    "registered_open": 1,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 31,
+  "registered_open": 32,
   "registered_not_open": 2,
   "other_pet_license": 0,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 32,
+   "registered_open": 33,
    "registered_not_open": 2,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 0,
+  "total": 1,
   "cut": 0,
-  "link": 0,
+  "link": 1,
   "unlink": 0,
   "doubt": 0
  },
@@ -721,6 +721,48 @@
     "nearest_vet": {
      "name": "행복튼튼동물병원",
      "distance_m": 409
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "fdd394df-f43c-4096-83d1-6143cce65d27",
+   "name": "쓰리제이도그스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "fdd394df-f43c-4096-83d1-6143cce65d27"
+   ],
+   "names": [
+    "쓰리제이도그스"
+   ],
+   "mentions_4w": 7,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "3J DOGS",
+    "match_step": 0,
+    "address": "경기도 파주시 하우*길 **, *층 *~*호 (야당동)",
+    "licensed_on": "2026-07-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.717691,
+    "lon": 126.767393,
+    "nearest_vet": {
+     "name": "야당마을동물병원",
+     "distance_m": 604
     },
     "closed_boarding_within_30m": 0
    },
@@ -1618,15 +1660,38 @@
     "serpapi/naver-ai-mode",
     "serpapi/naver-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "3J DOGS",
+    "match_step": 0,
+    "address": "경기도 파주시 하우*길 **, *층 *~*호 (야당동)",
+    "licensed_on": "2026-07-13",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.717691,
+    "lon": 126.767393,
+    "nearest_vet": {
+     "name": "야당마을동물병원",
+     "distance_m": 604
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "\"3J DOGS\"의 한글 표기. 답의 야당동 하우2길이 등록 주소와 맞다",
+    "date": "2026-12-30"
+   },
    "quotes": [
     {
      "service": "google/gemini-3.5-flash-lite",

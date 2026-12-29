@@ -15,16 +15,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 37,
-  "registered_open": 19,
+  "registered_open": 21,
   "registered_not_open": 1,
   "other_pet_license": 0,
-  "not_in_ledger": 17,
+  "not_in_ledger": 15,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 12,
    "other_region": 1,
    "not_business": 0,
-   "unverified": 4
+   "unverified": 2
   },
   "partial": {
    "registered_open": 3,
@@ -41,7 +41,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 17,
+  "registered_open": 19,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "human_lodging": 10,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 19,
+   "registered_open": 21,
    "registered_not_open": 1,
    "other_pet_license": 0,
    "human_lodging": 12,
@@ -62,9 +62,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 2,
   "cut": 0,
-  "link": 1,
+  "link": 2,
   "unlink": 0,
   "doubt": 0
  },
@@ -534,6 +534,50 @@
    ]
   },
   {
+   "id": "06dbb878-e9f5-4c17-9c25-357d0200ba23",
+   "name": "산동 애견호텔 강아지놀이터",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "06dbb878-e9f5-4c17-9c25-357d0200ba23"
+   ],
+   "names": [
+    "산동 애견호텔 강아지놀이터"
+   ],
+   "mentions_4w": 9,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-mode",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지놀이터",
+    "match_step": 0,
+    "address": "경상북도 구미시 산동읍 산호대로 ****",
+    "licensed_on": "2023-01-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.137155,
+    "lon": 128.454186,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 2650
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
    "id": "bcd578f9-a079-4522-85a4-80353b159c23",
    "name": "어도러블멍이",
    "class": "registered_open",
@@ -779,6 +823,48 @@
     "nearest_vet": {
      "name": "구미TOP동물의료센터",
      "distance_m": 374
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "grooming"
+   ]
+  },
+  {
+   "id": "65d16cb3-8894-4b46-b435-5ce3a1f6d311",
+   "name": "헬로 멍멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "65d16cb3-8894-4b46-b435-5ce3a1f6d311"
+   ],
+   "names": [
+    "헬로 멍멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Hello 멍멍",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 **-*, ***호 (인의동, 금오하이츠빌)",
+    "licensed_on": "2026-02-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.099369,
+    "lon": 128.430659,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 299
     },
     "closed_boarding_within_30m": 0
    },
@@ -1299,15 +1385,38 @@
     "serpapi/naver-ai-mode",
     "serpapi/naver-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "강아지놀이터",
+    "match_step": 0,
+    "address": "경상북도 구미시 산동읍 산호대로 ****",
+    "licensed_on": "2023-01-12",
+    "years": 3,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.137155,
+    "lon": 128.454186,
+    "nearest_vet": {
+     "name": "보드미동물병원",
+     "distance_m": 2650
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답의 산동읍 봉산리가 등록 주소와 맞다",
+    "date": "2026-12-30"
+   },
    "quotes": []
   },
   {
@@ -2418,11 +2527,30 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Hello 멍멍",
+    "match_step": 1,
+    "address": "경상북도 구미시 인동**길 **-*, ***호 (인의동, 금오하이츠빌)",
+    "licensed_on": "2026-02-27",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.099369,
+    "lon": 128.430659,
+    "nearest_vet": {
+     "name": "다온동물병원",
+     "distance_m": 299
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

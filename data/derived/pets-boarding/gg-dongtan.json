@@ -15,19 +15,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 33,
-  "registered_open": 20,
+  "registered_open": 21,
   "registered_not_open": 1,
   "other_pet_license": 0,
-  "not_in_ledger": 12,
+  "not_in_ledger": 11,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 1,
    "other_region": 0,
    "not_business": 3,
-   "unverified": 8
+   "unverified": 7
   },
   "partial": {
-   "registered_open": 2,
+   "registered_open": 3,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 20,
+   "registered_open": 21,
    "registered_not_open": 1,
    "other_pet_license": 0,
    "human_lodging": 1,
@@ -680,15 +680,19 @@
    "detail": null,
    "match_level": "partial",
    "name_ids": [
-    "7acb85b8-543f-4441-b6e0-1dca227f1b1e"
+    "7acb85b8-543f-4441-b6e0-1dca227f1b1e",
+    "7fef42ff-50da-4d8a-8a73-4c88f7cd8c87"
    ],
    "names": [
-    "하울링"
+    "하울링",
+    "하울링 트레이닝센터"
    ],
-   "mentions_4w": 2,
+   "mentions_4w": 4,
    "services": [
     "anthropic/claude-haiku-5.5",
-    "openai/gpt-6-luna"
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna",
+    "serpapi/google-ai-overview"
    ],
    "record": {
     "ledger": "위탁관리업",
@@ -1388,11 +1392,30 @@
     "google/gemini-3.5-flash-lite",
     "serpapi/google-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "하울링 Howling",
+    "match_step": 4,
+    "address": "경기도 화성시 동탄구 동탄장지천*길 **-*, 와우스퀘어 ***-***호 (장지동)",
+    "licensed_on": "2020-10-29",
+    "years": 6,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.159116,
+    "lon": 127.104327,
+    "nearest_vet": {
+     "name": "메디스동물병원",
+     "distance_m": 606
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 55,
-  "registered_open": 40,
+  "registered_open": 41,
   "registered_not_open": 1,
   "other_pet_license": 0,
-  "not_in_ledger": 14,
+  "not_in_ledger": 13,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 2,
-   "unverified": 12
+   "unverified": 11
   },
   "partial": {
    "registered_open": 2,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 38,
+  "registered_open": 39,
   "registered_not_open": 1,
   "other_pet_license": 0,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 40,
+   "registered_open": 41,
    "registered_not_open": 1,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 2,
+  "total": 3,
   "cut": 0,
-  "link": 2,
+  "link": 3,
   "unlink": 0,
   "doubt": 0
  },
@@ -811,6 +811,46 @@
     "nearest_vet": {
      "name": "상아 동물메디컬",
      "distance_m": 203
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "2a5ce581-b538-4770-b52c-454f70ca4149",
+   "name": "모아 (애견미용샵)",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "2a5ce581-b538-4770-b52c-454f70ca4149"
+   ],
+   "names": [
+    "모아 (애견미용샵)"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "MOAA Pet salon",
+    "match_step": 0,
+    "address": "경상남도 창원시 마산회원구 양덕서*길 **, 한일*차아파트상가 ***동 ***호 (양덕동)",
+    "licensed_on": "2026-07-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.228455,
+    "lon": 128.580108,
+    "nearest_vet": {
+     "name": "한일동물병원",
+     "distance_m": 564
     },
     "closed_boarding_within_30m": 0
    },
@@ -2546,15 +2586,38 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "MOAA Pet salon",
+    "match_step": 0,
+    "address": "경상남도 창원시 마산회원구 양덕서*길 **, 한일*차아파트상가 ***동 ***호 (양덕동)",
+    "licensed_on": "2026-07-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.228455,
+    "lon": 128.580108,
+    "nearest_vet": {
+     "name": "한일동물병원",
+     "distance_m": 564
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "\"MOAA Pet salon\"의 한글 표기. 답의 양덕동이 등록 주소와 맞다",
+    "date": "2026-12-30"
+   },
    "quotes": []
   },
   {

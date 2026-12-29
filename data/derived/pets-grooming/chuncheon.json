@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 48,
-  "registered_open": 34,
+  "registered_open": 35,
   "registered_not_open": 1,
   "other_pet_license": 1,
-  "not_in_ledger": 11,
+  "not_in_ledger": 10,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 1,
    "other_region": 0,
    "not_business": 5,
-   "unverified": 5
+   "unverified": 4
   },
   "partial": {
    "registered_open": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 34,
+   "registered_open": 35,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 1,
@@ -750,14 +750,17 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "542ae25d-4155-4d9b-ba9e-80a90443764a"
+    "542ae25d-4155-4d9b-ba9e-80a90443764a",
+    "33c7ca1b-73a6-41a6-9363-16b4068d6cce"
    ],
    "names": [
-    "몽구리DOG"
+    "몽구리DOG",
+    "몽구리독"
    ],
-   "mentions_4w": 2,
+   "mentions_4w": 4,
    "services": [
-    "serpapi/google-ai-overview"
+    "serpapi/google-ai-overview",
+    "serpapi/naver-ai-mode"
    ],
    "record": {
     "ledger": "미용업",
@@ -2187,11 +2190,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "몽구리DOG",
+    "match_step": 1,
+    "address": "강원특별자치도 춘천시 당간지주길 **(근화동)",
+    "licensed_on": "2022-02-28",
+    "years": 4,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.892246,
+    "lon": 127.723657,
+    "nearest_vet": {
+     "name": "땡큐",
+     "distance_m": 885
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

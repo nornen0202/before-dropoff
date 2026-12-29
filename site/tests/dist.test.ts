@@ -295,15 +295,16 @@ test('방법 화면에 업종별 숫자, 교차 수, 부분 일치 시험의 경
   assert.equal(text.includes('미용으로 부른 이름에서는 나오지 않았어요'), groomLodging === 0);
 });
 
-const sample = (which: 'first' | 'second') => table(which === 'first' ? 'accuracy-sample-20261227.tsv' : 'accuracy-sample-20261228.tsv');
+const TRIALS = { first: 'accuracy-sample-20261227.tsv', second: 'accuracy-sample-20261228.tsv', third: 'accuracy-sample-20261230.tsv' };
+const sample = (which: keyof typeof TRIALS) => table(TRIALS[which]);
 
-test('방법 화면의 두 시험 결과가 판정해 둔 표본과 같고, 합치지 않는다', () => {
+test('방법 화면의 세 시험 결과가 판정해 둔 표본과 같고, 합치지 않는다', () => {
   const tables = page('method').match(/<table class="trial"[\s\S]*?<\/table>/g)!;
-  assert.equal(tables.length, 2);
-  (['first', 'second'] as const).forEach((which, i) => {
+  assert.equal(tables.length, 3);
+  (['first', 'second', 'third'] as const).forEach((which, i) => {
     const want: string[][] = [];
     for (const [kind, short] of [['boarding', '호텔'], ['grooming', '미용']]) {
-      for (const [stage, said] of [['exact', '같은 이름으로 이은'], ['partial', '일부만 맞아 이은'], ['missing', '찾지 못했다고 한']]) {
+      for (const [stage, said] of [['exact', '같은 이름으로 이은'], ['partial', '일부만 맞아 이은'], ['missing', which === 'third' ? '찾거나 정하지 못했다고 한' : '찾지 못했다고 한']]) {
         const rows = sample(which).filter((r) => r.kind === kind && r.stage === stage);
         if (rows.length) want.push([`${short}, ${said} ${rows.length}개`, ...VERDICTS.map((v) => String(rows.filter((r) => r.verdict === v).length))]);
       }
@@ -312,7 +313,7 @@ test('방법 화면의 두 시험 결과가 판정해 둔 표본과 같고, 합�
     assert.deepEqual(shown, want, which);
     assert.equal(want.reduce((s, [, ...n]) => s + n.reduce((a, b) => a + Number(b), 0), 0), sample(which).length);
   });
-  assert.deepEqual([sample('first').length, sample('second').length], [160, 60]);
+  assert.deepEqual([sample('first').length, sample('second').length, sample('third').length], [160, 60, 90]);
 });
 
 test('방법 화면의 두 시험 설명에 적은 수가 표본, 자료와 같다', () => {
@@ -320,7 +321,8 @@ test('방법 화면의 두 시험 설명에 적은 수가 표본, 자료와 같�
   const wrong = (which: 'first' | 'second') => sample(which).filter((r) => r.verdict === '틀림');
   const now = (r: Record<string, string>) => everywhere.find((x) => x.kind === r.kind && x.r.region.slug === r.region)!.r.names.find((n) => n.name === r.name)!;
   // 나중에 규칙이 스스로 잇지 않게 된 것은 고침 없이 찾지 못한 이름으로, 스스로 찾게 된 것은 고침 없이 확인된 곳으로 나온다
-  const settled = (r: Record<string, string>) => now(r).override || (r.stage === 'missing' ? now(r).class === 'registered_open' : now(r).detail === 'unverified');
+  // 잘못 이었던 이름이 나중에 다른 이름의 영업 중 기록을 스스로 찾은 것도 고쳐진 것이다(헬로멍: 헬로멍멍 → Hello멍)
+  const settled = (r: Record<string, string>) => now(r).override || (r.stage === 'missing' ? now(r).class === 'registered_open' : now(r).detail === 'unverified' || (now(r).class === 'registered_open' && now(r).record!.name !== r.record_name));
   assert.deepEqual(wrong('first').filter((r) => !settled(r)).map((r) => r.name), []);
   const moved = wrong('first').filter((r) => now(r).override?.action === 'doubt' && now(r).candidates.length === 1 && sameName(r.name, now(r).candidates[0].name));
   assert.ok(moved.every((r) => r.kind === 'grooming'));
@@ -343,8 +345,30 @@ test('방법 화면의 두 시험 설명에 적은 수가 표본, 자료와 같�
     `맞음 ${partial('second').length}개 중 ${byName('second')}개는 AI 답에 적힌 위치가 아니라 이름에 든 동네로만 판정했습니다. 첫 시험의 미용에도 그런 것이 ${partial('first').length}개 중 ${byName('first')}개 있습니다.`,
     `둘째 시험의 틀린 ${wrong('second').length}개는 모두 고쳤습니다. 그중 ${doubt.length}개는`,
     '바꾼 뒤에는 미용만 쟀고, 호텔은 재지 않았습니다.', '둘째 시험과 검수 뒤에 이 두 가지를 더 바꿨고, 그 뒤에는 재지 않았습니다.',
-    `두 시험의 표에서 사람 이름으로 보이는 이름 ${[...sample('first'), ...sample('second')].filter((r) => r.name === '(사람 이름으로 보여 적지 않음)').length}개는 가렸습니다.`,
+    `첫 시험과 둘째 시험의 표에서 사람 이름으로 보이는 이름 ${[...sample('first'), ...sample('second')].filter((r) => r.name === '(사람 이름으로 보여 적지 않음)').length}개는 가렸습니다.`,
   ]) assert.ok(readme.includes(said), said);
+});
+
+test('셋째 시험의 새 연결과 고친 수가 판정 표, 자료와 같다', () => {
+  const text = visible(page('method'));
+  const readme = readFileSync([path.join(site, '../public/README.md'), path.join(site, '../README.md')].find((f) => existsSync(f))!, 'utf8');
+  const links = table('new-links-20261230.tsv');
+  const now = (r: Record<string, string>) => everywhere.find((x) => x.kind === r.kind && x.r.region.slug === r.region)!.r.names.find((n) => n.name === r.name)!;
+  for (const r of links) assert.equal(now(r).class, 'registered_open', r.name);
+  const count = (part: string) => VERDICTS.map((v) => links.filter((r) => r.part === part && r.verdict === v).length);
+  const said = (n: number[]) => `맞음 ${n[0]}, 틀림 ${n[1]}, 확인 못 함 ${n[2]}`;
+  for (const t of [text, readme]) {
+    assert.ok(t.includes(`새로 이은 이름은 모두 ${links.length}개`));
+    assert.ok(t.includes(`떼어 둔 지역의 6개는 ${said(count('떼어 둔 지역'))}`) && t.includes(`규칙을 만든 지역의 20개는 Codex가 스스로 판정해 ${said(count('규칙을 만든 지역'))}`));
+  }
+  const drawn = new Set(sample('third').map((r) => `${r.kind} ${r.region} ${r.name}`));
+  assert.ok(links.every((r) => !drawn.has(`${r.kind} ${r.region} ${r.name}`)));
+  const wrong = sample('third').filter((r) => r.verdict === '틀림');
+  const missed = wrong.filter((r) => r.stage === 'missing');
+  const linked = missed.filter((r) => now(r).class === 'registered_open');
+  assert.deepEqual([wrong.length - missed.length, missed.length, linked.length], [1, 11, 10]);
+  assert.ok(wrong.filter((r) => r.stage !== 'missing').every((r) => now(r).detail === 'unverified'));
+  assert.ok(text.includes(`틀림 ${missed.length}개는 자료에 있는데 놓친 것이에요. 지금도 놓치는 이름이 적지 않아요. ${linked.length}개는 하나씩 이었고, 1개는`));
 });
 
 test('방법 화면의 지역 이름은 시·도별로 묶어 접어 둔다', () => {

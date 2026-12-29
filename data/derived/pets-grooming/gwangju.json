@@ -20,19 +20,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 75,
-  "registered_open": 60,
+  "registered_open": 63,
   "registered_not_open": 1,
   "other_pet_license": 1,
-  "not_in_ledger": 12,
+  "not_in_ledger": 9,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 12
+   "unverified": 9
   },
   "partial": {
-   "registered_open": 0,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -46,20 +46,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 53,
+  "registered_open": 56,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 0,
+   "registered_open": 1,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 60,
+   "registered_open": 63,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -197,6 +197,46 @@
     "nearest_vet": {
      "name": "녹십자동물병원",
      "distance_m": 435
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "ab1c8b7e-085c-4b6a-92bb-a2c221118e42",
+   "name": "개in정 애견샵",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "ab1c8b7e-085c-4b6a-92bb-a2c221118e42"
+   ],
+   "names": [
+    "개in정 애견샵"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "개인정애견샵",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서하로 *** (문흥동)",
+    "licensed_on": "2018-09-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0624019663",
+    "work_type": null,
+    "lat": 35.187028,
+    "lon": 126.917925,
+    "nearest_vet": {
+     "name": "더엘동물의료센터",
+     "distance_m": 216
     },
     "closed_boarding_within_30m": 0
    },
@@ -1434,6 +1474,86 @@
    "also_registered": [
     "boarding"
    ]
+  },
+  {
+   "id": "8167cae5-a7db-431b-9255-b65a6d496a14",
+   "name": "봉쥬르모모",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "8167cae5-a7db-431b-9255-b65a6d496a14"
+   ],
+   "names": [
+    "봉쥬르모모"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Bonjour.momo",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 화정로***번길 ** (화정동)",
+    "licensed_on": "2021-03-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.149377,
+    "lon": 126.876309,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 237
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "0030f083-3f9b-46e4-9d76-d31f1fda4175",
+   "name": "브로콜리의 목욕탕&구멍가게",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "0030f083-3f9b-46e4-9d76-d31f1fda4175"
+   ],
+   "names": [
+    "브로콜리의 목욕탕&구멍가게"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "브로콜리의 목욕탕",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 비아로**번길 **, *층 (비아동)",
+    "licensed_on": "2025-03-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.220921,
+    "lon": 126.817743,
+    "nearest_vet": {
+     "name": "미르동물병원",
+     "distance_m": 2091
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
   },
   {
    "id": "6335dfd6-1bfc-411a-af52-874545d7ae48",
@@ -2927,11 +3047,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "미용업",
+    "name": "브로콜리의 목욕탕",
+    "match_step": 4,
+    "address": "전남광주통합특별시 광산구 비아로**번길 **, *층 (비아동)",
+    "licensed_on": "2025-03-14",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.220921,
+    "lon": 126.817743,
+    "nearest_vet": {
+     "name": "미르동물병원",
+     "distance_m": 2091
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -3678,11 +3817,30 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "개인정애견샵",
+    "match_step": 1,
+    "address": "전남광주통합특별시 북구 서하로 *** (문흥동)",
+    "licensed_on": "2018-09-17",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0624019663",
+    "work_type": null,
+    "lat": 35.187028,
+    "lon": 126.917925,
+    "nearest_vet": {
+     "name": "더엘동물의료센터",
+     "distance_m": 216
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -4458,11 +4616,30 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "Bonjour.momo",
+    "match_step": 1,
+    "address": "전남광주통합특별시 서구 화정로***번길 ** (화정동)",
+    "licensed_on": "2021-03-03",
+    "years": 5,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.149377,
+    "lon": 126.876309,
+    "nearest_vet": {
+     "name": "베스트동물병원",
+     "distance_m": 237
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 36,
-  "registered_open": 25,
+  "registered_open": 27,
   "registered_not_open": 0,
   "other_pet_license": 1,
-  "not_in_ledger": 10,
+  "not_in_ledger": 8,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 3,
-   "unverified": 7
+   "unverified": 5
   },
   "partial": {
    "registered_open": 0,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 24,
+  "registered_open": 26,
   "registered_not_open": 0,
   "other_pet_license": 1,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 25,
+   "registered_open": 27,
    "registered_not_open": 0,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -705,6 +705,46 @@
    "also_registered": []
   },
   {
+   "id": "320f6af1-307d-44f9-bc51-a2816768436c",
+   "name": "스타일멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "320f6af1-307d-44f9-bc51-a2816768436c"
+   ],
+   "names": [
+    "스타일멍"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "google/gemini-3.5-flash-lite"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "style멍",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로 ***-*, 동남상가 (어양동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638317200",
+    "work_type": null,
+    "lat": 35.952261,
+    "lon": 126.984714,
+    "nearest_vet": {
+     "name": "에버그린 펫 클리닉",
+     "distance_m": 291
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
    "id": "4900e0c6-43dd-45c7-847d-b315d646fc9a",
    "name": "싹독",
    "class": "registered_open",
@@ -1079,6 +1119,49 @@
     "nearest_vet": {
      "name": "유스동물병원",
      "distance_m": 404
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "607345ab-f7c4-4ae6-9ee5-e81f6458a78a",
+   "name": "헬로멍",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "607345ab-f7c4-4ae6-9ee5-e81f6458a78a"
+   ],
+   "names": [
+    "헬로멍"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "openai/gpt-6-luna",
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "Hello멍",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로**길 **-**, Hello멍 (어양동)",
+    "licensed_on": "2018-05-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638359555",
+    "work_type": null,
+    "lat": 35.95287,
+    "lon": 126.980914,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 622
     },
     "closed_boarding_within_30m": 0
    },
@@ -1547,11 +1630,30 @@
     "openai/gpt-6-luna",
     "serpapi/naver-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "Hello멍",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로**길 **-**, Hello멍 (어양동)",
+    "licensed_on": "2018-05-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638359555",
+    "work_type": null,
+    "lat": 35.95287,
+    "lon": 126.980914,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 622
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
@@ -2096,11 +2198,30 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "style멍",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로 ***-*, 동남상가 (어양동)",
+    "licensed_on": "2018-09-18",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638317200",
+    "work_type": null,
+    "lat": 35.952261,
+    "lon": 126.984714,
+    "nearest_vet": {
+     "name": "에버그린 펫 클리닉",
+     "distance_m": 291
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

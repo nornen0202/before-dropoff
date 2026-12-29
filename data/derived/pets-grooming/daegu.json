@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 77,
-  "registered_open": 62,
+  "registered_open": 64,
   "registered_not_open": 0,
   "other_pet_license": 3,
-  "not_in_ledger": 9,
+  "not_in_ledger": 7,
   "ambiguous": 3,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 9
+   "unverified": 7
   },
   "partial": {
    "registered_open": 3,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 59,
+  "registered_open": 61,
   "registered_not_open": 0,
   "other_pet_license": 3,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 62,
+   "registered_open": 64,
    "registered_not_open": 0,
    "other_pet_license": 3,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 4,
+  "total": 5,
   "cut": 1,
-  "link": 3,
+  "link": 4,
   "unlink": 0,
   "doubt": 0
  },
@@ -920,6 +920,48 @@
     "nearest_vet": {
      "name": "사랑동물병원",
      "distance_m": 306
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": [
+    "boarding"
+   ]
+  },
+  {
+   "id": "03859a80-c074-4716-9bd5-a534e3f7e122",
+   "name": "르시앙본점 애견미용/유치원/호텔",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "03859a80-c074-4716-9bd5-a534e3f7e122"
+   ],
+   "names": [
+    "르시앙본점 애견미용/유치원/호텔"
+   ],
+   "mentions_4w": 4,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "르시앙",
+    "match_step": 0,
+    "address": "대구광역시 수성구 희망로 ***-*, *,*층 (황금동)",
+    "licensed_on": "2026-08-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.846072,
+    "lon": 128.620893,
+    "nearest_vet": {
+     "name": "그래픽 동물병원",
+     "distance_m": 300
     },
     "closed_boarding_within_30m": 0
    },
@@ -2206,6 +2248,46 @@
    "also_registered": []
   },
   {
+   "id": "872e7d66-9ae5-4339-aa3d-c9b770789301",
+   "name": "펫클럽",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "exact",
+   "name_ids": [
+    "872e7d66-9ae5-4339-aa3d-c9b770789301"
+   ],
+   "names": [
+    "펫클럽"
+   ],
+   "mentions_4w": 3,
+   "services": [
+    "serpapi/naver-ai-overview"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "PET CLUB",
+    "match_step": 1,
+    "address": "대구광역시 서구 통학로**길 **-* (평리동)",
+    "licensed_on": "2025-09-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.876823,
+    "lon": 128.564409,
+    "nearest_vet": {
+     "name": "보경동물병원",
+     "distance_m": 595
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
    "id": "71c63eb4-dd56-4f10-a9ea-3905c5ccdbe0",
    "name": "포동이 펫살롱",
    "class": "registered_open",
@@ -3068,15 +3150,38 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "르시앙",
+    "match_step": 0,
+    "address": "대구광역시 수성구 희망로 ***-*, *,*층 (황금동)",
+    "licensed_on": "2026-08-21",
+    "years": 0,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.846072,
+    "lon": 128.620893,
+    "nearest_vet": {
+     "name": "그래픽 동물병원",
+     "distance_m": 300
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "답은 수성구 황금동. 르시앙 세 곳 가운데 황금동은 이 기록뿐이다",
+    "date": "2026-12-30"
+   },
    "quotes": []
   },
   {
@@ -3332,11 +3437,30 @@
    "services": [
     "serpapi/naver-ai-overview"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "미용업",
+    "name": "PET CLUB",
+    "match_step": 1,
+    "address": "대구광역시 서구 통학로**길 **-* (평리동)",
+    "licensed_on": "2025-09-01",
+    "years": 1,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 35.876823,
+    "lon": 128.564409,
+    "nearest_vet": {
+     "name": "보경동물병원",
+     "distance_m": 595
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

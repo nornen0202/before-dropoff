@@ -21,7 +21,7 @@ from pathlib import Path
 
 from genrank_collect import DEFAULT_ROOT
 
-from . import closed, cross, geo, overrides, places, sources, totals, withheld
+from . import closed, cross, geo, overrides, places, sources, spellings, totals, withheld
 from .answers import mention_counts, region_words, sentences, week_items
 from .names import (active, address, apart, branch, branch_compatible, branch_in_doubt, build_index, classify, compact, full_name, in_area, match, only, place,
                     regions_of, same_name, settle, tiers)
@@ -429,6 +429,13 @@ def build_region(kind, slug, item, regions, words, ledgers, facts, fixes, checks
             fix = overrides.find(fixes, kind, name, ruled, slug) or overrides.find(fixes, kind, name, decision, slug)
             if fix:   # 폐업 표시 조건(closed_unclear)보다 먼저다. 하나씩 대조해 이은 폐업 기록은 그대로 폐업·말소가 된다
                 decision = overrides.apply(fix, decision, books, setup.base, triage)
+            elif ruled[1] == "unverified" and not ruled[3]:   # 다른 업종에서 걸렸거나 폐업 검사를 거쳐 풀린 이름은 다시 잇지 않는다
+                found = spellings.unique(name, triage, item, others)
+                if found and not elsewhere_than(name, found[0], triage):
+                    row, exact = found
+                    alternate = "가", None, "exact" if exact else "partial", 1 if exact else 4, setup.base, row
+                    if not overrides.find(fixes, kind, name, alternate, slug):
+                        decision = alternate
             decision = sure_of_closed(name, decision, mine, books, setup.base, triage, located)
             if notes is not None and (same := namesakes(name, mine, decision, books, setup.base, triage)):
                 notes.append(f"정보: 같은 읍면동에 이름이 맞는 영업 기록이 {len(same) + 1}개: {slug} {name}")

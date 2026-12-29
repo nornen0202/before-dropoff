@@ -15,16 +15,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 38,
-  "registered_open": 20,
+  "registered_open": 21,
   "registered_not_open": 2,
   "other_pet_license": 1,
-  "not_in_ledger": 15,
+  "not_in_ledger": 14,
   "ambiguous": 0,
   "not_in_ledger_detail": {
    "human_lodging": 9,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 6
+   "unverified": 5
   },
   "partial": {
    "registered_open": 1,
@@ -54,7 +54,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 20,
+   "registered_open": 21,
    "registered_not_open": 2,
    "other_pet_license": 1,
    "human_lodging": 9,
@@ -126,13 +126,16 @@
    "detail": null,
    "match_level": "exact",
    "name_ids": [
-    "b1d0f856-6260-40d5-9093-ff8354450c48"
+    "b1d0f856-6260-40d5-9093-ff8354450c48",
+    "607345ab-f7c4-4ae6-9ee5-e81f6458a78a"
    ],
    "names": [
-    "Hello멍"
+    "Hello멍",
+    "헬로멍"
    ],
-   "mentions_4w": 1,
+   "mentions_4w": 2,
    "services": [
+    "google/gemini-3.5-flash-lite",
     "openai/gpt-6-luna"
    ],
    "record": {
@@ -2514,11 +2517,30 @@
    "services": [
     "google/gemini-3.5-flash-lite"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "exact",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Hello멍",
+    "match_step": 1,
+    "address": "전북특별자치도 익산시 동서로**길 **-**, Hello멍 (어양동)",
+    "licensed_on": "2018-05-24",
+    "years": 8,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": "0638359555",
+    "work_type": null,
+    "lat": 35.95287,
+    "lon": 126.980914,
+    "nearest_vet": {
+     "name": "미래종합동물병원",
+     "distance_m": 622
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

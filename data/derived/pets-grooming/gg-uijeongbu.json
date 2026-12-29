@@ -16,16 +16,16 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 52,
-  "registered_open": 41,
+  "registered_open": 42,
   "registered_not_open": 1,
   "other_pet_license": 1,
-  "not_in_ledger": 5,
+  "not_in_ledger": 4,
   "ambiguous": 4,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 5
+   "unverified": 4
   },
   "partial": {
    "registered_open": 4,
@@ -42,7 +42,7 @@
   }
  },
  "place_counts": {
-  "registered_open": 40,
+  "registered_open": 41,
   "registered_not_open": 1,
   "other_pet_license": 1,
   "human_lodging": 0,
@@ -55,7 +55,7 @@
    "other_region": 0
   },
   "names": {
-   "registered_open": 41,
+   "registered_open": 42,
    "registered_not_open": 1,
    "other_pet_license": 1,
    "human_lodging": 0,
@@ -63,9 +63,9 @@
   }
  },
  "overrides": {
-  "total": 1,
+  "total": 2,
   "cut": 0,
-  "link": 1,
+  "link": 2,
   "unlink": 0,
   "doubt": 0
  },
@@ -1711,6 +1711,46 @@
     "nearest_vet": {
      "name": "위즈펫동물병원",
      "distance_m": 1014
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
+  {
+   "id": "b6770181-7027-472c-8971-fe5d45b52231",
+   "name": "헤이 줄라이",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "manual",
+   "name_ids": [
+    "b6770181-7027-472c-8971-fe5d45b52231"
+   ],
+   "names": [
+    "헤이 줄라이"
+   ],
+   "mentions_4w": 1,
+   "services": [
+    "serpapi/naver-ai-mode"
+   ],
+   "record": {
+    "ledger": "미용업",
+    "name": "HEY, JULY",
+    "match_step": 0,
+    "address": "경기도 의정부시 범골로 **, *층 (호원동)",
+    "licensed_on": "2024-07-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.728704,
+    "lon": 127.03913,
+    "nearest_vet": {
+     "name": "로얄펫동물병원",
+     "distance_m": 473
     },
     "closed_boarding_within_30m": 0
    },
@@ -3722,15 +3762,38 @@
    "services": [
     "serpapi/naver-ai-mode"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "manual",
+   "record": {
+    "ledger": "미용업",
+    "name": "HEY, JULY",
+    "match_step": 0,
+    "address": "경기도 의정부시 범골로 **, *층 (호원동)",
+    "licensed_on": "2024-07-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 37.728704,
+    "lon": 127.03913,
+    "nearest_vet": {
+     "name": "로얄펫동물병원",
+     "distance_m": 473
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "link",
+    "reason": "\"HEY, JULY\"의 한글 표기. 답의 호원동이 등록 주소와 맞다",
+    "date": "2026-12-30"
+   },
    "quotes": []
   }
  ]

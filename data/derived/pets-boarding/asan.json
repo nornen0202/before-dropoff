@@ -15,19 +15,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 39,
-  "registered_open": 21,
+  "registered_open": 22,
   "registered_not_open": 1,
   "other_pet_license": 4,
-  "not_in_ledger": 12,
+  "not_in_ledger": 11,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 3,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 9
+   "unverified": 8
   },
   "partial": {
-   "registered_open": 3,
+   "registered_open": 4,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -41,20 +41,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 17,
+  "registered_open": 18,
   "registered_not_open": 1,
   "other_pet_license": 4,
   "human_lodging": 3,
   "other_region": 0,
   "partial": {
-   "registered_open": 2,
+   "registered_open": 3,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 21,
+   "registered_open": 22,
    "registered_not_open": 1,
    "other_pet_license": 4,
    "human_lodging": 3,
@@ -76,6 +76,47 @@
   "CCTV": 0
  },
  "places": [
+  {
+   "id": "c035206f-10d3-4b91-81b6-ed8859f6419a",
+   "name": "굿독플러스",
+   "class": "registered_open",
+   "detail": null,
+   "match_level": "partial",
+   "name_ids": [
+    "c035206f-10d3-4b91-81b6-ed8859f6419a"
+   ],
+   "names": [
+    "굿독플러스"
+   ],
+   "mentions_4w": 2,
+   "services": [
+    "google/gemini-3.5-flash-lite",
+    "openai/gpt-6-luna"
+   ],
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Good Dog Plus 애견 유치원/호텔",
+    "match_step": 4,
+    "address": "충청남도 아산시 탕정면 매곡로**번길 **, *층",
+    "licensed_on": "2024-11-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.792231,
+    "lon": 127.078825,
+    "nearest_vet": {
+     "name": "늘곁에동물병원",
+     "distance_m": 756
+    },
+    "closed_boarding_within_30m": 0
+   },
+   "lodging": null,
+   "other_region": null,
+   "also_registered": []
+  },
   {
    "id": "4ae10e98-3f12-4cd5-8828-609690208ef7",
    "name": "달려라멍멍",
@@ -1571,11 +1612,30 @@
     "google/gemini-3.5-flash-lite",
     "openai/gpt-6-luna"
    ],
-   "class": "not_in_ledger",
-   "detail": "unverified",
+   "class": "registered_open",
+   "detail": null,
    "ambiguous_reason": null,
-   "match_level": null,
-   "record": null,
+   "match_level": "partial",
+   "record": {
+    "ledger": "위탁관리업",
+    "name": "Good Dog Plus 애견 유치원/호텔",
+    "match_step": 4,
+    "address": "충청남도 아산시 탕정면 매곡로**번길 **, *층",
+    "licensed_on": "2024-11-04",
+    "years": 2,
+    "open": true,
+    "status": "정상",
+    "closed_on": null,
+    "phone": null,
+    "work_type": null,
+    "lat": 36.792231,
+    "lon": 127.078825,
+    "nearest_vet": {
+     "name": "늘곁에동물병원",
+     "distance_m": 756
+    },
+    "closed_boarding_within_30m": 0
+   },
    "candidates": [],
    "lodging": null,
    "other_region": null,

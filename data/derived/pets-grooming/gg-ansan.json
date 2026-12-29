@@ -16,19 +16,19 @@
  "from_week": "2026-12-06",
  "counts": {
   "total": 46,
-  "registered_open": 36,
+  "registered_open": 35,
   "registered_not_open": 0,
   "other_pet_license": 0,
-  "not_in_ledger": 9,
+  "not_in_ledger": 10,
   "ambiguous": 1,
   "not_in_ledger_detail": {
    "human_lodging": 0,
    "other_region": 0,
    "not_business": 0,
-   "unverified": 9
+   "unverified": 10
   },
   "partial": {
-   "registered_open": 1,
+   "registered_open": 0,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "not_in_ledger": 0,
@@ -42,20 +42,20 @@
   }
  },
  "place_counts": {
-  "registered_open": 35,
+  "registered_open": 34,
   "registered_not_open": 0,
   "other_pet_license": 0,
   "human_lodging": 0,
   "other_region": 0,
   "partial": {
-   "registered_open": 1,
+   "registered_open": 0,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
    "other_region": 0
   },
   "names": {
-   "registered_open": 36,
+   "registered_open": 35,
    "registered_not_open": 0,
    "other_pet_license": 0,
    "human_lodging": 0,
@@ -63,8 +63,8 @@
   }
  },
  "overrides": {
-  "total": 0,
-  "cut": 0,
+  "total": 1,
+  "cut": 1,
   "link": 0,
   "unlink": 0,
   "doubt": 0
@@ -78,46 +78,6 @@
   "자격": 1
  },
  "places": [
-  {
-   "id": "7f61f590-223a-4923-a5a5-bcc7a022a6ac",
-   "name": "LOVEDIG Pet salon",
-   "class": "registered_open",
-   "detail": null,
-   "match_level": "partial",
-   "name_ids": [
-    "7f61f590-223a-4923-a5a5-bcc7a022a6ac"
-   ],
-   "names": [
-    "LOVEDIG Pet salon"
-   ],
-   "mentions_4w": 1,
-   "services": [
-    "serpapi/google-ai-overview"
-   ],
-   "record": {
-    "ledger": "미용업",
-    "name": "Pet salon",
-    "match_step": 4,
-    "address": "경기도 안산시 단원구 선부광장*로 ***, 상가동 ***호 (선부동)",
-    "licensed_on": "2022-03-24",
-    "years": 4,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.334005,
-    "lon": 126.806207,
-    "nearest_vet": {
-     "name": "유동물병원",
-     "distance_m": 447
-    },
-    "closed_boarding_within_30m": 0
-   },
-   "lodging": null,
-   "other_region": null,
-   "also_registered": []
-  },
   {
    "id": "564ecea2-37c5-4f0b-8bb6-8afef15e959c",
    "name": "강아지 이모",
@@ -2441,34 +2401,19 @@
    "services": [
     "serpapi/google-ai-overview"
    ],
-   "class": "registered_open",
-   "detail": null,
+   "class": "not_in_ledger",
+   "detail": "unverified",
    "ambiguous_reason": null,
-   "match_level": "partial",
-   "record": {
-    "ledger": "미용업",
-    "name": "Pet salon",
-    "match_step": 4,
-    "address": "경기도 안산시 단원구 선부광장*로 ***, 상가동 ***호 (선부동)",
-    "licensed_on": "2022-03-24",
-    "years": 4,
-    "open": true,
-    "status": "정상",
-    "closed_on": null,
-    "phone": null,
-    "work_type": null,
-    "lat": 37.334005,
-    "lon": 126.806207,
-    "nearest_vet": {
-     "name": "유동물병원",
-     "distance_m": 447
-    },
-    "closed_boarding_within_30m": 0
-   },
+   "match_level": null,
+   "record": null,
    "candidates": [],
    "lodging": null,
    "other_region": null,
-   "override": null,
+   "override": {
+    "action": "cut",
+    "reason": "업종 말뿐인 등록 이름 \"Pet salon\"에 이어졌다. 상호의 알맹이인 LOVEDIG가 등록 이름에 없고 답에 위치도 없다. 확인 못 함",
+    "date": "2026-12-30"
+   },
    "quotes": []
   },
   {
