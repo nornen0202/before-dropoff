@@ -216,3 +216,20 @@ test('홈: 위치를 허용하지 않거나 찾지 못하면 목록에서 고르
   const found = await near({ getCurrentPosition: (ok: (p: unknown) => void) => ok({ coords: { latitude: 37.2636, longitude: 127.0286 } }) });
   assert.equal(found.said.textContent, '가장 가까운 지역을 찾았어요. 수원 보기');
 });
+
+test('공유 창과 복사가 안 되면 까닭을 알리고, 복사할 주소를 보여 준다', async () => {
+  const s = await open(query([['몽', 'gg-suwon']]));
+  const press = async (navigator: unknown) => {
+    Object.defineProperty(globalThis, 'navigator', { value: navigator, configurable: true, writable: true });
+    s.$('share').click();
+    await new Promise((r) => setImmediate(r));
+    return [s.$('said').textContent, s.$('manual').hidden];
+  };
+  const fail = (name: string) => async () => { throw Object.assign(new Error(name), { name }); };
+  const copied = '공유 창을 열 수 없어 링크를 복사했어요. 붙여 넣어 보내세요.';
+  assert.deepEqual(await press({ share: fail('NotAllowedError'), clipboard: { writeText: async () => {} } }), [copied, true]);
+  assert.deepEqual(await press({ clipboard: { writeText: fail('NotAllowedError') } }), ['이 브라우저에서는 공유와 복사를 할 수 없어요.', false]);
+  assert.ok(s.$('link').value.includes('/checklist/boarding/?place='));
+  assert.deepEqual(await press({}), ['이 브라우저에서는 공유와 복사를 할 수 없어요.', false]);
+  assert.deepEqual(await press({ share: fail('AbortError') }), ['', true]);
+});

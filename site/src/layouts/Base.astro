@@ -42,6 +42,8 @@ const nav = [
     <meta name="theme-color" content="#0f5b4a" />
     <link rel="icon" href={to('/icon.svg')} type="image/svg+xml" />
     <link rel="sitemap" href={to('/sitemap-index.xml')} />
+    {/* 스크립트를 받지 못하면(연결 끊김, 새로 배포한 뒤 남은 옛 화면) 단추가 눌리지 않으므로 알린다 */}
+    <script is:inline>addEventListener('error', (e) => { if (e.target.tagName === 'SCRIPT') document.documentElement.classList.add('script-failed'); }, true);</script>
     <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
   </head>
   <body>
@@ -52,7 +54,10 @@ const nav = [
         {nav.map((n) => <a href={n.href} aria-current={here === n.href ? 'page' : undefined}>{n.text}</a>)}
       </nav>
     </header>
-    <main id="main" tabindex="-1"><slot /></main>
+    <main id="main" tabindex="-1">
+      <p class="wrap failed" role="status"><span>화면의 일부를 받지 못해 단추가 눌리지 않을 수 있어요. 연결을 확인하고 새로 고침해 주세요. 적힌 내용은 그대로 볼 수 있어요.</span></p>
+      <slot />
+    </main>
     <footer>
       <div class="wrap">
         <p>AI가 부른 이름: <a href="https://genrank.com" rel="noopener">출처: GenRank.com</a>, {weeks}에 시작한 주까지 4주 동안 측정</p>
@@ -71,6 +76,9 @@ const nav = [
   nav { display: flex; gap: 1.1rem; margin-left: auto; }
   nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; font-size: .95rem; }
   nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--strap); text-decoration-thickness: 3px; text-underline-offset: .45em; }
+  .failed { display: none; }
+  :global(.script-failed) .failed { display: block; }
+  .failed span { display: block; margin-block: .4rem 1rem; padding: .7em 1em; background: var(--tongue-soft); border-radius: 10px; }
   main:focus { outline: none; }
   main { padding-bottom: 52px; }
   footer { background: var(--strap-deep); color: #dcebe4; padding-block: 32px 40px; font-size: .92rem; }

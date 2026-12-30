@@ -29,6 +29,9 @@ export function formatDate(iso: string): string {
 /** 측정 주를 부르는 말. "12월 27일 주". 화면은 언제 읽힐지 몰라서 "이번 주"라고 하지 않는다. */
 export const weekLabel = (iso: string) => `${formatDate(iso).replace(/^\d+년 /, '')} 주`;
 
+/** 이름과 수를 센 기간. 이름은 4주를 합친 것이고, 답 문장과 낱말 수는 마지막 한 주(weekLabel)의 것이다. */
+export const spanLabel = (iso: string) => `${weekLabel(iso)}까지 4주`;
+
 /** 등록 자료의 기준일. 자료마다 다르면 대부분의 날짜를 적고 다른 자료를 따로 적는다. 뒤에 " 기준"을 붙여 쓴다. */
 export function sourceDates(sources: Pick<Index['sources'][number], 'ledger' | 'as_of'>[]): string {
   const dates = new Map<string, Set<string>>();

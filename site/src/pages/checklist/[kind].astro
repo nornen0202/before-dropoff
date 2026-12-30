@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import { CHECKLISTS } from '../../lib/checklist.ts';
 import { KIND_LIST, KINDS, loadRegions, type Kind } from '../../lib/data.ts';
 import { categoryUrl, to } from '../../lib/url.ts';
-import { regionLabel } from '../../lib/view.ts';
+import { regionLabel, spanLabel } from '../../lib/view.ts';
 
 export const getStaticPaths = () => KIND_LIST.map((kind) => ({ params: { kind: KINDS[kind].slug }, props: { kind } }));
 
@@ -23,11 +23,12 @@ const lists = [
   { id: 'day', title: list.dayTitle, items: list.onTheDay, ordered: false },
 ];
 ---
-<Base kind={kind} title={`${list.title} | ${SITE.name}`} description={list.description}>
+<Base kind={kind} title={`${list.title} | ${SITE.name}`} description={list.description} image={`/og/checklist-${KINDS[kind].slug}.png`} imageAlt={`${KINDS[kind].choice} 전 확인 목록: 전화로 물어볼 다섯 가지`}>
   <div class="wrap page" data-kind={kind} data-regions={JSON.stringify(regions)} id="checklist">
     <KindTabs links={tabs} now={kind} />
     <h1>{KINDS[kind].choice} 전 확인 목록</h1>
     <p class="intro">전화하면서 하나씩 체크하세요. 후보를 둘 이상 담으면 나란히 놓고 볼 수 있어요. 체크는 이 기기에만 저장돼요.</p>
+    <noscript><p class="notice">후보 담기, 체크 저장, 공유, 일정 파일은 자바스크립트를 켜야 쓸 수 있어요. 목록은 그대로 읽을 수 있어요.</p></noscript>
     <p id="storage" class="notice" role="status" hidden>이 브라우저에서는 체크를 저장할 수 없어요. 화면을 닫으면 사라지니 공유하거나 일정에 담아 두세요.</p>
     <p id="no-region" class="notice" role="status" hidden>주소에 적힌 지역은 {KINDS[kind].noun} 자료에 없어요. 주소가 잘못됐거나 아직 다루지 않는 지역이에요. <a href={to(`/#${kind}`)}>지역 고르기</a></p>
     <p id="no-place" class="notice" role="status" hidden></p>
@@ -43,7 +44,7 @@ const lists = [
           <button class="button solid" type="submit">담기</button>
         </div>
       </form>
-      <p class="from">지역 화면의 이름은 GenRank.com의 <a href={categoryUrl(all[0].question.slug)} rel="noopener">반려동물 {KINDS[kind].short} 분야</a>에 있는 지역 질문 {all.length}개에 AI가 답하면서 부른 것이에요.</p>
+      <p class="from">지역 화면의 이름은 GenRank.com의 <a href={categoryUrl(all[0].question.slug)} rel="noopener">반려동물 {KINDS[kind].short} 분야</a>에 있는 지역 질문 {all.length}개에 AI가 답하면서 부른 것이에요. {spanLabel(all[0].week)} 동안 측정했어요.</p>
     </section>
 
     <div class="lists">
@@ -95,7 +96,6 @@ const lists = [
     </section>
     <p class="back"><a id="back" href={to(`/#${kind}`)}>지역 고르기</a></p>
     <script type="application/json" id="sources" set:html={JSON.stringify(sources).replaceAll('<', '\\u003c')} />
-    <noscript><p class="notice">체크 저장, 공유, 일정 파일은 자바스크립트를 켜야 쓸 수 있어요. 목록은 그대로 읽을 수 있어요.</p></noscript>
   </div>
 </Base>
 
@@ -265,7 +265,7 @@ const lists = [
     }
     try {
       await navigator.clipboard.writeText(link());
-      said.textContent = '이 기기는 공유 창이 없어 링크를 복사했어요. 붙여 넣어 보내세요.';
+      said.textContent = '공유 창을 열 수 없어 링크를 복사했어요. 붙여 넣어 보내세요.';
     } catch {
       said.textContent = '이 브라우저에서는 공유와 복사를 할 수 없어요.';
       const box = $<HTMLInputElement>('link');
@@ -296,7 +296,7 @@ const lists = [
     a.download = `${words.fileName}-${date.value}.ics`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 10000);
-    said.textContent = '일정 파일을 내려받았어요. 열면 달력에 담겨요.';
+    said.textContent = '일정 파일을 만들었어요. 내려받은 파일을 열면 달력에 담겨요. 파일이 보이지 않으면 크롬이나 사파리에서 이 화면을 열어 다시 눌러 주세요.';
   });
 </script>
 

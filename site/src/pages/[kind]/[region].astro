@@ -9,7 +9,7 @@ import Base from '../../layouts/Base.astro';
 import { KIND_LIST, KINDS, loadIndex, loadRegions, type Kind, type Region } from '../../lib/data.ts';
 import { FILTERS, VET_LIMIT_M, type Filter } from '../../lib/filter.ts';
 import { questionUrl, to } from '../../lib/url.ts';
-import { byNeighborhood, checklistUrl, closedTitle, formatDate, otherGroups, placesAndNames, regionArea, regionLabel, sourceDates, weekLabel } from '../../lib/view.ts';
+import { byNeighborhood, checklistUrl, closedTitle, formatDate, otherGroups, placeQuote, placesAndNames, regionArea, regionLabel, sourceDates, spanLabel, weekLabel } from '../../lib/view.ts';
 
 export function getStaticPaths() {
   return KIND_LIST.flatMap((kind) =>
@@ -40,10 +40,13 @@ const filters: Record<Filter, string> = {
   also: '위탁관리업 등록도 있는 곳만',
 };
 const [first, ...more] = FILTERS[kind];
+// 이름과 수는 4주를 합친 것, 답의 낱말과 옮긴 말은 마지막 한 주의 것이다
 const week = weekLabel(data.week);
+const span = spanLabel(data.week);
+const quoted = open.some((p) => placeQuote(p, data.names));
 const second = n.names.human_lodging ? `사람이 묵는 숙소 ${placesAndNames(n, 'human_lodging')}` : `${closedTitle(data.places)} ${placesAndNames(n, 'registered_not_open')}`;
 const title = `${label} ${noun}, 등록·영업 확인 ${n.registered_open}곳 | ${SITE.name}`;
-const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 등록 자료와 맞춰 봤어요. 등록·영업이 확인된 곳 ${placesAndNames(n, 'registered_open')}, ${second}. ${formatDate(index.as_of)} 기준.`;
+const description = `${span} 동안 AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 등록 자료와 맞춰 봤어요. 등록·영업이 확인된 곳 ${placesAndNames(n, 'registered_open')}, ${second}. ${formatDate(index.as_of)} 기준.`;
 ---
 <Base kind={kind} title={title} description={description} image={`/og/${KINDS[kind].slug}-${slug}.png`} imageAlt={`AI가 ${label} ${noun}로 부른 이름 ${c.total}개 중 등록·영업이 확인된 곳 ${n.registered_open}곳`}>
   <div class="wrap top">
@@ -55,7 +58,7 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
   <div class="wrap facts">
     <Tag kind={kind}>
       <p><span>AI가 부른 이름 {c.total}개 중</span> <span>등록·영업이 확인된 곳 {placesAndNames(n, 'registered_open')}</span></p>
-      {n.partial.registered_open > 0 && <p>이 가운데 {n.partial.registered_open}곳은 등록 이름과 일부만 맞아요. 카드에 등록 이름을 함께 적었어요.</p>}
+      <p>{span} 동안 측정한 답에서 센 수예요.{n.partial.registered_open > 0 && ` 이 가운데 ${n.partial.registered_open}곳은 등록 이름과 일부만 맞아요. 카드에 등록 이름을 함께 적었어요.`}</p>
     </Tag>
     <div class="key">
       <Legend counts={c} places={n} />
@@ -72,7 +75,7 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
     <h2 id="open">등록·영업이 확인된 곳 {n.registered_open}</h2>
     {open.length ? (
       <>
-        <p class="lead">동네별 가나다순이고, 순위나 추천이 아니에요.</p>
+        <p class="lead">{span} 동안 측정한 답에서 AI가 부른 곳이에요. 동네별 가나다순이고, 순위나 추천이 아니에요.{quoted && ` 카드에 옮긴 AI의 말은 ${week} 답에 있던 것이에요.`}</p>
         <div class="tools" id="tools">
           <div class="chips" role="group" aria-label="걸러 보기와 순서">
             <label class="chip"><input type="checkbox" data-filter={first} />{filters[first]}</label>
@@ -109,13 +112,14 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
         ))}
       </>
     ) : (
-      <p class="lead empty">이 지역에서는 AI가 부른 이름 가운데 등록·영업 기록과 이어진 곳이 없어요. 아래 이름에 맡기려면 <a href={checklist}>등록번호부터 물어보세요</a>.</p>
+      <p class="lead empty">이 지역에서는 {span} 동안 AI가 부른 이름 가운데 등록·영업 기록과 이어진 곳이 없어요. 아래 이름에 맡기려면 <a href={checklist}>등록번호부터 물어보세요</a>.</p>
     )}
   </section>
 
   {others.length > 0 && (
     <section class="wrap" aria-labelledby="others">
       <h2 id="others">맡기는 곳이 아니거나 확인이 필요한 이름 {c.total - c.registered_open}개</h2>
+      <p class="lead">{span} 동안 측정한 답에서 AI가 부른 이름이에요.</p>
       <div class="groups">
         {others.map((g) => (<>
           <details>

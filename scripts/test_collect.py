@@ -389,12 +389,12 @@ class CollectTest(Server):
 
 
 class Readme(unittest.TestCase):
-    """공개 README의 "쓴 GenRank API v2 경로" 표. 저장소에서는 public/에, 공개 묶음에서는 맨 위에 있다."""
+    """공개 README의 "쓴 GenRank API 경로" 표. 저장소에서는 public/에, 공개 묶음에서는 맨 위에 있다."""
 
     def test_paths_in_the_table_are_the_ones_called(self):
         root = Path(__file__).resolve().parents[1]
         text = next(f for f in (root / "public/README.md", root / "README.md") if f.exists()).read_text(encoding="utf-8")
-        part = text.partition("### 쓴 GenRank API v2 경로")[2]
+        part = text.partition("## 쓴 GenRank API 경로")[2]
         self.assertIn(f"`{col.API_BASE}`", part)
         paths = re.findall(r"^\| `(/[^`]*)` \|", part, re.M)
         self.assertEqual(paths, ["/runs", "/regions", "/questions/results", "/methodology"])

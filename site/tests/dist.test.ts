@@ -18,6 +18,8 @@ const htmlFiles = readdirSync(dist, { recursive: true, encoding: 'utf8' }).filte
 const count = (text: string, part: string) => text.split(part).length - 1;
 /** "12월 27일 주" */
 const weekOf = (iso: string) => `${formatDate(iso).replace(/^\d+년 /, '')} 주`;
+/** "12월 27일 주까지 4주" */
+const spanOf = (iso: string) => `${weekOf(iso)}까지 4주`;
 /** 폐업·말소 묶음에서 접혀 있어도 보이는 줄. details 바로 뒤에 둔다 */
 const briefsOf = (block: string) => block.match(/<\/details>\s*(<div class="briefs"[^>]*>[\s\S]*?<\/div>)/)?.[1] ?? '';
 const meta = (html: string, key: string) => html.match(new RegExp(`<meta (?:name|property)="${key}" content="([^"]*)"`))?.[1] ?? '';
@@ -482,6 +484,59 @@ test('첫 화면과 확인 목록의 GenRank 링크가 자료의 질문과 분�
   }
 });
 
+test('이름과 수 옆에는 4주를, 답의 낱말과 옮긴 말 옆에는 그 한 주를 적는다', () => {
+  for (const { r, url } of everywhere) {
+    // 4주라고 적으려면 자료가 정말 4주여야 한다
+    assert.equal((Date.parse(r.week) - Date.parse(r.from_week)) / 86400000, 21, url);
+    const span = spanOf(r.week);
+    const html = page(url);
+    const text = visible(html);
+    assert.ok(text.includes(`등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open')} ${span} 동안 측정한 답에서 센 수예요.`), url);
+    const quoted = html.includes('<blockquote');
+    if (r.place_counts.registered_open) assert.ok(text.includes(`등록·영업이 확인된 곳 ${r.place_counts.registered_open} ${span} 동안 측정한 답에서 AI가 부른 곳이에요. 동네별 가나다순이고, 순위나 추천이 아니에요.${quoted ? ` 카드에 옮긴 AI의 말은 ${weekOf(r.week)} 답에 있던 것이에요.` : ''}`), url);
+    if (r.counts.total > r.counts.registered_open) assert.ok(text.includes(`확인이 필요한 이름 ${r.counts.total - r.counts.registered_open}개 ${span} 동안 측정한 답에서 AI가 부른 이름이에요.`), url);
+    // 카드마다 되풀이하지 않는다
+    for (const card of html.match(/<article class="card"[\s\S]*?<\/article>/g) ?? []) assert.ok(!visible(card).includes(span), url);
+  }
+  for (const { kind, noun, index, regions } of kinds) {
+    assert.ok(regions.every((r) => r.week === index.week));
+    const span = spanOf(index.week);
+    const home = visible(page('').match(new RegExp(`<section[^>]*data-for="${kind}"[\\s\\S]*?</section>`))![0]);
+    assert.ok(home.includes(`GenRank가 ${span} 동안 측정한 답에서 AI가 부른 ${noun} 이름은 ${index.counts.total}개`));
+    assert.ok(home.includes(`숫자는 ${span} 동안 측정한 답에서 AI가 부른 이름 가운데 등록·영업이 확인된 곳이에요.`));
+    assert.ok(visible(page(`checklist/${kind}`)).includes(`AI가 답하면서 부른 것이에요. ${span} 동안 측정했어요.`));
+    assert.ok(visible(page('method')).includes(`${span} 동안 측정한 답에서 센 수예요.`));
+  }
+});
+
+test('갱신은 저절로 되지 않는다고 적고, 방법 화면과 README가 같은 순서를 말한다', () => {
+  const text = visible(page('method'));
+  assert.ok(text.includes(`저절로 바뀌지 않아요.`) && text.includes(`지금은 ${spanOf(kinds[0].index.week)} 자료예요.`));
+  assert.ok(text.includes(`같은 지역 질문 ${everywhere.length}개의 답을 받아 저장해요.`));
+  const readme = readFileSync([path.join(site, '../public/README.md'), path.join(site, '../README.md')].find((f) => existsSync(f))!, 'utf8');
+  const part = readme.split('## 새 측정 주로 갱신하기')[1].split('\n## ')[0];
+  assert.deepEqual([...part.matchAll(/^\d\. \*\*([^*]+)\.\*\*/gm)].map((m) => m[1]), ['GenRank 답', '등록 자료', '이름 잇기', '대조', '시험과 빌드', '올리기']);
+  for (const t of [text, readme]) assert.ok(!/자동(으로)? ?갱신|자동으로 (바뀌|새로)/.test(t));
+  // 심사와 검색에서 앞부분만 읽혀도 실행 방법과 API 경로가 보여야 한다
+  const heads = [...readme.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
+  assert.deepEqual(heads.slice(0, 2), ['실행 방법', '쓴 GenRank API 경로']);
+  const scripts = JSON.parse(readFileSync(path.join(site, 'package.json'), 'utf8')).scripts;
+  for (const name of ['build', 'test', 'preview']) assert.ok(scripts[name] && readme.split('## 쓴 GenRank API 경로')[0].includes(name === 'test' ? 'npm test' : `npm run ${name}`), name);
+});
+
+test('스크립트를 받지 못했을 때와 꺼져 있을 때의 안내가 있다', () => {
+  for (const f of htmlFiles) {
+    const html = readFileSync(path.join(dist, f), 'utf8');
+    assert.ok(html.indexOf("classList.add('script-failed')") > 0 && html.indexOf("classList.add('script-failed')") < html.indexOf('<body'), f);
+    assert.ok(visible(html).includes('화면의 일부를 받지 못해 단추가 눌리지 않을 수 있어요. 연결을 확인하고 새로 고침해 주세요.'), f);
+  }
+  for (const { kind } of kinds) {
+    const html = page(`checklist/${kind}`);
+    // 눌리지 않는 단추보다 앞에서 알린다
+    assert.ok(html.indexOf('<noscript>') > 0 && html.indexOf('<noscript>') < html.indexOf('<form'), kind);
+  }
+});
+
 test('지역 화면의 제목, 설명, 공유 그림이 그 지역 것이다', () => {
   const images = new Map<string, string>();
   for (const { kind, noun, r, url, index } of everywhere) {
@@ -489,7 +544,7 @@ test('지역 화면의 제목, 설명, 공유 그림이 그 지역 것이다', (
     const label = r.question.text.split(' ')[0];
     const title = html.match(/<title>([^<]*)/)![1];
     assert.equal(title, `${label} ${noun}, 등록·영업 확인 ${r.place_counts.registered_open}곳 | ${SITE.name}`);
-    assert.ok(meta(html, 'description').startsWith(`AI가 ${label} ${noun}로 부른 이름 ${r.counts.total}개를 등록 자료와 맞춰 봤어요. 등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open')}`), url);
+    assert.ok(meta(html, 'description').startsWith(`${spanOf(r.week)} 동안 AI가 ${label} ${noun}로 부른 이름 ${r.counts.total}개를 등록 자료와 맞춰 봤어요. 등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open')}`), url);
     assert.ok(meta(html, 'description').endsWith(`${formatDate(index.as_of)} 기준.`), url);
     assert.deepEqual([meta(html, 'og:title'), meta(html, 'og:description')], [title, meta(html, 'description')]);
     assert.equal(meta(html, 'og:image'), `${ADDRESS}og/${kind}-${r.region.slug}.png`);
@@ -499,7 +554,16 @@ test('지역 화면의 제목, 설명, 공유 그림이 그 지역 것이다', (
     assert.equal(images.get(image), undefined, url);
     images.set(image, url);
   }
-  assert.equal(images.size, everywhere.length);
+  // 업종마다 하나인 확인 목록도 첫 화면의 그림을 함께 쓰지 않는다
+  for (const { kind, choice } of kinds) {
+    const html = page(`checklist/${kind}`);
+    assert.ok(html.match(/<title>([^<]*)/)![1].startsWith(CHECKLISTS[kind].title) && meta(html, 'description') === CHECKLISTS[kind].description);
+    assert.equal(meta(html, 'og:image'), `${ADDRESS}og/checklist-${kind}.png`);
+    assert.ok(meta(html, 'og:image:alt').startsWith(choice));
+    images.set(readFileSync(path.join(dist, 'og', `checklist-${kind}.png`)).toString('base64'), kind);
+  }
+  images.set(readFileSync(path.join(dist, 'og/home.png')).toString('base64'), '');
+  assert.equal(images.size, everywhere.length + kinds.length + 1);
 });
 
 test('걸러서 0곳이 되거나 위치를 쓸 수 없을 때의 안내가 화면에 있다', () => {
@@ -646,7 +710,7 @@ test('등록 자료의 기준일이 다른 것은 아래쪽, 지역 화면, 방�
   // 두 업종을 함께 다루는 화면은 같은 자료를 한 번만 센다
   const all = [...new Map(kinds.flatMap((k) => k.index.sources).map((s) => [`${s.ledger} ${s.as_of.slice(0, 10)}`, s])).values()];
   for (const f of ['', 'method', 'checklist']) assert.ok(visible(page(f)).includes(`지방행정 인허가 데이터, ${datesSaid(all)} 기준`), f);
-  assert.ok(visible(page('method')).includes(`이 화면은 ${datesSaid(all)} 기준 파일로 만들었고`));
+  assert.ok(visible(page('method')).includes(`이 화면은 ${datesSaid(all)} 기준 파일로 만들었어요.`));
   for (const { url, index } of everywhere) assert.ok(visible(page(url)).includes(`등록 자료는 ${datesSaid(index.sources)} 기준이에요`), url);
 });
 

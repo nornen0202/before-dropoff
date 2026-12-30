@@ -8,14 +8,26 @@ AI에게 "수원 애견호텔 추천해 줘", "수원 애견미용 추천해 줘
 
 빌드한 뒤에는 서버나 API를 부르지 않는 정적 사이트입니다. 방문자를 추적하지 않습니다.
 
-## 자료 출처
+## 실행 방법
 
-| 자료 | 출처 | 기준 |
-|---|---|---|
-| AI 6곳의 답과 거기서 뽑은 이름 | 출처: GenRank.com (공개 API v2) | 2026년 12월 27일에 시작한 주까지 4주 |
-| 동물위탁관리업, 동물미용업, 동물병원, 판매업, 장묘업, 숙박 관련 5종의 등록 기록 | 행정안전부 지방행정 인허가 데이터(공공데이터포털) | 2026년 12월 24일(장묘업은 2026년 12월 2일) |
+Node.js 22.23.4 이상이 필요합니다. 만든 자료(`data/derived/`)가 저장소에 있어 API 키 없이 됩니다.
 
-### 쓴 GenRank API v2 경로
+```
+cd site
+npm ci            # 설치
+npm run build     # 타입 검사와 빌드
+npm test          # 빌드한 화면의 시험
+npm run preview   # http://localhost:4321/ 에서 보기
+```
+
+자료를 만드는 코드의 시험은 맨 위 폴더에서 돌립니다. 파이썬 3.14로 시험했고 표준 라이브러리만 씁니다.
+
+```
+python -m unittest discover -s pipeline -t .
+python -m unittest discover -s scripts -t scripts
+```
+
+## 쓴 GenRank API 경로
 
 주소는 모두 `https://www.genrank.com/api/v2` 아래이고 GET으로 부릅니다. 부르는 코드는 `scripts/genrank_collect.py`입니다. 받은 응답을 저장해 두고 자료를 만들며, 화면은 API를 부르지 않습니다.
 
@@ -29,6 +41,13 @@ AI에게 "수원 애견호텔 추천해 줘", "수원 애견미용 추천해 줘
 수집 코드에는 `/models`, `/sources`, `/categories`처럼 다른 경로를 부르는 명령도 있지만, 이 사이트의 자료에는 쓰지 않았습니다.
 
 화면에는 자료가 나온 GenRank.com 질문과 분야로 가는 링크가 있습니다. 링크 주소는 자료에 적힌 질문 이름(`question.slug`)으로 만듭니다.
+
+## 자료 출처
+
+| 자료 | 출처 | 기준 |
+|---|---|---|
+| AI 6곳의 답과 거기서 뽑은 이름 | 출처: GenRank.com (공개 API v2) | 2026년 12월 27일에 시작한 주까지 4주 |
+| 동물위탁관리업, 동물미용업, 동물병원, 판매업, 장묘업, 숙박 관련 5종의 등록 기록 | 행정안전부 지방행정 인허가 데이터(공공데이터포털) | 2026년 12월 24일(장묘업은 2026년 12월 2일) |
 
 지금 자료의 크기입니다. 이름은 AI가 부른 이름 수, 곳은 같은 등록 기록에 이어진 이름을 하나로 묶은 수입니다. 여러 지역 질문에 함께 나온 것은 한 번만 셌습니다.
 
@@ -153,19 +172,9 @@ AI에게 "수원 애견호텔 추천해 줘", "수원 애견미용 추천해 줘
 - 폐업·말소 기록은 이름이 같은 다른 곳의 것일 수 있습니다. 이름을 바꾸어 다시 등록한 곳일 수도 있습니다. 지금 화면의 폐업·말소 이름 142개 가운데 위치를 견줘 맞은 것은 72개이고, 나머지 70개는 이름 전체가 같지만 위치를 확인하지 못했다고 적습니다.
 - 등록·영업은 자료에 적힌 상태입니다. 시설이나 돌봄의 질을 말하지 않습니다.
 - AI가 많이 부른 곳이 좋은 곳이라는 뜻은 아닙니다. 그래서 부른 횟수로 줄 세우지 않습니다.
-- 자료는 저절로 새로워지지 않습니다. 새 자료를 받아 다시 만들어야 바뀝니다.
+- 자료는 저절로 새로워지지 않습니다. 아래의 "새 측정 주로 갱신하기"대로 다시 만들어야 바뀝니다.
 
-## 화면 만들기
-
-Node.js 22.23.4 이상이 필요합니다. 만든 자료(`data/derived/`)가 저장소에 있어 API 키 없이 됩니다.
-
-```
-cd site
-npm ci
-npm run build
-npm test
-npm run preview
-```
+## 주소와 배포
 
 사이트 이름과 주소는 `site/site.config.ts` 한 곳에 있습니다. GitHub Pages처럼 주소에 저장소 이름이 붙으면 앞부분까지 적거나, 빌드와 시험에 같은 환경 변수를 줍니다.
 
@@ -176,18 +185,20 @@ SITE_URL=https://example.github.io/my-repo npm test
 
 `.github/workflows/pages.yml`은 `main`에 올릴 때마다 시험하고 GitHub Pages에 올립니다. 주소는 GitHub가 알려 주는 것을 씁니다. 비밀값은 필요 없습니다.
 
-## 자료를 다시 만들기
+## 새 측정 주로 갱신하기
 
-파이썬 3.14로 시험했고 표준 라이브러리만 씁니다. 원자료는 저장소에 없으므로 먼저 받아야 합니다.
+자료는 저절로 새로워지지 않습니다. GenRank가 새 주의 측정을 마치면 아래 순서로 직접 다시 만듭니다. 원자료는 저장소에 없으므로 처음에도 이 순서로 받습니다.
 
-1. **GenRank 답.** `.env.example`을 `.env`로 복사해 자기 키를 넣고, 받을 질문 목록을 줍니다. 질문 하나가 하루 한도 1건입니다.
+1. **GenRank 답.** `.env.example`을 `.env`로 복사해 자기 키를 넣고 차례로 돌립니다. 첫 명령이 측정이 끝난 가장 최근 주를 찾고, 그 주의 답을 `data/raw/<측정 주>/`에 저장합니다. 저장한 답은 다시 부르지 않습니다. 목록 이름의 날짜는 목록을 만든 날이고, 새 주에도 같은 질문을 받습니다.
 
    ```
    python scripts/genrank_collect.py fetch --refresh-runs --runs-scope regional --requests research/requests/2026-12-27-new-week.json
    python scripts/genrank_collect.py fetch --requests research/requests/2026-12-28-grooming-rest.json
    ```
 
-2. **등록 자료.** 공공데이터포털에서 아래 파일의 "바로가기"로 전국 CSV를 받아 `data/raw/public/<폴더>/<이름>/<이름>.csv`에 둡니다. 로그인과 키가 필요 없습니다.
+   질문 하나가 하루 한도 1건입니다. 수집 코드가 일요일에는 80건에서 멈추므로 둘째 목록은 다음 날 받습니다. 응답의 형식이나 측정 방법의 버전이 달라졌으면 질문 하나만 받고 멈춥니다.
+
+2. **등록 자료.** 공공데이터포털에서 아래 파일의 "바로가기"로 전국 CSV를 받아 `data/raw/public/<폴더>/<이름>/<이름>.csv`에 둡니다. 로그인과 키가 필요 없습니다. 새로 받지 않으면 전에 받은 자료와 견줍니다.
 
    | 자료 | 포털 번호 | 폴더 | 이름 |
    |---|---|---|---|
@@ -202,20 +213,20 @@ SITE_URL=https://example.github.io/my-repo npm test
    | 외국인관광도시민박업 | [15044966](https://www.data.go.kr/data/15044966/fileData.do) | `localdata-lodging` | `foreigner_city_homestays` |
    | 농어촌민박업 | [15113628](https://www.data.go.kr/data/15113628/fileData.do) | `localdata-lodging` | `rural_homestays` |
 
-3. **만들기.**
+3. **이름 잇기.** 저장된 가장 최근 주로 `data/derived/`를 다시 만듭니다.
 
    ```
    python -m pipeline.build_pets --kind boarding
    python -m pipeline.build_pets --kind grooming
    ```
 
-원자료를 다른 곳에 두려면 환경 변수 `GENRANK_DATA_ROOT`에 폴더를 적습니다. 새 자료로 만든 뒤에는 `pipeline/README.md`의 "공개 전 확인"을 따릅니다.
+4. **대조.** `pipeline/README.md`의 "공개 전 확인"을 따릅니다. 새로 폐업·말소로 나온 이름을 AI 답과 견줘 틀린 것은 `pipeline/overrides.tsv`에 적고, 상호 없이 사람을 부르는 이름은 `pipeline/withheld.tsv`에 넣은 뒤 3을 다시 돌립니다.
+5. **시험과 빌드.** 위의 "실행 방법"대로 돌립니다. 시험에는 지금 주의 수를 적어 둔 것이 있어 새 자료에서는 실패합니다. 바뀐 까닭을 보고 그 수를 고칩니다. 정확도 표는 그때 잰 결과라 바뀌지 않습니다.
+6. **올리기.** `main`에 올리면 워크플로가 시험하고 배포합니다. 화면의 측정 주는 자료에서 읽으므로 함께 바뀝니다.
 
-시험은 이렇게 돌립니다. 원자료로 다시 만든 것이 저장소의 자료와 같은지 보는 시험은 원자료가 없으면 건너뛰고, 건너뛴 수를 `skipped`로 알립니다.
+원자료를 다른 곳에 두려면 환경 변수 `GENRANK_DATA_ROOT`에 폴더를 적습니다. 원자료로 다시 만든 것이 저장소의 자료와 같은지 보는 시험은 따로 돌립니다. 평소에는 건너뛰고, 건너뛴 수를 `skipped`로 알립니다.
 
 ```
-python -m unittest discover -s pipeline -t .
-python -m unittest discover -s scripts -t scripts
 REBUILD=1 python -m unittest pipeline.tests.test_rebuild -v
 ```
 

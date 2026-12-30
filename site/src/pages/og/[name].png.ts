@@ -1,6 +1,6 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { KIND_LIST, KINDS, loadIndex, loadRegions } from '../../lib/data.ts';
-import { ogHome, ogImage } from '../../lib/og.ts';
+import { ogChecklist, ogHome, ogImage } from '../../lib/og.ts';
 import { regionLabel } from '../../lib/view.ts';
 
 type Draw = () => Uint8Array<ArrayBuffer>;
@@ -8,6 +8,7 @@ const home: Draw = () => ogHome('AI가 알려 준 호텔과 미용실', KIND_LIS
 
 export const getStaticPaths: GetStaticPaths = () => [
   { params: { name: 'home' }, props: { draw: home } },
+  ...KIND_LIST.map((kind) => ({ params: { name: `checklist-${KINDS[kind].slug}` }, props: { draw: () => ogChecklist(kind, `${KINDS[kind].choice} 전 확인 목록`) } })),
   ...KIND_LIST.flatMap((kind) =>
     loadRegions(kind).map((r) => ({
       params: { name: `${KINDS[kind].slug}-${r.region.slug}` },

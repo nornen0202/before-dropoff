@@ -51,6 +51,10 @@ export function ogImage(kind: Kind, heading: string, counts: Counts, places: Pla
   return draw(heading, bar.join(''), tag(kind, 778, 716, [[`AI가 부른 이름 ${counts.total}개 중`, 58], [`등록과 영업 확인 ${places.registered_open}곳`, 74]]), [64, 572]);
 }
 
+/** 업종마다 하나인 확인 목록. 수를 적지 않으므로 막대는 한 색이다. */
+export const ogChecklist = (kind: Kind, heading: string) =>
+  draw(heading, `<rect y="214" width="1200" height="66" fill="${FILL.ok}"/>`, tag(kind, 778, 716, [['전화로 물어볼', 58], ['다섯 가지', 74]]), [64, 572]);
+
 /** 홈: 업종마다 이름표 하나. 막대는 비율이 아니라 목줄일 뿐이라 한 색이다. */
 export const ogHome = (heading: string, tags: { kind: Kind; choice: string; open: number }[]) =>
   draw(heading, `<rect y="214" width="1200" height="66" fill="${FILL.ok}"/>`,
