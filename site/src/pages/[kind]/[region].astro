@@ -8,7 +8,7 @@ import Tag from '../../components/Tag.astro';
 import Base from '../../layouts/Base.astro';
 import { KIND_LIST, KINDS, loadIndex, loadRegions, type Kind, type Region } from '../../lib/data.ts';
 import { FILTERS, VET_LIMIT_M, type Filter } from '../../lib/filter.ts';
-import { to } from '../../lib/url.ts';
+import { questionUrl, to } from '../../lib/url.ts';
 import { byNeighborhood, checklistUrl, closedTitle, formatDate, otherGroups, placesAndNames, regionArea, regionLabel, sourceDates, weekLabel } from '../../lib/view.ts';
 
 export function getStaticPaths() {
@@ -59,7 +59,7 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
     </Tag>
     <div class="key">
       <Legend counts={c} places={n} />
-      <p class="small soft">AI 답은 {formatDate(data.week)}에 시작한 주까지 4주 동안 잰 것이고, 등록 자료는 {sourceDates(index.sources)} 기준이에요. <a href={`https://www.genrank.com/ko-kr/q/${encodeURIComponent(data.question.slug)}`} rel="noopener">GenRank에서 이 질문 보기</a></p>
+      <p class="small soft">AI 답은 {formatDate(data.week)}에 시작한 주까지 4주 동안 잰 것이고, 등록 자료는 {sourceDates(index.sources)} 기준이에요. <a href={questionUrl(data.question.slug)} rel="noopener">GenRank에서 이 질문 보기</a></p>
     </div>
   </div>
   <p class="wrap unsaid">
@@ -101,7 +101,7 @@ const description = `AI가 ${label} ${noun}로 부른 이름 ${c.total}개를 �
             <ul class="cards">
               {h.places.map((p) => (
                 <li data-place data-years={p.record!.years} data-vet={p.record!.nearest_vet?.distance_m} data-also={p.also_registered.length ? '' : undefined} data-at={p.record!.lat === null ? undefined : `${p.record!.lat},${p.record!.lon}`}>
-                  <PlaceCard kind={kind} place={p} names={data.names} region={slug} area={label} services={index.services} asOf={index.as_of} />
+                  <PlaceCard kind={kind} place={p} names={data.names} region={slug} area={label} services={index.services} asOf={index.as_of} question={data.question.slug} />
                 </li>
               ))}
             </ul>

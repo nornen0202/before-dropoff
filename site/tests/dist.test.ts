@@ -7,6 +7,7 @@ import { SITE } from '../site.config.ts';
 import { CHECKLISTS } from '../src/lib/checklist.ts';
 import { KIND_LIST, KINDS, loadIndex, loadRegions } from '../src/lib/data.ts';
 import { byProvince, closedTitle, formatDate, locality, lodgingText, placesAndNames, sameName, spotText } from '../src/lib/view.ts';
+import { categoryUrl, questionUrl } from '../src/lib/url.ts';
 import { badLinks, dist, page, site, visible } from './helpers.ts';
 
 const ADDRESS = SITE.url + SITE.base;
@@ -74,7 +75,11 @@ for (const { kind, r, url } of everywhere) {
   test(`${url}: 건수, 카드, 묶음이 JSON과 같다`, () => {
     const html = page(url);
     const text = visible(html);
-    assert.ok(html.includes(`href="https://www.genrank.com/ko-kr/q/${encodeURIComponent(r.question.slug)}"`));
+    // 원 질문 링크는 위쪽에 하나, 카드의 '부른 AI' 줄마다 하나다. 다른 질문으로 가는 것은 없다
+    const origin = `href="https://www.genrank.com/ko-kr/q/${encodeURIComponent(r.question.slug)}"`;
+    assert.equal(count(html, origin), 1 + r.place_counts.registered_open);
+    assert.equal(count(html, 'genrank.com/ko-kr/'), count(html, origin));
+    for (const card of html.match(/<article class="card"[\s\S]*?<\/article>/g) ?? []) assert.ok(card.match(/<dt[^>]*>부른 AI<\/dt>[\s\S]*?<\/dd>/)![0].includes(origin));
     assert.ok(text.includes('에 시작한 주까지 4주 동안 측정'));
     const c = r.counts;
     assert.ok(text.includes(`AI가 부른 이름 ${c.total}개 중 등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open')}`));
@@ -452,6 +457,84 @@ test('검색 노출: 제목·설명이 서로 다르고 대표 주소, 사이트
   }
   for (const { noun, r } of everywhere) assert.ok(titles.some((t) => t.includes(`${noun}, 등록·영업 확인 ${r.place_counts.registered_open}곳`)));
   assert.ok(readFileSync(path.join(dist, 'robots.txt'), 'utf8').includes(`${ADDRESS}sitemap-index.xml`));
+});
+
+test('첫 화면과 확인 목록의 GenRank 링크가 자료의 질문과 분야를 가리킨다', () => {
+  for (const { kind, short, regions } of kinds) {
+    // 분야 이름은 자료의 질문 이름에서 "--" 앞이고, 업종마다 하나뿐이다
+    const [category, ...more] = new Set(regions.map((r) => r.question.slug.split('--')[0]));
+    assert.deepEqual([category, more], [`services-pets-${kind}`, []]);
+    for (const r of regions) assert.equal(r.question.slug, `${category}--${r.region.slug}`);
+    const link = `<a href="https://www.genrank.com/ko-kr/c/${category}"`;
+    assert.equal(link, `<a href="${categoryUrl(regions[0].question.slug)}"`);
+
+    const home = page('').match(new RegExp(`<section[^>]*data-for="${kind}"[\\s\\S]*?</section>`))![0];
+    const list = page(`checklist/${kind}`);
+    for (const html of [home, list]) {
+      assert.ok(html.includes(link));
+      assert.ok(visible(html).includes(`반려동물 ${short} 분야 에 있는 지역 질문 ${regions.length}개에 AI가 답하면서 부른 것이에요.`));
+    }
+    // 지역마다 하나씩이고, 어수선하지 않게 접어 둔다
+    const folded = home.match(/<details[^>]*>[\s\S]*?<\/details>/)![0];
+    assert.ok(!folded.startsWith('<details open'));
+    assert.equal(count(home, 'genrank.com/ko-kr/q/'), regions.length);
+    for (const r of byProvince(regions).flatMap((p) => p.regions)) assert.ok(visible(folded.split(`href="${questionUrl(`${category}--${r.slug}`)}"`)[1].split('</a>')[0].replace(/^[^>]*>/, '')).startsWith(r.label), r.slug);
+  }
+});
+
+test('지역 화면의 제목, 설명, 공유 그림이 그 지역 것이다', () => {
+  const images = new Map<string, string>();
+  for (const { kind, noun, r, url, index } of everywhere) {
+    const html = page(url);
+    const label = r.question.text.split(' ')[0];
+    const title = html.match(/<title>([^<]*)/)![1];
+    assert.equal(title, `${label} ${noun}, 등록·영업 확인 ${r.place_counts.registered_open}곳 | ${SITE.name}`);
+    assert.ok(meta(html, 'description').startsWith(`AI가 ${label} ${noun}로 부른 이름 ${r.counts.total}개를 등록 자료와 맞춰 봤어요. 등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open')}`), url);
+    assert.ok(meta(html, 'description').endsWith(`${formatDate(index.as_of)} 기준.`), url);
+    assert.deepEqual([meta(html, 'og:title'), meta(html, 'og:description')], [title, meta(html, 'description')]);
+    assert.equal(meta(html, 'og:image'), `${ADDRESS}og/${kind}-${r.region.slug}.png`);
+    assert.equal(meta(html, 'og:image:alt'), `AI가 ${label} ${noun}로 부른 이름 ${r.counts.total}개 중 등록·영업이 확인된 곳 ${r.place_counts.registered_open}곳`);
+    // 그림에 지역 이름과 수를 그리므로 같은 그림이 둘 있으면 어느 하나는 남의 것이다
+    const image = readFileSync(path.join(dist, 'og', `${kind}-${r.region.slug}.png`)).toString('base64');
+    assert.equal(images.get(image), undefined, url);
+    images.set(image, url);
+  }
+  assert.equal(images.size, everywhere.length);
+});
+
+test('걸러서 0곳이 되거나 위치를 쓸 수 없을 때의 안내가 화면에 있다', () => {
+  let seen = 0;
+  for (const { r, url } of everywhere) {
+    const text = visible(page(url));
+    if (!r.place_counts.registered_open) { assert.ok(text.includes('등록·영업 기록과 이어진 곳이 없어요'), url); continue; }
+    seen += 1;
+    assert.match(page(url), /id="none" hidden/);
+    assert.ok(text.includes(`이 조건에 맞는 곳이 없어요. 조건 풀고 ${r.place_counts.registered_open}곳 모두 보기`), url);
+  }
+  assert.ok(seen > 0);
+  const script = (url: string) => readFileSync(path.join(dist, page(url).match(/<script type="module" src="[^"]*(\/_astro\/[^"]+)"/)![1]), 'utf8');
+  for (const url of ['', everywhere[0].url]) {
+    for (const said of ['이 브라우저는 위치를 알려 주지 않아요.', '위치를 쓰지 않도록 되어 있어요.', '지금은 위치를 찾지 못했어요.', '위치를 확인하고 있어요.']) assert.ok(script(url).includes(said), `${url}: ${said}`);
+  }
+  assert.ok(script(everywhere[0].url).includes('이 브라우저에서는 저장할 수 없어 화면을 닫으면 사라져요.'));
+  const lost = readFileSync(path.join(dist, '404.html'), 'utf8');
+  assert.ok(visible(lost).includes('주소가 바뀌었거나 아직 다루지 않는 지역이에요. 지역 고르기') && lost.includes(`href="${SITE.base}"`));
+});
+
+test('지역 화면에서 확인 목록으로 가는 이름이 모두 확인 목록의 자료에 있다', () => {
+  for (const { kind, r, url } of everywhere) {
+    const sources = JSON.parse(page(`checklist/${kind}`).match(/<script type="application\/json" id="sources"[^>]*>([\s\S]*?)<\/script>/)![1]);
+    assert.equal(sources[r.region.slug].question, r.question.slug);
+    const names = new Set(sources[r.region.slug].names);
+    let links = 0;
+    for (const [, raw] of page(url).matchAll(/href="([^"]*\/checklist\/[^"]*place=[^"]*)"/g)) {
+      links += 1;
+      // 주소에서 읽을 때 60자에서 자른다
+      const name = new URL(raw.replaceAll('&amp;', '&').replaceAll('&#38;', '&'), ADDRESS).searchParams.get('place')!.trim().slice(0, 60);
+      assert.ok(names.has(name), `${url}: ${name}`);
+    }
+    assert.ok(links >= r.place_counts.registered_open, url);
+  }
 });
 
 test('사이트 안 주소가 모두 있는 파일을 가리킨다', () => assert.deepEqual(badLinks(dist, ADDRESS), []));

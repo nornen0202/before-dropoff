@@ -34,7 +34,8 @@ class El {
   removeAttribute(k: string) { this.attrs.delete(k); }
   focus() {}
   select() {}
-  click() { for (const f of this.#on.click ?? []) f({ preventDefault() {} }); }
+  fire(type: string) { for (const f of this.#on[type] ?? []) f({ preventDefault() {} }); }
+  click() { this.fire('click'); }
   matches(s: string): boolean {
     if (s.startsWith('.')) return this.className.split(' ').includes(s.slice(1));
     if (s.startsWith('[data-')) return s.slice(6, -1) in this.dataset;
@@ -49,11 +50,13 @@ const script = path.join(dist, html.match(/<script type="module" src="[^"]*(\/_a
 const attr = (name: string) => html.match(new RegExp(`data-${name}="([^"]*)"`))![1].replaceAll('&quot;', '"').replaceAll('&#34;', '"');
 
 let opened = 0;
-async function open(search = '', saved: Record<string, string> = {}) {
+async function open(search = '', saved: Record<string, string> = {}, blocked = false) {
   const byId = new Map<string, El>();
   const $ = (id: string) => byId.get(id) ?? byId.set(id, new El()).get(id)!;
   const root = $('checklist');
   root.dataset = { kind: attr('kind'), regions: attr('regions') };
+  $('sources').textContent = html.match(/<script type="application\/json" id="sources"[^>]*>([\s\S]*?)<\/script>/)![1];
+  for (const id of ['storage', 'no-region', 'no-place']) $(id).hidden = html.includes(`id="${id}" class="notice" role="status" hidden`);
   const questions = [...html.matchAll(/<li data-item="(\w+)"[\s\S]*?<\/li>/g)].map(([li, id]) => {
     const item = new El('li');
     item.dataset.item = id;
@@ -80,13 +83,13 @@ async function open(search = '', saved: Record<string, string> = {}) {
     },
   });
   set('location', new URL(`http://x/checklist/boarding/${search}`));
-  set('localStorage', { getItem: (k: string) => map.get(k) ?? null, removeItem: (k: string) => void map.delete(k), setItem: (k: string, v: string) => void map.set(k, v) });
+  set('localStorage', { getItem: (k: string) => map.get(k) ?? null, removeItem: (k: string) => void map.delete(k), setItem: (k: string, v: string) => { if (blocked) throw new Error('막힘'); map.set(k, v); } });
   set('history', { replaceState: () => {} });
   set('navigator', {});
   await import(`${pathToFileURL(script).href}?${++opened}`);
   const rows = () => $('candidates').children;
   const buttons = (row: El) => row.querySelectorAll('button');
-  return { $, map, rows, buttons, questions, downloads };
+  return { $, map, rows, buttons, questions, downloads, submit: () => $('add').fire('submit') };
 }
 const query = (list: [string, string][]) => `?${new URLSearchParams(list.flatMap(([name, region]) => [['place', name], ['region', region]]))}`;
 
@@ -147,4 +150,69 @@ test('이름이 같은 다른 지역 후보는 지역 이름으로 가른다', a
   const s = await open(query([['몽', 'gg-suwon'], ['몽', 'gg-yongin'], ['댕', 'gg-suwon']]));
   assert.deepEqual(s.questions[0].cells.children.map((c) => c.textContent), ['몽 (수원)', '몽 (용인)', '댕']);
   assert.deepEqual(s.rows().map((r) => s.buttons(r).at(-1)!.textContent), ['빼기: 몽 (수원)', '빼기: 몽 (용인)', '빼기: 댕']);
+});
+
+const real = JSON.parse(html.match(/<script type="application\/json" id="sources"[^>]*>([\s\S]*?)<\/script>/)![1])['gg-suwon'];
+
+test('자료에 있는 이름이면 안내 없이 그 지역의 GenRank 질문으로 이어 준다', async () => {
+  const s = await open(query([[real.names[0], 'gg-suwon'], ['직접 적은 곳', '']]));
+  assert.ok(s.$('no-region').hidden && s.$('no-place').hidden && s.$('storage').hidden);
+  const links = s.rows().map((r) => r.querySelectorAll('a').map((a) => [a.href, a.textContent]));
+  assert.deepEqual(links, [[[`https://www.genrank.com/ko-kr/q/${real.question}`, 'GenRank에서 질문 보기: 수원']], []]);
+});
+
+test('주소에 적힌 가게가 그 지역 화면에 없으면 알리고, 빼면 안내도 사라진다', async () => {
+  const s = await open(query([['없는 가게', 'gg-suwon']]));
+  assert.ok(!s.$('no-place').hidden && s.$('no-region').hidden);
+  assert.ok(s.$('no-place').textContent.startsWith('지역 화면에 없는 이름이에요: 없는 가게(수원).'));
+  assert.equal(s.rows()[0].querySelectorAll('a').length, 0);
+  s.buttons(s.rows()[0]).find((b) => b.firstText === '빼기')!.click();
+  assert.ok(s.$('no-place').hidden);
+});
+
+test('주소에 적힌 지역이 자료에 없으면 가게가 없어도 알린다', async () => {
+  for (const search of ['?region=nowhere', query([['몽', 'nowhere']]), '?region=constructor']) {
+    const s = await open(search);
+    assert.ok(!s.$('no-region').hidden && s.$('no-place').hidden, search);
+  }
+  for (const search of ['', '?region=gg-suwon', query([['몽', '']])]) assert.ok((await open(search)).$('no-region').hidden, search);
+});
+
+test('기기 저장이 막혀 있으면 열자마자 알리고, 체크는 화면에 남는다', async () => {
+  const s = await open('', {}, true);
+  assert.ok(!s.$('storage').hidden);
+  s.$('place').value = '몽';
+  s.submit();
+  assert.equal(s.rows().length, 1);
+  assert.equal(s.map.size, 0);
+});
+
+/** 홈의 "내 위치로 가까운 지역 고르기"를 돌려 본다 */
+async function near(geolocation: unknown) {
+  const home = page('');
+  const box = new El('div', 'near') as El & { nextElementSibling: El };
+  box.dataset = { spots: home.match(/data-spots="([^"]*)"/)![1].replaceAll('&quot;', '"').replaceAll('&#34;', '"') };
+  const button = new El('button');
+  box.append(button);
+  box.nextElementSibling = new El('p');
+  const set = (name: string, value: unknown) => Object.defineProperty(globalThis, name, { value, configurable: true, writable: true });
+  set('document', { querySelectorAll: (s: string) => (s === '.near' ? [box] : []), createElement: (tag: string) => new El(tag) });
+  set('location', new URL('http://x/'));
+  set('addEventListener', () => {});
+  set('navigator', { geolocation });
+  const file = path.join(dist, home.match(/<script type="module" src="[^"]*(\/_astro\/[^"]+)"/)![1]);
+  await import(`${pathToFileURL(file).href}?${++opened}`);
+  button.click();
+  return { button, said: box.nextElementSibling };
+}
+
+test('홈: 위치를 허용하지 않거나 찾지 못하면 목록에서 고르라고 하고 단추를 다시 쓸 수 있다', async () => {
+  const fail = (code: number) => ({ getCurrentPosition: (_: unknown, no: (e: unknown) => void) => no({ code, PERMISSION_DENIED: 1 }) });
+  for (const [geo, want] of [[undefined, '이 브라우저는 위치를 알려 주지 않아요.'], [fail(1), '위치를 쓰지 않도록 되어 있어요.'], [fail(3), '지금은 위치를 찾지 못했어요.']] as const) {
+    const s = await near(geo);
+    assert.ok(s.said.textContent.startsWith(want) && s.said.textContent.includes('아래 목록에서'), want);
+    assert.equal(s.button.disabled, false);
+  }
+  const found = await near({ getCurrentPosition: (ok: (p: unknown) => void) => ok({ coords: { latitude: 37.2636, longitude: 127.0286 } }) });
+  assert.equal(found.said.textContent, '가장 가까운 지역을 찾았어요. 수원 보기');
 });

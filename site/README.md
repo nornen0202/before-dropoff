@@ -25,7 +25,7 @@ Node 22.23.4 이상이 필요하다.
 | 바꿀 것 | 파일 |
 |---|---|
 | 사이트 이름과 주소(가칭, 임시 주소) | `site.config.ts` |
-| 사이트 안 주소 만들기 | `src/lib/url.ts` |
+| 사이트 안 주소와 GenRank 질문·분야 링크 만들기 | `src/lib/url.ts` |
 | 업종 추가 | `src/lib/data.ts`의 `KINDS`, `src/lib/checklist.ts`의 `CHECKLISTS`, `src/lib/filter.ts`의 `FILTERS` |
 | 등록 상태별 문구, 묶음 | `src/lib/view.ts` |
 | 걸러 보기의 조건과 거리 | `src/lib/filter.ts` |
@@ -36,7 +36,9 @@ Node 22.23.4 이상이 필요하다.
 
 ## 주소
 
-`/boarding/<지역>/`, `/grooming/<지역>/`, `/checklist/boarding/`, `/checklist/grooming/`, `/method/`. 예전 주소 `/checklist/`는 업종을 고르는 화면이고, 후보가 실린 옛 링크(`?place=`, `?region=`)는 호텔 목록으로 이어진다. 후보와 체크는 업종마다 따로 저장한다(`before-boarding:`, `before-grooming:`).
+`/boarding/<지역>/`, `/grooming/<지역>/`, `/checklist/boarding/`, `/checklist/grooming/`, `/method/`. 예전 주소 `/checklist/`는 업종을 고르는 화면이고, 후보가 실린 옛 링크(`?place=`, `?region=`)는 호텔 목록으로 이어진다. 후보와 체크는 업종마다 따로 저장한다(`before-boarding:`, `before-grooming:`). 확인 목록의 주소에 적힌 지역이나 이름이 자료에 없으면 화면 위쪽에서 알린다. 견줄 이름은 빌드할 때 그 화면에 넣어 둔다(`#sources`).
+
+GenRank 링크는 자료의 `question.slug`(`분야--지역`)로만 만든다. 질문은 `/ko-kr/q/<slug>`, 분야는 `/ko-kr/c/<"--" 앞>`이다.
 
 문구 규칙: 못 찾은 이름을 등록하지 않은 곳처럼 쓰지 않는다. 부분 일치는 등록 이름을 함께 보여 준다. 업체 인용은 `scope`가 `same_sentence`인 것만 쓴다. `npm test`가 금지어와 인용 범위를 검사한다.
 

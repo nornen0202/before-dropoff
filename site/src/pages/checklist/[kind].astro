@@ -4,7 +4,7 @@ import KindTabs from '../../components/KindTabs.astro';
 import Base from '../../layouts/Base.astro';
 import { CHECKLISTS } from '../../lib/checklist.ts';
 import { KIND_LIST, KINDS, loadRegions, type Kind } from '../../lib/data.ts';
-import { to } from '../../lib/url.ts';
+import { categoryUrl, to } from '../../lib/url.ts';
 import { regionLabel } from '../../lib/view.ts';
 
 export const getStaticPaths = () => KIND_LIST.map((kind) => ({ params: { kind: KINDS[kind].slug }, props: { kind } }));
@@ -14,7 +14,10 @@ const { kind } = Astro.props;
 const list = CHECKLISTS[kind];
 const tabs = KIND_LIST.map((k) => ({ kind: k, href: to(`/checklist/${KINDS[k].slug}/`) }));
 
-const regions = Object.fromEntries(loadRegions(kind).map((r) => [r.region.slug, regionLabel(r.question.text)]));
+const all = loadRegions(kind);
+const regions = Object.fromEntries(all.map((r) => [r.region.slug, regionLabel(r.question.text)]));
+// 지역마다 물은 질문과 화면에 있는 이름. 주소에 적힌 이름이 자료에 있는지 볼 때 쓴다
+const sources = Object.fromEntries(all.map((r) => [r.region.slug, { question: r.question.slug, names: [...new Set(r.names.map((n) => n.name))] }]));
 const lists = [
   { id: 'ask', title: '전화로 물어볼 다섯 가지', items: list.questions, ordered: true },
   { id: 'day', title: list.dayTitle, items: list.onTheDay, ordered: false },
@@ -26,6 +29,8 @@ const lists = [
     <h1>{KINDS[kind].choice} 전 확인 목록</h1>
     <p class="intro">전화하면서 하나씩 체크하세요. 후보를 둘 이상 담으면 나란히 놓고 볼 수 있어요. 체크는 이 기기에만 저장돼요.</p>
     <p id="storage" class="notice" role="status" hidden>이 브라우저에서는 체크를 저장할 수 없어요. 화면을 닫으면 사라지니 공유하거나 일정에 담아 두세요.</p>
+    <p id="no-region" class="notice" role="status" hidden>주소에 적힌 지역은 {KINDS[kind].noun} 자료에 없어요. 주소가 잘못됐거나 아직 다루지 않는 지역이에요. <a href={to(`/#${kind}`)}>지역 고르기</a></p>
+    <p id="no-place" class="notice" role="status" hidden></p>
 
     <section class="who" aria-labelledby="who">
       <h2 id="who" tabindex="-1">담은 후보</h2>
@@ -38,6 +43,7 @@ const lists = [
           <button class="button solid" type="submit">담기</button>
         </div>
       </form>
+      <p class="from">지역 화면의 이름은 GenRank.com의 <a href={categoryUrl(all[0].question.slug)} rel="noopener">반려동물 {KINDS[kind].short} 분야</a>에 있는 지역 질문 {all.length}개에 AI가 답하면서 부른 것이에요.</p>
     </section>
 
     <div class="lists">
@@ -88,6 +94,7 @@ const lists = [
       <p class="small soft">일정 파일을 열면 달력에 그날 일정이 생기고, 설명에 이 목록이 들어 있어요.</p>
     </section>
     <p class="back"><a id="back" href={to(`/#${kind}`)}>지역 고르기</a></p>
+    <script type="application/json" id="sources" set:html={JSON.stringify(sources).replaceAll('<', '\\u003c')} />
     <noscript><p class="notice">체크 저장, 공유, 일정 파일은 자바스크립트를 켜야 쓸 수 있어요. 목록은 그대로 읽을 수 있어요.</p></noscript>
   </div>
 </Base>
@@ -95,7 +102,7 @@ const lists = [
 <script>
   import { CHECKLISTS, checklistText } from '../../lib/checklist.ts';
   import type { Kind } from '../../lib/data.ts';
-  import { to } from '../../lib/url.ts';
+  import { questionUrl, to } from '../../lib/url.ts';
   import { isDate, makeIcs } from '../../lib/ics.ts';
   import { candidateLabels, candidatesFrom, candidatesTo, openStore, same, type Candidate } from '../../lib/picks.ts';
 
@@ -116,6 +123,8 @@ const lists = [
   }));
   const regions: Record<string, string> = JSON.parse(root.dataset.regions!);
   const regionName = (slug: string) => (Object.hasOwn(regions, slug) ? regions[slug] : '');
+  const sources: Record<string, { question: string; names: string[] }> = JSON.parse($('sources').textContent!);
+  const known = (c: Candidate) => Object.hasOwn(sources, c.region) && sources[c.region].names.includes(c.name);
   const params = new URLSearchParams(location.search);
   const store = openStore(kind, () => localStorage);
   const unnamed: Candidate = { name: '', region: '' };
@@ -140,8 +149,13 @@ const lists = [
     });
   };
 
+  $('no-region').hidden = !params.getAll('region').some((r) => r && !regionName(r));
+
   const draw = () => {
     const list = all();
+    const lost = guests.filter((g) => regionName(g.region) && !known(g)).map((g) => `${g.name}(${regionName(g.region)})`);
+    $('no-place').hidden = lost.length === 0;
+    $('no-place').textContent = lost.length ? `지역 화면에 없는 이름이에요: ${lost.join(', ')}. 주소가 잘못됐거나 자료가 바뀌었을 수 있으니 이름을 확인하세요.` : '';
     $('nobody').hidden = list.length > 0;
     $('who').textContent = list.length ? `${words.who} ${list.length}곳` : '담은 후보';
     const labels = candidateLabels(list, regionName);
@@ -151,6 +165,13 @@ const lists = [
       const title = make('b', c.name);
       about.append(title, make('span', '', 'progress'));
       if (regionName(c.region)) about.append(make('span', regionName(c.region)));
+      if (known(c)) {
+        const link = make('a', 'GenRank에서 질문 보기');
+        link.href = questionUrl(sources[c.region].question);
+        link.rel = 'noopener';
+        link.append(make('span', `: ${regionName(c.region)}`, 'sr'));
+        about.append(link);
+      }
       const acts = make('div', '', 'acts');
       const act = (text: string, run: () => void) => {
         const button = make('button', text);
@@ -290,6 +311,9 @@ const lists = [
   #candidates :global(li) { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .55rem; border-bottom: 1.5px solid #e58f9e; }
   #candidates :global(b) { display: block; line-height: 1.4; }
   #candidates :global(div span) { font-size: .92rem; }
+  #candidates :global(div a) { display: block; width: fit-content; padding-block: .3rem; font-size: .92rem; }
+  .from { font-size: .9rem; }
+  .from a, #candidates :global(div a) { color: var(--strap-deep); }
   #candidates :global(.acts) { display: flex; flex: none; gap: .6rem; }
   #candidates :global(.progress + span::before) { content: ', '; }
   #candidates :global(button) { flex: none; min-height: 44px; padding: 0 .3rem; background: none; border: 0; color: var(--strap-deep); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }

@@ -1,10 +1,11 @@
 ---
 // 접힌 카드에는 이름, 동, 요약 한 줄, 담기 단추만 둔다. 부분 일치의 등록 이름은 다른 곳일 수 있다는 표시라서 접혀 있어도 보인다.
 import { KINDS, type Kind, type Name, type Place } from '../lib/data.ts';
+import { questionUrl } from '../lib/url.ts';
 import { cardSummary, checklistUrl, cleanQuote, formatDistance, formatPhone, licensed, localityText, mapUrl, placeQuote, sameName, serviceName } from '../lib/view.ts';
 
-interface Props { kind: Kind; place: Place; names: Name[]; region: string; area: string; services: Record<string, string>; asOf: string }
-const { kind, place, names, region, area, services, asOf } = Astro.props;
+interface Props { kind: Kind; place: Place; names: Name[]; region: string; area: string; services: Record<string, string>; asOf: string; question: string }
+const { kind, place, names, region, area, services, asOf, question } = Astro.props;
 const r = place.record!;
 const partial = place.match_level === 'partial';
 const quote = placeQuote(place, names);
@@ -31,7 +32,7 @@ const [when, rest] = cardSummary(place, kind, total);
       {place.also_registered.map((k) => <div><dt>다른 등록</dt><dd>{KINDS[k].also}</dd></div>)}
       {since && <div><dt>등록한 때</dt><dd>{since}</dd></div>}
       <div><dt>동물병원</dt><dd>{r.nearest_vet ? <>{r.nearest_vet.name}, {formatDistance(r.nearest_vet.distance_m)}</> : '등록 기록에 좌표가 없어 거리를 재지 못했어요'}</dd></div>
-      <div><dt>부른 AI</dt><dd>{total}곳 중 {place.services.length}곳: {place.services.map((s) => serviceName(s, services)).join(', ')}. 4주 동안 {place.mentions_4w}번</dd></div>
+      <div><dt>부른 AI</dt><dd>{total}곳 중 {place.services.length}곳: {place.services.map((s) => serviceName(s, services)).join(', ')}. 4주 동안 {place.mentions_4w}번 <a class="tel" href={questionUrl(question)} rel="noopener">GenRank에서 이 질문 보기</a></dd></div>
       {r.phone && <div><dt>전화</dt><dd><a class="tel" href={`tel:${r.phone.replace(/\D/g, '')}`}>{formatPhone(r.phone)}</a></dd></div>}
     </dl>
     {quote && (

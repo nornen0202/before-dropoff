@@ -86,7 +86,7 @@ const PROVINCES: Record<string, string> = {
   부산광역시: '부산', 울산광역시: '울산', 경상남도: '경남', 제주특별자치도: '제주',
 };
 
-export interface RegionLink { slug: string; label: string; open: number }
+export interface RegionLink { slug: string; label: string; open: number; question: string }
 
 /** 홈의 지역 목록. 시·도로 묶고, 광역시 전체를 그 안의 지역 앞에 둔다. 나머지는 가나다순. */
 export function byProvince(regions: Region[]): { name: string; regions: RegionLink[] }[] {
@@ -102,7 +102,7 @@ export function byProvince(regions: Region[]): { name: string; regions: RegionLi
     regions: list
       .map((r) => ({ r, whole: r.region.address_prefixes[0] === province, label: regionLabel(r.question.text) }))
       .sort((a, b) => Number(b.whole) - Number(a.whole) || a.label.localeCompare(b.label, 'ko'))
-      .map(({ r, whole, label }) => ({ slug: r.region.slug, label: whole && list.length > 1 ? `${label} 전체` : label, open: r.place_counts.registered_open })),
+      .map(({ r, whole, label }) => ({ slug: r.region.slug, label: whole && list.length > 1 ? `${label} 전체` : label, open: r.place_counts.registered_open, question: r.question.slug })),
   }));
 }
 

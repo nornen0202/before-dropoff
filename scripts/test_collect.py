@@ -6,6 +6,7 @@ import contextlib
 import copy
 import io
 import json
+import re
 import tempfile
 import threading
 import unittest
@@ -385,6 +386,28 @@ class CollectTest(Server):
         with mock.patch.object(col.os, "replace", side_effect=OSError("끊김")), self.assertRaises(OSError):
             self.sunday(requests[1])
         self.assertEqual(col.have_results(self.root, self.NEW), set())
+
+
+class Readme(unittest.TestCase):
+    """공개 README의 "쓴 GenRank API v2 경로" 표. 저장소에서는 public/에, 공개 묶음에서는 맨 위에 있다."""
+
+    def test_paths_in_the_table_are_the_ones_called(self):
+        root = Path(__file__).resolve().parents[1]
+        text = next(f for f in (root / "public/README.md", root / "README.md") if f.exists()).read_text(encoding="utf-8")
+        part = text.partition("### 쓴 GenRank API v2 경로")[2]
+        self.assertIn(f"`{col.API_BASE}`", part)
+        paths = re.findall(r"^\| `(/[^`]*)` \|", part, re.M)
+        self.assertEqual(paths, ["/runs", "/regions", "/questions/results", "/methodology"])
+        code = Path(col.__file__).read_text(encoding="utf-8")
+        for path in paths:
+            self.assertIn(path, code)
+        asked = [r for f in ("2026-12-27-new-week.json", "2026-12-28-grooming-rest.json") for r in json.loads((root / "research/requests" / f).read_text(encoding="utf-8"))]
+        self.assertLessEqual({r["path"] for r in asked}, set(paths))
+        # 화면의 지역 질문은 모두 이 목록으로 받은 것이다
+        slugs = {s for r in asked if "slugs" in r["params"] for s in r["params"]["slugs"].split(",")}
+        shown = {json.loads(f.read_text(encoding="utf-8"))["question"]["slug"] for k in ("boarding", "grooming")
+                 for f in (root / f"data/derived/pets-{k}").glob("*.json") if f.name != "index.json"}
+        self.assertEqual(shown, slugs)
 
 
 if __name__ == "__main__":
