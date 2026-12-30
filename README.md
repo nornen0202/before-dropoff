@@ -207,8 +207,8 @@ REBUILD=1 python -m unittest pipeline.tests.test_rebuild -v
 ## AI를 어디에 썼나
 
 - **자료.** 이 사이트가 다루는 이름은 생성형 AI 6곳의 답에서 나온 것입니다. GenRank가 묻고 모은 답을 썼고, 이 저장소가 AI에 묻지는 않습니다.
-- **만들기.** 코드, 시험, 화면 문구, 이 문서는 Anthropic의 Claude(Claude Code)로 썼습니다.
-- **판정.** 정확도 표본과 폐업·말소의 위치 판정, `overrides.tsv`의 고침도 Claude가 AI 답과 등록 기록을 하나씩 견줘 했습니다. 사람이 따로 검수하지는 않았습니다.
+- **만들기.** 코드, 시험, 화면 문구, 이 문서는 대부분 Anthropic의 Claude(Claude Code)로 썼습니다. 12월 30일에 더한 이름 잇기 규칙은 OpenAI의 Codex로 만들었고, 지점 이름이 다르면 잇지 않는 규칙도 Codex가 낸 안을 Claude가 고쳐 넣었습니다. 공개한 코드와 자료는 Google의 Gemini로 한 번 훑었습니다.
+- **판정.** 정확도 표본과 폐업·말소의 위치 판정, `overrides.tsv`의 고침도 Claude가 AI 답과 등록 기록을 하나씩 견줘 했습니다. 새 규칙을 만든 지역에서 새로 이은 이름 20개는 Codex가 판정했습니다. 사람이 따로 검수하지는 않았습니다.
 - **화면.** 사이트는 AI를 부르지 않습니다. 이름 잇기는 규칙으로 하며 언어 모델을 쓰지 않습니다.
 
 ## 폴더
