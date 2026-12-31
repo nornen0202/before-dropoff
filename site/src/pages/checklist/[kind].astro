@@ -3,16 +3,16 @@ import { SITE } from '../../../site.config.ts';
 import KindTabs from '../../components/KindTabs.astro';
 import Base from '../../layouts/Base.astro';
 import { CHECKLISTS } from '../../lib/checklist.ts';
-import { KIND_LIST, KINDS, loadRegions, type Kind } from '../../lib/data.ts';
+import { SHOWN, KINDS, loadRegions, type Kind } from '../../lib/data.ts';
 import { categoryUrl, to } from '../../lib/url.ts';
 import { regionLabel, spanLabel } from '../../lib/view.ts';
 
-export const getStaticPaths = () => KIND_LIST.map((kind) => ({ params: { kind: KINDS[kind].slug }, props: { kind } }));
+export const getStaticPaths = () => SHOWN.map((kind) => ({ params: { kind: KINDS[kind].slug }, props: { kind } }));
 
 interface Props { kind: Kind }
 const { kind } = Astro.props;
 const list = CHECKLISTS[kind];
-const tabs = KIND_LIST.map((k) => ({ kind: k, href: to(`/checklist/${KINDS[k].slug}/`) }));
+const tabs = SHOWN.map((k) => ({ kind: k, href: to(`/checklist/${KINDS[k].slug}/`) }));
 
 const all = loadRegions(kind);
 const regions = Object.fromEntries(all.map((r) => [r.region.slug, regionLabel(r.question.text)]));
@@ -25,17 +25,17 @@ const lists = [
 ---
 <Base kind={kind} title={`${list.title} | ${SITE.name}`} description={list.description} image={`/og/checklist-${KINDS[kind].slug}.png`} imageAlt={`${KINDS[kind].choice} 전 확인 목록: 전화로 물어볼 다섯 가지`}>
   <div class="wrap page" data-kind={kind} data-regions={JSON.stringify(regions)} id="checklist">
-    <KindTabs links={tabs} now={kind} />
+    {tabs.length > 1 && <KindTabs links={tabs} now={kind} />}
     <h1>{KINDS[kind].choice} 전 확인 목록</h1>
     <p class="intro">전화하면서 하나씩 체크하세요. 후보를 둘 이상 담으면 나란히 놓고 볼 수 있어요. 체크는 이 기기에만 저장돼요.</p>
     <noscript><p class="notice">후보 담기, 체크 저장, 공유, 일정 파일은 자바스크립트를 켜야 쓸 수 있어요. 목록은 그대로 읽을 수 있어요.</p></noscript>
     <p id="storage" class="notice" role="status" hidden>이 브라우저에서는 체크를 저장할 수 없어요. 화면을 닫으면 사라지니 공유하거나 일정에 담아 두세요.</p>
-    <p id="no-region" class="notice" role="status" hidden>주소에 적힌 지역은 {KINDS[kind].noun} 자료에 없어요. 주소가 잘못됐거나 아직 다루지 않는 지역이에요. <a href={to(`/#${kind}`)}>지역 고르기</a></p>
+    <p id="no-region" class="notice" role="status" hidden>주소에 적힌 지역은 {KINDS[kind].noun} 자료에 없어요. 주소가 잘못됐거나 아직 다루지 않는 지역이에요. <a href={to(`/${kind}/`)}>지역 고르기</a></p>
     <p id="no-place" class="notice" role="status" hidden></p>
 
     <section class="who" aria-labelledby="who">
       <h2 id="who" tabindex="-1">담은 후보</h2>
-      <p id="nobody">아직 담은 후보가 없어요. <a href={to(`/#${kind}`)}>지역 화면</a>에서 담거나 아래에 이름을 적으세요. 이름 없이 체크해도 돼요.</p>
+      <p id="nobody">아직 담은 후보가 없어요. <a href={to(`/${kind}/`)}>지역 화면</a>에서 담거나 아래에 이름을 적으세요. 이름 없이 체크해도 돼요.</p>
       <ul id="candidates"></ul>
       <form id="add">
         <label for="place">다른 곳 이름 적기</label>
@@ -94,7 +94,7 @@ const lists = [
       </div>
       <p class="small soft">일정 파일을 열면 달력에 그날 일정이 생기고, 설명에 이 목록이 들어 있어요.</p>
     </section>
-    <p class="back"><a id="back" href={to(`/#${kind}`)}>지역 고르기</a></p>
+    <p class="back"><a id="back" href={to(`/${kind}/`)}>지역 고르기</a></p>
     <script type="application/json" id="sources" set:html={JSON.stringify(sources).replaceAll('<', '\\u003c')} />
   </div>
 </Base>
@@ -324,7 +324,7 @@ const lists = [
   .add-row .button { flex: none; }
   .cells { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: .5rem; margin-top: .6rem; }
   .cells :global(.cell) { display: flex; align-items: center; gap: .55rem; min-height: 48px; padding: .35rem .6rem; background: var(--paper); border-radius: 10px; font-size: .93rem; font-weight: 700; line-height: 1.3; cursor: pointer; }
-  .cells :global(.cell:has(:checked)) { background: #cfe3d9; }
+  .cells :global(.cell:has(:checked)) { background: #cfe0ec; }
   .cells :global(input) { flex: none; }
   .lists { display: grid; gap: 44px; margin-top: 44px; }
   .items { margin-top: .8rem; }

@@ -1,23 +1,25 @@
-@font-face { font-family: 'Do Hyeon'; src: url('../assets/fonts/do-hyeon-korean-400.woff2') format('woff2'); font-display: swap; }
-@font-face { font-family: 'Do Hyeon'; src: url('../assets/fonts/do-hyeon-latin-400.woff2') format('woff2'); font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+2010-2027; }
+@font-face { font-family: 'Jua'; src: url('../assets/fonts/jua-korean-400.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Jua'; src: url('../assets/fonts/jua-latin-400.woff2') format('woff2'); font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+2010-2027; }
 @font-face { font-family: 'IBM Plex Sans KR'; font-weight: 400; src: url('../assets/fonts/ibm-plex-sans-kr-korean-400.woff2') format('woff2'); font-display: swap; }
 @font-face { font-family: 'IBM Plex Sans KR'; font-weight: 400; src: url('../assets/fonts/ibm-plex-sans-kr-latin-400.woff2') format('woff2'); font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+2010-2027; }
 @font-face { font-family: 'IBM Plex Sans KR'; font-weight: 700; src: url('../assets/fonts/ibm-plex-sans-kr-korean-700.woff2') format('woff2'); font-display: swap; }
 @font-face { font-family: 'IBM Plex Sans KR'; font-weight: 700; src: url('../assets/fonts/ibm-plex-sans-kr-latin-700.woff2') format('woff2'); font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+2010-2027; }
 
 :root {
-  --strap: #0f5b4a;        /* 목줄 초록 */
-  --strap-deep: #0a4035;
-  --ink: #12302a;          /* 글자 */
-  --ink-soft: #45605a;     /* 보조 글자, 바탕 위 5:1 이상 */
-  --tongue: #ffb9c4;       /* 혀 분홍: 이름표 */
-  --tongue-soft: #ffe3e8;
-  --floor: #e9f1ec;        /* 바탕 */
-  --line: #bcd0c7;
-  --slack: #c3d3cb;        /* 목줄의 남는 칸 */
+  --strap: #0b5c8a;        /* 6mm 덧빗의 파랑: 단추와 링크 */
+  --strap-deep: #17302e;
+  --ink: #17302e;          /* 글자 */
+  --ink-soft: #45605d;     /* 보조 글자, 바탕 위 5:1 이상 */
+  --tongue: #efc793;       /* 털색: 이름표 */
+  --tongue-soft: #ffe08a;  /* 알림과 눌린 곳 */
+  --floor: #eaf1f0;        /* 바탕 */
+  --line: #b7c9c7;
+  --slack: #bccccb;        /* 목줄의 남는 칸 */
   --paper: #fff;
+  --stage: #cfe0de;        /* 미용대 뒤 벽 */
+  --table: #54716e;        /* 미용대 */
 
-  --display: 'Do Hyeon', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --display: 'Jua', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   --body: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
   --edge: clamp(18px, 5vw, 40px);
 }
@@ -25,6 +27,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 64px; }
 body {
+  display: flex; flex-direction: column; min-height: 100svh;
   margin: 0;
   background: var(--floor);
   color: var(--ink);
@@ -36,7 +39,7 @@ body {
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 h1, h2, h3, h4 { font-family: var(--display); font-weight: 400; line-height: 1.22; text-wrap: balance; }
-h1 { font-size: clamp(2.35rem, 1.5rem + 3.9vw, 4rem); letter-spacing: -.01em; }
+h1 { font-size: clamp(2.35rem, 1.5rem + 3.9vw, 4rem); }
 h2 { font-size: clamp(1.6rem, 1.3rem + 1.3vw, 2.15rem); }
 p { text-wrap: pretty; }
 a { color: var(--strap); text-underline-offset: .2em; text-decoration-thickness: 1px; }

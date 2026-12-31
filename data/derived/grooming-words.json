@@ -1,0 +1,2073 @@
+{
+ "schema": 1,
+ "weeks": [
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20",
+  "2026-12-27"
+ ],
+ "answers": 1175,
+ "named": 714,
+ "by_rule": 13,
+ "with_length": 10,
+ "length_answers": 10,
+ "part_lengths": 3,
+ "lengths": [
+  {
+   "mm": 3.0,
+   "answers": 3,
+   "over": 1
+  },
+  {
+   "mm": 5.0,
+   "answers": 2,
+   "over": 0
+  },
+  {
+   "mm": 6.0,
+   "answers": 4,
+   "over": 0
+  },
+  {
+   "mm": 20.0,
+   "answers": 1,
+   "over": 0
+  }
+ ],
+ "styles": [
+  {
+   "key": "sporting",
+   "name": "스포팅",
+   "rule": "스포팅",
+   "also": "",
+   "answers": 214,
+   "by_rule": 3,
+   "with_length": 3
+  },
+  {
+   "key": "clipping",
+   "name": "클리핑",
+   "rule": "클리핑",
+   "also": "",
+   "answers": 205,
+   "by_rule": 2,
+   "with_length": 1
+  },
+  {
+   "key": "shave",
+   "name": "전체 밀기",
+   "rule": "빡빡이·전체 밀기",
+   "also": "빡빡이",
+   "answers": 70,
+   "by_rule": 2,
+   "with_length": 1
+  },
+  {
+   "key": "bear",
+   "name": "곰돌이컷",
+   "rule": "곰돌이컷·테디베어컷",
+   "also": "테디베어컷",
+   "answers": 83,
+   "by_rule": 0,
+   "with_length": 1
+  },
+  {
+   "key": "scissor",
+   "name": "가위컷",
+   "rule": "가위컷",
+   "also": "",
+   "answers": 685,
+   "by_rule": 0,
+   "with_length": 0
+  }
+ ],
+ "removed": [
+  {
+   "week": "2026-12-20",
+   "region": "gangneung",
+   "length": "5mm",
+   "near": [
+    "클리핑"
+   ],
+   "text": "기계 미용은 5mm 기본, 짧은 클리핑·올빡은 지양",
+   "why": "5mm는 기계 미용의 기본 길이이고, 클리핑은 피한다고 적은 말이에요"
+  },
+  {
+   "week": "2026-12-20",
+   "region": "gangneung",
+   "length": "5mm",
+   "near": [
+    "빡빡이·전체 밀기"
+   ],
+   "text": "5mm 기본, 올빡 지양",
+   "why": "5mm는 기본 길이이고, 올빡(전체 밀기)은 피한다고 적은 말이에요"
+  }
+ ],
+ "added": [
+  {
+   "week": "2026-12-27",
+   "region": "gg-gimpo",
+   "length": "6mm",
+   "near": [
+    "곰돌이컷·테디베어컷"
+   ],
+   "text": "6mm 스포팅·테디베어컷 사례",
+   "why": "6mm가 스포팅과 테디베어컷을 나란히 꾸미는 말이에요"
+  }
+ ],
+ "limits": [
+  {
+   "week": "2026-12-06",
+   "region": "gg-siheung",
+   "length": "3mm",
+   "near": [
+    "스포팅"
+   ],
+   "text": "스포팅 기장 추가(3mm 초과 등)",
+   "why": "남긴 길이가 아니라, 3mm보다 길게 남기면 값이 더 붙는다는 뜻으로 읽었어요"
+  }
+ ],
+ "quotes": [
+  {
+   "word": "기본",
+   "region": "cheongju",
+   "question": "services-pets-grooming--cheongju",
+   "service": "anthropic/claude-haiku-5.5",
+   "weeks": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "mm": 6.0,
+   "text": "6mm 미용을 기본으로 권장",
+   "note": "",
+   "style": "",
+   "over": false,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "기본",
+   "region": "gangneung",
+   "question": "services-pets-grooming--gangneung",
+   "service": "serpapi/google-ai-overview",
+   "weeks": [
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "mm": 5.0,
+   "text": "기계 미용은 5mm 기본",
+   "note": "",
+   "style": "",
+   "over": false,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "스포팅",
+   "region": "gg-suwon",
+   "question": "services-pets-grooming--gg-suwon",
+   "service": "google/gemini-3.5-flash-lite",
+   "weeks": [
+    "2026-12-20"
+   ],
+   "mm": 6.0,
+   "text": "6mm 스포팅",
+   "note": "예약할 때 남길 말의 예로 적혀 있어요",
+   "style": "sporting",
+   "over": false,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "스포팅",
+   "region": "gg-gimpo",
+   "question": "services-pets-grooming--gg-gimpo",
+   "service": "serpapi/google-ai-overview",
+   "weeks": [
+    "2026-12-27"
+   ],
+   "mm": 6.0,
+   "text": "6mm 스포팅·테디베어컷 사례",
+   "note": "",
+   "style": "sporting",
+   "over": false,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "스포팅",
+   "region": "gg-siheung",
+   "question": "services-pets-grooming--gg-siheung",
+   "service": "serpapi/google-ai-overview",
+   "weeks": [
+    "2026-12-06"
+   ],
+   "mm": 3.0,
+   "text": "스포팅 기장 추가(3mm 초과 등)",
+   "note": "3mm보다 길게 남기면 값이 더 붙는다는 뜻으로 읽었어요",
+   "style": "sporting",
+   "over": true,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "전체 미용",
+   "region": "busan-haeundae",
+   "question": "services-pets-grooming--busan-haeundae",
+   "service": "openai/gpt-6-luna",
+   "weeks": [
+    "2026-12-27"
+   ],
+   "mm": 3.0,
+   "text": "소형견 3mm 전체미용은 3만5천 원부터",
+   "note": "",
+   "style": "",
+   "over": false,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "전체 미용",
+   "region": "gg-gimpo",
+   "question": "services-pets-grooming--gg-gimpo",
+   "service": "serpapi/google-ai-overview",
+   "weeks": [
+    "2026-12-27"
+   ],
+   "mm": 3.0,
+   "text": "전체클리핑 3mm 50,000원, 스포팅 80,000원, 전체 가위컷 90,000원",
+   "note": "4kg 미만일 때",
+   "style": "clipping",
+   "over": false,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "그 밖",
+   "region": "incheon-bupyeong",
+   "question": "services-pets-grooming--incheon-bupyeong",
+   "service": "serpapi/google-ai-overview",
+   "weeks": [
+    "2026-12-13"
+   ],
+   "mm": 3.0,
+   "text": "3mm 미용 후기",
+   "note": "",
+   "style": "",
+   "over": false,
+   "parts": [
+    "body"
+   ]
+  },
+  {
+   "word": "그 밖",
+   "region": "seoul-yangcheon",
+   "question": "services-pets-grooming--seoul-yangcheon",
+   "service": "serpapi/google-ai-overview",
+   "weeks": [
+    "2026-12-13"
+   ],
+   "mm": 20.0,
+   "text": "몸·다리 2cm 및 얼굴 컷 5만 5천 원 수준(스포팅 별도)",
+   "note": "약 3.85kg일 때",
+   "style": "",
+   "over": false,
+   "parts": [
+    "body",
+    "legs"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "slug": "asan",
+   "question": {
+    "slug": "services-pets-grooming--asan",
+    "text": "아산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "스포팅",
+     "answers": 2
+    },
+    {
+     "name": "하이바",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "busan",
+   "question": {
+    "slug": "services-pets-grooming--busan",
+    "text": "부산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 12,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 4
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "busan-haeundae",
+   "question": {
+    "slug": "services-pets-grooming--busan-haeundae",
+    "text": "해운대 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 19,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 19
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 4
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "클리핑",
+     "answers": 2
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 1
+    },
+    {
+     "name": "알머리컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "busan-seomyeon",
+   "question": {
+    "slug": "services-pets-grooming--busan-seomyeon",
+    "text": "서면 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 15
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "changwon",
+   "question": {
+    "slug": "services-pets-grooming--changwon",
+    "text": "창원 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 16
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "물개컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "cheonan",
+   "question": {
+    "slug": "services-pets-grooming--cheonan",
+    "text": "천안 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 2
+    },
+    {
+     "name": "하이바",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "cheongju",
+   "question": {
+    "slug": "services-pets-grooming--cheongju",
+    "text": "청주 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "물개컷",
+     "answers": 2
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 1
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "chuncheon",
+   "question": {
+    "slug": "services-pets-grooming--chuncheon",
+    "text": "춘천 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 14,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "클리핑",
+     "answers": 6
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 4
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "daegu",
+   "question": {
+    "slug": "services-pets-grooming--daegu",
+    "text": "대구 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 11,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 11
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "daegu-suseong",
+   "question": {
+    "slug": "services-pets-grooming--daegu-suseong",
+    "text": "수성구 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 2
+    },
+    {
+     "name": "물개컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "daejeon",
+   "question": {
+    "slug": "services-pets-grooming--daejeon",
+    "text": "대전 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "클리핑",
+     "answers": 6
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 3
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 1
+    },
+    {
+     "name": "알머리컷",
+     "answers": 1
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gangneung",
+   "question": {
+    "slug": "services-pets-grooming--gangneung",
+    "text": "강릉 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "클리핑",
+     "answers": 7
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 3
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "스포팅",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-ansan",
+   "question": {
+    "slug": "services-pets-grooming--gg-ansan",
+    "text": "안산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 18,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 18
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "물개컷",
+     "answers": 2
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-bucheon",
+   "question": {
+    "slug": "services-pets-grooming--gg-bucheon",
+    "text": "부천 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 17,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 17
+    },
+    {
+     "name": "스포팅",
+     "answers": 7
+    },
+    {
+     "name": "클리핑",
+     "answers": 7
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 2
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-bundang",
+   "question": {
+    "slug": "services-pets-grooming--gg-bundang",
+    "text": "분당 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 15
+    },
+    {
+     "name": "스포팅",
+     "answers": 7
+    },
+    {
+     "name": "클리핑",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-dongtan",
+   "question": {
+    "slug": "services-pets-grooming--gg-dongtan",
+    "text": "동탄 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "스포팅",
+     "answers": 8
+    },
+    {
+     "name": "클리핑",
+     "answers": 6
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "gg-gimpo",
+   "question": {
+    "slug": "services-pets-grooming--gg-gimpo",
+    "text": "김포 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 16
+    },
+    {
+     "name": "스포팅",
+     "answers": 6
+    },
+    {
+     "name": "클리핑",
+     "answers": 6
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 3
+    },
+    {
+     "name": "베이비컷",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-guri",
+   "question": {
+    "slug": "services-pets-grooming--gg-guri",
+    "text": "구리 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 15
+    },
+    {
+     "name": "클리핑",
+     "answers": 6
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 4
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-hanam",
+   "question": {
+    "slug": "services-pets-grooming--gg-hanam",
+    "text": "하남 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 12,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-ilsan",
+   "question": {
+    "slug": "services-pets-grooming--gg-ilsan",
+    "text": "일산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 16
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "베이비컷",
+     "answers": 2
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-namyangju",
+   "question": {
+    "slug": "services-pets-grooming--gg-namyangju",
+    "text": "다산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 20,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 18
+    },
+    {
+     "name": "클리핑",
+     "answers": 7
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 1
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    },
+    {
+     "name": "알머리컷",
+     "answers": 1
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-paju",
+   "question": {
+    "slug": "services-pets-grooming--gg-paju",
+    "text": "파주 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "스포팅",
+     "answers": 8
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-pyeongtaek",
+   "question": {
+    "slug": "services-pets-grooming--gg-pyeongtaek",
+    "text": "평택 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 14,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "스포팅",
+     "answers": 7
+    },
+    {
+     "name": "클리핑",
+     "answers": 2
+    },
+    {
+     "name": "물개컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-siheung",
+   "question": {
+    "slug": "services-pets-grooming--gg-siheung",
+    "text": "시흥 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 17,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 15
+    },
+    {
+     "name": "클리핑",
+     "answers": 7
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "gg-suwon",
+   "question": {
+    "slug": "services-pets-grooming--gg-suwon",
+    "text": "수원 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 16
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 2
+    },
+    {
+     "name": "클리핑",
+     "answers": 2
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gg-uijeongbu",
+   "question": {
+    "slug": "services-pets-grooming--gg-uijeongbu",
+    "text": "의정부 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 18,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 18
+    },
+    {
+     "name": "클리핑",
+     "answers": 7
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "gg-yongin",
+   "question": {
+    "slug": "services-pets-grooming--gg-yongin",
+    "text": "용인 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "물개컷",
+     "answers": 2
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 1
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    },
+    {
+     "name": "알머리컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gimhae",
+   "question": {
+    "slug": "services-pets-grooming--gimhae",
+    "text": "김해 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 11,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 11
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 2
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "썸머컷",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gumi",
+   "question": {
+    "slug": "services-pets-grooming--gumi",
+    "text": "구미 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 14,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 4
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "gwangju",
+   "question": {
+    "slug": "services-pets-grooming--gwangju",
+    "text": "광주 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 10
+    },
+    {
+     "name": "스포팅",
+     "answers": 6
+    },
+    {
+     "name": "브로콜리컷",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "iksan",
+   "question": {
+    "slug": "services-pets-grooming--iksan",
+    "text": "익산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "클리핑",
+     "answers": 6
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "incheon",
+   "question": {
+    "slug": "services-pets-grooming--incheon",
+    "text": "인천 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [
+    "1cm"
+   ],
+   "part_length_answers": 3,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 15
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "스포팅",
+     "answers": 2
+    },
+    {
+     "name": "클리핑",
+     "answers": 2
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "incheon-bupyeong",
+   "question": {
+    "slug": "services-pets-grooming--incheon-bupyeong",
+    "text": "부평 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "incheon-songdo",
+   "question": {
+    "slug": "services-pets-grooming--incheon-songdo",
+    "text": "송도 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 14,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "jeju",
+   "question": {
+    "slug": "services-pets-grooming--jeju",
+    "text": "제주 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 12,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 3
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "jeonju",
+   "question": {
+    "slug": "services-pets-grooming--jeonju",
+    "text": "전주 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 4
+    },
+    {
+     "name": "물개컷",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "jinju",
+   "question": {
+    "slug": "services-pets-grooming--jinju",
+    "text": "진주 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 15
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "썸머컷",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "mokpo",
+   "question": {
+    "slug": "services-pets-grooming--mokpo",
+    "text": "목포 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 14,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "스포팅",
+     "answers": 7
+    },
+    {
+     "name": "클리핑",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "pohang",
+   "question": {
+    "slug": "services-pets-grooming--pohang",
+    "text": "포항 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "sejong",
+   "question": {
+    "slug": "services-pets-grooming--sejong",
+    "text": "세종 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 9,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 8
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "스포팅",
+     "answers": 2
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "seoul-gangnam",
+   "question": {
+    "slug": "services-pets-grooming--seoul-gangnam",
+    "text": "강남 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 17,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 17
+    },
+    {
+     "name": "스포팅",
+     "answers": 6
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "seoul-gwanak",
+   "question": {
+    "slug": "services-pets-grooming--seoul-gwanak",
+    "text": "신림 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 16
+    },
+    {
+     "name": "클리핑",
+     "answers": 6
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "스포팅",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "seoul-nowon",
+   "question": {
+    "slug": "services-pets-grooming--seoul-nowon",
+    "text": "노원 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 13
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 3
+    },
+    {
+     "name": "물개컷",
+     "answers": 3
+    },
+    {
+     "name": "스포팅",
+     "answers": 3
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "seoul-yangcheon",
+   "question": {
+    "slug": "services-pets-grooming--seoul-yangcheon",
+    "text": "목동 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 16,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 16
+    },
+    {
+     "name": "스포팅",
+     "answers": 6
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 3
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "물개컷",
+     "answers": 1
+    },
+    {
+     "name": "베이비컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "suncheon",
+   "question": {
+    "slug": "services-pets-grooming--suncheon",
+    "text": "순천 애견미용 추천해 줘"
+   },
+   "answers": 23,
+   "named": 14,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "클리핑",
+     "answers": 7
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 4
+    },
+    {
+     "name": "스포팅",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 1
+    },
+    {
+     "name": "하이바",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "ulsan",
+   "question": {
+    "slug": "services-pets-grooming--ulsan",
+    "text": "울산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 14,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 5
+    },
+    {
+     "name": "귀툭튀",
+     "answers": 4
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "클리핑",
+     "answers": 4
+    },
+    {
+     "name": "하이바",
+     "answers": 4
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "wonju",
+   "question": {
+    "slug": "services-pets-grooming--wonju",
+    "text": "원주 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 13,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "스포팅",
+     "answers": 2
+    },
+    {
+     "name": "클리핑",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "알머리컷",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "yangsan",
+   "question": {
+    "slug": "services-pets-grooming--yangsan",
+    "text": "양산 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 15,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 14
+    },
+    {
+     "name": "스포팅",
+     "answers": 5
+    },
+    {
+     "name": "빡빡이·전체 밀기",
+     "answers": 2
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 1
+    },
+    {
+     "name": "클리핑",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "yeosu",
+   "question": {
+    "slug": "services-pets-grooming--yeosu",
+    "text": "여수 애견미용 추천해 줘"
+   },
+   "answers": 24,
+   "named": 12,
+   "part_lengths": [],
+   "part_length_answers": 0,
+   "styles": [
+    {
+     "name": "가위컷",
+     "answers": 12
+    },
+    {
+     "name": "클리핑",
+     "answers": 5
+    },
+    {
+     "name": "스포팅",
+     "answers": 4
+    },
+    {
+     "name": "곰돌이컷·테디베어컷",
+     "answers": 2
+    },
+    {
+     "name": "물개컷",
+     "answers": 1
+    },
+    {
+     "name": "썸머컷",
+     "answers": 1
+    }
+   ]
+  }
+ ]
+}

@@ -7,6 +7,7 @@ python -m pipeline.build_pets --kind boarding             # data/derived/pets-bo
 python -m pipeline.build_pets --kind grooming             # data/derived/pets-grooming/*.json
 python -m pipeline.build_pets --kind grooming --sample    # 파일은 쓰지 않고 (라) 세분에서 대조할 표본을 낸다
 python -m pipeline.check_closed                           # 폐업·말소로 나온 곳 가운데 같은 길에 비슷한 상호로 다시 등록한 곳을 찾는다. 파일은 쓰지 않는다
+python -m pipeline.words                                  # data/derived/grooming-words.json(스타일 이름과 길이)
 python -W ignore -m unittest discover -s pipeline -t .    # 원자료 없이 된다
 REBUILD=1 python -m unittest pipeline.tests.test_rebuild  # 원자료로 다시 만든 것이 data/derived와 같은지 본다(1~2분). 원자료가 없으면 건너뛴다
 ```
@@ -36,6 +37,7 @@ REBUILD=1 python -m unittest pipeline.tests.test_rebuild  # 원자료로 다시 
 | `geo.py` | EPSG:5174 → WGS84 변환, 최근접 거리 |
 | `sources.py` | 인허가 자료 읽기(CSV, 오픈API 응답 변환) |
 | `build_pets.py` | 위를 엮어 JSON을 쓴다. 업종마다 다른 것(질문, 기준 자료, 셀 낱말)은 `KINDS`에 있다 |
+| `words.py`, `word_quotes.tsv` | `trial/imankeum/`의 규칙과 읽은 뜻으로 스타일 이름과 길이를 답 단위로 세고, 화면에 옮길 문장을 붙인다. 옮긴 문장이 원문에 없으면 멈춘다 |
 
 ## 입력
 

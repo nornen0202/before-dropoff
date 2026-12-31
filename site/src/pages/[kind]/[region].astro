@@ -6,13 +6,13 @@ import PlaceCard from '../../components/PlaceCard.astro';
 import Strap from '../../components/Strap.astro';
 import Tag from '../../components/Tag.astro';
 import Base from '../../layouts/Base.astro';
-import { KIND_LIST, KINDS, loadIndex, loadRegions, type Kind, type Region } from '../../lib/data.ts';
+import { SHOWN, KINDS, loadIndex, loadRegions, type Kind, type Region } from '../../lib/data.ts';
 import { FILTERS, VET_LIMIT_M, type Filter } from '../../lib/filter.ts';
 import { questionUrl, to } from '../../lib/url.ts';
 import { byNeighborhood, checklistUrl, closedTitle, formatDate, otherGroups, placeQuote, placesAndNames, regionArea, regionLabel, sourceDates, spanLabel, weekLabel } from '../../lib/view.ts';
 
 export function getStaticPaths() {
-  return KIND_LIST.flatMap((kind) =>
+  return SHOWN.flatMap((kind) =>
     loadRegions(kind).map((data) => ({ params: { kind: KINDS[kind].slug, region: data.region.slug }, props: { kind, data } })),
   );
 }
@@ -32,7 +32,7 @@ const others = otherGroups(data, kind);
 const otherLabel = '이름이 비슷한 다른 업종 등록은 영업 중';
 const terms = data.answer_terms;
 const said = Object.entries(terms).filter(([term]) => term !== 'answers').map(([term, n]) => ({ term, n }));
-const tabs = KIND_LIST.filter((k) => loadIndex(k).regions.some((r) => r.slug === slug)).map((k) => ({ kind: k, href: to(`/${KINDS[k].slug}/${slug}/`) }));
+const tabs = SHOWN.filter((k) => loadIndex(k).regions.some((r) => r.slug === slug)).map((k) => ({ kind: k, href: to(`/${KINDS[k].slug}/${slug}/`) }));
 const checklist = to(`/checklist/${KINDS[kind].slug}/?region=${slug}`);
 const filters: Record<Filter, string> = {
   years: '등록한 지 1년 넘은 곳만',
@@ -312,7 +312,7 @@ const description = `${span} 동안 AI가 ${label} ${noun}로 부른 이름 ${c.
   .key { margin-top: 1.3rem; width: 100%; max-width: 34rem; }
   .key p { margin-top: .7rem; }
   .unsaid { margin-top: 1.4rem; }
-  .unsaid a { display: inline-flex; align-items: center; min-height: 32px; }
+  .unsaid a { display: inline-flex; align-items: center; min-height: 44px; }
   section.wrap { margin-top: 31px; }
   .tools { margin-top: .9rem; }
   .tools p { margin-top: .5rem; }
@@ -339,10 +339,10 @@ const description = `${span} 동안 AI가 ${label} ${noun}로 부른 이름 ${c.
   h3 {
     position: sticky; top: 0; z-index: 2; margin: 16px calc(var(--edge) * -1) 10px; padding: .5rem var(--edge);
     background: var(--strap); color: var(--paper); font-size: 1.2rem;
-    background-image: repeating-linear-gradient(90deg, #7fc3ad 0 9px, transparent 9px 15px), repeating-linear-gradient(90deg, #7fc3ad 0 9px, transparent 9px 15px);
+    background-image: repeating-linear-gradient(90deg, #8fc4e0 0 9px, transparent 9px 15px), repeating-linear-gradient(90deg, #8fc4e0 0 9px, transparent 9px 15px);
     background-size: 100% 1.5px; background-position: 0 4px, 0 calc(100% - 4px); background-repeat: no-repeat;
   }
-  h3 span { color: #cfe6dc; }
+  h3 span { color: #d5e6f0; }
   .cards { display: grid; gap: 8px; }
   .cards:has(details[open]) { align-items: start; }
   .groups { margin-top: 1.1rem; border-bottom: 1.5px solid var(--line); }

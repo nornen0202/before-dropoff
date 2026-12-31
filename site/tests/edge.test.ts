@@ -42,11 +42,12 @@ Object.assign(index.sources.find((s: any) => s.ledger === '미용업'), { rows: 
 writeFileSync(groomIndex, JSON.stringify(index));
 // GitHub Pages는 저장소 이름이 주소에 붙는다. 끝의 빗금이 없어도 된다
 const ADDRESS = 'https://someone.example/any-repo';
-astroBuild(out, { DATA_DIR: tmp, SITE_URL: ADDRESS });
+// 빌드에서 뺀 애견호텔 화면도 함께 만들어, 남겨 둔 코드가 돌아가는지 본다
+astroBuild(out, { DATA_DIR: tmp, SITE_URL: ADDRESS, SITE_KINDS: 'boarding,grooming' });
 
 test('주소에 저장소 이름이 붙어도 링크, 글꼴, 공유 이미지, 사이트맵이 맞다', () => {
   assert.deepEqual(badLinks(out, `${ADDRESS}/`), []);
-  assert.ok(page('', out).includes('href="/any-repo/boarding/daejeon/"') && page('', out).includes(`content="${ADDRESS}/og/home.png"`));
+  assert.ok(page('boarding', out).includes('href="/any-repo/boarding/daejeon/"') && page('', out).includes(`content="${ADDRESS}/og/home.png"`));
   assert.ok(readFileSync(path.join(out, 'robots.txt'), 'utf8').includes(`Sitemap: ${ADDRESS}/sitemap-index.xml`));
   assert.ok(readFileSync(path.join(out, 'sitemap-0.xml'), 'utf8').includes(`<loc>${ADDRESS}/method/</loc>`));
 });
@@ -69,17 +70,17 @@ test('전화가 없으면 줄을 두지 않고, 좌표와 동네가 없으면 �
 
 test('업종마다 측정 주가 다르면 화면마다 맞는 주를 적는다', () => {
   const foot = (url: string) => visible(page(url, out)).match(/출처: GenRank\.com , (.*?)에 시작한 주/)![1];
-  assert.equal(foot(''), '2026년 12월 27일, 2027년 1월 3일');
+  assert.equal(foot('method/registry'), '2026년 12월 27일, 2027년 1월 3일');
   assert.equal(foot('boarding/daejeon'), '2026년 12월 27일');
   assert.equal(foot('grooming/daejeon'), '2027년 1월 3일');
   const text = visible(page('grooming/daejeon', out));
   assert.ok(text.includes('AI 답은 2027년 1월 3일에 시작한 주까지 4주 동안'));
   assert.ok(text.includes('1월 3일 주 AI 답') && !text.includes('12월 27일'));
-  assert.match(visible(page('method', out)), /며칠 맡기기 [^/]*?2026년 12월 27일에 시작한 주까지 미용 맡기기 [^/]*?2027년 1월 3일에 시작한 주까지/);
+  assert.match(visible(page('method/registry', out)), /며칠 맡기기 [^/]*?2026년 12월 27일에 시작한 주까지 미용 맡기기 [^/]*?2027년 1월 3일에 시작한 주까지/);
 });
 
 test('방법 화면은 두 업종의 기준일, 출처, AI 서비스를 모두 반영한다', () => {
-  const html = page('method', out);
+  const html = page('method/registry', out);
   const text = visible(html);
   const boarding = JSON.parse(readFileSync(path.join(tmp, 'pets-boarding/index.json'), 'utf8'));
   const services = new Set([...Object.keys(boarding.services), ...Object.keys(index.services)]);
@@ -89,4 +90,15 @@ test('방법 화면은 두 업종의 기준일, 출처, AI 서비스를 모두 �
   const rows = html.match(/<tr[\s\S]*?<\/tr>/g)!.map(visible).filter((r) => r.includes('미용업'));
   assert.ok(rows.some((r) => r.includes('12,345') && r.includes('2027-01-05')) && rows.some((r) => r.includes('2026-12-24')));
   assert.ok(text.includes('미용업은 2027년 1월 5일'));
+});
+
+test('두 업종을 함께 만들면 자료가 모두 있는 동네에서만 서로 오간다', () => {
+  const slugs = (['boarding', 'grooming'] as const).map((k) => readdirSync(path.join(tmp, `pets-${k}`)).map((f) => f.replace('.json', '')).filter((f) => f !== 'index'));
+  for (const slug of new Set(slugs.flat())) {
+    const both = slugs.every((s) => s.includes(slug));
+    for (const [i, own] of (['boarding', 'grooming'] as const).entries()) {
+      if (!slugs[i].includes(slug)) continue;
+      for (const k of ['boarding', 'grooming']) assert.equal(page(`${own}/${slug}`, out).includes(`<a class="${k}" href="/any-repo/${k}/${slug}/"`), both, slug);
+    }
+  }
 });

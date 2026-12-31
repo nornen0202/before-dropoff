@@ -6,7 +6,7 @@
 
 | 자료 | 있는 곳 | 출처와 조건 |
 |---|---|---|
-| AI 답에서 뽑은 이름, 언급 수, 인용한 문장 | `data/derived/`, `research/` | 출처: GenRank.com. 쓰는 조건은 GenRank의 안내를 따릅니다 |
+| AI 답에서 뽑은 이름, 언급 수, 센 수, 인용한 문장 | `data/derived/`, `research/`, `pipeline/word_quotes.tsv`, `trial/imankeum/` | 출처: GenRank.com. 쓰는 조건은 GenRank의 안내를 따릅니다 |
 | 업체 이름, 주소, 영업 상태, 전화, 좌표 | `data/derived/`, `research/`, `pipeline/*.tsv` | 행정안전부 지방행정 인허가 데이터(공공데이터포털). 포털에 적힌 이용허락범위는 "제한 없음"입니다 |
 
 두 자료를 맞춘 결과, 분류, 건수는 이 저장소가 계산한 것이고 GenRank나 행정안전부의 수치가 아닙니다.
@@ -17,7 +17,7 @@
 
 | 글꼴 | 저작권 | 전문 |
 |---|---|---|
-| Do Hyeon | Copyright 2018 The Do Hyeon Project Authors | `licenses/OFL-Do-Hyeon.txt` |
+| Jua | Copyright 2018 The BM JUA Project Authors | `licenses/OFL-Jua.txt` |
 | IBM Plex Sans KR | Copyright 2018 IBM Corp. | `licenses/OFL-IBM-Plex-Sans-KR.txt` |
 
 ## 라이브러리

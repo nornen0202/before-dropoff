@@ -3,13 +3,13 @@
 import { SITE } from '../../../site.config.ts';
 import Base from '../../layouts/Base.astro';
 import { CHECKLISTS } from '../../lib/checklist.ts';
-import { KIND_LIST, KINDS } from '../../lib/data.ts';
+import { SHOWN, KINDS } from '../../lib/data.ts';
 import { to } from '../../lib/url.ts';
 ---
 <Base title={`맡기기 전 확인 목록 고르기 | ${SITE.name}`} description="며칠 맡길 때와 미용을 맡길 때 전화로 물어볼 다섯 가지씩을 법령 조문과 함께 적은 목록이에요.">
   <div class="wrap page">
     <h1>무엇을 맡기나요?</h1>
-    {KIND_LIST.map((kind) => (
+    {SHOWN.map((kind) => (
       <section aria-labelledby={kind}>
         <h2 id={kind}><a href={to(`/checklist/${KINDS[kind].slug}/`)}>{KINDS[kind].choice}</a></h2>
         <p>{CHECKLISTS[kind].description}</p>

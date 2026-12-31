@@ -1,6 +1,7 @@
 // data/derived/<업종>/ 의 JSON을 빌드 때 읽는다. 필드의 뜻은 pipeline/README.md에 있다.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
+import type { Words } from './words.ts';
 
 export type PlaceClass = 'registered_open' | 'registered_not_open' | 'other_pet_license' | 'not_in_ledger' | 'ambiguous';
 export type Detail = 'human_lodging' | 'other_region' | 'not_business' | 'unverified';
@@ -143,10 +144,18 @@ export const KINDS = {
 } as const;
 export type Kind = keyof typeof KINDS;
 export const KIND_LIST = Object.keys(KINDS) as Kind[];
+/** 화면으로 만드는 업종. 애견호텔은 자료와 코드를 남겨 두고 빌드에서 뺐다. SITE_KINDS=boarding,grooming이면 함께 만든다 */
+export const SHOWN = KIND_LIST.filter((k) => (process.env.SITE_KINDS ?? 'grooming').split(',').includes(k));
 
 const SCHEMA = 10;
 const root = () => path.resolve(process.cwd(), process.env.DATA_DIR ?? '../data/derived');
 const read = (kind: Kind, file: string) => JSON.parse(readFileSync(path.join(root(), KINDS[kind].dir, file), 'utf8'));
+
+export function loadWords(): Words {
+  const words: Words = JSON.parse(readFileSync(path.join(root(), 'grooming-words.json'), 'utf8'));
+  if (words.schema !== 1) throw new Error(`스타일 이름 자료의 스키마가 ${words.schema}입니다. 이 화면은 1을 읽습니다.`);
+  return words;
+}
 
 export function loadIndex(kind: Kind): Index {
   const index: Index = read(kind, 'index.json');

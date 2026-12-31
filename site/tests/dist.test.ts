@@ -5,14 +5,18 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { SITE } from '../site.config.ts';
 import { CHECKLISTS } from '../src/lib/checklist.ts';
-import { KIND_LIST, KINDS, loadIndex, loadRegions } from '../src/lib/data.ts';
+import { KIND_LIST, KINDS, loadIndex, loadRegions, loadWords, SHOWN } from '../src/lib/data.ts';
 import { byProvince, closedTitle, formatDate, locality, lodgingText, placesAndNames, sameName, spotText } from '../src/lib/view.ts';
 import { categoryUrl, questionUrl } from '../src/lib/url.ts';
 import { badLinks, dist, page, site, visible } from './helpers.ts';
 
 const ADDRESS = SITE.url + SITE.base;
 process.chdir(path.join(dist, '..'));
-const kinds = KIND_LIST.map((kind) => ({ kind, ...KINDS[kind], index: loadIndex(kind), regions: loadRegions(kind) }));
+// 애견호텔은 자료와 판정 기록만 남기고 빌드에서 뺐다. 화면은 kinds, 자료와 판정 표는 stored로 본다. 두 업종을 함께 만드는 빌드는 edge.test.ts가 본다
+const stored = KIND_LIST.map((kind) => ({ kind, ...KINDS[kind], index: loadIndex(kind), regions: loadRegions(kind) }));
+const kinds = stored.filter((k) => SHOWN.includes(k.kind));
+const recorded = stored.flatMap((k) => k.regions.map((r) => ({ kind: k.kind, r })));
+const words = loadWords();
 const everywhere = kinds.flatMap((k) => k.regions.map((r) => ({ ...k, r, url: `${k.slug}/${r.region.slug}` })));
 const htmlFiles = readdirSync(dist, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.html'));
 const count = (text: string, part: string) => text.split(part).length - 1;
@@ -24,27 +28,28 @@ const spanOf = (iso: string) => `${weekOf(iso)}까지 4주`;
 const briefsOf = (block: string) => block.match(/<\/details>\s*(<div class="briefs"[^>]*>[\s\S]*?<\/div>)/)?.[1] ?? '';
 const meta = (html: string, key: string) => html.match(new RegExp(`<meta (?:name|property)="${key}" content="([^"]*)"`))?.[1] ?? '';
 
-test('업종마다 지역 화면과 확인 목록이 있고 예전 주소도 남아 있다', () => {
-  assert.deepEqual(kinds.map((k) => k.regions.length), [39, 49]);
-  for (const url of ['', 'method', 'checklist', 'checklist/boarding', 'checklist/grooming', ...everywhere.map((x) => x.url)]) {
+test('새 화면과 등록 확인 화면이 있고, 애견호텔 화면은 없다', () => {
+  assert.deepEqual([kinds.map((k) => k.kind), kinds[0].regions.length, words.regions.length], [['grooming'], 49, 49]);
+  for (const url of ['', 'method', 'method/registry', 'grooming', 'checklist/grooming', ...words.regions.map((r) => `town/${r.slug}`), ...everywhere.map((x) => x.url)]) {
     assert.ok(existsSync(path.join(dist, url, 'index.html')), url);
   }
+  assert.ok(!existsSync(path.join(dist, 'boarding')) && !existsSync(path.join(dist, 'checklist/boarding')) && !readdirSync(path.join(dist, 'og')).some((f) => f.includes('boarding')));
+  assert.doesNotMatch(readFileSync(path.join(dist, 'sitemap-0.xml'), 'utf8'), /<loc>[^<]*\/boarding/);
 });
 
 test('호텔 1694(단순 합 1729), 미용 2509(단순 합 2567). 지역의 합에서 겹친 수를 빼면 전체와 같다', () => {
-  assert.deepEqual(kinds.map((k) => k.index.counts.total), [1694, 2509]);
-  assert.deepEqual(kinds.map((k) => k.index.simple_sum.counts.total), [1729, 2567]);
-  for (const { index, regions } of kinds) {
+  assert.deepEqual(stored.map((k) => k.index.counts.total), [1694, 2509]);
+  assert.deepEqual(stored.map((k) => k.index.simple_sum.counts.total), [1729, 2567]);
+  for (const { index, regions } of stored) {
     assert.equal(regions.reduce((s, r) => s + r.counts.total, 0), index.counts.total + index.overlap.names);
     assert.equal(regions.reduce((s, r) => s + r.names.length + r.withheld, 0), index.simple_sum.counts.total);
     assert.equal(regions.reduce((s, r) => s + r.place_counts.registered_open, 0), index.simple_sum.place_counts.registered_open);
   }
 });
 
-test('홈의 숫자가 업종마다 index.json과 같고, 모든 지역으로 이어진다', () => {
-  const html = page('');
-  for (const { kind, noun, choice, index, regions } of kinds) {
-    const part = html.match(new RegExp(`<section[^>]*data-for="${kind}"[\\s\\S]*?</section>`))![0];
+test('등록 확인의 지역 고르기 숫자가 index.json과 같고, 모든 지역으로 이어진다', () => {
+  for (const { kind, noun, index, regions } of kinds) {
+    const part = page(kind).match(/<main[\s\S]*<\/main>/)![0];
     const text = visible(part);
     assert.ok(text.includes(`AI가 부른 ${noun} 이름은 ${index.counts.total}개, 등록·영업이 확인된 곳은 ${placesAndNames(index.place_counts, 'registered_open')}이에요`));
     assert.equal(text.includes(`사람이 묵는 숙소 ${placesAndNames(index.place_counts, 'human_lodging')}`), index.place_counts.human_lodging > 0);
@@ -55,21 +60,6 @@ test('홈의 숫자가 업종마다 index.json과 같고, 모든 지역으로 �
       const link = part.match(new RegExp(`<a href="${SITE.base}${kind}/${r.slug}/"[\\s\\S]*?</a>`))![0];
       assert.equal(visible(link).trim().replace(/\s+/g, ' '), `${r.label} ${r.open}곳`);
     }
-    assert.ok(visible(html).includes(`${choice} ${KINDS[kind].covers} ${regions.length}개 지역`));
-  }
-});
-
-test('홈에서 고르지 않은 업종을 감추는 규칙이 화면 요소에 걸린다', () => {
-  const css = readdirSync(dist, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.css')).map((f) => readFileSync(path.join(dist, f), 'utf8')).join('') + page('');
-  // main은 바깥 틀에 있어, 조각에만 붙는 표시(data-astro-cid)가 규칙에 있으면 걸리지 않는다
-  assert.match(css, /main:has\(\[value="?'?boarding"?'?\]:checked\) \[data-for="?'?grooming"?'?\]/);
-});
-
-test('두 업종 자료가 모두 있는 동네에서만 서로 오간다', () => {
-  const slugs = kinds.map((k) => new Set(k.regions.map((r) => r.region.slug)));
-  for (const { url, r } of everywhere) {
-    const both = slugs.every((s) => s.has(r.region.slug));
-    for (const k of kinds) assert.equal(page(url).includes(`<a class="${k.kind}" href="${SITE.base}${k.slug}/${r.region.slug}/"`), both, url);
   }
 });
 
@@ -174,7 +164,7 @@ test('지점이 분명하지 않은 폐업 기록은 정하지 못한 이름에 
     }
   }
   assert.ok(seen > 0);
-  assert.ok(visible(page('method')).includes('폐업 표시는 이름 전체와 지점이 맞을 때만 붙여요. 업종 말을 떼어야 같은 이름이면 위치까지 맞아야 해요.'));
+  assert.ok(visible(page('method/registry')).includes('폐업 표시는 이름 전체와 지점이 맞을 때만 붙여요. 업종 말을 떼어야 같은 이름이면 위치까지 맞아야 해요.'));
 });
 
 test('폐업·말소 묶음은 접혀 있어도 동과 날짜가 보이고, 가게가 폐업했다고 말하지 않는다', () => {
@@ -199,7 +189,7 @@ test('폐업·말소 묶음은 접혀 있어도 동과 날짜가 보이고, 가�
     assert.ok(!visible(page(url)).includes('폐업·말소 기록이 나온 곳'), url);
   }
   assert.ok(seen > 0);
-  const method = visible(page('method'));
+  const method = visible(page('method/registry'));
   for (const said of ['같은 이름의 등록 기록이 폐업·말소·휴업', '같은 시·군·구의 다른 동에 같은 상호의 폐업 기록만 있으면 그 기록이 나와요.']) assert.ok(method.includes(said), said);
 });
 
@@ -208,7 +198,7 @@ test('폐업·말소의 위치 확인은 세 가지 말로만 하고, 견준 기
   assert.equal(spotText({}), '같은 곳인지 위치로 확인하지 못했어요');
   const names = everywhere.flatMap(({ r }) => r.names.filter((n) => n.class === 'registered_not_open'));
   assert.ok(names.every((n) => ['answer', 'name', 'none'].includes((n as any).location_check)));
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   const sum = (key: 'checked' | 'unchecked') => kinds.reduce((s, k) => s + k.index.closed_checked[key], 0);
   assert.equal(sum('checked') + sum('unchecked'), kinds.reduce((s, k) => s + k.index.counts.registered_not_open, 0));
   assert.ok(text.includes(`이름은 ${sum('checked') + sum('unchecked')}개예요. 위치를 견줘 맞은 ${sum('checked')}개와 확인하지 못한 ${sum('unchecked')}개를`));
@@ -229,7 +219,7 @@ test('방법 화면의 폐업·말소 123개와 19개 결과가 판정 표와 �
   // 같은 곳의 다른 등록이 아니라 AI가 말한 다른 지점이 영업 중인 것은 따로 센다
   const branch = rows.filter((r) => r.verdict === '틀림' && r.reason.startsWith('다른 곳') && r.reason.includes('영업 중')).length;
   assert.deepEqual([rows.length, right, wrong, unknown, reopened, branch], [123, 50, 10, 63, 6, 1]);
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   assert.ok(text.includes(`첫 시험의 지역에서 폐업·말소로 나온 이름 ${rows.length}개는 표본을 뽑지 않고 모두 같은 방법으로 대조했어요. ${right}개는 위치가 맞았고, ${wrong}개는 틀렸고, ${unknown}개는 위치를 견줄 수 없어 확인하지 못했어요. 틀린 ${wrong}개는 고쳤어요. 그중 ${reopened}개는 같은 곳이 다른 등록으로 영업 중이었고, ${branch}개는 AI가 말한 다른 지점이 영업 중이었어요.`));
   const later = table('closed-review-20261228.tsv');
   const [ok, no, unsure] = VERDICTS.map((v) => later.filter((r) => r.verdict === v).length);
@@ -249,7 +239,7 @@ test('하나씩 대조하고도 정하지 못한 이름은 후보를 영업 상�
 });
 
 test('적지 않은 이름은 수만 있고, 인용문과 화면에 휴대전화 번호가 없다', () => {
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   const hidden = kinds.reduce((s, k) => s + k.index.withheld, 0);
   assert.ok(hidden > 0 && text.includes(`사람 이름만 적힌 것으로 보이는 이름 ${hidden}개는 적지 않고 수에만 넣었어요. AI 답에서 옮긴 문장에 휴대전화 번호가 있으면 가렸어요.`));
   const mobile = /(?<![\d.])(?:\+?82[-.()\s]*0?[)\s]*|0)1[016789][-.)\s~]*\d{3,4}[-.\s~]*\d{4}(?!\d)/;
@@ -260,7 +250,7 @@ test('적지 않은 이름은 수만 있고, 인용문과 화면에 휴대전화
 });
 
 test('방법 화면의 하나씩 대조해 고친 이름이 자료와 같다', () => {
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   const fixed = kinds.flatMap((k) => k.regions).flatMap((r) => r.names.filter((n) => n.override));
   assert.equal(fixed.length, kinds.reduce((s, k) => s + k.index.simple_sum.overrides.total, 0));
   assert.deepEqual(kinds.map((k) => k.index.fixed.length), kinds.map((k) => k.index.overrides.total));
@@ -270,7 +260,7 @@ test('방법 화면의 하나씩 대조해 고친 이름이 자료와 같다', (
   assert.ok(text.includes(`하나씩 대조해 고친 이름 ${once.length}개`));
   assert.ok(text.includes(`${once.filter((f) => f.action === 'cut').length}개는 이은 기록을 끊어`));
   // 목록은 접어 두고, 개수와 설명은 밖에 둔다
-  const html = page('method');
+  const html = page('method/registry');
   const list = html.match(/<details class="where fixes"[^>]*>[\s\S]*?<\/details>/)![0];
   assert.ok(!/^<details[^>]* open/.test(list) && list.split('<li').length - 1 === once.length);
   for (const n of fixed) assert.ok(visible(list).includes(n.name), n.name);
@@ -279,13 +269,13 @@ test('방법 화면의 하나씩 대조해 고친 이름이 자료와 같다', (
 });
 
 test('방법 화면에 업종별 숫자, 교차 수, 부분 일치 시험의 경위가 있다', () => {
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   for (const { short, index, regions } of kinds) {
     for (const k of ['registered_open', 'registered_not_open', 'other_pet_license', 'human_lodging', 'other_region'] as const) {
       assert.ok(text.includes(`${short} ${placesAndNames(index.place_counts, k)}`), `${short} ${k}`);
     }
     assert.ok(text.includes(`${short} 이름 ${index.counts.total}개`));
-    assert.ok(text.includes(`${short} ${index.also_registered}곳에`));
+    assert.ok(text.includes(`기준으로는 ${index.also_registered}곳에`));
     assert.ok(index.also_registered <= regions.flatMap((r) => r.places).filter((p) => p.also_registered.length > 0).length);
   }
   assert.ok(text.includes('여러 지역 질문에 함께 나온 곳은 한 번만 셌어요. 같은 곳이 좁은 지역 질문에서는 ‘다른 지역’으로, 넓은 지역 질문에서는 ‘확인된 곳’으로'));
@@ -306,7 +296,7 @@ const TRIALS = { first: 'accuracy-sample-20261227.tsv', second: 'accuracy-sample
 const sample = (which: keyof typeof TRIALS) => table(TRIALS[which]);
 
 test('방법 화면의 세 시험 결과가 판정해 둔 표본과 같고, 합치지 않는다', () => {
-  const tables = page('method').match(/<table class="trial"[\s\S]*?<\/table>/g)!;
+  const tables = page('method/registry').match(/<table class="trial"[\s\S]*?<\/table>/g)!;
   assert.equal(tables.length, 3);
   (['first', 'second', 'third'] as const).forEach((which, i) => {
     const want: string[][] = [];
@@ -324,9 +314,9 @@ test('방법 화면의 세 시험 결과가 판정해 둔 표본과 같고, 합�
 });
 
 test('방법 화면의 두 시험 설명에 적은 수가 표본, 자료와 같다', () => {
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   const wrong = (which: 'first' | 'second') => sample(which).filter((r) => r.verdict === '틀림');
-  const now = (r: Record<string, string>) => everywhere.find((x) => x.kind === r.kind && x.r.region.slug === r.region)!.r.names.find((n) => n.name === r.name)!;
+  const now = (r: Record<string, string>) => recorded.find((x) => x.kind === r.kind && x.r.region.slug === r.region)!.r.names.find((n) => n.name === r.name)!;
   // 나중에 규칙이 스스로 잇지 않게 된 것은 고침 없이 찾지 못한 이름으로, 스스로 찾게 된 것은 고침 없이 확인된 곳으로 나온다
   // 잘못 이었던 이름이 나중에 다른 이름의 영업 중 기록을 스스로 찾은 것도 고쳐진 것이다(헬로멍: 헬로멍멍 → Hello멍)
   const settled = (r: Record<string, string>) => now(r).override || (r.stage === 'missing' ? now(r).class === 'registered_open' : now(r).detail === 'unverified' || (now(r).class === 'registered_open' && now(r).record!.name !== r.record_name));
@@ -357,10 +347,10 @@ test('방법 화면의 두 시험 설명에 적은 수가 표본, 자료와 같�
 });
 
 test('셋째 시험의 새 연결과 고친 수가 판정 표, 자료와 같다', () => {
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   const readme = readFileSync([path.join(site, '../public/README.md'), path.join(site, '../README.md')].find((f) => existsSync(f))!, 'utf8');
   const links = table('new-links-20261230.tsv');
-  const now = (r: Record<string, string>) => everywhere.find((x) => x.kind === r.kind && x.r.region.slug === r.region)!.r.names.find((n) => n.name === r.name)!;
+  const now = (r: Record<string, string>) => recorded.find((x) => x.kind === r.kind && x.r.region.slug === r.region)!.r.names.find((n) => n.name === r.name)!;
   for (const r of links) assert.equal(now(r).class, 'registered_open', r.name);
   const count = (part: string) => VERDICTS.map((v) => links.filter((r) => r.part === part && r.verdict === v).length);
   const said = (n: number[]) => `맞음 ${n[0]}, 틀림 ${n[1]}, 확인 못 함 ${n[2]}`;
@@ -379,7 +369,7 @@ test('셋째 시험의 새 연결과 고친 수가 판정 표, 자료와 같다'
 });
 
 test('방법 화면의 지역 이름은 시·도별로 묶어 접어 둔다', () => {
-  const html = page('method');
+  const html = page('method/registry');
   const folded = html.match(/<details class="where"[\s\S]*?<\/details>/g)!;
   assert.equal(folded.length, kinds.length);
   kinds.forEach(({ regions, choice }, i) => {
@@ -433,14 +423,16 @@ test('AI 도구가 한 판정을 사람이 했다고 적지 않는다', () => {
     assert.doesNotMatch(text, wrong, f);
   }
   for (const { r } of everywhere) for (const n of r.names) assert.doesNotMatch(n.override?.reason ?? '', wrong, n.name);
-  assert.ok(visible(page('method')).includes('사람이 따로 검수하지는 않았어요.'));
+  assert.ok(visible(page('method/registry')).includes('사람이 따로 검수하지는 않았어요.'));
 });
 
 test('모든 화면에 출처와 기준일이 있다', () => {
   for (const f of htmlFiles) {
     const html = readFileSync(path.join(dist, f), 'utf8');
     assert.match(html, /<a href="https:\/\/genrank\.com"[^>]*>출처: GenRank\.com<\/a>/, f);
-    assert.ok(visible(html).includes('행정안전부 지방행정 인허가 데이터'), f);
+    // 등록 자료를 쓰지 않는 화면에는 그 출처 대신 네 주를 적는다
+    if (/^(grooming|checklist|method.registry)/.test(f)) assert.ok(visible(html).includes('행정안전부 지방행정 인허가 데이터'), f);
+    else assert.ok(visible(html).includes('출처: GenRank.com , 2026년 12월 6일, 13일, 20일, 27일에 시작한 네 주'), f);
   }
 });
 
@@ -470,7 +462,7 @@ test('첫 화면과 확인 목록의 GenRank 링크가 자료의 질문과 분�
     const link = `<a href="https://www.genrank.com/ko-kr/c/${category}"`;
     assert.equal(link, `<a href="${categoryUrl(regions[0].question.slug)}"`);
 
-    const home = page('').match(new RegExp(`<section[^>]*data-for="${kind}"[\\s\\S]*?</section>`))![0];
+    const home = page(kind);
     const list = page(`checklist/${kind}`);
     for (const html of [home, list]) {
       assert.ok(html.includes(link));
@@ -501,16 +493,16 @@ test('이름과 수 옆에는 4주를, 답의 낱말과 옮긴 말 옆에는 그
   for (const { kind, noun, index, regions } of kinds) {
     assert.ok(regions.every((r) => r.week === index.week));
     const span = spanOf(index.week);
-    const home = visible(page('').match(new RegExp(`<section[^>]*data-for="${kind}"[\\s\\S]*?</section>`))![0]);
+    const home = visible(page(kind));
     assert.ok(home.includes(`GenRank가 ${span} 동안 측정한 답에서 AI가 부른 ${noun} 이름은 ${index.counts.total}개`));
     assert.ok(home.includes(`숫자는 ${span} 동안 측정한 답에서 AI가 부른 이름 가운데 등록·영업이 확인된 곳이에요.`));
     assert.ok(visible(page(`checklist/${kind}`)).includes(`AI가 답하면서 부른 것이에요. ${span} 동안 측정했어요.`));
-    assert.ok(visible(page('method')).includes(`${span} 동안 측정한 답에서 센 수예요.`));
+    assert.ok(visible(page('method/registry')).includes(`${span} 동안 측정한 답에서 센 수예요.`));
   }
 });
 
 test('갱신은 저절로 되지 않는다고 적고, 방법 화면과 README가 같은 순서를 말한다', () => {
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   assert.ok(text.includes(`저절로 바뀌지 않아요.`) && text.includes(`지금은 ${spanOf(kinds[0].index.week)} 자료예요.`));
   assert.ok(text.includes(`같은 지역 질문 ${everywhere.length}개의 답을 받아 저장해요.`));
   const readme = readFileSync([path.join(site, '../public/README.md'), path.join(site, '../README.md')].find((f) => existsSync(f))!, 'utf8');
@@ -563,7 +555,8 @@ test('지역 화면의 제목, 설명, 공유 그림이 그 지역 것이다', (
     images.set(readFileSync(path.join(dist, 'og', `checklist-${kind}.png`)).toString('base64'), kind);
   }
   images.set(readFileSync(path.join(dist, 'og/home.png')).toString('base64'), '');
-  assert.equal(images.size, everywhere.length + kinds.length + 1);
+  for (const { slug } of words.regions) images.set(readFileSync(path.join(dist, 'og', `town-${slug}.png`)).toString('base64'), slug);
+  assert.equal(images.size, everywhere.length + kinds.length + 1 + words.regions.length);
 });
 
 test('걸러서 0곳이 되거나 위치를 쓸 수 없을 때의 안내가 화면에 있다', () => {
@@ -577,12 +570,12 @@ test('걸러서 0곳이 되거나 위치를 쓸 수 없을 때의 안내가 화�
   }
   assert.ok(seen > 0);
   const script = (url: string) => readFileSync(path.join(dist, page(url).match(/<script type="module" src="[^"]*(\/_astro\/[^"]+)"/)![1]), 'utf8');
-  for (const url of ['', everywhere[0].url]) {
+  for (const url of ['grooming', everywhere[0].url]) {
     for (const said of ['이 브라우저는 위치를 알려 주지 않아요.', '위치를 쓰지 않도록 되어 있어요.', '지금은 위치를 찾지 못했어요.', '위치를 확인하고 있어요.']) assert.ok(script(url).includes(said), `${url}: ${said}`);
   }
   assert.ok(script(everywhere[0].url).includes('이 브라우저에서는 저장할 수 없어 화면을 닫으면 사라져요.'));
   const lost = readFileSync(path.join(dist, '404.html'), 'utf8');
-  assert.ok(visible(lost).includes('주소가 바뀌었거나 아직 다루지 않는 지역이에요. 지역 고르기') && lost.includes(`href="${SITE.base}"`));
+  assert.ok(visible(lost).includes('주소가 바뀌었거나 아직 다루지 않는 지역이에요. 첫 화면으로') && lost.includes(`href="${SITE.base}"`));
 });
 
 test('지역 화면에서 확인 목록으로 가는 이름이 모두 확인 목록의 자료에 있다', () => {
@@ -654,7 +647,7 @@ test('폐업·말소 묶음의 여는 단추 이름은 제목과 개수뿐이고
 });
 
 const styles = () => readdirSync(dist, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.css')).map((f) => readFileSync(path.join(dist, f), 'utf8')).join('')
-  + ['checklist/boarding', 'boarding/gg-suwon'].map((u) => (page(u).match(/<style>[\s\S]*?<\/style>/g) ?? []).join('')).join('');
+  + ['checklist/grooming', 'grooming/gg-suwon'].map((u) => (page(u).match(/<style>[\s\S]*?<\/style>/g) ?? []).join('')).join('');
 
 test('구가 하나뿐인 지역은 구를 모르는 곳이 있어도 동으로 묶는다', () => {
   let seen = 0;
@@ -666,7 +659,7 @@ test('구가 하나뿐인 지역은 구를 모르는 곳이 있어도 동으로 
     assert.deepEqual(names, [...new Set(spots.map((s) => s.dong ?? '동네를 알 수 없는 곳'))].sort(), url);
   }
   assert.ok(seen > 0);
-  for (const kind of ['boarding', 'grooming']) assert.ok(!/<h3 id="hood-\d+"[^>]*>동탄구/.test(page(`${kind}/gg-dongtan`)), kind);
+  assert.ok(!/<h3 id="hood-\d+"[^>]*>동탄구/.test(page('grooming/gg-dongtan')));
 });
 
 test('AI 답의 주는 날짜로 적고 "이번 주"라고 하지 않는다', () => {
@@ -709,16 +702,16 @@ test('등록 자료의 기준일이 다른 것은 아래쪽, 지역 화면, 방�
   }
   // 두 업종을 함께 다루는 화면은 같은 자료를 한 번만 센다
   const all = [...new Map(kinds.flatMap((k) => k.index.sources).map((s) => [`${s.ledger} ${s.as_of.slice(0, 10)}`, s])).values()];
-  for (const f of ['', 'method', 'checklist']) assert.ok(visible(page(f)).includes(`지방행정 인허가 데이터, ${datesSaid(all)} 기준`), f);
-  assert.ok(visible(page('method')).includes(`이 화면은 ${datesSaid(all)} 기준 파일로 만들었어요.`));
+  for (const f of ['method/registry']) assert.ok(visible(page(f)).includes(`지방행정 인허가 데이터, ${datesSaid(all)} 기준`), f);
+  assert.ok(visible(page('method/registry')).includes(`이 화면은 ${datesSaid(all)} 기준 파일로 만들었어요.`));
   for (const { url, index } of everywhere) assert.ok(visible(page(url)).includes(`등록 자료는 ${datesSaid(index.sources)} 기준이에요`), url);
 });
 
 test('방법 화면의 현재형 숫자에는 기준일이 붙어 있다', () => {
-  const text = visible(page('method'));
+  const text = visible(page('method/registry'));
   const asOf = [...new Set(kinds.map((k) => k.index.as_of))].sort().map(formatDate).join(', ');
   for (const gone of ['지금 화면', '지금 등록', '지금은 호텔', '이번 주']) assert.ok(!text.includes(gone), gone);
-  for (const said of [`${asOf} 기준 등록 자료에서 영업 중이 아닌 기록에 이어진 이름은`, `${asOf} 기준 등록 자료에서 등록·영업이 확인된 곳 가운데`, `${asOf} 기준으로는 호텔`]) assert.ok(text.includes(said), said);
+  for (const said of [`${asOf} 기준 등록 자료에서 영업 중이 아닌 기록에 이어진 이름은`, `${asOf} 기준 등록 자료에서 등록·영업이 확인된 곳 가운데`, `${asOf} 기준으로는 ${kinds[0].index.also_registered}곳`]) assert.ok(text.includes(said), said);
 });
 
 test('확인 목록에서 옮겨 간 초점 표시를 지우지 않는다', () => {

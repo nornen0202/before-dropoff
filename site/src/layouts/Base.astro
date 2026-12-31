@@ -1,24 +1,25 @@
 ---
 import '../styles/global.css';
-import displayFont from '../assets/fonts/do-hyeon-korean-400.woff2?url';
+import displayFont from '../assets/fonts/jua-korean-400.woff2?url';
 import { SITE } from '../../site.config.ts';
-import { KIND_LIST, KINDS, loadIndex, type Kind } from '../lib/data.ts';
+import { KINDS, loadIndex, loadWords, SHOWN, type Kind } from '../lib/data.ts';
 import { to } from '../lib/url.ts';
 import { formatDate, sourceDates } from '../lib/view.ts';
+import { weekList } from '../lib/words.ts';
 
-/** kind: 한 업종만 다루는 화면이면 그 업종 */
-interface Props { kind?: Kind; title: string; description: string; image?: string; imageAlt?: string; noindex?: boolean }
-const { kind, title, description, image = '/og/home.png', imageAlt = SITE.description, noindex = false } = Astro.props;
-const indexes = (kind ? [kind] : KIND_LIST).map(loadIndex);
+/** registry: 등록 자료와 맞춘 화면. kind: 그중 한 업종만 다루는 화면이면 그 업종 */
+interface Props { registry?: boolean; kind?: Kind; title: string; description: string; image?: string; imageAlt?: string; noindex?: boolean }
+const { kind, registry = Boolean(kind), title, description, image = '/og/home.png', imageAlt = SITE.description, noindex = false } = Astro.props;
+const indexes = (kind ? [kind] : SHOWN).map(loadIndex);
+const words = loadWords();
 const weeks = [...new Set(indexes.map((i) => i.week))].sort().map(formatDate).join(', ');
 const registered = sourceDates(indexes.flatMap((i) => i.sources));
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const here = Astro.url.pathname;
-const nav = [
-  { href: to(kind ? `/#${kind}` : '/'), text: '지역 고르기' },
-  { href: to(kind ? `/checklist/${KINDS[kind].slug}/` : '/checklist/'), text: '확인 목록' },
-  { href: to('/method/'), text: '방법과 한계' },
-];
+const slug = KINDS[kind ?? SHOWN[0]].slug;
+const nav = registry
+  ? [{ href: to(`/${slug}/`), text: '지역 고르기' }, { href: to(`/checklist/${slug}/`), text: '확인 목록' }, { href: to('/method/registry/'), text: '방법과 한계' }]
+  : [{ href: to('/#same'), text: '적힌 길이' }, { href: to('/#town'), text: '우리 동네' }, { href: to('/method/'), text: '방법' }];
 ---
 <!doctype html>
 <html lang="ko">
@@ -39,7 +40,7 @@ const nav = [
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0f5b4a" />
+    <meta name="theme-color" content="#cfe0de" />
     <link rel="icon" href={to('/icon.svg')} type="image/svg+xml" />
     <link rel="sitemap" href={to('/sitemap-index.xml')} />
     {/* 스크립트를 받지 못하면(연결 끊김, 새로 배포한 뒤 남은 옛 화면) 단추가 눌리지 않으므로 알린다 */}
@@ -48,7 +49,7 @@ const nav = [
   </head>
   <body>
     <a class="skip" href="#main">본문으로 바로 가기</a>
-    <header class="wrap">
+    <header class:list={["wrap", { slim: !registry }]}>
       <a class="brand" href={to('/')}>{SITE.name}</a>
       <nav aria-label="주요 화면">
         {nav.map((n) => <a href={n.href} aria-current={here === n.href ? 'page' : undefined}>{n.text}</a>)}
@@ -60,9 +61,18 @@ const nav = [
     </main>
     <footer>
       <div class="wrap">
-        <p>AI가 부른 이름: <a href="https://genrank.com" rel="noopener">출처: GenRank.com</a>, {weeks}에 시작한 주까지 4주 동안 측정</p>
-        <p>등록 기록: 행정안전부 지방행정 인허가 데이터, {registered} 기준</p>
-        <p>두 자료를 맞춰 본 결과와 건수는 이 사이트가 계산한 것이에요. 업체를 보증하지 않으니 맡기기 전에 직접 확인하세요.</p>
+        {registry ? (
+          <>
+            <p>AI가 부른 이름: <a href="https://genrank.com" rel="noopener">출처: GenRank.com</a>, {weeks}에 시작한 주까지 4주 동안 측정</p>
+            <p>등록 기록: 행정안전부 지방행정 인허가 데이터, {registered} 기준</p>
+            <p>두 자료를 맞춰 본 결과와 건수는 이 사이트가 계산한 것이에요. 업체를 보증하지 않으니 맡기기 전에 직접 확인하세요.</p>
+          </>
+        ) : (
+          <>
+            <p>AI 답: <a href="https://genrank.com" rel="noopener">출처: GenRank.com</a>, 2026년 {weekList(words.weeks)}에 시작한 네 주</p>
+            <p>답 수는 이 사이트가 센 것이고 GenRank의 수치가 아니에요. 그림은 예시이고 미용 결과를 예측하지 않아요.</p>
+          </>
+        )}
       </div>
     </footer>
   </body>
@@ -80,10 +90,14 @@ const nav = [
   :global(.script-failed) .failed { display: block; }
   .failed span { display: block; margin-block: .4rem 1rem; padding: .7em 1em; background: var(--tongue-soft); border-radius: 10px; }
   main:focus { outline: none; }
-  main { padding-bottom: 52px; }
-  footer { background: var(--strap-deep); color: #dcebe4; padding-block: 32px 40px; font-size: .92rem; }
+  main { flex: 1; width: 100%; padding-bottom: 52px; }
+  header.wrap { width: 100%; }
+  footer { background: var(--strap-deep); color: #dbe7e5; padding-block: 32px 40px; font-size: .92rem; }
   footer p + p { margin-top: .5rem; }
   footer a { color: var(--paper); }
   footer :focus-visible { outline-color: var(--paper); box-shadow: none; }
-  @media (max-width: 420px) { header { padding-bottom: 4px; } nav { margin-left: 0; width: 100%; justify-content: space-between; } }
+  .slim { flex-wrap: nowrap; padding-block: 0; }
+  .slim .brand { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0; font-size: 1.15rem; white-space: nowrap; }
+  .slim nav { gap: 0; } .slim nav a { justify-content: center; min-width: 44px; padding-inline: .45rem; font-size: .92rem; white-space: nowrap; } .slim nav a:last-child { padding-right: 0; }
+  @media (max-width: 420px) { header:not(.slim) { padding-bottom: 4px; } header:not(.slim) nav { margin-left: 0; width: 100%; justify-content: space-between; } }
 </style>

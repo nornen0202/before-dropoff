@@ -1,0 +1,51 @@
+---
+// 내 위치에서 가장 가까운 지역 화면을 찾아 준다. 위치는 이 화면에서 거리만 잰다.
+interface Props { spots: { href: string; label: string; at: [number, number] }[] }
+const { spots } = Astro.props;
+---
+<div class="near" hidden data-spots={JSON.stringify(spots)}>
+  <button class="button" type="button">내 위치로 가까운 지역 고르기</button>
+  <p class="small soft">위치는 이 화면에서 거리만 재고 어디로도 보내지 않아요.</p>
+</div>
+<p class="near-result" role="status"></p>
+
+<script>
+  import { km, type Spot } from '../lib/filter.ts';
+
+  for (const box of document.querySelectorAll<HTMLElement>('.near')) {
+    const button = box.querySelector('button')!;
+    const result = box.nextElementSibling as HTMLElement;
+    const spots: { href: string; label: string; at: Spot }[] = JSON.parse(box.dataset.spots!);
+    const say = (text: string) => { result.textContent = text; button.disabled = false; };
+
+    box.hidden = spots.length === 0;
+    button.addEventListener('click', () => {
+      if (!navigator.geolocation) return say('이 브라우저는 위치를 알려 주지 않아요. 아래 목록에서 지역을 골라 주세요.');
+      button.disabled = true;
+      result.textContent = '위치를 확인하고 있어요.';
+      navigator.geolocation.getCurrentPosition(
+        ({ coords }) => {
+          const here: Spot = [coords.latitude, coords.longitude];
+          const [first] = spots.map((s) => ({ ...s, km: km(here, s.at) })).sort((a, b) => a.km - b.km);
+          const link = document.createElement('a');
+          link.href = first.href;
+          link.textContent = `${first.label} 보기`;
+          say(first.km > 40
+            ? `아직 가까운 지역 자료가 없어요. 그나마 가까운 곳이 ${Math.round(first.km)}km쯤 떨어져 있어요. `
+            : '가장 가까운 지역을 찾았어요. ');
+          result.append(link);
+        },
+        (error) => say(error.code === error.PERMISSION_DENIED
+          ? '위치를 쓰지 않도록 되어 있어요. 아래 목록에서 지역을 골라 주세요.'
+          : '지금은 위치를 찾지 못했어요. 다시 누르거나 아래 목록에서 골라 주세요.'),
+        { timeout: 10000, maximumAge: 600000 },
+      );
+    });
+  }
+</script>
+
+<style>
+  .near { margin-top: 1rem; }
+  .near p { margin-top: .4rem; }
+  .near-result:not(:empty) { margin-top: .8rem; padding: .7em 1em; background: var(--paper); border: 1.5px solid var(--line); border-radius: 10px; }
+</style>

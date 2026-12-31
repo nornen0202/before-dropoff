@@ -1,15 +1,20 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
-import { KIND_LIST, KINDS, loadIndex, loadRegions } from '../../lib/data.ts';
-import { ogChecklist, ogHome, ogImage } from '../../lib/og.ts';
+import { KINDS, loadRegions, loadWords, SHOWN } from '../../lib/data.ts';
+import { dogPicture, ogChecklist, ogDog, ogImage } from '../../lib/og.ts';
 import { regionLabel } from '../../lib/view.ts';
 
 type Draw = () => Uint8Array<ArrayBuffer>;
-const home: Draw = () => ogHome('AI가 알려 준 호텔과 미용실', KIND_LIST.map((kind) => ({ kind, choice: KINDS[kind].choice, open: loadIndex(kind).place_counts.registered_open })));
 
 export const getStaticPaths: GetStaticPaths = () => [
-  { params: { name: 'home' }, props: { draw: home } },
-  ...KIND_LIST.map((kind) => ({ params: { name: `checklist-${KINDS[kind].slug}` }, props: { draw: () => ogChecklist(kind, `${KINDS[kind].choice} 전 확인 목록`) } })),
-  ...KIND_LIST.flatMap((kind) =>
+  { params: { name: 'dog' }, props: { draw: dogPicture } },
+  { params: { name: 'home' }, props: { draw: () => ogDog([['AI가 말한', 68], ['스포팅,', 104], ['몇 mm', 92], ['남길까요?', 92]]) } },
+  // 제목 글꼴에 없는 가운뎃점은 쓰지 않는다
+  ...loadWords().regions.map((r) => ({
+    params: { name: `town-${r.slug}` },
+    props: { draw: () => ogDog([[`${regionLabel(r.question.text)} AI 답에`, 80], ['나온 이름', 80], ...r.styles.slice(0, 3).map((s): [string, number] => [`${s.name.split('·')[0]} ${s.answers}편`, 72])]) },
+  })),
+  ...SHOWN.map((kind) => ({ params: { name: `checklist-${KINDS[kind].slug}` }, props: { draw: () => ogChecklist(kind, `${KINDS[kind].choice} 전 확인 목록`) } })),
+  ...SHOWN.flatMap((kind) =>
     loadRegions(kind).map((r) => ({
       params: { name: `${KINDS[kind].slug}-${r.region.slug}` },
       props: { draw: () => ogImage(kind, `${regionLabel(r.question.text)} ${KINDS[kind].noun}`, r.counts, r.place_counts) },

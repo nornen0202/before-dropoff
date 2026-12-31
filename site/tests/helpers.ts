@@ -12,7 +12,7 @@ export const visible = (html: string) =>
   html
     .replace(/<(script|style)\b[\s\S]*?<\/\1>/g, ' ')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+    .replace(/&nbsp;|\u00a0/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
     .replace(/\s+/g, ' ');
 
 /** 빌드 결과의 사이트 안 주소 가운데 앞부분(address)이 다르거나 가리키는 파일이 없는 것. 화면의 링크, 글꼴, 공유 이미지, 사이트맵, robots를 모두 본다. */
@@ -42,7 +42,7 @@ export function badLinks(root: string, address: string): string[] {
     if (f.endsWith('.xml')) for (const [, raw] of text.matchAll(/<loc>([^<]*)/g)) check(f, raw);
     if (f === 'robots.txt') check(f, text.match(/Sitemap: (\S+)/)![1]);
     // 스크립트가 만드는 주소는 앞부분을 붙이는 함수(url.ts의 to, 줄인 이름은 한두 글자)를 거쳐야 한다
-    if (f.endsWith('.js')) for (const [, call, raw] of text.matchAll(/([\w$.]*\(?)[`"'](\/(?:checklist|boarding|grooming|method)\/[^`"']*)/g)) if (!/^[\w$]{1,2}\($/.test(call)) bad.push(`${f}: ${raw}`);
+    if (f.endsWith('.js')) for (const [, call, raw] of text.matchAll(/([\w$.]*\(?)[`"'](\/(?:checklist|boarding|grooming|method|town)\/[^`"']*)/g)) if (!/^[\w$]{1,2}\($/.test(call)) bad.push(`${f}: ${raw}`);
   }
   if (!seen) bad.push('본 주소가 없음');
   return bad;

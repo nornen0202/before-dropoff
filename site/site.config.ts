@@ -3,8 +3,8 @@
 const address = new URL(`${(process.env.SITE_URL || 'https://before-boarding.example').replace(/\/+$/, '')}/`);
 
 export const SITE = {
-  name: '맡기기 전에',
+  name: '이만큼 남겨요',
   url: address.origin,
   base: address.pathname,
-  description: 'AI가 애견호텔과 애견미용실로 부른 이름을 행정안전부 등록 자료와 맞춰 보고, 맡기기 전에 물어볼 것을 챙겨 드려요.',
+  description: 'AI가 말한 스포팅, 가위컷에는 길이가 거의 없어요. 개를 쓸어 몇 mm 남길지 정하고, 미용사에게 보여 줄 말을 만들어요.',
 };

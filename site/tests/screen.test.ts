@@ -45,7 +45,7 @@ class El {
   querySelector(s: string) { return this.querySelectorAll(s)[0] ?? null; }
 }
 
-const html = page('checklist/boarding');
+const html = page('checklist/grooming');
 const script = path.join(dist, html.match(/<script type="module" src="[^"]*(\/_astro\/[^"]+)"/)![1]);
 const attr = (name: string) => html.match(new RegExp(`data-${name}="([^"]*)"`))![1].replaceAll('&quot;', '"').replaceAll('&#34;', '"');
 
@@ -82,7 +82,7 @@ async function open(search = '', saved: Record<string, string> = {}, blocked = f
       return el;
     },
   });
-  set('location', new URL(`http://x/checklist/boarding/${search}`));
+  set('location', new URL(`http://x/checklist/grooming/${search}`));
   set('localStorage', { getItem: (k: string) => map.get(k) ?? null, removeItem: (k: string) => void map.delete(k), setItem: (k: string, v: string) => { if (blocked) throw new Error('막힘'); map.set(k, v); } });
   set('history', { replaceState: () => {} });
   set('navigator', {});
@@ -98,19 +98,19 @@ test('주소로 받은 후보도 한 번에 뺄 수 있다', async () => {
   assert.deepEqual(s.buttons(s.rows()[0]).map((b) => b.firstText), ['후보에 담기', '빼기']);
   s.buttons(s.rows()[0]).find((b) => b.firstText === '빼기')!.click();
   assert.equal(s.rows().length, 0);
-  assert.ok(!(s.map.get('before-boarding:picks') ?? '').includes('몽'));
+  assert.ok(!(s.map.get('before-grooming:picks') ?? '').includes('몽'));
 });
 
 test('주소로 받은 후보를 담으면 빼기만 남는다', async () => {
   const s = await open(query([['몽', 'gg-suwon']]));
   s.buttons(s.rows()[0]).find((b) => b.firstText === '후보에 담기')!.click();
   assert.deepEqual(s.buttons(s.rows()[0]).map((b) => b.firstText), ['빼기']);
-  assert.ok(s.map.get('before-boarding:picks')!.includes('몽'));
+  assert.ok(s.map.get('before-grooming:picks')!.includes('몽'));
 });
 
 test('저장 값이 겹쳐 있어도 후보는 한 번, 확인한 수는 문항 수를 넘지 않는다', async () => {
   const c = { name: '몽', region: 'gg-suwon' };
-  const s = await open('', { 'before-boarding:picks': JSON.stringify([c, c]), 'before-boarding:checks:gg-suwon/몽': JSON.stringify([...Array(9).fill('number'), '없는문항']) });
+  const s = await open('', { 'before-grooming:picks': JSON.stringify([c, c]), 'before-grooming:checks:gg-suwon/몽': JSON.stringify([...Array(9).fill('number'), '없는문항']) });
   assert.equal(s.rows().length, 1);
   assert.equal(s.rows()[0].querySelector('.progress')!.textContent, `${s.questions.length}개 중 1개 확인`);
 });
@@ -123,7 +123,7 @@ test('날짜가 아니면 일정 파일을 만들지 않고 안내한다', async
   assert.equal(s.downloads.length, 0);
   s.$('date').value = '';
   s.$('ics').click();
-  assert.equal(s.$('said').textContent, '맡기는 날을 먼저 골라 주세요.');
+  assert.equal(s.$('said').textContent, '미용 예약일을 먼저 골라 주세요.');
 });
 
 test('맞는 날짜면 일정 파일을 만든다', async () => {
@@ -136,7 +136,7 @@ test('맞는 날짜면 일정 파일을 만든다', async () => {
   } finally {
     globalThis.setTimeout = wait;
   }
-  assert.deepEqual(s.downloads.map((a) => a.download), ['맡기는날-2027-02-05.ics']);
+  assert.deepEqual(s.downloads.map((a) => a.download), ['미용예약-2027-02-05.ics']);
 });
 
 test('나란히 볼 때는 질문 글이 숨긴 칸을 가리키지 않고, 한 곳이면 다시 가리킨다', async () => {
@@ -187,9 +187,9 @@ test('기기 저장이 막혀 있으면 열자마자 알리고, 체크는 화면
   assert.equal(s.map.size, 0);
 });
 
-/** 홈의 "내 위치로 가까운 지역 고르기"를 돌려 본다 */
+/** 등록 확인 첫 화면의 "내 위치로 가까운 지역 고르기"를 돌려 본다 */
 async function near(geolocation: unknown) {
-  const home = page('');
+  const home = page('grooming');
   const box = new El('div', 'near') as El & { nextElementSibling: El };
   box.dataset = { spots: home.match(/data-spots="([^"]*)"/)![1].replaceAll('&quot;', '"').replaceAll('&#34;', '"') };
   const button = new El('button');
@@ -206,7 +206,7 @@ async function near(geolocation: unknown) {
   return { button, said: box.nextElementSibling };
 }
 
-test('홈: 위치를 허용하지 않거나 찾지 못하면 목록에서 고르라고 하고 단추를 다시 쓸 수 있다', async () => {
+test('등록 확인: 위치를 허용하지 않거나 찾지 못하면 목록에서 고르라고 하고 단추를 다시 쓸 수 있다', async () => {
   const fail = (code: number) => ({ getCurrentPosition: (_: unknown, no: (e: unknown) => void) => no({ code, PERMISSION_DENIED: 1 }) });
   for (const [geo, want] of [[undefined, '이 브라우저는 위치를 알려 주지 않아요.'], [fail(1), '위치를 쓰지 않도록 되어 있어요.'], [fail(3), '지금은 위치를 찾지 못했어요.']] as const) {
     const s = await near(geo);
@@ -229,7 +229,7 @@ test('공유 창과 복사가 안 되면 까닭을 알리고, 복사할 주소�
   const copied = '공유 창을 열 수 없어 링크를 복사했어요. 붙여 넣어 보내세요.';
   assert.deepEqual(await press({ share: fail('NotAllowedError'), clipboard: { writeText: async () => {} } }), [copied, true]);
   assert.deepEqual(await press({ clipboard: { writeText: fail('NotAllowedError') } }), ['이 브라우저에서는 공유와 복사를 할 수 없어요.', false]);
-  assert.ok(s.$('link').value.includes('/checklist/boarding/?place='));
+  assert.ok(s.$('link').value.includes('/checklist/grooming/?place='));
   assert.deepEqual(await press({}), ['이 브라우저에서는 공유와 복사를 할 수 없어요.', false]);
   assert.deepEqual(await press({ share: fail('AbortError') }), ['', true]);
 });

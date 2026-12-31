@@ -1,176 +1,336 @@
 ---
 import { SITE } from '../../site.config.ts';
-import Strap from '../components/Strap.astro';
+import Near from '../components/Near.astro';
 import Base from '../layouts/Base.astro';
-import { KIND_LIST, KINDS, loadIndex, loadRegions } from '../lib/data.ts';
-import { categoryUrl, questionUrl, to } from '../lib/url.ts';
-import { byProvince, center, placesAndNames, spanLabel } from '../lib/view.ts';
+import { loadRegions, loadWords } from '../lib/data.ts';
+import { BANDS, COATS, WORLD } from '../lib/fur.ts';
+import { step } from '../lib/side.ts';
+import { questionUrl, to } from '../lib/url.ts';
+import { byProvince, center, regionLabel } from '../lib/view.ts';
+import { card, colorOf, countLine, FEEL, LENGTHS, meaning, plain, REST, title, weekList, writtenLine } from '../lib/words.ts';
 
-const kinds = KIND_LIST.map((kind) => {
-  const { counts, place_counts: places, week } = loadIndex(kind);
-  const regions = loadRegions(kind);
-  const provinces = byProvince(regions);
-  const labels = new Map(provinces.flatMap((p) => p.regions.map((r) => [r.slug, r.label])));
-  const spots = regions.map((r) => ({ href: to(`/${KINDS[kind].slug}/${r.region.slug}/`), label: labels.get(r.region.slug), at: center(r) })).filter((s) => s.at);
-  return { kind, ...KINDS[kind], span: spanLabel(week), counts, places, regions, provinces, spots };
-});
-const found = kinds.map((k) => `${k.noun} ${placesAndNames(k.places, 'registered_open')}`).join(', ');
-const span = [...new Set(kinds.map((k) => k.span))].join(', ');
+const words = loadWords();
+const regions = loadRegions('grooming');
+const provinces = byProvince(regions);
+const labels = new Map(provinces.flatMap((p) => p.regions.map((r) => [r.slug, r.label])));
+const spots = regions.map((r) => ({ href: to(`/town/${r.region.slug}/`), label: labels.get(r.region.slug)!, at: center(r)! })).filter((s) => s.at);
+const name = new Map(words.regions.map((r) => [r.slug, regionLabel(r.question.text)]));
+const [first] = words.styles;
+const same = [...new Set(words.quotes.map((q) => q.word))].map((word) => ({ word, list: words.quotes.filter((q) => q.word === word) }));
+const headings: Record<string, string> = { 스포팅: '“스포팅”이라고 말한 문장', 기본: '“기본”이라고 말한 문장', '전체 미용': '“전체”라고 말한 문장', '그 밖': '그 밖의 문장' };
+const sample = card(6, 'scissor');
+const partText = [...new Set(words.regions.flatMap((r) => r.part_lengths))].join(', ');
+const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
 ---
-<Base title={`${SITE.name}: AI가 부른 애견호텔과 미용실, 등록 기록부터 확인`} description={`${span} 동안 AI가 부른 이름을 등록 자료와 맞춰 보니 등록·영업이 확인된 곳은 ${found}이에요. 맡길 곳을 고를 때 전화로 물어볼 것까지 챙겨 드려요.`}>
-  <div class="wrap intro">
-    <h1>AI가 알려 준 호텔과 미용실, 등록된 곳부터 확인하세요</h1>
-    <p>AI가 부른 이름을 행정안전부 등록 자료와 맞춰 보고, 맡기기 전에 물어볼 것을 챙겨 드려요.</p>
-  </div>
-  <div class="choose">
-    {kinds.map((k) => <div data-for={k.kind}><Strap counts={k.counts} places={k.places} /></div>)}
-    <fieldset class="wrap">
-      <legend class="sr">무엇을 맡기나요?</legend>
-      {kinds.map((k, i) => (
-        <label class={k.kind}>
-          <span class="ring" aria-hidden="true"></span>
-          <span class="tag">
-            <span class="name"><input type="radio" name="kind" value={k.kind} checked={i === 0} />{k.choice}</span>
-            <span>{k.covers}</span>
-            <span>{k.regions.length}개 지역</span>
-          </span>
-        </label>
-      ))}
-    </fieldset>
-  </div>
-
-  {kinds.map((k) => (
-    <section class="wrap pick" aria-labelledby={`${k.kind}-title`} data-for={k.kind}>
-      <p class="fact"><b>GenRank가 {k.span} 동안 측정한 답에서 AI가 부른 {k.noun} 이름은 {k.counts.total}개, 등록·영업이 확인된 곳은 {placesAndNames(k.places, 'registered_open')}이에요.</b> AI가 한 곳을 여러 이름으로 불러서 이름이 곳보다 많아요. 여러 지역 질문에 함께 나온 곳은 한 번만 셌어요.{k.places.human_lodging > 0 && ` 나머지 이름에는 사람이 묵는 숙소 ${placesAndNames(k.places, 'human_lodging')}도 섞여 있어요.`}</p>
-      <p class="small soft from">이름은 GenRank.com의 <a href={categoryUrl(k.regions[0].question.slug)} rel="noopener">반려동물 {k.short} 분야</a>에 있는 지역 질문 {k.regions.length}개에 AI가 답하면서 부른 것이에요.</p>
-      <h2 id={`${k.kind}-title`}>어디에서 {k.choice.replace('맡기기', '맡기나요?')}</h2>
-      <div class="near" hidden data-spots={JSON.stringify(k.spots)}>
-        <button class="button" type="button">내 위치로 가까운 지역 고르기</button>
-        <p class="small soft">위치는 이 화면에서 거리만 재고 어디로도 보내지 않아요.</p>
+<Base title={`${SITE.name}: AI가 말한 스포팅, 몇 mm 남길까요?`} description={`AI 답 ${words.answers.toLocaleString('ko-KR')}편 가운데 남길 길이를 적은 답은 ${words.length_answers}편이에요. 개를 쓸어 3, 6, 9, 13mm를 견줘 보고, 미용사에게 보여 줄 말을 만들어요.`} imageAlt="등에 3mm와 6mm로 깎은 자리가 나란히 있는 강아지 그림. AI가 말한 스포팅, 몇 mm 남길까요?">
+  <div id="cut">
+    <noscript><p class="noscript">자바스크립트가 꺼져 있어 개를 쓸 수 없어요. 아래 문장을 미용사에게 보여 주세요. AI가 말한 문장과 우리 동네 자료는 그대로 볼 수 있어요.</p></noscript>
+    <div class="tool">
+      <div class="wall"></div>
+      <div class="ask">
+        <h1>AI가 말한 <select id="style" aria-label="AI가 말한 스타일 이름">{words.styles.map((s) => <option value={s.key}>{s.name}</option>)}</select>,<br /><span id="tail">{title(6)}</span></h1>
+        <p id="say">{countLine(first)}</p>
+        <div id="last" hidden></div>
       </div>
-      <p class="near-result" role="status"></p>
-      <p class="small soft guide">숫자는 {k.span} 동안 측정한 답에서 AI가 부른 이름 가운데 등록·영업이 확인된 곳이에요.</p>
-      <ul class="provinces">
-        {k.provinces.map((p) => (
-          <li>
-            <h3>{p.name}</h3>
+      <div class="dog" id="dog">
+        <img class="still" src={to('/og/dog.png')} width="720" height="600" loading="lazy" alt="등의 앞쪽은 3mm, 뒤쪽은 6mm로 나란히 깎은 강아지 그림" />
+        <canvas id="fur" role="img" aria-label="털이 긴 강아지 그림. 손가락으로 쓸면 그 자리의 털이 짧아져요. 아래의 ‘쓸지 않고 버튼으로 깎기’로도 깎을 수 있어요."></canvas>
+        {Array.from({ length: 16 }, () => <svg class="bit" viewBox="-12 -7 24 14" aria-hidden="true"><path d="M-10 0Q0 -6 10 -3M-10 2Q0 -3 10 0M-9 4Q1 0 9 3" /></svg>)}
+        {BANDS.tags.map(([x, y]) => <span class="tag" aria-hidden="true" style={`left:${(x / WORLD.w) * 100}%;top:${(y / 294) * 100}%`} hidden></span>)}
+        <div id="comb" aria-hidden="true"></div>
+      </div>
+      <div class="table"></div>
+      <fieldset class="lengths">
+        <legend>남길 길이</legend>
+        <p id="told" role="status">쓸어 보세요. 지난 자리만 짧아져요.</p>
+        <p id="written">{writtenLine(6, words.lengths, lengthless)}</p>
+        <div id="steps">
+          {LENGTHS.map((l, i) => (
+            <label style={`--c:${l.color}`}>
+              <input type="radio" name="len" value={i} checked={l.mm === 6} aria-label={l.mm === null ? '가위컷, 숫자 없음' : `${l.mm}mm 남기기`} />
+              <svg viewBox="0 0 72 58" preserveAspectRatio="none" aria-hidden="true" set:html={step(l.mm, i + 2, COATS.brown.side)} />
+              <span>{l.mm === null ? '가위컷' : <>{l.mm}<small>mm</small></>}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+      <div class="go">
+        <a class="main" href="#ask">미용사에게 보여 줄 말</a>
+        <button type="button" id="regrow">다시 기르기</button>
+      </div>
+      <div class="extra">
+        <fieldset class="coats">
+          <legend class="sr">털색</legend>
+          {Object.entries(COATS).map(([key, c]) => <label style={`--a:${c.side[2]};--b:${c.side[0]}`}><input type="radio" name="coat" value={key} checked={key === 'brown'} /><i aria-hidden="true"></i><span>{c.name}</span></label>)}
+        </fieldset>
+        <button type="button" id="sound" aria-pressed="false">소리 켜기</button>
+      </div>
+    </div>
+
+    <div class="wrap below">
+      <p id="mean">{meaning(first)}</p>
+      <section class="notes" aria-labelledby="notes">
+        <h2 id="notes" tabindex="-1">그림은 예시예요</h2>
+        <p>길이 차이가 보이도록 크게 그렸고, 실제 크기가 아니에요. 미용 결과를 예측하지도 않아요. <a href="#real">실제 크기로 맞추기</a></p>
+        <p>이중모이거나 아주 짧게 밀 때는 미용사와 먼저 상의하세요.</p>
+        <p id="plain" hidden>이 기기에서는 털을 덜 촘촘하게 그려요. 쓸거나 아래 버튼을 눌러 깎는 것은 똑같이 돼요.</p>
+        <div class="parts" role="group" aria-labelledby="parts-label">
+          <p id="parts-label">쓸지 않고 버튼으로 깎기</p>
+          <button type="button" data-part="body">몸통</button><button type="button" data-part="legs">다리</button><button type="button" data-part="head">얼굴과 귀</button><button type="button" data-part="tail">꼬리</button>
+        </div>
+        <div class="unscripted">
+          <h3>미용사에게 보여 줄 말</h3>
+          <p>{sample.body.label} {sample.body.say} <span>(3mm, 6mm, 9mm, 13mm 가운데 고르세요)</span><br />{sample.rest.label} {sample.rest.say}<br />{sample.last}</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="same">
+        <h2 id="same" tabindex="-1">몸통에 남길 길이를 적은 답, 이게 전부예요</h2>
+        <p>네 주 동안 모은 애견미용 답 {words.answers.toLocaleString('ko-KR')}편 가운데 남길 길이를 적은 답은 {words.length_answers}편이에요. ‘기본’이라고 해도 6mm와 5mm로 달랐어요. 문장을 누르면 그 길이로 개가 깎여요.</p>
+        {same.map(({ word, list }) => (
+          <div class="said">
+            <h3>{headings[word]}</h3>
             <ul>
-              {p.regions.map((r) => <li><a href={to(`/${k.slug}/${r.slug}/`)}><b>{r.label}</b> {r.open}곳</a></li>)}
+              {list.map((q) => (
+                <li>
+                  {q.over
+                    ? <p class="line" style={`--c:${colorOf(q.mm)}`}><b>{plain(q.mm)} <small>초과</small></b> <q>{q.text}</q></p>
+                    : <button type="button" class="line" data-mm={q.mm} data-style={q.style} data-parts={q.parts.join(' ')} style={`--c:${colorOf(q.mm)}`}><b>{plain(q.mm)}</b> <q>{q.text}</q></button>}
+                  <p class="small">{q.note && `${q.note}. `}{name.get(q.region)}, {weekList(q.weeks)} 주의&nbsp;답. <a href={questionUrl(q.question)} rel="noopener">GenRank 질문<span class="sr">: {name.get(q.region)} 애견미용</span></a></p>
+                </li>
+              ))}
             </ul>
-          </li>
+          </div>
         ))}
-      </ul>
-      <details>
-        <summary>지역마다 물은 질문을 GenRank에서 보기</summary>
-        <ul class="questions">
-          {k.provinces.map((p) => (
+        <p class="small soft">귀툭튀 길이 {partText}를 적은 {words.part_lengths}편은 귀나 얼굴에 쓰는 말이라 뺐어요.</p>
+        <p class="small soft">업체 이름은 옮기지 않았어요. 값은 그 답에 적힌 그대로이고, 다른 곳의 값이나 평균이 아니에요.</p>
+      </section>
+
+      <section aria-labelledby="town">
+        <h2 id="town" tabindex="-1">우리 동네 AI는 어떤 이름을 말했나요?</h2>
+        <p>{words.regions.length}개 지역마다 AI 답에 나온 스타일 이름을 셌어요.</p>
+        <Near spots={spots} />
+        <ul class="provinces">
+          {provinces.map((p) => (
             <li>
-              <span>{p.name}</span>
-              <ul>
-                {p.regions.map((r) => <li><a href={questionUrl(r.question)} rel="noopener">{r.label}<span class="sr"> 질문, GenRank</span></a></li>)}
-              </ul>
+              <h3>{p.name}</h3>
+              <ul>{p.regions.map((r) => <li><a href={to(`/town/${r.slug}/`)}>{r.label}</a></li>)}</ul>
             </li>
           ))}
         </ul>
-      </details>
-    </section>
-  ))}
+      </section>
+    </div>
+  </div>
+
+  <div id="ask" class="view" hidden>
+    <h2 tabindex="-1">몸통 말고 다른 곳은 어떻게 할까요?</h2>
+    <p>몸통은 <b id="ask-now">약 6mm</b>로 적어요. 다리, 얼굴, 귀, 꼬리에 부탁할 말을 골라 주세요.</p>
+    <fieldset>
+      <legend class="sr">다리, 얼굴, 귀, 꼬리</legend>
+      {Object.entries(REST).map(([key, r], i) => <label><input type="radio" name="rest" value={key} checked={i === 0} /><span>{r.pick}</span></label>)}
+    </fieldset>
+    <a class="main" id="open" href="#show">보여 줄 화면 열기</a>
+    <a class="button" href="#">길이 다시 고르기</a>
+  </div>
+
+  <div id="show" class="view" hidden>
+    <h2 class="sr" tabindex="-1">미용사에게 보여 줄 화면</h2>
+    <div id="card"></div>
+    <div class="send">
+      <button type="button" class="main" id="save">그림으로 저장하기</button>
+      <button type="button" id="share">공유하기</button>
+      <p id="sent" role="status"></p>
+      <img id="made" alt="저장할 그림. 위의 보여 줄 말과 같아요." hidden />
+      <textarea id="copy" readonly rows="4" aria-label="보여 줄 말" hidden></textarea>
+    </div>
+    <div class="then">
+      <h3>미용이 끝나면</h3>
+      <p>어땠는지 적어 두면 다음에 열 때 길이를 골라 놓아요. 이 기기에만 남고 어디로도 보내지 않아요.</p>
+      <div class="feel" role="group" aria-label="이번 미용 길이">{Object.entries(FEEL).map(([key, text]) => <button type="button" data-feel={key} aria-pressed="false">{text}</button>)}</div>
+      <p id="noted" role="status"></p>
+      <h3>맡길 곳을 정하기 전이라면</h3>
+      <p>AI가 부른 애견미용실이 등록 자료에 있는지 <a href={to('/grooming/')}>지역마다 맞춰 봤어요</a>.</p>
+      <a class="button" href="#">길이 다시 고르기</a>
+    </div>
+  </div>
+
+  <div id="real" class="view" hidden>
+    <h2 id="real-title" tabindex="-1">화면을 실물에 맞추기</h2>
+    <p id="real-say" role="status"></p>
+    <div id="fit">
+      <div class="ways" role="group" aria-label="맞추는 방법"><button type="button" data-way="card">카드로 맞추기</button><button type="button" data-way="ruler">자로 맞추기</button></div>
+      <p id="how"></p>
+      <div id="gauge"><div id="shape"><span id="shape-text"></span></div><div id="grip" aria-hidden="true"></div></div>
+      <div class="nudge"><button type="button" id="less" aria-label="오른쪽 선을 조금 왼쪽으로">좁게</button><input type="range" id="slide" step="0.25" aria-label="오른쪽 선 자리" /><button type="button" id="wide" aria-label="오른쪽 선을 조금 오른쪽으로">넓게</button></div>
+      <button type="button" class="main" id="done">선이 맞았어요</button>
+    </div>
+    <div id="life" hidden>
+      <div id="life-fur"></div>
+      <p>카드나 자로 맞춘 값으로 그렸어요. 맞춘 선이 0.5mm 어긋나도 6mm 털은 0.1mm 안쪽으로 달라져요. 보여 줄 화면의 털도 이 크기로 그려요.</p>
+      <button type="button" id="again">다시 맞추기</button>
+    </div>
+    <a class="button" href="#">돌아가기</a>
+  </div>
+  <script type="application/json" id="words" set:html={JSON.stringify({ styles: words.styles, lengths: words.lengths })} />
 </Base>
 
-<script>
-  import { km, type Spot } from '../lib/filter.ts';
-
-  // 다른 화면에서 돌아올 때 주소 끝(#grooming)으로 업종을 고른다.
-  const radios = [...document.querySelectorAll<HTMLInputElement>('input[name=kind]')];
-  const fromHash = () => { for (const r of radios) if (`#${r.value}` === location.hash) r.checked = true; };
-  fromHash();
-  addEventListener('hashchange', fromHash);
-  // 지역 화면에 갔다가 뒤로 와도 고른 업종이 남게 한다.
-  for (const r of radios) r.addEventListener('change', () => history.replaceState(history.state, '', `#${r.value}`));
-
-  for (const box of document.querySelectorAll<HTMLElement>('.near')) {
-    const button = box.querySelector('button')!;
-    const result = box.nextElementSibling as HTMLElement;
-    const spots: { href: string; label: string; at: Spot }[] = JSON.parse(box.dataset.spots!);
-    const say = (text: string) => { result.textContent = text; button.disabled = false; };
-
-    box.hidden = spots.length === 0;
-    button.addEventListener('click', () => {
-      if (!navigator.geolocation) return say('이 브라우저는 위치를 알려 주지 않아요. 아래 목록에서 지역을 골라 주세요.');
-      button.disabled = true;
-      result.textContent = '위치를 확인하고 있어요.';
-      navigator.geolocation.getCurrentPosition(
-        ({ coords }) => {
-          const here: Spot = [coords.latitude, coords.longitude];
-          const [first] = spots.map((s) => ({ ...s, km: km(here, s.at) })).sort((a, b) => a.km - b.km);
-          const link = document.createElement('a');
-          link.href = first.href;
-          link.textContent = `${first.label} 보기`;
-          say(first.km > 40
-            ? `아직 가까운 지역 자료가 없어요. 그나마 가까운 곳이 ${Math.round(first.km)}km쯤 떨어져 있어요. `
-            : '가장 가까운 지역을 찾았어요. ');
-          result.append(link);
-        },
-        (error) => say(error.code === error.PERMISSION_DENIED
-          ? '위치를 쓰지 않도록 되어 있어요. 아래 목록에서 지역을 골라 주세요.'
-          : '지금은 위치를 찾지 못했어요. 다시 누르거나 아래 목록에서 골라 주세요.'),
-        { timeout: 10000, maximumAge: 600000 },
-      );
-    });
-  }
-</script>
+<script>import '../scripts/cut.ts';</script>
+<noscript><style is:inline>.still { display: block !important; } #fur, #comb, .go, .extra, .parts { display: none !important; } .unscripted { display: block !important; }</style></noscript>
 
 <style>
-  .intro { padding-top: 20px; padding-bottom: 34px; }
-  .intro h1 { max-width: 12em; }
-  .intro p { margin-top: 1rem; max-width: 34em; font-size: 1.1rem; }
+  /* 첫 화면: 벽 앞 미용대 위의 개 */
+  :global(body) { background: #fff; }
+  :global(html:has(#cut:not([hidden]))) { background: var(--stage); }
+  :global(body > header) { background: var(--stage); box-shadow: 0 0 0 100vmax var(--stage); clip-path: inset(0 -100vmax); }
+  .tool { max-width: 480px; margin: -1px auto 0; }
+  .wall { display: none; }
+  .ask, .dog { background: var(--stage); box-shadow: 0 0 0 100vmax var(--stage); clip-path: inset(0 -100vmax); }
+  .ask { position: relative; z-index: 1; padding: 0 20px 12px; }
+  h1 { font-size: 1.85rem; line-height: 1.18; }
+  #style { min-height: 44px; margin: 0 0 2px; padding: 0 1.5em 0 .35em; border: 0; border-bottom: 3px solid var(--guard); border-radius: 8px 8px 0 0; color: var(--guard); font: inherit; field-sizing: content; appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 12'%3E%3Cpath d='M3 2l7 7 7-7' fill='none' stroke='%2317302e' stroke-width='3'/%3E%3C/svg%3E") right .45em center / .6em no-repeat; cursor: pointer; }
+  #say { margin-top: 4px; font-size: .95rem; line-height: 1.5; }
+  #last { margin-top: 4px; font-size: .95rem; line-height: 1.5; }
+  #last :global(p) { width: fit-content; padding: 0 .4em; background: var(--tongue-soft); font-weight: 700; }
+  #last:global(:not(.asking)) { display: flex; align-items: center; gap: 8px; } #last:global(:not(.asking)) :global(button) { flex: none; margin: 0 0 0 auto; }
+  #last :global(button) { min-height: 44px; margin: 4px 6px 0 0; padding: 0 .8em; border: 1.5px solid var(--ink); border-radius: 10px; background: #fff; }
+  .dog { position: relative; margin-top: -34px; aspect-ratio: 360 / 294; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: none; }
+  .dog canvas, .still { position: absolute; left: 0; top: 0; width: 100%; height: auto; aspect-ratio: 360 / 300; pointer-events: none; }
+  .still { display: none; }
+  :global(.script-failed:not([data-ready])) .still { display: block; }
+  :global(.script-failed:not([data-ready])) :is(#fur, #comb, .go, .extra, .parts) { display: none; }
+  :global(.script-failed:not([data-ready])) .unscripted { display: block; }
+  .bit { position: absolute; left: -12px; top: -7px; width: 24px; height: 14px; opacity: .01; will-change: transform, opacity; /* 층을 미리 만들어 첫 털이 떨어질 때 멈칫하지 않게 한다 */ pointer-events: none; fill: none; color: var(--stage); stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+  .tag { position: absolute; transform: translate(-50%, -50%); padding: 0 .5em; border-radius: 6px; color: #fff; font: 400 1.05rem/1.5 var(--display); white-space: nowrap; pointer-events: none; }
+  #comb { position: absolute; left: 0; top: 0; width: 74px; pointer-events: none; will-change: transform; }
+  #comb :global(svg) { display: block; width: 74px; height: 132px; overflow: visible; }
+  .table { position: relative; height: 12px; margin-top: -9px; background: var(--table); box-shadow: 0 0 0 100vmax var(--table); clip-path: inset(0 -100vmax); }
 
-  /* 고르지 않은 업종의 막대와 목록은 감춘다 */
-  :global(main:has([value='boarding']:checked) [data-for='grooming']), :global(main:has([value='grooming']:checked) [data-for='boarding']) { display: none; }
+  button, .main { min-height: 44px; padding: 0 14px; border: 2px solid var(--ink); border-radius: 10px; background: none; color: var(--ink); cursor: pointer; }
+  .main { display: flex; align-items: center; justify-content: center; background: var(--guard); border-color: var(--guard); color: #fff; font-weight: 700; text-align: center; text-decoration: none; }
+  .go .main { padding-inline: 6px; } .go button { padding-inline: 11px; }
+  fieldset { min-width: 0; margin: 0; border: 0; padding: 0; }
+  .lengths { position: relative; padding: 6px 12px 0; }
+  .lengths legend { float: left; padding: 0 8px; font-weight: 700; }
+  #told { padding-right: 8px; text-align: right; font-size: .95rem; line-height: 1.65rem; min-height: 1.65rem; }
+  #told :global(b) { color: var(--guard); }
+  #written { clear: both; padding-inline: 8px; font-size: .875rem; line-height: 1.4rem; height: 1.4rem; white-space: nowrap; letter-spacing: -.01em; color: var(--ink-soft); }
+  #steps { clear: both; display: grid; grid-template-columns: repeat(5, 1fr); }
+  #steps label { position: relative; display: block; padding-bottom: 4px; text-align: center; cursor: pointer; }
+  #steps input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  #steps svg { display: block; width: 100%; height: 58px; }
+  #steps span { display: block; border-top: 4px solid var(--c); font: 400 1.3rem/1.7 var(--display); white-space: nowrap; }
+  #steps small { font-size: .85rem; }
+  #steps input:checked ~ span { border-radius: 0 0 10px 10px; background: var(--c); color: #fff; }
+  #steps input:focus-visible ~ span, .coats input:focus-visible ~ i { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .go { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding: 8px 20px 0; }
+  .go > * { min-height: 50px; }
+  .extra { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 20px 0 14px; }
+  .coats { display: flex; }
+  .coats label { position: relative; display: grid; justify-items: center; min-width: 48px; font-size: .9rem; line-height: 1.4; cursor: pointer; }
+  .coats input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .coats i { width: 30px; height: 30px; border: 2px solid var(--ink); border-radius: 50%; background: repeating-linear-gradient(100deg, var(--a) 0 3px, var(--b) 3px 5px); }
+  .coats input:checked ~ i { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--guard); }
+  .coats input:checked ~ span { font-weight: 700; }
+  .coats label { padding-top: 7px; gap: 6px; }
+  #sound { font-size: .95rem; border-width: 1px; }
+  .noscript { max-width: 480px; margin: 0 auto; padding: .7em 20px; background: var(--tongue-soft); }
 
-  /* 목줄에 매달린 이름표 두 개. 고른 쪽이 진하고 길게 내려온다 */
-  fieldset { display: flex; justify-content: center; gap: clamp(10px, 4vw, 40px); margin-block: 0; border: 0; padding-block: 0; min-width: 0; }
-  label { position: relative; flex: 0 1 17rem; padding-top: 22px; cursor: pointer; }
-  .ring { position: absolute; z-index: 1; top: -13px; left: 50%; width: 30px; height: 56px; margin-left: -15px; border: 5px solid var(--ink); border-radius: 15px; }
-  .tag { position: relative; display: block; padding: 42px 10px 18px; background: var(--tongue-soft); border-radius: 46px 46px 22px 22px; text-align: center; line-height: 1.5; }
-  .tag::before { content: ''; position: absolute; top: 9px; left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: var(--floor); }
-  .grooming .tag {
-    padding-bottom: 32px; border-radius: 46px 46px 0 0;
-    mask: linear-gradient(#000 0 0) top / 100% calc(100% - 16px) no-repeat, linear-gradient(90deg, transparent 22%, #000 22% 78%, transparent 78%) bottom / 14px 17px round no-repeat;
-  }
-  .tag span { display: block; }
-  .tag .name { display: flex; align-items: center; justify-content: center; gap: .35em; margin-bottom: .2rem; font-family: var(--display); font-size: clamp(1.3rem, .7rem + 2.8vw, 1.9rem); line-height: 1.25; }
-  input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--strap); }
-  label:has(:checked) .tag { padding-top: 52px; background: var(--tongue); }
-  label:hover .name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
-  label:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 12px; }
-
-  .pick { margin-top: 30px; }
-  .fact { max-width: 42em; }
-  .from { margin-top: .5rem; }
-  .pick h2 { margin-top: 34px; }
-  .near { margin-top: 1rem; }
-  .near p { margin-top: .4rem; }
-  .near-result:not(:empty) { margin-top: .8rem; padding: .7em 1em; background: var(--paper); border-radius: 10px; }
-  .guide { margin-top: 1.2rem; }
-  /* 시·도마다 한 줄. 이름은 왼쪽에 서고 지역은 옆으로 이어진다 */
-  .provinces { margin-top: .5rem; border-bottom: 1.5px solid var(--line); }
+  .below { max-width: 760px; }
+  #mean { padding-top: 18px; }
+  .below h2:focus { outline: none; }
+  .below section { margin-top: 44px; }
+  .below section > p { margin-top: .6rem; }
+  .below h3 { font-size: 1.15rem; }
+  .parts { margin-top: 1rem; }
+  .parts p { margin-bottom: 8px; font-weight: 700; }
+  .parts button { margin: 0 6px 6px 0; border-width: 1px; }
+  .unscripted { display: none; margin-top: 1rem; }
+  .said { margin-top: 1.5rem; }
+  .said li { margin-top: .7rem; }
+  .said .line { display: grid; grid-template-columns: 4.2rem 1fr; align-items: center; gap: .8rem; width: 100%; min-height: 52px; padding: 0 .8rem 0 0; border: 0; border-radius: 0 10px 10px 0; background: var(--floor); text-align: left; line-height: 1.45; margin: 0; color: var(--ink); }
+  .said p.line { background: none; box-shadow: inset 0 0 0 1.5px var(--line); }
+  .said .line b { display: grid; place-items: center; align-self: stretch; min-height: 52px; background: var(--c); color: #fff; font: 400 1.25rem/1 var(--display); }
+  .said .line small { font-size: .9rem; }
+  .said button:hover q { text-decoration: underline; text-underline-offset: .2em; }
+  .said q { quotes: '“' '”'; padding-block: .5rem; }
+  .said li p.small { margin: .15rem 0 0 5rem; color: var(--ink-soft); }
+  /* 글줄은 그대로 두고 누르는 자리만 위아래로 넓힌다 */
+  .said li a, .then p a { position: relative; white-space: nowrap; } .said li a::after, .then p a::after { content: ''; position: absolute; inset: -.65rem 0; }
+  .provinces { margin-top: 1rem; border-bottom: 1.5px solid var(--line); }
   .provinces > li { display: grid; grid-template-columns: 5rem 1fr; padding-block: .2rem; border-top: 1.5px solid var(--line); }
-  h3 { font-family: var(--body); font-size: 1rem; font-weight: 400; line-height: 44px; color: var(--ink-soft); }
-  .provinces ul { display: flex; flex-wrap: wrap; column-gap: 1.15rem; }
-  .provinces a { display: inline-flex; align-items: center; gap: .35em; min-height: 44px; color: var(--ink-soft); font-size: .95rem; text-decoration: none; }
-  .provinces b { color: var(--strap); font-size: 1.08rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
-  .provinces a:hover b { text-decoration-thickness: 3px; }
-  details { margin-top: .9rem; font-size: .95rem; }
-  summary { width: fit-content; padding-block: .6rem; color: var(--strap); cursor: pointer; }
-  .questions > li { display: grid; grid-template-columns: 5rem 1fr; line-height: 44px; }
-  .questions > li > span { color: var(--ink-soft); }
-  .questions ul { display: flex; flex-wrap: wrap; column-gap: 1.15rem; }
-  .questions a { display: inline-block; min-width: 24px; }
-  @media (min-width: 800px) {
-    .intro { padding-top: 44px; padding-bottom: 48px; }
-    .provinces { columns: 2; column-gap: 48px; border-bottom: 0; }
-    .questions { columns: 2; column-gap: 48px; }
-    .provinces > li, .questions > li { break-inside: avoid; }
+  .provinces h3 { font: 400 1rem/44px var(--body); color: var(--ink-soft); }
+  .provinces ul { display: flex; flex-wrap: wrap; column-gap: 1rem; }
+  .provinces a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-weight: 700; }
+
+  .view { max-width: 480px; margin-inline: auto; padding: 20px 20px 32px; }
+  .view h2:focus { outline: none; }
+  .view > p { margin-top: .5rem; }
+  #ask fieldset { margin-block: 1rem; }
+  #ask label { display: flex; align-items: center; gap: .7rem; min-height: 54px; border-top: 1.5px solid var(--line); font-size: 1.1rem; cursor: pointer; }
+  #ask label:last-of-type { border-bottom: 1.5px solid var(--line); }
+  #ask input { width: 22px; height: 22px; margin: 0; accent-color: var(--guard); }
+  #ask .main { min-height: 54px; margin-bottom: 10px; }
+  .view > .button, .then .button { width: 100%; border: 2px solid var(--ink); color: var(--ink); }
+
+  /* 보여 줄 화면: 머리와 바닥글을 걷고 말만 크게 */
+  :global(html:has(#show:not([hidden])) body > header), :global(html:has(#show:not([hidden])) body > footer) { display: none; }
+  #show { max-width: none; padding: 0; }
+  #card { display: flex; flex-direction: column; min-height: calc(100svh - 74px); background: var(--guard); color: #fff; }
+  #card :global(dl), #card :global(.last) { width: 100%; max-width: 480px; margin: 0 auto; padding: 24px 22px 0; }
+  #card :global(dl) { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; }
+  #card :global(dt) { margin-top: 26px; font-size: 1.3rem; } #card :global(dt:first-child) { margin-top: 0; }
+  #card :global(dd) { font: 400 clamp(2.1rem, 10.2vw, 2.9rem)/1.2 var(--display); }
+  #card :global(dd.shape) { font-size: clamp(3rem, 16vw, 4.4rem); }
+  #card :global(dd.big) { font-size: clamp(4rem, 23vw, 6rem); line-height: 1.05; white-space: nowrap; }
+  #card :global(.last) { padding-block: 16px 18px; font-size: min(1.6rem, 6.2vw); font-weight: 700; line-height: 1.42; }
+  #card :global(.pic) { margin-top: auto; padding: 6px 22px 10px; background: #fff; color: var(--ink); border-bottom: 1px solid var(--line); font-size: .95rem; }
+  #card :global(.pic > *) { display: block; max-width: 436px; margin-inline: auto; }
+  #card :global(.pic svg) { width: 100%; height: auto; }
+  #card :global(.pic text) { font: 700 16px var(--body); fill: var(--ink); } #card :global(.pic .thin) { font-weight: 400; font-size: 14px; }
+  .send, .then { max-width: 480px; margin-inline: auto; padding: 12px 20px 0; }
+  .send { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .send > * { min-height: 50px; } #sent, #copy { grid-column: 1 / -1; min-height: 0; } #sent:empty { display: none; }
+  #copy { width: 100%; padding: .6rem; border: 1.5px solid var(--ink); border-radius: 8px; font: inherit; }
+  #made { grid-column: 1 / -1; width: 100%; height: auto; border: 1.5px solid var(--ink); border-radius: 8px; -webkit-touch-callout: default; }
+  .then { padding-bottom: 32px; }
+  .then h3 { margin-top: 1.4rem; font-size: 1.3rem; }
+  .then p { margin-top: .3rem; }
+  .feel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: .6rem; }
+  .feel button { padding: 0 4px; } .feel button[aria-pressed='true'], .ways button[aria-pressed='true'] { background: var(--ink); color: #fff; }
+  .then .button { margin-top: 1rem; }
+
+  #real { padding-inline: 0; }
+  #real > *:not(#fit):not(#life), #fit > *:not(#gauge), #life > *:not(#life-fur) { margin-inline: 20px; }
+  #real p { margin-block: 8px 12px; }
+  #real > .button { width: calc(100% - 40px); margin-top: 12px; }
+  #real-say:global(.off) { padding: 10px 12px; background: var(--tongue-soft); font-weight: 700; }
+  .ways { display: flex; gap: 8px; } .ways button { flex: 1; border-width: 1px; }
+  #gauge { position: relative; height: 210px; background: var(--stage); overflow: hidden; touch-action: none; }
+  #shape { position: absolute; left: 8px; top: 18px; bottom: 0; background: #fff; border: solid var(--guard); border-width: 0 2px; }
+  #shape:global(.card) { border-top-width: 2px; border-radius: 19px 19px 0 0; }
+  #shape-text { position: absolute; left: 14px; right: 14px; top: 26px; font-size: .95rem; }
+  #grip { position: absolute; top: 96px; width: 44px; height: 56px; margin-left: -46px; background: var(--guard); border-radius: 10px 0 0 10px; cursor: ew-resize; }
+  #grip::before { content: ''; position: absolute; inset: 16px 14px; border: solid #fff; border-width: 0 3px; }
+  .nudge { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; margin-block: 12px 14px; } .nudge input { width: 100%; min-height: 44px; accent-color: var(--guard); }
+  #fit .main { width: calc(100% - 40px); min-height: 50px; } #fit .main:disabled { background: #fff; border: 2px dashed var(--ink-soft); color: var(--ink-soft); cursor: default; }
+  #life-fur { padding: 14px 0 10px; background: var(--stage); overflow: hidden; }
+  #life-fur :global(svg) { display: block; margin: 0 auto; } #life-fur :global(text) { font: 400 20px var(--display); fill: var(--ink); }
+  @media (max-height: 760px) and (max-width: 899px) { h1 { font-size: 1.6rem; } }
+  @media (max-height: 680px) and (max-width: 899px) { .dog { margin-top: -34px; } #steps svg { height: 38px; } #gauge { height: 190px; } #real { padding-top: 12px; } }
+  /* 좁은 화면: 길이 안내는 두 줄까지, 이름표는 작게 */
+  @media (max-width: 359px) { #written { height: 2.8rem; white-space: normal; } .tag { padding-inline: .35em; font-size: .85rem; } #told { font-size: .85rem; } #sound { padding-inline: 8px; white-space: nowrap; } .extra { padding-left: 8px; gap: 0; } }
+  @media (min-width: 900px) {
+    /* 왼쪽에 큰 개, 오른쪽에 고르는 것 */
+    .tool { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr) 400px; grid-template-rows: auto auto auto 1fr; column-gap: 48px; max-width: 1080px; padding: 0 40px 28px; }
+    .wall { display: block; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; margin-left: -50vw; background: var(--stage); }
+    .dog { grid-column: 1; grid-row: 1 / 5; align-self: start; margin-top: 0; }
+    .table { grid-column: 1; grid-row: 1 / 5; align-self: start; margin: calc((min(100vw, 1080px) - 528px) * .8167 - 9px) -20px 0; box-shadow: none; clip-path: none; border-radius: 4px; }
+    .ask, .lengths, .go, .extra { grid-column: 2; padding-inline: 0; }
+    .ask, .dog { background: none; box-shadow: none; clip-path: none; }
+    .ask { padding-top: 20px; }
+    h1 { font-size: 2.3rem; }
+    .lengths { padding-top: 14px; }
+    .below { padding-top: 12px; }
   }
+  @media (forced-colors: active) { #steps input:checked ~ span { forced-color-adjust: none; } }
 </style>

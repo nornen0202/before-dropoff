@@ -21,7 +21,7 @@ for (const file of sources) for (const c of await readFile(file, 'utf8')) chars.
 const text = [...chars].join('');
 
 await Promise.all([mkdir(web, { recursive: true }), mkdir(og, { recursive: true })]);
-const faces = [['do-hyeon', 400], ['ibm-plex-sans-kr', 400], ['ibm-plex-sans-kr', 700]];
+const faces = [['jua', 400], ['ibm-plex-sans-kr', 400], ['ibm-plex-sans-kr', 700]];
 let total = 0;
 for (const [family, weight] of faces) {
   for (const script of ['korean', 'latin']) {

@@ -1,0 +1,92 @@
+---
+// 우리 동네: 이 지역 질문에 AI가 답하면서 말한 스타일 이름. 업체 이름은 싣지 않는다.
+import { SITE } from '../../../site.config.ts';
+import Base from '../../layouts/Base.astro';
+import { loadRegions, loadWords } from '../../lib/data.ts';
+import { questionUrl, to } from '../../lib/url.ts';
+import { byProvince, regionLabel } from '../../lib/view.ts';
+import { card, plain, weekList, type WordRegion } from '../../lib/words.ts';
+
+export const getStaticPaths = () => loadWords().regions.map((data) => ({ params: { region: data.slug }, props: { data } }));
+
+interface Props { data: WordRegion }
+const { data } = Astro.props;
+const words = loadWords();
+const label = regionLabel(data.question.text);
+const province = byProvince(loadRegions('grooming')).find((p) => p.regions.some((r) => r.slug === data.slug))!;
+const near = province.regions.filter((r) => r.slug !== data.slug);
+const said = words.quotes.filter((q) => q.region === data.slug);
+const choice = (rule: string) => words.styles.find((s) => s.rule === rule);
+const shown = (rule: string) => rule.replace('·', ', ');
+const top = data.styles.slice(0, 3).map((s) => `${shown(s.name)} ${s.answers}편`).join(', ');
+const kept = said.filter((q) => !q.over), over = said.filter((q) => q.over);
+const lengths = kept.length ? `남길 길이는 ${[...new Set(kept.map((q) => plain(q.mm)))].join('와 ')}가 적혀 있었어요.`
+  : over.length ? `길이는 값이 더 붙는 경계인 ‘${plain(over[0].mm)} 초과’만 적혀 있었어요.` : '몸통에 남길 길이를 적은 답은 없었어요.';
+/** 이 지역의 답에 있지만 몸통 길이가 아니라서 뺀 것 */
+const part = data.part_length_answers ? `귀툭튀 길이 ${data.part_lengths.join(', ')}를 적은 답이 ${data.part_length_answers}편 있었지만, 귀나 얼굴에 쓰는 말이라 뺐어요.` : '';
+const weeks = weekList(words.weeks);
+const example = card(6, 'scissor');
+const description = `${label} 애견미용을 물은 AI 답 ${data.answers}편에 나온 스타일 이름은 ${top}${data.styles.length > 3 ? ` 등 ${data.styles.length}가지예요` : '이에요'}. ${lengths} 몇 mm 남길지 개를 쓸어 정해 보세요.`;
+---
+<Base title={`${label} 애견미용 스타일, AI가 말한 ${data.styles.slice(0, 3).map((s) => shown(s.name).split(', ')[0]).join(', ')} | ${SITE.name}`} description={description} image={`/og/town-${data.slug}.png`} imageAlt={`${label} 애견미용 AI 답 ${data.answers}편에 나온 스타일 이름. ${top}`}>
+  <article class="wrap">
+    <h1>{label} AI 답에 나온 스타일 이름</h1>
+    <p class="lead">“{data.question.text}”라고 물었을 때 나온 답 {data.answers}편에서 셌어요. 스타일 이름을 말한 답은 {data.named}편이에요. {lengths} {part}</p>
+    <ul class="names">
+      {data.styles.map((s) => {
+        const c = choice(s.name);
+        return (
+          <li>
+            <span class="bar" style={`--n:${s.answers / data.answers}`} aria-hidden="true"></span>
+            <b>{shown(s.name)}</b> <span>{data.answers}편 중 {s.answers}편</span>
+            {c && <a href={to(`/?style=${c.key}`)}>{c.key === 'scissor' ? '모양 보기' : '길이 정하기'}<span class="sr">: {c.name}</span></a>}
+          </li>
+        );
+      })}
+    </ul>
+    <p class="small soft">한 답이 여러 이름을 말하기도 해요. 답 수는 인기나 품질의 순서가 아니에요. {weeks}에 시작한 네 주의 답이에요. <a href={questionUrl(data.question.slug)} rel="noopener">GenRank에서 이 질문 보기</a></p>
+
+    {said.length > 0 && (
+      <section aria-labelledby="said">
+        <h2 id="said">길이를 적은 문장</h2>
+        {said.map((q) => <p><q>{q.text}</q><br /><span class="small soft">{q.note && `${q.note}. `}{weekList(q.weeks)} 주의 답</span></p>)}
+      </section>
+    )}
+
+    <section aria-labelledby="say">
+      <h2 id="say">{label}에서 미용을 맡길 때 보여 줄 말</h2>
+      <dl><dt>{example.body.label}</dt><dd>{example.body.say}</dd><dt>{example.rest.label}</dt><dd>{example.rest.say}</dd></dl>
+      <p>{example.last}</p>
+      <p>6mm는 예시예요. 가위컷을 바란다면 숫자보다 모양으로 말해 보세요.</p>
+      <a class="button solid" href={to('/')}>개를 쓸어 길이 정하기</a>
+    </section>
+
+    {near.length > 0 && (
+      <nav aria-label={`${province.name}의 다른 지역`}>
+        <h2>{province.name}의 다른 지역</h2>
+        <ul class="near">{near.map((r) => <li><a href={to(`/town/${r.slug}/`)}>{r.label}</a></li>)}</ul>
+      </nav>
+    )}
+    <p><a href={to('/#town')}>{words.regions.length}개 지역 모두 보기</a></p>
+  </article>
+</Base>
+
+<style>
+  article { max-width: 760px; padding-top: 14px; }
+  .lead { margin-top: .8rem; font-size: 1.08rem; }
+  .names { margin-block: 1.2rem .8rem; border-bottom: 1.5px solid var(--line); }
+  .names li { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: .8rem; min-height: 56px; padding: 6px 0 8px; border-top: 1.5px solid var(--line); }
+  .names b { font: 400 1.35rem/1.3 var(--display); }
+  .names li > span:not(.bar) { grid-row: 2; color: var(--ink-soft); font-size: .95rem; }
+  .names a { grid-column: 2; grid-row: 1 / 3; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+  .bar { position: absolute; left: 0; bottom: 0; width: calc(var(--n) * 100%); height: 5px; background: var(--strap); }
+  section, nav { margin-top: 38px; }
+  section p, dl { margin-top: .7rem; }
+  dl { padding: 16px 20px; background: var(--strap); color: #fff; }
+  dt { font-size: 1.05rem; } dd { font: 400 1.8rem/1.3 var(--display); } dd + dt { margin-top: .7rem; }
+  section .button { margin-top: 1rem; }
+  .near { display: flex; flex-wrap: wrap; column-gap: 1.1rem; margin-top: .4rem; }
+  .near a, article > p:last-child > a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-weight: 700; }
+  article > p:last-child { margin-top: 1rem; }
+  @media (min-width: 800px) { article { padding-top: 32px; } }
+</style>

@@ -1,0 +1,89 @@
+---
+// 등록 확인 쪽의 지역 고르기. 첫 화면의 "보여 줄 말" 다음에 이어진다.
+import { SITE } from '../../../site.config.ts';
+import Near from '../../components/Near.astro';
+import Strap from '../../components/Strap.astro';
+import Base from '../../layouts/Base.astro';
+import { KINDS, loadIndex, loadRegions, SHOWN, type Kind } from '../../lib/data.ts';
+import { categoryUrl, questionUrl, to } from '../../lib/url.ts';
+import { byProvince, center, placesAndNames, spanLabel } from '../../lib/view.ts';
+
+export const getStaticPaths = () => SHOWN.map((kind) => ({ params: { kind: KINDS[kind].slug }, props: { kind } }));
+
+interface Props { kind: Kind }
+const { kind } = Astro.props;
+const { counts, place_counts: places, week } = loadIndex(kind);
+const k = { ...KINDS[kind], span: spanLabel(week), regions: loadRegions(kind) };
+const provinces = byProvince(k.regions);
+const labels = new Map(provinces.flatMap((p) => p.regions.map((r) => [r.slug, r.label])));
+const spots = k.regions.map((r) => ({ href: to(`/${k.slug}/${r.region.slug}/`), label: labels.get(r.region.slug)!, at: center(r)! })).filter((s) => s.at);
+---
+<Base kind={kind} title={`AI가 부른 ${k.noun}, 등록된 곳인지 확인 | ${SITE.name}`} description={`${k.span} 동안 AI가 부른 ${k.noun} 이름 ${counts.total}개를 등록 자료와 맞춰 보니 등록·영업이 확인된 곳은 ${placesAndNames(places, 'registered_open')}이에요. ${k.regions.length}개 지역에서 골라 보세요.`} image={`/og/checklist-${k.slug}.png`} imageAlt={`${k.choice} 전에 물어볼 다섯 가지`}>
+  <div class="wrap intro">
+    <h1>AI가 부른 {k.noun}, 등록된 곳부터 확인하세요</h1>
+    <p>AI가 부른 이름을 행정안전부 등록 자료와 맞춰 봤어요.</p>
+  </div>
+  <Strap counts={counts} places={places} />
+  <section class="wrap pick" aria-labelledby="where">
+    <p class="fact"><b>GenRank가 {k.span} 동안 측정한 답에서 AI가 부른 {k.noun} 이름은 {counts.total}개, 등록·영업이 확인된 곳은 {placesAndNames(places, 'registered_open')}이에요.</b> AI가 한 곳을 여러 이름으로 불러서 이름이 곳보다 많아요. 여러 지역 질문에 함께 나온 곳은 한 번만 셌어요.{places.human_lodging > 0 && ` 나머지 이름에는 사람이 묵는 숙소 ${placesAndNames(places, 'human_lodging')}도 섞여 있어요.`}</p>
+    <p class="small soft from">이름은 GenRank.com의 <a href={categoryUrl(k.regions[0].question.slug)} rel="noopener">반려동물 {k.short} 분야</a>에 있는 지역 질문 {k.regions.length}개에 AI가 답하면서 부른 것이에요.</p>
+    <h2 id="where">어디에서 {k.choice.replace('맡기기', '맡기나요?')}</h2>
+    <Near spots={spots} />
+    <p class="small soft guide">숫자는 {k.span} 동안 측정한 답에서 AI가 부른 이름 가운데 등록·영업이 확인된 곳이에요.</p>
+    <ul class="provinces">
+      {provinces.map((p) => (
+        <li>
+          <h3>{p.name}</h3>
+          <ul>
+            {p.regions.map((r) => <li><a href={to(`/${k.slug}/${r.slug}/`)}><b>{r.label}</b> {r.open}곳</a></li>)}
+          </ul>
+        </li>
+      ))}
+    </ul>
+    <details>
+      <summary>지역마다 물은 질문을 GenRank에서 보기</summary>
+      <ul class="questions">
+        {provinces.map((p) => (
+          <li>
+            <span>{p.name}</span>
+            <ul>
+              {p.regions.map((r) => <li><a href={questionUrl(r.question)} rel="noopener">{r.label}<span class="sr"> 질문, GenRank</span></a></li>)}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </details>
+  </section>
+</Base>
+
+<style>
+  .intro { padding-top: 20px; padding-bottom: 34px; }
+  .intro h1 { max-width: 13em; }
+  .intro p { margin-top: 1rem; max-width: 34em; font-size: 1.1rem; }
+
+  .pick { margin-top: 30px; }
+  .fact { max-width: 42em; }
+  .from { margin-top: .5rem; }
+  .pick h2 { margin-top: 34px; }
+  .guide { margin-top: 1.2rem; }
+  /* 시·도마다 한 줄. 이름은 왼쪽에 서고 지역은 옆으로 이어진다 */
+  .provinces { margin-top: .5rem; border-bottom: 1.5px solid var(--line); }
+  .provinces > li { display: grid; grid-template-columns: 5rem 1fr; padding-block: .2rem; border-top: 1.5px solid var(--line); }
+  h3 { font-family: var(--body); font-size: 1rem; font-weight: 400; line-height: 44px; color: var(--ink-soft); }
+  .provinces ul { display: flex; flex-wrap: wrap; column-gap: 1.15rem; }
+  .provinces a { display: inline-flex; align-items: center; gap: .35em; min-height: 44px; color: var(--ink-soft); font-size: .95rem; text-decoration: none; }
+  .provinces b { color: var(--strap); font-size: 1.08rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+  .provinces a:hover b { text-decoration-thickness: 3px; }
+  details { margin-top: .9rem; font-size: .95rem; }
+  summary { width: fit-content; padding-block: .6rem; color: var(--strap); cursor: pointer; }
+  .questions > li { display: grid; grid-template-columns: 5rem 1fr; line-height: 44px; }
+  .questions > li > span { color: var(--ink-soft); }
+  .questions ul { display: flex; flex-wrap: wrap; column-gap: .4rem; }
+  .questions a { display: inline-block; min-width: 44px; }
+  @media (min-width: 800px) {
+    .intro { padding-top: 44px; padding-bottom: 48px; }
+    .provinces { columns: 2; column-gap: 48px; border-bottom: 0; }
+    .questions { columns: 2; column-gap: 48px; }
+    .provinces > li, .questions > li { break-inside: avoid; }
+  }
+</style>

@@ -397,8 +397,8 @@ class Readme(unittest.TestCase):
         part = text.partition("## 쓴 GenRank API 경로")[2]
         self.assertIn(f"`{col.API_BASE}`", part)
         paths = re.findall(r"^\| `(/[^`]*)` \|", part, re.M)
-        self.assertEqual(paths, ["/runs", "/regions", "/questions/results", "/methodology"])
-        code = Path(col.__file__).read_text(encoding="utf-8")
+        self.assertEqual(paths, ["/runs", "/regions", "/questions/results", "/questions/{slug}/results", "/methodology"])
+        code = Path(col.__file__).read_text(encoding="utf-8") + (root / "trial/imankeum/fetch_weeks.py").read_text(encoding="utf-8")
         for path in paths:
             self.assertIn(path, code)
         asked = [r for f in ("2026-12-27-new-week.json", "2026-12-28-grooming-rest.json") for r in json.loads((root / "research/requests" / f).read_text(encoding="utf-8"))]
