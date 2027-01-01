@@ -168,6 +168,11 @@ export const placeQuote = (p: Place, names: Name[]) =>
 /** "122곳(이름 146개)". 곳은 등록 기록 수, 이름은 AI가 부른 이름 수다. */
 export const placesAndNames = (c: PlaceCounts, kind: Linked) => `${c[kind]}곳(이름 ${c.names[kind]}개)`;
 
+/** 확인된 곳의 목록으로 내려가는 단추. 0곳이면 고를 것이 없어 두지 않는다. */
+export const pickText = (open: number) => (open === 0 ? null : open === 1 ? '확인된 1곳 보기' : `확인된 ${open}곳에서 고르기`);
+/** 그 단추 위의 안내. 고를 곳이 여럿일 때만 고르라고 말한다. */
+export const askText = (open: number) => `${open > 1 ? '아래에서 곳을 고른 뒤, ' : ''}맡기기 전에 직접 물어보세요.`;
+
 /** 폐업·말소 묶음의 이름. 가게가 아니라 등록 기록의 상태를 말하고, 휴업 기록이 있을 때만 휴업도 적는다. */
 export const closedTitle = (places: Place[]) =>
   `같은 이름의 등록 기록이 폐업·말소${places.some((p) => p.class === 'registered_not_open' && p.record!.status === '휴업') ? '·휴업' : ''}`;

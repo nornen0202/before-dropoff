@@ -4,7 +4,7 @@ import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync }
 import os from 'node:os';
 import path from 'node:path';
 import { after, test } from 'node:test';
-import { astroBuild, badLinks, page, site, visible } from './helpers.ts';
+import { astroBuild, badLinks, facts, page, site, visible } from './helpers.ts';
 
 const tmp = mkdtempSync(path.join(os.tmpdir(), 'edge-'));
 const out = path.join(site, 'dist-edge');
@@ -17,13 +17,24 @@ const edit = (slug: string, change: (d: any) => void) => {
   change(d);
   writeFileSync(file(slug), JSON.stringify(d));
 };
-edit('daejeon', (d) => {
-  d.names = d.names.filter((n: any) => n.class !== 'registered_open');
-  d.places = d.places.filter((p: any) => p.class !== 'registered_open');
-  d.counts.total -= d.counts.registered_open;
-  d.counts.registered_open = d.counts.partial.registered_open = 0;
-  for (const c of [d.place_counts, d.place_counts.partial, d.place_counts.names]) c.registered_open = 0;
-});
+/** 확인된 곳을 앞의 몇 곳만 남긴다. said는 ‘등록’이라는 낱말이 든 답 수 */
+const keep = (places: number, said: number) => (d: any) => {
+  const open = d.places.filter((p: any) => p.class === 'registered_open' && p.match_level !== 'partial').slice(0, places);
+  const names = d.names.filter((n: any) => n.class !== 'registered_open' || open.some((p: any) => p.names.includes(n.name)));
+  const left = names.filter((n: any) => n.class === 'registered_open').length;
+  d.places = d.places.filter((p: any) => p.class !== 'registered_open' || open.includes(p));
+  d.counts.total -= d.names.length - names.length;
+  d.names = names;
+  d.counts.registered_open = d.place_counts.names.registered_open = left;
+  d.place_counts.registered_open = places;
+  d.counts.partial.registered_open = d.place_counts.partial.registered_open = 0;
+  d.answer_terms.등록 = said;
+};
+edit('daejeon', keep(0, 0));
+edit('suncheon', keep(0, 2));
+edit('mokpo', keep(1, 0));
+edit('jinju', keep(1, 1));
+edit('yeosu', keep(2, 0));
 let blank = '';
 edit('gwangju', (d) => {
   const p = d.places.find((x: any) => x.class === 'registered_open');
@@ -57,7 +68,27 @@ test('확인된 곳이 0인 지역은 빈 칸 대신 할 일을 알려 준다', 
   assert.ok(visible(html).includes('등록·영업 기록과 이어진 곳이 없어요'));
   assert.equal(html.includes('<article class="card"'), false);
   assert.equal(html.includes('id="tools"'), false);
-  assert.ok(visible(html).includes('확인된 곳 0곳(이름 0개)'));
+  assert.ok(visible(html).includes('등록·영업 확인 0곳(이름 0개)'));
+});
+
+test('0곳이면 고르기 단추를 두지 않고, 1곳이면 고르라고 말하지 않는다', () => {
+  const none = '12월 27일 주 AI 답 6편에는 ‘등록’이라는 낱말이 없었어요.', ask = '맡기기 전에 직접 물어보세요.';
+  const few = (n: number) => `12월 27일 주 AI 답 6편 중 ‘등록’이라는 낱말이 든 답은 ${n}편이에요. 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요.`;
+  const list = (slug: string, look = 'button') => [look, `/any-repo/checklist/boarding/?region=${slug}`, '직접 물어볼 다섯 가지'];
+  for (const [slug, places, said, todo] of [
+    ['daejeon', 0, `${none} ${ask}`, [list('daejeon', 'button solid')]],
+    ['suncheon', 0, few(2), [list('suncheon', 'button solid')]],
+    ['mokpo', 1, `${none} ${ask}`, [['button solid', '#open', '확인된 1곳 보기'], list('mokpo')]],
+    ['jinju', 1, few(1), [['button solid', '#open', '확인된 1곳 보기'], list('jinju')]],
+    ['yeosu', 2, `${none} 아래에서 곳을 고른 뒤, ${ask}`, [['button solid', '#open', '확인된 2곳에서 고르기'], list('yeosu')]],
+  ] as const) {
+    const html = page(`boarding/${slug}`, out), f = facts(html);
+    assert.equal(f.said, said, slug);
+    assert.deepEqual(f.todo, todo, slug);
+    assert.match(f.tag, new RegExp(`등록·영업이 확인된 곳 ${places}곳 \\(이름 \\d+개\\) `), slug);
+    assert.equal((html.match(/<article class="card"/g) ?? []).length, places, slug);
+    assert.equal(html.includes('href="#open"'), places > 0, slug);
+  }
 });
 
 test('전화가 없으면 줄을 두지 않고, 좌표와 동네가 없으면 각각 안내한다', () => {

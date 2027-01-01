@@ -60,7 +60,10 @@ const [when, rest] = cardSummary(place, kind, total);
   .card:has(.pick[aria-pressed='true']) { box-shadow: inset 0 0 0 2.5px var(--strap); }
   @media (scripting: none) { .pick { display: none; } }
   .partial { margin: .1rem 0 .3rem; padding: .4em .7em; background: var(--tongue-soft); border-radius: 8px; font-size: .9rem; line-height: 1.45; }
-  summary { position: relative; display: grid; min-height: 44px; padding: 0 1.5rem 0 0; align-content: center; cursor: pointer; list-style: none; line-height: 1.4; font-size: .9rem; }
+  summary { position: relative; display: grid; min-height: 52px; padding: .15rem 4.1rem .15rem 0; align-content: center; cursor: pointer; list-style: none; line-height: 1.5; font-size: .95rem; }
+  /* 여닫힌 상태는 브라우저가 읽어 주므로 이 글자는 읽지 않게 한다 */
+  summary::before { content: '자세히'; content: '자세히' / ''; position: absolute; right: 25px; top: 50%; transform: translateY(-50%); color: var(--strap); font-size: .85rem; font-weight: 700; line-height: 1; }
+  details[open] > summary::before { content: '접기'; content: '접기' / ''; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: ''; position: absolute; right: 7px; top: 50%; width: 10px; height: 10px; margin-top: -8px; border: solid var(--strap); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
   details[open] > summary::after { margin-top: -3px; transform: rotate(-135deg); }

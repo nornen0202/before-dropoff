@@ -8,7 +8,7 @@ import { CHECKLISTS } from '../src/lib/checklist.ts';
 import { KIND_LIST, KINDS, loadIndex, loadRegions, loadWords, SHOWN } from '../src/lib/data.ts';
 import { byProvince, closedTitle, formatDate, locality, lodgingText, placesAndNames, sameName, spotText } from '../src/lib/view.ts';
 import { categoryUrl, questionUrl } from '../src/lib/url.ts';
-import { badLinks, dist, page, site, visible } from './helpers.ts';
+import { badLinks, dist, facts, page, site, visible } from './helpers.ts';
 
 const ADDRESS = SITE.url + SITE.base;
 process.chdir(path.join(dist, '..'));
@@ -74,7 +74,7 @@ for (const { kind, r, url } of everywhere) {
     for (const card of html.match(/<article class="card"[\s\S]*?<\/article>/g) ?? []) assert.ok(card.match(/<dt[^>]*>부른 AI<\/dt>[\s\S]*?<\/dd>/)![0].includes(origin));
     assert.ok(text.includes('에 시작한 주까지 4주 동안 측정'));
     const c = r.counts;
-    assert.ok(text.includes(`AI가 부른 이름 ${c.total}개 중 등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open')}`));
+    assert.ok(text.includes(`AI가 부른 이름 ${c.total}개 중 등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open').replace('(', ' (')}`));
     const cards = html.match(/<article class="card"[\s\S]*?<\/article>/g) ?? [];
     assert.equal(cards.length, r.place_counts.registered_open);
 
@@ -136,8 +136,8 @@ for (const { kind, r, url } of everywhere) {
     // AI 답에 나온 말
     const { answers, 등록: said } = r.answer_terms;
     const week = weekOf(r.week);
-    assert.ok(text.includes(said ? `${week} AI 답 ${answers}편 중 ‘등록’이라는 낱말이 든 답은 ${said}편이에요. 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요. 직접 물어볼 다섯 가지`
-      : `${week} AI 답 ${answers}편에는 ‘등록’이라는 낱말이 없었어요. 직접 물어볼 다섯 가지`));
+    assert.ok(text.includes(said ? `${week} AI 답 ${answers}편 중 ‘등록’이라는 낱말이 든 답은 ${said}편이에요. 낱말만 센 것이라 업체의 등록을 확인해 줬다는 뜻은 아니에요. `
+      : `${week} AI 답 ${answers}편에는 ‘등록’이라는 낱말이 없었어요. 아래에서 곳을 고른 뒤, 맡기기 전에 직접 물어보세요. `));
     assert.deepEqual(Object.keys(r.answer_terms), kind === 'boarding' ? ['answers', '등록', '계약서', 'CCTV'] : ['answers', '등록', 'CCTV', '요금표', '자격']);
     for (const [t, n] of Object.entries(r.answer_terms).slice(1)) {
       assert.ok(text.includes(`${t} ${n ? `${r.answer_terms.answers}편 중 ${n}편이 말함` : `${r.answer_terms.answers}편 모두 말하지 않음`}`), t);
@@ -151,6 +151,20 @@ for (const { kind, r, url } of everywhere) {
     }
   });
 }
+
+test('이름표 바로 뒤에 할 일 묶음이 한 번만 있고, 단추 둘이 목록과 확인 목록으로 간다', () => {
+  for (const { r, kind, url } of everywhere) {
+    const html = page(url), n = r.place_counts;
+    const { tag, todo } = facts(html);
+    assert.match(tag, new RegExp(`^AI가 부른 이름 ${r.counts.total}개 중 등록·영업이 확인된 곳 ${n.registered_open}곳 \\(이름 ${n.names.registered_open}개\\) `), url);
+    assert.ok(n.registered_open > 1, `${url}: 0곳과 1곳은 edge.test.ts에서 본다`);
+    assert.deepEqual(todo, [
+      ['button solid', '#open', `확인된 ${n.registered_open}곳에서 고르기`],
+      ['button', `${SITE.base}checklist/${KINDS[kind].slug}/?region=${r.region.slug}`, '직접 물어볼 다섯 가지'],
+    ], url);
+    for (const once of ['‘등록’이라는 낱말이', '맡기기 전에 직접 물어보세요.', '낱말만 센 것이라', 'class="todo"', 'id="open"']) assert.ok(count(html, once) <= 1, `${url} ${once}`);
+  }
+});
 
 test('지점이 분명하지 않은 폐업 기록은 정하지 못한 이름에 등록 이름과 함께 나온다', () => {
   let seen = 0;
@@ -483,7 +497,7 @@ test('이름과 수 옆에는 4주를, 답의 낱말과 옮긴 말 옆에는 그
     const span = spanOf(r.week);
     const html = page(url);
     const text = visible(html);
-    assert.ok(text.includes(`등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open')} ${span} 동안 측정한 답에서 센 수예요.`), url);
+    assert.ok(text.includes(`등록·영업이 확인된 곳 ${placesAndNames(r.place_counts, 'registered_open').replace('(', ' (')} ${span} 동안 측정한 답에서 센 수예요.`), url);
     const quoted = html.includes('<blockquote');
     if (r.place_counts.registered_open) assert.ok(text.includes(`등록·영업이 확인된 곳 ${r.place_counts.registered_open} ${span} 동안 측정한 답에서 AI가 부른 곳이에요. 동네별 가나다순이고, 순위나 추천이 아니에요.${quoted ? ` 카드에 옮긴 AI의 말은 ${weekOf(r.week)} 답에 있던 것이에요.` : ''}`), url);
     if (r.counts.total > r.counts.registered_open) assert.ok(text.includes(`확인이 필요한 이름 ${r.counts.total - r.counts.registered_open}개 ${span} 동안 측정한 답에서 AI가 부른 이름이에요.`), url);
