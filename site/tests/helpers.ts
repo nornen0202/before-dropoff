@@ -52,7 +52,7 @@ export function badLinks(root: string, address: string): string[] {
     if (f.endsWith('.xml')) for (const [, raw] of text.matchAll(/<loc>([^<]*)/g)) check(f, raw);
     if (f === 'robots.txt') check(f, text.match(/Sitemap: (\S+)/)![1]);
     // 스크립트가 만드는 주소는 앞부분을 붙이는 함수(url.ts의 to, 줄인 이름은 한두 글자)를 거쳐야 한다
-    if (f.endsWith('.js')) for (const [, call, raw] of text.matchAll(/([\w$.]*\(?)[`"'](\/(?:checklist|boarding|grooming|method|town)\/[^`"']*)/g)) if (!/^[\w$]{1,2}\($/.test(call)) bad.push(`${f}: ${raw}`);
+    if (f.endsWith('.js')) for (const [, call, raw] of text.matchAll(/([\w$.]*\(?)[`"'](\/(?:checklist|boarding|grooming|method|town|style)\/[^`"']*)/g)) if (!/^[\w$]{1,2}\($/.test(call)) bad.push(`${f}: ${raw}`);
   }
   if (!seen) bad.push('본 주소가 없음');
   return bad;

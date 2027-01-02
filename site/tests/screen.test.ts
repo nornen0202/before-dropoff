@@ -213,6 +213,20 @@ test('등록 확인: 위치를 허용하지 않거나 찾지 못하면 목록에
     assert.ok(s.said.textContent.startsWith(want) && s.said.textContent.includes('아래 목록에서'), want);
     assert.equal(s.button.disabled, false);
   }
+  // 묻는 창에 답하지 않아 브라우저가 아무 말이 없을 때, 그리고 그 뒤에 늦게 허용했을 때
+  const real = globalThis.setTimeout, later: [() => void, number][] = [];
+  let allow = (_: unknown) => {};
+  try {
+    globalThis.setTimeout = ((fn: () => void, ms: number) => later.push([fn, ms])) as unknown as typeof setTimeout;
+    const slow = await near({ getCurrentPosition: (ok: typeof allow) => { allow = ok; } });
+    assert.ok(slow.button.disabled);
+    const [run, ms] = later.find(([, ms]) => ms >= 10000)!;
+    assert.equal(ms, 12000); run();
+    assert.ok(slow.said.textContent.startsWith('아직 위치를 받지 못했어요.'));
+    assert.ok(!slow.button.disabled);
+    allow({ coords: { latitude: 37.2636, longitude: 127.0286 } });
+    assert.equal(slow.said.textContent, '가장 가까운 지역을 찾았어요. 수원 보기');
+  } finally { globalThis.setTimeout = real; }
   const found = await near({ getCurrentPosition: (ok: (p: unknown) => void) => ok({ coords: { latitude: 37.2636, longitude: 127.0286 } }) });
   assert.equal(found.said.textContent, '가장 가까운 지역을 찾았어요. 수원 보기');
 });

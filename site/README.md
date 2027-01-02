@@ -17,6 +17,7 @@ Node 22.23.4 이상이 필요하다.
 | 주소 | 파일 | 내용 |
 |---|---|---|
 | `/` | `src/pages/index.astro`, `src/scripts/cut.ts` | 개를 쓸어 길이 정하기, 보여 줄 화면(`#ask`, `#show`), 실제 크기 맞추기(`#real`), 적힌 길이(`#same`), 지역 고르기(`#town`). 고른 것은 주소에 적는다(`?style=<이름>&mm=<길이>&rest=<부탁할 말>&coat=<털색>`, 읽고 쓰는 곳은 `words.ts`의 `readChosen`, `writeChosen`). `?gl=0`은 WebGL2 없는 그림 |
+| `/style/<이름>/` | `src/pages/style/[key].astro` | 그 이름을 말한 답 수, 길이를 적은 문장, 지역마다의 수. 문장과 이름의 연결은 자료의 `of`에서 온다 |
 | `/town/<지역>/` | `src/pages/town/[region].astro` | 그 지역 답에 나온 스타일 이름 |
 | `/method/` | `src/pages/method/index.astro` | 센 방법과 그림의 한계 |
 | `/grooming/`, `/grooming/<지역>/`, `/checklist/grooming/`, `/method/registry/` | `src/pages/[kind]/`, `src/pages/checklist/`, `src/pages/method/registry.astro` | 등록 확인. 첫 화면에서는 보여 줄 화면 아래에서만 이어진다 |

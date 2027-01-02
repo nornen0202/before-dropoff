@@ -1,0 +1,115 @@
+---
+// 스타일 이름마다 한 쪽: "스포팅은 몇 mm예요?"에 AI 답에서 센 것으로 답한다. 업체 이름은 싣지 않는다.
+import { SITE } from '../../../site.config.ts';
+import Base from '../../layouts/Base.astro';
+import { loadRegions, loadWords } from '../../lib/data.ts';
+import { questionUrl, to } from '../../lib/url.ts';
+import { byProvince, regionLabel } from '../../lib/view.ts';
+import { answerLines, colorOf, josa, lengthsOf, meaning, plain, saidOf, weekList, type Style } from '../../lib/words.ts';
+
+export const getStaticPaths = () => loadWords().styles.map((s) => ({ params: { key: s.key }, props: { s } }));
+
+interface Props { s: Style }
+const { s } = Astro.props;
+const words = loadWords();
+const said = saidOf(s.key, words.quotes);
+const [lead, ...more] = answerLines(s, words.quotes);
+const place = new Map(words.regions.map((r) => [r.slug, { ...r, label: regionLabel(r.question.text), n: r.styles.find((x) => x.name === s.rule)?.answers ?? 0 }]));
+const provinces = byProvince(loadRegions('grooming')).map((p) => ({ name: p.name, list: p.regions.map((r) => ({ ...place.get(r.slug)!, short: r.label })) }));
+const absent = provinces.flatMap((p) => p.list.filter((r) => !r.n));
+const shown = provinces.map((p) => ({ ...p, list: p.list.filter((r) => r.n) })).filter((p) => p.list.length);
+const others = words.styles.filter((x) => x.key !== s.key);
+const scissor = s.key === 'scissor';
+const ask = `${josa(s.name, ['은', '는'])} 몇 mm예요?`;
+const weeks = weekList(words.weeks);
+/** 같은 문장을 다른 이름의 길이로도 셌으면 적어, 쪽마다의 수를 더하지 않게 한다 */
+const shared = (of: string[]) => of.filter((k) => k !== s.key).map((k) => words.styles.find((x) => x.key === k)!.name).join(', ');
+const counted = { shave: '‘빡빡이’, ‘삭발’, ‘전체클리핑’이라고 적은 답도 함께 셌어요.', bear: '‘테디베어컷’이라고 적은 답도 함께 셌어요.' }[s.key];
+const description = `네 주 동안 모은 애견미용 AI 답에서 ${josa(s.name, ['을', '를'])} 말한 답은 ${s.answers}편, ${s.name} 길이까지 적은 답은 ${s.with_length ? `${s.with_length}편(${lengthsOf(s.key, words.quotes)})이에요` : '없었어요'}. ${scissor ? '원하는 모양을 말로 정해 보세요.' : '몇 mm 남길지 개를 쓸어 정해 보세요.'}`;
+---
+<Base title={`${ask} AI 답 ${s.answers}편에서 센 길이 | ${SITE.name}`} description={description} image={`/og/style-${s.key}.png`} imageAlt={`${ask} ${lead}`}>
+  <article class="wrap">
+    <h1>{ask}</h1>
+    <div class="answer">
+      <p class="lead">{lead}</p>
+      {more.map((line) => <p>{line}</p>)}
+    </div>
+    <a class="button solid" href={to(`/?style=${s.key}`)}>{scissor ? '개를 쓸어 가위컷 모양 보기' : `개를 쓸어 ${s.name} 길이 정하기`}</a>
+    <p>{meaning(s)}</p>
+    {!scissor && <p>이중모이거나 아주 짧게 밀 때는 미용사와 먼저 상의하세요.</p>}
+
+    <section aria-labelledby="said">
+      <h2 id="said">{s.name} 길이를 적은 문장</h2>
+      {said.length ? (
+        <ul class="said">
+          {said.map((q) => (
+            <li>
+              <p class="line" style={`--c:${colorOf(q.mm)}`}><b>{plain(q.mm)}{q.over && <> <small>초과</small></>}</b> <q>{q.text}</q></p>
+              <p class="small soft">{q.note && `${q.note}. `}{place.get(q.region)!.label}, {weekList(q.weeks)} 주의 답. {shared(q.of) && `${shared(q.of)} 길이로도 셌어요. `}<a href={questionUrl(q.question)} rel="noopener">GenRank 질문<span class="sr">: {place.get(q.region)!.label} 애견미용</span></a></p>
+            </li>
+          ))}
+        </ul>
+      ) : <p>{s.name} 길이를 적은 문장은 없었어요.</p>}
+      {!scissor && <p class="small soft">{said.length > 0 && '업체 이름은 옮기지 않았어요. 값은 그 답에 적힌 그대로이고, 다른 곳의 값이나 평균이 아니에요. '}첫 화면에서 고를 수 있는 9mm와 13mm는 AI 답이 아니라 날과 덧빗의 규격에서 온 길이예요.</p>}
+      <p><a class="how" href={to('/method/')}>세는 방법 보기</a></p>
+    </section>
+
+    <section aria-labelledby="where">
+      <h2 id="where">{josa(s.name, ['을', '를'])} 말한 지역 {words.regions.length - absent.length}곳</h2>
+      <p>“수원 애견미용 추천해 줘”처럼 지역마다 물은 답에서 이름을 센 수예요. {counted} 답 수는 인기나 품질의 순서가 아니에요.</p>
+      {shown.map((p) => (
+        <div class="province">
+          <h3>{p.name}</h3>
+          <ul>
+            {p.list.map((r) => (
+              <li>
+                <span class="bar" style={`--n:${r.n / r.answers}`} aria-hidden="true"></span>
+                <a class="town" href={to(`/town/${r.slug}/`)}>{r.short}</a>
+                <span>{r.answers}편 중 {r.n}편</span>
+                <a class="q" href={questionUrl(r.question.slug)} rel="noopener">GenRank<span class="sr"> 질문: {r.label} 애견미용</span></a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      {absent.length > 0 && <p>{josa(s.name, ['을', '를'])} 말한 답이 없던 지역은 {absent.length}곳이에요. <span class="none">{absent.map((r, i) => <>{i > 0 && ', '}<a href={to(`/town/${r.slug}/`)}>{r.label}</a></>)}</span></p>}
+      <p class="small soft">{weeks}에 시작한 네 주, 애견미용 AI 답 {words.answers.toLocaleString('ko-KR')}편에서 셌어요. <a href="https://genrank.com" rel="noopener">출처: GenRank.com</a></p>
+    </section>
+
+    <nav aria-labelledby="others">
+      <h2 id="others">다른 이름은 몇 mm예요?</h2>
+      <ul class="near">{others.map((x) => <li><a href={to(`/style/${x.key}/`)}>{x.name}</a></li>)}</ul>
+    </nav>
+  </article>
+</Base>
+
+<style>
+  article { max-width: 760px; padding-top: 14px; }
+  .answer { margin-top: .8rem; }
+  .answer p + p { margin-top: .35rem; }
+  .lead { font: 400 1.35rem/1.45 var(--display); }
+  .button { margin-block: 1.1rem 1rem; }
+  article > p + p { margin-top: .4rem; }
+  section, nav { margin-top: 40px; }
+  section > p { margin-top: .7rem; }
+  .said li { margin-top: .9rem; }
+  .line { display: grid; grid-template-columns: 4.2rem 1fr; align-items: center; gap: .8rem; min-height: 52px; padding-right: .8rem; border-radius: 0 10px 10px 0; background: var(--paper); line-height: 1.45; }
+  .line b { display: grid; place-items: center; align-content: center; align-self: stretch; background: var(--c); color: #fff; font: 400 1.25rem/1.1 var(--display); }
+  .line small { font-size: .9rem; }
+  .line q { quotes: '“' '”'; padding-block: .5rem; }
+  .said .small { margin: .2rem 0 0 5rem; }
+  /* 글줄은 그대로 두고 누르는 자리만 위아래로 넓힌다 */
+  .said a, .small a { position: relative; white-space: nowrap; } .said a::after, .small a::after { content: ''; position: absolute; inset: -.65rem 0; }
+  .how, .none a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+  .province { margin-top: 1.2rem; }
+  .province h3 { font: 400 1rem/1.6 var(--body); color: var(--ink-soft); }
+  .province ul { border-bottom: 1.5px solid var(--line); }
+  .province li { position: relative; display: grid; grid-template-columns: 1fr auto auto; align-items: center; column-gap: 1rem; border-top: 1.5px solid var(--line); }
+  .province li > a { display: inline-flex; align-items: center; min-height: 48px; }
+  .town { font-weight: 700; }
+  .q { font-size: .9rem; }
+  .bar { position: absolute; left: 0; bottom: 0; width: calc(var(--n) * 100%); height: 4px; background: var(--strap); }
+  .near { display: flex; flex-wrap: wrap; column-gap: 1.1rem; margin-top: .4rem; }
+  .near a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-weight: 700; }
+  @media (min-width: 800px) { article { padding-top: 32px; } .province ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; } }
+</style>

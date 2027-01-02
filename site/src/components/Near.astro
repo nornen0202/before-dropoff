@@ -11,6 +11,7 @@ const { spots } = Astro.props;
 
 <script>
   import { km, type Spot } from '../lib/filter.ts';
+  import { locate } from '../lib/locate.ts';
 
   for (const box of document.querySelectorAll<HTMLElement>('.near')) {
     const button = box.querySelector('button')!;
@@ -20,12 +21,10 @@ const { spots } = Astro.props;
 
     box.hidden = spots.length === 0;
     button.addEventListener('click', () => {
-      if (!navigator.geolocation) return say('이 브라우저는 위치를 알려 주지 않아요. 아래 목록에서 지역을 골라 주세요.');
       button.disabled = true;
       result.textContent = '위치를 확인하고 있어요.';
-      navigator.geolocation.getCurrentPosition(
-        ({ coords }) => {
-          const here: Spot = [coords.latitude, coords.longitude];
+      locate(
+        (here) => {
           const [first] = spots.map((s) => ({ ...s, km: km(here, s.at) })).sort((a, b) => a.km - b.km);
           const link = document.createElement('a');
           link.href = first.href;
@@ -35,10 +34,12 @@ const { spots } = Astro.props;
             : '가장 가까운 지역을 찾았어요. ');
           result.append(link);
         },
-        (error) => say(error.code === error.PERMISSION_DENIED
-          ? '위치를 쓰지 않도록 되어 있어요. 아래 목록에서 지역을 골라 주세요.'
-          : '지금은 위치를 찾지 못했어요. 다시 누르거나 아래 목록에서 골라 주세요.'),
-        { timeout: 10000, maximumAge: 600000 },
+        (why) => say({
+          none: '이 브라우저는 위치를 알려 주지 않아요. 아래 목록에서 지역을 골라 주세요.',
+          denied: '위치를 쓰지 않도록 되어 있어요. 아래 목록에서 지역을 골라 주세요.',
+          late: '아직 위치를 받지 못했어요. 위치를 써도 되는지 묻는 창이 떠 있으면 답해 주세요. 아래 목록에서 골라도 돼요.',
+          failed: '지금은 위치를 찾지 못했어요. 다시 누르거나 아래 목록에서 골라 주세요.',
+        }[why]),
       );
     });
   }

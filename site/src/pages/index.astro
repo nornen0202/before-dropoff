@@ -23,6 +23,7 @@ const partText = [...new Set(words.regions.flatMap((r) => r.part_lengths))].join
 const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
 ---
 <Base title={`${SITE.name}: AI가 말한 스포팅, 몇 mm 남길까요?`} description={`AI 답 ${words.answers.toLocaleString('ko-KR')}편 가운데 남길 길이를 적은 답은 ${words.length_answers}편이에요. 개를 쓸어 3, 6, 9, 13mm를 견줘 보고, 미용사에게 보여 줄 말을 만들어요.`} imageAlt="등에 3mm와 6mm로 깎은 자리가 나란히 있는 강아지 그림. AI가 말한 스포팅, 몇 mm 남길까요?">
+  <p class="odd" id="odd" role="status" hidden></p>
   <div id="cut">
     <noscript><p class="noscript">자바스크립트가 꺼져 있어 개를 쓸 수 없어요. 아래 문장을 미용사에게 보여 주세요. AI가 말한 문장과 우리 동네 자료는 그대로 볼 수 있어요.</p></noscript>
     <div class="tool">
@@ -34,15 +35,19 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
       </div>
       <div class="dog" id="dog">
         <img class="still" src={to('/og/dog.png')} width="720" height="600" loading="lazy" alt="등의 앞쪽은 3mm, 뒤쪽은 6mm로 나란히 깎은 강아지 그림" />
+        <p class="wait" id="wait"><span>개를 그리고 있어요.</span><span>연결이 느려 개를 아직 그리지 못했어요. 조금 더 기다리거나 새로 고침해 주세요. 미용사에게 보여 줄 말은 아래에 적어 뒀어요.</span></p>
+        <script is:inline>setTimeout(() => { const html = document.documentElement; if (!html.dataset.ready) html.classList.add('script-slow'); }, 8000);</script>
         <canvas id="fur" role="img" aria-label="털이 긴 강아지 그림. 손가락으로 쓸면 그 자리의 털이 짧아져요. 아래의 ‘쓸지 않고 버튼으로 깎기’로도 깎을 수 있어요."></canvas>
         {Array.from({ length: 16 }, () => <svg class="bit" viewBox="-12 -7 24 14" aria-hidden="true"><path d="M-10 0Q0 -6 10 -3M-10 2Q0 -3 10 0M-9 4Q1 0 9 3" /></svg>)}
         {BANDS.tags.map(([x, y]) => <span class="tag" aria-hidden="true" style={`left:${(x / WORLD.w) * 100}%;top:${(y / 294) * 100}%`} hidden></span>)}
         <div id="comb" aria-hidden="true"></div>
       </div>
-      <div class="table"></div>
+      <div class="table">
+        <p id="told" role="status">쓸어 보세요. 지난 자리만 짧아져요.</p>
+        <button type="button" id="regrow">다시 기르기</button>
+      </div>
       <fieldset class="lengths">
         <legend>남길 길이</legend>
-        <p id="told" role="status">쓸어 보세요. 지난 자리만 짧아져요.</p>
         <p id="written">{writtenLine(6, words.lengths, lengthless)}</p>
         <div id="steps">
           {LENGTHS.map((l, i) => (
@@ -56,7 +61,6 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
       </fieldset>
       <div class="go">
         <a class="main" href="#ask">미용사에게 보여 줄 말</a>
-        <button type="button" id="regrow">다시 기르기</button>
       </div>
       <div class="extra">
         <fieldset class="coats">
@@ -69,6 +73,10 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
 
     <div class="wrap below">
       <p id="mean">{meaning(first)}</p>
+      <nav class="styles" aria-labelledby="styles">
+        <h2 id="styles" tabindex="-1">이름마다 AI가 몇 mm라고 했나요?</h2>
+        <ul>{words.styles.map((s) => <li><a href={to(`/style/${s.key}/`)}>{s.name}</a></li>)}</ul>
+      </nav>
       <section class="notes" aria-labelledby="notes">
         <h2 id="notes" tabindex="-1">그림은 예시예요</h2>
         <p>길이 차이가 보이도록 크게 그렸고, 실제 크기가 아니에요. 미용 결과를 예측하지도 않아요. <a href="#real">실제 크기로 맞추기</a></p>
@@ -175,10 +183,11 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
 </Base>
 
 <script>import '../scripts/cut.ts';</script>
-<noscript><style is:inline>.still { display: block !important; } #fur, #comb, .go, .extra, .parts { display: none !important; } .unscripted { display: block !important; }</style></noscript>
+<noscript><style is:inline>.still { display: block !important; } #fur, #comb, #wait, #regrow, .go, .extra, .parts { display: none !important; } .unscripted { display: block !important; }</style></noscript>
 
 <style>
-  /* 첫 화면: 벽 앞 미용대 위의 개 */
+  /* 첫 화면: 벽 앞 미용대 위의 개. --guard는 고른 길이의 색이고, 스크립트가 오기 전에는 6mm의 색이다 */
+  :global(:root) { --guard: #0b5c8a; }
   :global(body) { background: #fff; }
   :global(html:has(#cut:not([hidden]))) { background: var(--stage); }
   :global(body > header) { background: var(--stage); box-shadow: 0 0 0 100vmax var(--stage); clip-path: inset(0 -100vmax); }
@@ -186,9 +195,9 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
   .wall { display: none; }
   .ask, .dog { background: var(--stage); box-shadow: 0 0 0 100vmax var(--stage); clip-path: inset(0 -100vmax); }
   .ask { position: relative; z-index: 1; padding: 0 20px 12px; }
-  h1 { font-size: 1.85rem; line-height: 1.18; }
+  h1 { font-size: 1.95rem; line-height: 1.22; }
   #style { min-height: 44px; margin: 0 0 2px; padding: 0 1.5em 0 .35em; border: 0; border-bottom: 3px solid var(--guard); border-radius: 8px 8px 0 0; color: var(--guard); font: inherit; field-sizing: content; appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 12'%3E%3Cpath d='M3 2l7 7 7-7' fill='none' stroke='%2317302e' stroke-width='3'/%3E%3C/svg%3E") right .45em center / .6em no-repeat; cursor: pointer; }
-  #say { margin-top: 4px; font-size: .95rem; line-height: 1.5; }
+  #say { margin-top: 6px; font-size: .95rem; line-height: 1.5; }
   #last { margin-top: 4px; font-size: .95rem; line-height: 1.5; }
   #last :global(p) { width: fit-content; padding: 0 .4em; background: var(--tongue-soft); font-weight: 700; }
   #last:global(:not(.asking)) { display: flex; align-items: center; gap: 8px; } #last:global(:not(.asking)) :global(button) { flex: none; margin: 0 0 0 auto; }
@@ -197,33 +206,40 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
   .dog canvas, .still { position: absolute; left: 0; top: 0; width: 100%; height: auto; aspect-ratio: 360 / 300; pointer-events: none; }
   .still { display: none; }
   :global(.script-failed:not([data-ready])) .still { display: block; }
-  :global(.script-failed:not([data-ready])) :is(#fur, #comb, .go, .extra, .parts) { display: none; }
+  :global(.script-failed:not([data-ready])) :is(#fur, #comb, #regrow, .go, .extra, .parts) { display: none; }
   :global(.script-failed:not([data-ready])) .unscripted { display: block; }
+  :global(.script-slow:not([data-ready])) .unscripted { display: block; }
+  /* 첫 그림이 늦을 때. 1초 안에 그려지면 보이지 않는다 */
+  .wait { position: absolute; inset: 38% 20px auto; text-align: center; visibility: hidden; animation: wait 0s 1s forwards; }
+  @keyframes wait { to { visibility: visible; } }
+  :global(:is([data-ready], .script-failed)) .wait, .wait span + span, :global(.script-slow) .wait span:first-child { display: none; }
+  :global(.script-slow) .wait span + span { display: inline; }
+  .odd { max-width: 480px; margin: 0 auto; padding: .7em 20px; background: var(--tongue-soft); }
   .bit { position: absolute; left: -12px; top: -7px; width: 24px; height: 14px; opacity: .01; will-change: transform, opacity; /* 층을 미리 만들어 첫 털이 떨어질 때 멈칫하지 않게 한다 */ pointer-events: none; fill: none; color: var(--stage); stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
   .tag { position: absolute; transform: translate(-50%, -50%); padding: 0 .5em; border-radius: 6px; color: #fff; font: 400 1.05rem/1.5 var(--display); white-space: nowrap; pointer-events: none; }
   #comb { position: absolute; left: 0; top: 0; width: 74px; pointer-events: none; will-change: transform; }
   #comb :global(svg) { display: block; width: 74px; height: 132px; overflow: visible; }
-  .table { position: relative; height: 12px; margin-top: -9px; background: var(--table); box-shadow: 0 0 0 100vmax var(--table); clip-path: inset(0 -100vmax); }
+  .table { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 4px 12px 4px 20px; margin-top: -9px; color: #fff; background: var(--table); box-shadow: 0 0 0 100vmax var(--table); clip-path: inset(0 -100vmax); }
 
   button, .main { min-height: 44px; padding: 0 14px; border: 2px solid var(--ink); border-radius: 10px; background: none; color: var(--ink); cursor: pointer; }
   .main { display: flex; align-items: center; justify-content: center; background: var(--guard); border-color: var(--guard); color: #fff; font-weight: 700; text-align: center; text-decoration: none; }
-  .go .main { padding-inline: 6px; } .go button { padding-inline: 11px; }
+  #regrow { flex: none; padding-inline: 12px; border: 1.5px solid #fff; color: #fff; font-size: .95rem; } #regrow:focus-visible { outline-color: #fff; box-shadow: none; }
   fieldset { min-width: 0; margin: 0; border: 0; padding: 0; }
-  .lengths { position: relative; padding: 6px 12px 0; }
-  .lengths legend { float: left; padding: 0 8px; font-weight: 700; }
-  #told { padding-right: 8px; text-align: right; font-size: .95rem; line-height: 1.65rem; min-height: 1.65rem; }
-  #told :global(b) { color: var(--guard); }
-  #written { clear: both; padding-inline: 8px; font-size: .875rem; line-height: 1.4rem; height: 1.4rem; white-space: nowrap; letter-spacing: -.01em; color: var(--ink-soft); }
+  .lengths { position: relative; padding: 12px 12px 0; }
+  .lengths legend { float: left; padding: 0 12px 0 8px; font-weight: 700; line-height: 1.5rem; }
+  #told { font-weight: 700; line-height: 1.35; }
+  #told :global(b) { padding: 0 .35em; border-radius: 5px; background: #fff; color: var(--guard); }
+  #written { padding-right: 8px; font-size: .9rem; line-height: 1.5rem; min-height: 1.5rem; letter-spacing: -.01em; color: var(--ink-soft); }
   #steps { clear: both; display: grid; grid-template-columns: repeat(5, 1fr); }
   #steps label { position: relative; display: block; padding-bottom: 4px; text-align: center; cursor: pointer; }
   #steps input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
   #steps svg { display: block; width: 100%; height: 58px; }
-  #steps span { display: block; border-top: 4px solid var(--c); font: 400 1.3rem/1.7 var(--display); white-space: nowrap; }
-  #steps small { font-size: .85rem; }
+  #steps span { display: block; border-top: 4px solid var(--c); font: 400 1.45rem/1.75 var(--display); white-space: nowrap; }
+  #steps small { font-size: .9rem; }
   #steps input:checked ~ span { border-radius: 0 0 10px 10px; background: var(--c); color: #fff; }
   #steps input:focus-visible ~ span, .coats input:focus-visible ~ i { outline: 3px solid var(--ink); outline-offset: 3px; }
-  .go { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding: 8px 20px 0; }
-  .go > * { min-height: 50px; }
+  .go { padding: 12px 20px 0; }
+  .go > * { min-height: 56px; font-size: 1.1rem; }
   .extra { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 20px 0 14px; }
   .coats { display: flex; }
   .coats label { position: relative; display: grid; justify-items: center; min-width: 48px; font-size: .9rem; line-height: 1.4; cursor: pointer; }
@@ -256,6 +272,10 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
   .said li p.small { margin: .15rem 0 0 5rem; color: var(--ink-soft); }
   /* 글줄은 그대로 두고 누르는 자리만 위아래로 넓힌다 */
   .said li a, .then p a { position: relative; white-space: nowrap; } .said li a::after, .then p a::after { content: ''; position: absolute; inset: -.65rem 0; }
+  .styles { margin-top: 1.6rem; }
+  .styles h2 { font-size: 1.3rem; }
+  .styles ul { display: flex; flex-wrap: wrap; column-gap: 1.1rem; }
+  .styles a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-weight: 700; }
   .provinces { margin-top: 1rem; border-bottom: 1.5px solid var(--line); }
   .provinces > li { display: grid; grid-template-columns: 5rem 1fr; padding-block: .2rem; border-top: 1.5px solid var(--line); }
   .provinces h3 { font: 400 1rem/44px var(--body); color: var(--ink-soft); }
@@ -315,21 +335,23 @@ const lengthless = words.styles.find((s) => s.key === 'scissor')!.with_length;
   #fit .main { width: calc(100% - 40px); min-height: 50px; } #fit .main:disabled { background: #fff; border: 2px dashed var(--ink-soft); color: var(--ink-soft); cursor: default; }
   #life-fur { padding: 14px 0 10px; background: var(--stage); overflow: hidden; }
   #life-fur :global(svg) { display: block; margin: 0 auto; } #life-fur :global(text) { font: 400 20px var(--display); fill: var(--ink); }
-  @media (max-height: 760px) and (max-width: 899px) { h1 { font-size: 1.6rem; } }
-  @media (max-height: 680px) and (max-width: 899px) { .dog { margin-top: -34px; } #steps svg { height: 38px; } #gauge { height: 190px; } #real { padding-top: 12px; } }
+  @media (max-height: 760px) and (max-width: 899px) { h1 { font-size: 1.6rem; } #say { margin-top: 2px; } .go > * { min-height: 50px; } }
+  @media (max-height: 680px) and (max-width: 899px) { .ask { padding-bottom: 8px; } .dog { margin-top: -36px; } .table { min-height: 48px; padding-block: 2px; } .lengths { padding-top: 6px; } #steps svg { height: 32px; } #steps span { font-size: 1.3rem; } .go { padding-top: 6px; } .go > * { min-height: 48px; } #gauge { height: 190px; } #real { padding-top: 12px; } }
+  /* 띠의 말이 세 줄이 되어도 띠가 커지지 않아, 쓰는 도중 길이 고르기가 밀리지 않는다 */
+  @media (max-width: 389px) { .table { min-height: 52px; padding-block: 0; } #told { font-size: .95rem; line-height: 1.14; } }
   /* 좁은 화면: 길이 안내는 두 줄까지, 이름표는 작게 */
-  @media (max-width: 359px) { #written { height: 2.8rem; white-space: normal; } .tag { padding-inline: .35em; font-size: .85rem; } #told { font-size: .85rem; } #sound { padding-inline: 8px; white-space: nowrap; } .extra { padding-left: 8px; gap: 0; } }
+  @media (max-width: 359px) { #steps span { font-size: 1.25rem; } .tag { padding-inline: .35em; font-size: .85rem; } #sound { padding-inline: 8px; white-space: nowrap; } .extra { padding-left: 8px; gap: 0; } }
   @media (min-width: 900px) {
     /* 왼쪽에 큰 개, 오른쪽에 고르는 것 */
     .tool { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr) 400px; grid-template-rows: auto auto auto 1fr; column-gap: 48px; max-width: 1080px; padding: 0 40px 28px; }
     .wall { display: block; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; margin-left: -50vw; background: var(--stage); }
     .dog { grid-column: 1; grid-row: 1 / 5; align-self: start; margin-top: 0; }
-    .table { grid-column: 1; grid-row: 1 / 5; align-self: start; margin: calc((min(100vw, 1080px) - 528px) * .8167 - 9px) -20px 0; box-shadow: none; clip-path: none; border-radius: 4px; }
+    .table { grid-column: 1; grid-row: 1 / 5; align-self: start; margin: calc((min(100vw, 1080px) - 528px) * .8167 - 9px) -20px 0; padding-left: 24px; box-shadow: none; clip-path: none; border-radius: 4px; }
     .ask, .lengths, .go, .extra { grid-column: 2; padding-inline: 0; }
     .ask, .dog { background: none; box-shadow: none; clip-path: none; }
     .ask { padding-top: 20px; }
     h1 { font-size: 2.3rem; }
-    .lengths { padding-top: 14px; }
+    .lengths { padding-top: 22px; } .lengths legend { padding-left: 0; } .go { padding-top: 16px; } .extra { padding-top: 18px; }
     .below { padding-top: 12px; }
   }
   @media (forced-colors: active) { #steps input:checked ~ span { forced-color-adjust: none; } }

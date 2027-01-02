@@ -3,8 +3,8 @@ import { COATS, type Coat, type Mm, type Part } from './fur.ts';
 
 export interface Style { key: string; name: string; rule: string; also: string; answers: number; by_rule: number; with_length: number }
 export interface Said { word: string; region: string; question: string; service: string; weeks: string[]; mm: number; text: string; note: string;
-  /** style: 누르면 고를 이름(뜻이 다르면 빈칸), over: 남긴 길이가 아니라 값이 더 붙는 경계, parts: 그 길이로 깎을 부위 */
-  style: string; over: boolean; parts: Part[] }
+  /** style: 누르면 고를 이름(뜻이 다르면 빈칸), of: 이 길이를 자기 길이로 센 이름들, over: 남긴 길이가 아니라 값이 더 붙는 경계, parts: 그 길이로 깎을 부위 */
+  style: string; of: string[]; over: boolean; parts: Part[] }
 export interface WordRegion { slug: string; question: { slug: string; text: string }; answers: number; named: number; styles: { name: string; answers: number }[]; part_lengths: string[]; part_length_answers: number }
 export interface Read { week: string; region: string; length: string; near: string[]; text: string; why: string }
 export interface Length { mm: number; answers: number; over: number }
@@ -48,6 +48,22 @@ export const meaning = (s: Pick<Style, 'key' | 'name'>) => (s.key === 'sporting'
   ? '스포팅은 몸통은 짧게, 다리털은 길게 남기는 모양을 흔히 말해요. 미용실마다 조금 달라요.'
   : s.key === 'scissor' ? '가위컷은 기계로 밀지 않고 가위로 모양을 잡는 미용이에요. 원하는 모양의 사진을 함께 보여 주세요.'
   : `${josa(s.name, ['은', '는'])} 미용실에 어떤 모양인지 물어보세요.`);
+
+/** 그 이름의 길이를 적은 문장 */
+export const saidOf = (key: string, quotes: Said[]) => quotes.filter((q) => q.of.includes(key));
+/** "6mm 2편, ‘3mm 초과’ 1편". 남긴 길이를 앞에, 값이 더 붙는 경계를 뒤에 둔다 */
+export function lengthsOf(key: string, quotes: Said[]) {
+  const tally = new Map<string, number>();
+  for (const q of saidOf(key, quotes).sort((a, b) => Number(a.over) - Number(b.over) || a.mm - b.mm)) { const name = q.over ? `‘${plain(q.mm)} 초과’` : plain(q.mm); tally.set(name, (tally.get(name) ?? 0) + q.weeks.length); }
+  return [...tally].map(([name, n]) => `${name} ${n}편`).join(', ');
+}
+/** 스타일 쪽의 답: "스포팅은 몇 mm예요?"에 바로 하는 말. 적지 않았다는 말은 그 이름의 길이에만 한다 */
+export function answerLines(s: Style, quotes: Said[]): string[] {
+  const name = s.name, none = s.answers - s.with_length, ask = s.key === 'scissor' ? '가위컷은 숫자보다 모양으로 말해요.' : '맡기기 전에 미용실에 몇 mm인지 물어보세요.';
+  return s.with_length
+    ? [`${josa(name, ['을', '를'])} 말한 AI 답 ${s.answers}편 가운데 ${name} 길이까지 적은 답은 ${s.with_length}편이에요.`, `적힌 길이는 ${lengthsOf(s.key, quotes)}이에요.`, `나머지 ${none}편은 ${name} 길이를 적지 않았어요. ${ask}`]
+    : [`${josa(name, ['을', '를'])} 말한 AI 답은 ${s.answers}편이고, ${name} 길이를 적은 답은 없어요.`, ask];
+}
 
 /** 처음 저절로 쓸 때 나란히 만들 두 자리. 고른 길이가 항상 뒤에 온다 */
 export function bands(mm: Mm, was?: Mm): { mm: Mm; name: string }[] {
@@ -110,6 +126,12 @@ export function readChosen(search: string, keys: string[]): Partial<Chosen> {
   if (Object.hasOwn(COATS, coat)) out.coat = coat as Coat;
   return out;
 }
+/** 주소에 적혀 있지만 여기서 쓸 수 없는 값의 이름. 보여 줄 카드가 말없이 다른 길이로 열리지 않게 알린다 */
+export function unread(search: string, keys: string[]) {
+  const q = new URLSearchParams(search), got = readChosen(search, keys);
+  return ([['style', '스타일 이름'], ['mm', '길이'], ['rest', '부탁할 말'], ['coat', '털색']] as const).filter(([k]) => q.get(k) && got[k] === undefined).map(([, name]) => name);
+}
+export const unreadLine = (names: string[]) => (names.length ? `주소에 적힌 ${josa(names.join(', '), ['은', '는'])} 여기서 고를 수 없는 값이라 처음 값으로 열었어요. 다시 골라 주세요.` : '');
 /** 다른 매개변수는 그대로 두고 고른 것만 바꾼 주소 뒷부분 */
 export function writeChosen(search: string, c: Chosen) {
   const q = new URLSearchParams(search);

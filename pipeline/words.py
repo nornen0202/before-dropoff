@@ -52,6 +52,9 @@ def build(items, readings, quotes, removed=None, added=None, limit=None):
     answers = count.scan(items)
     source = {(week, slug[len(count.PREFIX):]): item for week, slug, item in items}
     read = {(r["주"], r["지역"], r["서비스"], int(r["줄"]), r["길이"]): r["판독"] for r in readings}
+    unread = [f"{a['week']} {a['region']} {a['model']} {h['line']} {h['text']}" for a in answers for h in a["lengths"] if (a["week"], a["region"], a["model"], h["line"], h["text"]) not in read]
+    if unread:
+        raise ValueError("무엇의 길이인지 readings.tsv에 적지 않은 줄: " + "; ".join(unread))
     lengths = [(a, h, read[a["week"], a["region"], a["model"], h["line"], h["text"]]) for a in answers for h in a["lengths"]]
     kept = [(a, h) for a, h, r in lengths if r == KEPT]
     spot_of = lambda a, h: (a["week"], a["region"], h["line"], h["text"])
@@ -65,7 +68,9 @@ def build(items, readings, quotes, removed=None, added=None, limit=None):
     def listed(spots):
         out = []
         for spot, (*rule, said, why) in spots.items():
-            h = next(h for a, h in kept if spot_of(a, h) == spot)
+            h = next((h for a, h in kept if spot_of(a, h) == spot), None)
+            if h is None:
+                raise ValueError(f"센 주에 없는 줄: {spot}. 지난 주의 줄이면 words.py의 바로잡은 목록에서 뺀다")
             if said not in h["full"] or (rule and rule[0] in h["near"]):
                 raise ValueError(f"원문에 없거나 이미 붙은 말: {said}")
             week, region, _, text = spot
@@ -78,20 +83,27 @@ def build(items, readings, quotes, removed=None, added=None, limit=None):
     lengths_said = [{"mm": mm, "answers": len(set(said)), "over": len(set(over))} for mm, (said, over) in sorted(by_mm.items())]
     said = []
     for q in quotes:
-        weeks, near, over = [], [], False
+        weeks, near, over, of = [], [], False, set()
         for spot in q["주:줄"].split(","):
             week, line = spot.split(":")
-            a, h = next((a, h) for a, h in kept if (a["week"], a["region"], a["model"], h["line"], h["text"]) == (week, q["지역"], q["서비스"], int(line), q["길이"]))
+            a, h = next(((a, h) for a, h in kept if (a["week"], a["region"], a["model"], h["line"], h["text"]) == (week, q["지역"], q["서비스"], int(line), q["길이"])), (None, None))
+            if h is None:
+                raise ValueError(f"센 주에 없는 줄: {week} {q['지역']} {line}. 지난 주의 줄이면 word_quotes.tsv에서 뺀다")
             if q["옮긴 말"] not in h["full"] or q["길이"] not in q["옮긴 말"]:
                 raise ValueError(f"원문에 없는 말: {q['옮긴 말']}")
             weeks.append(week)
             near += [] if off(a, h) else h["near"]
             over = over or spot_of(a, h) in limit
+            of |= {key for key, _, rule, _ in CHOICES if (rule in h["near"] and not off(a, h)) or more(a, h, rule)}
         # 누르면 고를 이름: 규칙이 이 길이에 붙인 이름 가운데 옮긴 말에 그대로 적힌 것. 없으면 이름을 바꾸지 않는다
         style = next((key for key, name, rule, _ in CHOICES if rule in near and name in q["옮긴 말"]), "")
         said.append({"word": q["말"], "region": q["지역"], "question": count.PREFIX + q["지역"], "service": q["서비스"], "weeks": weeks,
                      "mm": count.to_mm(q["길이"]), "text": q["옮긴 말"], "note": q["덧붙인 말"],
-                     "style": style, "over": over, "parts": [PARTS[p] for p in q["부위"].split(",")]})
+                     "style": style, "of": [key for key, *_ in CHOICES if key in of], "over": over, "parts": [PARTS[p] for p in q["부위"].split(",")]})
+    # 이름마다 모은 문장의 답 수가 센 수와 같아야 한다. 길이를 적은 답을 빠뜨리거나 다른 이름에 붙이면 멈춘다
+    for s in styles:
+        if quotes and sum(len(q["weeks"]) for q in said if s["key"] in q["of"]) != s["with_length"]:
+            raise ValueError(f"{s['name']}의 길이를 적은 답 {s['with_length']}편과 옮긴 말이 맞지 않음")
     regions = []
     for slug in sorted({a["region"] for a in answers}):
         mine = [a for a in answers if a["region"] == slug]

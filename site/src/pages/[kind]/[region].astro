@@ -169,6 +169,7 @@ const description = `${span} 동안 AI가 ${label} ${noun}로 부른 이름 ${c.
 <script>
   import type { Kind } from '../../lib/data.ts';
   import { byDistance, nearNote, passes, type Conditions, type Filter, type Spot } from '../../lib/filter.ts';
+  import { locate } from '../../lib/locate.ts';
   import { candidatesTo, openStore } from '../../lib/picks.ts';
   import { to } from '../../lib/url.ts';
 
@@ -292,21 +293,21 @@ const description = `${span} 동안 AI가 ${label} ${noun}로 부른 이름 ${c.
         note = '';
         return draw();
       }
-      if (!navigator.geolocation) return stay('이 브라우저는 위치를 알려 주지 않아요.');
       near.disabled = true;
       $('shown').textContent = '위치를 확인하고 있어요.';
-      navigator.geolocation.getCurrentPosition(
-        ({ coords }) => {
-          const at: Spot = [coords.latitude, coords.longitude];
+      locate(
+        (at) => {
           if (nearNote(spots(), at) === null) return stay('보이는 곳에 좌표가 없어 가까운 순서로 바꾸지 못했어요.');
           near.disabled = false;
           here = at;
           draw();
         },
-        (error) => stay(error.code === error.PERMISSION_DENIED
-          ? '위치를 쓰지 않도록 되어 있어요. 브라우저의 사이트 설정에서 허용할 수 있어요.'
-          : '지금은 위치를 찾지 못했어요.'),
-        { timeout: 10000, maximumAge: 600000 },
+        (why) => stay({
+          none: '이 브라우저는 위치를 알려 주지 않아요.',
+          denied: '위치를 쓰지 않도록 되어 있어요. 브라우저의 사이트 설정에서 허용할 수 있어요.',
+          late: '아직 위치를 받지 못했어요. 위치를 써도 되는지 묻는 창이 떠 있으면 답해 주세요.',
+          failed: '지금은 위치를 찾지 못했어요.',
+        }[why]),
       );
     });
     draw();

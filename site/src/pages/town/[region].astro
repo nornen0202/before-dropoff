@@ -38,8 +38,8 @@ const description = `${label} 애견미용을 물은 AI 답 ${data.answers}편�
         return (
           <li>
             <span class="bar" style={`--n:${s.answers / data.answers}`} aria-hidden="true"></span>
-            <b>{shown(s.name)}</b> <span>{data.answers}편 중 {s.answers}편</span>
-            {c && <a href={to(`/?style=${c.key}`)}>{c.key === 'scissor' ? '모양 보기' : '길이 정하기'}<span class="sr">: {c.name}</span></a>}
+            <b>{c ? <a href={to(`/style/${c.key}/`)}>{shown(s.name)}</a> : shown(s.name)}</b> <span>{data.answers}편 중 {s.answers}편</span>
+            {c && <a class="pick" href={to(`/?style=${c.key}`)}>{c.key === 'scissor' ? '모양 보기' : '길이 정하기'}<span class="sr">: {c.name}</span></a>}
           </li>
         );
       })}
@@ -78,7 +78,8 @@ const description = `${label} 애견미용을 물은 AI 답 ${data.answers}편�
   .names li { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: .8rem; min-height: 56px; padding: 6px 0 8px; border-top: 1.5px solid var(--line); }
   .names b { font: 400 1.35rem/1.3 var(--display); }
   .names li > span:not(.bar) { grid-row: 2; color: var(--ink-soft); font-size: .95rem; }
-  .names a { grid-column: 2; grid-row: 1 / 3; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+  .names b a { display: inline-flex; align-items: center; min-height: 44px; }
+  .names .pick { grid-column: 2; grid-row: 1 / 3; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
   .bar { position: absolute; left: 0; bottom: 0; width: calc(var(--n) * 100%); height: 5px; background: var(--strap); }
   section, nav { margin-top: 38px; }
   section p, dl { margin-top: .7rem; }

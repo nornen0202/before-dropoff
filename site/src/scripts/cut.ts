@@ -2,7 +2,7 @@
 import { broken, CARD_MM, clear, load, RULER_MM, save } from '../lib/calib.ts';
 import { BANDS, COATS, Dog, WORLD, type Coat, type Mm, type Part } from '../lib/fur.ts';
 import { hairs, keepFigure, skin, step } from '../lib/side.ts';
-import { about, bands, card, colorOf, countLine, josa, LENGTHS, meaning, next, noted, plain, readChosen, readLast, title, writeChosen, writtenLine, type Feel, type Last, type Length, type Rest, type Style } from '../lib/words.ts';
+import { about, bands, card, colorOf, countLine, josa, LENGTHS, meaning, next, noted, plain, readChosen, readLast, title, unread, unreadLine, writeChosen, writtenLine, type Feel, type Last, type Length, type Rest, type Style } from '../lib/words.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
 const $$ = <T extends HTMLElement = HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
@@ -42,9 +42,10 @@ function show() {
 let chosen = false;
 function picked(name = false) {
   if (name || !$('#last').classList.contains('asking')) { $('#say').hidden = false; $('#last').hidden = true; }
-  chosen = true; address();
+  chosen = true; $('#odd').hidden = true; address();
 }
-function address() { try { history.replaceState(history.state, '', writeChosen(location.search, { style: style.key, mm, rest, coat }) + location.hash); } catch { /* 너무 자주 바꾸면 막는 브라우저가 있다 */ } }
+const here = () => writeChosen(location.search, { style: style.key, mm, rest, coat }) + location.hash;
+function address() { try { history.replaceState(history.state, '', here()); } catch { /* 너무 자주 바꾸면 막는 브라우저가 있다 */ } }
 function guard(n: Mm) {
   const color = colorOf(n);
   $('#comb').innerHTML = n === null
@@ -209,8 +210,15 @@ $$('[data-mm]').forEach((b) => b.addEventListener('click', () => { // AI가 말�
   told(left.length ? `몸통 <b>${about(mm)}</b>. ${left.map((p) => PARTS[p][1].slice(0, -1)).join(', ')}털 그림은 더 짧아요.` : `${parts.map((p) => PARTS[p][0]).join(' ')} <b>${about(mm)}</b> 남았어요.`);
   box.scrollIntoView({ block: 'center', behavior: still.matches ? 'auto' : 'smooth' });
 }));
-furEl.addEventListener('webglcontextlost', (e) => { e.preventDefault(); });
-furEl.addEventListener('webglcontextrestored', () => { const gl = furEl.getContext('webgl2'); if (gl) dog.setup(gl); dirty = true; wake(); });
+/* 그래픽 장치가 그림을 거둬 갈 때(오래 둔 탭, 메모리 부족). 돌려받으면 깎은 자리까지 다시 그리고, 2초 안에 돌려받지 못하면 다른 방법으로 처음부터 그린다 */
+let lostAt = 0;
+furEl.addEventListener('webglcontextlost', (e) => { e.preventDefault(); lostAt = window.setTimeout(redraw, 2000); });
+function redraw() {
+  const c = furEl.cloneNode(true) as HTMLCanvasElement; furEl.replaceWith(c); furEl = c;
+  halt(); dog = new Dog(c, { force2d: true }); dog.paint(coat); level = 1; $('#plain').hidden = false; fit();
+  told('그림이 멈춰 처음부터 다시 그렸어요. 다시 쓸어 보세요.');
+}
+furEl.addEventListener('webglcontextrestored', () => { clearTimeout(lostAt); if (dog.mode === '2d') return; const gl = furEl.getContext('webgl2'); if (gl) dog.setup(gl); dirty = true; wake(); });
 
 /* ---------- 털색, 진동, 소리 ---------- */
 function setCoat(to: Coat) {
@@ -236,11 +244,11 @@ function buzz() {
 function hush() { if (audio && hum) hum.gain.setTargetAtTime(0, audio.currentTime, 0.04); }
 $('#sound').addEventListener('click', async (e) => {
   const on = !audio;
-  if (audio) { await audio.close(); audio = hum = null; } else {
+  if (audio) { await audio.close(); audio = hum = null; } else try {
     audio = new AudioContext(); hum = audio.createGain(); hum.gain.value = 0;
     const low = audio.createBiquadFilter(); low.frequency.value = 900; hum.connect(low).connect(audio.destination);
     for (const f of [118, 121, 236]) { const o = audio.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.connect(hum); o.start(); }
-  }
+  } catch { audio = hum = null; return told('이 브라우저에서는 소리를 낼 수 없어요. 쓸어 깎는 것은 그대로 돼요.'); }
   const b = e.currentTarget as HTMLElement ?? $('#sound'); b.textContent = on ? '소리 끄기' : '소리 켜기'; b.setAttribute('aria-pressed', String(on));
 });
 
@@ -259,7 +267,8 @@ async function picture() {
   const c = card(mm, rest), W = 1080, s = 2.4, top = 900, fig = mm === null ? null : keepFigure(mm * 6.2, about(mm), { labels: false, tones: COATS[coat].side }), H = fig ? Math.round(top + fig.height * s + 130) : 1000, canvas = document.createElement('canvas'), g = canvas.getContext('2d')!;
   canvas.width = W; canvas.height = H;
   const css = getComputedStyle(root), display = css.getPropertyValue('--display'), body = css.getPropertyValue('--body');
-  await Promise.all([document.fonts.load(`40px ${display}`, '약6'), document.fonts.load(`700 40px ${body}`, '길이')]);
+  // 글꼴을 받지 못했거나 3초 넘게 걸리면 기기의 글꼴로 만든다
+  await Promise.race([Promise.all([document.fonts.load(`40px ${display}`, '약6'), document.fonts.load(`700 40px ${body}`, '길이')]).catch(() => {}), new Promise((ok) => setTimeout(ok, 3000))]);
   g.fillStyle = colorOf(mm); g.fillRect(0, 0, W, H); g.fillStyle = '#fff';
   const write = (text: string, y: number, font: string, x = 70) => { g.font = font; g.fillText(text, x, y); };
   write(c.body.label, 130, `400 48px ${body}`); write(c.body.say, c.body.big ? 350 : 230, `${c.body.big ? 230 : 92}px ${display}`);
@@ -281,6 +290,7 @@ const fileName = () => `미용-${plain(mm)}.png`;
 const made = $<HTMLImageElement>('#made');
 function putAway() { if (made.src) URL.revokeObjectURL(made.src); made.removeAttribute('src'); made.hidden = true; }
 $('#save').addEventListener('click', async () => {
+  sent('그림을 만들고 있어요.');
   try {
     const url = URL.createObjectURL(await picture()), a = document.createElement('a');
     putAway(); made.src = url; made.hidden = false;
@@ -290,7 +300,7 @@ $('#save').addEventListener('click', async () => {
 });
 $('#share').addEventListener('click', async () => {
   address();
-  const text = `${sentence()}\n${location.href}`; // 주소를 열어도 같은 화면이 나온다
+  const text = `${sentence()}\n${new URL(here(), location.href).href}`; // 주소를 열어도 같은 화면이 나온다. 주소 칸을 바꾸지 못했어도 고른 것을 담는다
   try {
     if (navigator.share) {
       const file = await picture().then((b) => new File([b], fileName(), { type: 'image/png' }), () => null);
@@ -383,7 +393,7 @@ function showReal() {
   $('#real-title').textContent = why ? '화면을 실물에 맞추기' : '실제 크기';
   $('#fit').hidden = !why; $('#life').hidden = Boolean(why);
   out.classList.toggle('off', big || why === 'zoom' || why === 'turn');
-  out.textContent = big ? PINCHED : WHY[why];
+  out.textContent = big ? PINCHED : WHY[why] + (screenFit && !load() ? ' 이 브라우저에서는 맞춘 값을 저장할 수 없어, 다시 열면 또 맞춰야 해요.' : '');
   $<HTMLButtonElement>('#done').disabled = big;
   if (why || !screenFit) { useWay(way); return; }
   const p = screenFit.pxPerMm, list = LENGTHS.flatMap((l) => (l.mm === null ? [] : [l.mm])), each = Math.min(86, (Math.min(480, innerWidth) - 20) / 4), H = 13 * p + 40, W = each * 4;
@@ -425,6 +435,7 @@ addEventListener('pageshow', () => { lift(); show(); recheck(); });
 
 /* ---------- 시작 ---------- */
 const asked = readChosen(location.search, styles.map((s) => s.key)), saved = store.get('coat');
+$('#odd').textContent = unreadLine(unread(location.search, styles.map((s) => s.key))); $('#odd').hidden = !$('#odd').textContent;
 rest = asked.rest ?? rest; chosen = Object.keys(asked).length > 0;
 if (asked.coat || (saved && Object.hasOwn(COATS, saved))) setCoat(asked.coat ?? saved as Coat);
 choose(asked.mm === undefined ? mm : asked.mm, asked.style);

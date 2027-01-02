@@ -7,5 +7,15 @@ import { to } from '../lib/url.ts';
     <h1>찾는 화면이 없어요</h1>
     <p style="margin-block: 1rem 1.6rem">주소가 바뀌었거나 아직 다루지 않는 지역이에요.</p>
     <a class="button solid" href={to('/')}>첫 화면으로</a>
+    <ul>
+      <li><a href={to('/#styles')}>스타일 이름마다 적힌 길이</a></li>
+      <li><a href={to('/#town')}>지역마다 AI가 말한 이름</a></li>
+      <li><a href={to('/grooming/')}>AI가 부른 애견미용실의 등록 확인</a></li>
+    </ul>
   </div>
 </Base>
+
+<style>
+  ul { margin-top: 1.2rem; }
+  li a { display: inline-flex; align-items: center; min-height: 44px; }
+</style>

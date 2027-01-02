@@ -53,6 +53,25 @@ class Words(unittest.TestCase):
         self.assertEqual(out["lengths"], [{"mm": 3, "answers": 0, "over": 1}])
         self.assertEqual((out["with_length"], out["length_answers"], out["styles"][0]["with_length"], out["quotes"][0]["over"]), (1, 1, 1, True))
 
+    def test_what_a_new_week_leaves_undone_is_told(self):
+        items, read = [item("6mm 스포팅")], [reading(1, "6mm")]
+        with self.assertRaisesRegex(ValueError, "readings.tsv에 적지 않은 줄: 2026-12-20 x m 1 6mm"):
+            words.build(items, [], [], {}, {}, {})
+        with self.assertRaisesRegex(ValueError, "word_quotes.tsv에서 뺀다"):
+            words.build(items, read, [quote("6mm 스포팅", "2026-12-13:1")], {}, {}, {})
+        with self.assertRaisesRegex(ValueError, "바로잡은 목록에서 뺀다"):
+            words.build(items, read, [], {}, {}, {("2026-12-13", "x", 1, "6mm"): ("6mm 스포팅", "까닭")})
+
+    def test_each_quote_names_every_style_whose_length_it_is(self):
+        items, read, spot = [item("6mm 스포팅·테디베어컷 사례")], [reading(1, "6mm")], ("2026-12-20", "x", 1, "6mm")
+        added = {spot: ("곰돌이컷·테디베어컷", "6mm 스포팅·테디베어컷 사례", "까닭")}
+        of = lambda more: words.build(items, read, [quote("6mm 스포팅·테디베어컷 사례")], {}, more, {})["quotes"][0]["of"]
+        self.assertEqual((of({}), of(added)), (["sporting"], ["sporting", "bear"]))
+        with self.assertRaises(ValueError):   # 길이를 적은 답을 옮기지 않고 빠뜨리면 멈춘다
+            words.build(items + [item("3mm 스포팅", "y")], read + [reading(1, "3mm", "y")], [quote("6mm 스포팅·테디베어컷 사례")], {}, {}, {})
+        for s in DERIVED["styles"]:
+            self.assertEqual(sum(len(q["weeks"]) for q in DERIVED["quotes"] if s["key"] in q["of"]), s["with_length"], s["name"])
+
     def test_part_length_is_left_out(self):
         out = words.build([item("귀툭튀 1cm 스포팅")], [reading(1, "1cm", kind="부위 길이(귀, 얼굴 등)")], [], {}, {}, {})
         self.assertEqual((out["with_length"], out["part_lengths"], out["styles"][0]["with_length"]), (0, 1, 0))

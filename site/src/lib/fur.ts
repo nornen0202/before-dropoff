@@ -179,7 +179,7 @@ export class Dog {
     this.cur = Float32Array.from(this.h, (h) => h.long);
     for (const h of this.h) { const s = h.long * 0.5; h.mx = h.x + Math.cos(h.a) * s; h.my = h.y + Math.sin(h.a) * s; }
     this.index();
-    if (this.gl) this.setup(this.gl); else if (canvas) { this.c2 = canvas.getContext('2d'); this.mode = '2d'; }
+    if (this.gl) this.setup(this.gl); else if (canvas) { this.c2 = canvas.getContext('2d'); if (!this.c2) throw new Error('그릴 수 없는 브라우저'); this.mode = '2d'; }
   }
   get n() { return this.h.length; }
   private key(x: number, y: number) { return Math.floor(x / 16) + 64 * Math.floor(y / 16); }

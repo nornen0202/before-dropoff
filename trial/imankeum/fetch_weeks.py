@@ -16,13 +16,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-root", default=col.DEFAULT_ROOT)
     ap.add_argument("--env-file", default=col.DEFAULT_ENV)
+    ap.add_argument("--base-url", default=col.API_BASE, help="가짜 로컬 서버로 시험할 때만 준다")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     root = Path(args.data_root)
     weeks = json.loads(Path(__file__).with_name("rules.json").read_text(encoding="utf-8"))["주"]
     slugs = sorted(s for s in week_items(root, weeks[-1]) if s.startswith(PREFIX))
-    assert len(slugs) == 49, len(slugs)
-    client = col.Client(root, args.env_file)
+    if len(slugs) != 49:
+        raise col.Stop(f"{weeks[-1]} 주의 애견미용 답이 {len(slugs)}개 지역뿐이다. 49개를 먼저 받는다")
+    client = col.Client(root, args.env_file, args.base_url)
     todo = []
     for week in weeks[:-1]:
         have = week_items(root, week)

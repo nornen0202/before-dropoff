@@ -8,7 +8,7 @@ import { loadRegions, loadWords } from '../src/lib/data.ts';
 import { COATS, Dog, UNIT_PER_MM } from '../src/lib/fur.ts';
 import { keepFigure } from '../src/lib/side.ts';
 import { regionLabel } from '../src/lib/view.ts';
-import { bands, card, countLine, FEEL, LENGTHS, meaning, next, plain, readChosen, readLast, REST, title, weekList, writeChosen, writtenLine, type Rest } from '../src/lib/words.ts';
+import { answerLines, bands, card, countLine, FEEL, LENGTHS, lengthsOf, meaning, next, plain, readChosen, readLast, REST, saidOf, title, unread, unreadLine, weekList, writeChosen, writtenLine, type Rest } from '../src/lib/words.ts';
 import { dist, page, visible } from './helpers.ts';
 
 const words = loadWords();
@@ -17,7 +17,7 @@ const home = page(''), text = visible(home);
 const to = (p: string) => `${home.match(/<a class="brand" href="([^"]*)"/)![1]}${p.slice(1)}`;
 const read = (p: string) => readFileSync(new URL(p, import.meta.url), 'utf8');
 const style = (key: string) => words.styles.find((s) => s.key === key)!;
-const made = ['', 'method', ...words.regions.map((r) => `town/${r.slug}`)];
+const made = ['', 'method', ...words.regions.map((r) => `town/${r.slug}`), ...words.styles.map((s) => `style/${s.key}`)];
 
 test('센 수: 네 주 1,175편, 이름을 말한 714편, 길이까지 적은 10편', () => {
   assert.deepEqual([words.answers, words.named, words.by_rule, words.with_length, words.part_lengths, words.weeks.length], [1175, 714, 13, 10, 3, 4]);
@@ -79,6 +79,51 @@ test('주소에 담은 것을 그대로 읽고, 모르는 값은 없는 것으�
   assert.match(writeChosen('?gl=0', { style: 'bear', mm: 3, rest: 'keep', coat: 'gray' }), /^\?gl=0&/);
   for (const q of ['', '?mm=900', '?mm=-3', '?mm=6.0', '?mm=1e1', '?mm=', '?style=__proto__&rest=constructor&coat=toString', '?style=%&rest=<b>']) assert.deepEqual(read(q), {}, q);
   assert.deepEqual(read('?mm=6&style=scissor'), { style: 'scissor', mm: null });
+});
+
+test('주소에 여기서 쓸 수 없는 값이 있으면 무엇인지 알린다', () => {
+  const keys = words.styles.map((s) => s.key);
+  for (const q of ['', '?mm=6&style=sporting', '?gl=0', '?mm=', '?style=scissor&mm=6', writeChosen('', { style: 'bear', mm: 20, rest: 'talk', coat: 'gray' })]) assert.deepEqual(unread(q, keys), [], q);
+  assert.deepEqual(unread('?style=poodle&mm=7&rest=constructor&coat=<b>', keys), ['스타일 이름', '길이', '부탁할 말', '털색']);
+  assert.equal(unreadLine(unread('?mm=7', keys)), '주소에 적힌 길이는 여기서 고를 수 없는 값이라 처음 값으로 열었어요. 다시 골라 주세요.');
+  assert.equal(unreadLine([]), '');
+});
+
+test('스타일마다 길이를 적은 문장: 모은 답 수가 센 수와 같고, 적지 않았다는 말은 그 이름의 길이에만 한다', () => {
+  for (const s of words.styles) assert.equal(saidOf(s.key, words.quotes).reduce((n, q) => n + q.weeks.length, 0), s.with_length, s.name);
+  assert.deepEqual(words.styles.map((s) => lengthsOf(s.key, words.quotes)), ['6mm 2편, ‘3mm 초과’ 1편', '3mm 1편', '3mm 1편', '6mm 1편', '']);
+  assert.deepEqual(answerLines(style('sporting'), words.quotes), ['스포팅을 말한 AI 답 214편 가운데 스포팅 길이까지 적은 답은 3편이에요.', '적힌 길이는 6mm 2편, ‘3mm 초과’ 1편이에요.', '나머지 211편은 스포팅 길이를 적지 않았어요. 맡기기 전에 미용실에 몇 mm인지 물어보세요.']);
+  assert.deepEqual(answerLines(style('scissor'), words.quotes), ['가위컷을 말한 AI 답은 685편이고, 가위컷 길이를 적은 답은 없어요.', '가위컷은 숫자보다 모양으로 말해요.']);
+});
+
+test('스타일 다섯 쪽: 수, 문장, 지역, 링크가 자료와 같고 제목, 설명, 공유 그림이 그 쪽의 것이다', () => {
+  const seen = { title: new Set(), description: new Set(), image: new Set(), png: new Set() }, sitemap = readFileSync(path.join(dist, 'sitemap-0.xml'), 'utf8'), ask = (slug: string) => `href="https://www.genrank.com/ko-kr/q/${slug}"`;
+  for (const s of words.styles) {
+    const html = page(`style/${s.key}`), t = visible(html.match(/<main[\s\S]*<\/main>/)![0]), said = saidOf(s.key, words.quotes), url = to(`/style/${s.key}/`);
+    const meta = (k: string) => html.match(new RegExp(`<meta (?:name|property)="${k}" content="([^"]*)"`))![1], title = html.match(/<title>([^<]*)/)![1];
+    for (const line of answerLines(s, words.quotes)) assert.ok(t.includes(line), line);
+    assert.match(title, new RegExp(`^${s.name}[은는] 몇 mm예요\\? AI 답 ${s.answers}편`));
+    assert.ok(meta('description').includes(`말한 답은 ${s.answers}편`) && meta('description').includes(s.with_length ? `답은 ${s.with_length}편(${lengthsOf(s.key, words.quotes)})` : '답은 없었어요'), s.key);
+    assert.ok(meta('og:image').endsWith(`/og/style-${s.key}.png`) && meta('og:url').endsWith(url));
+    seen.title.add(title); seen.description.add(meta('description')); seen.image.add(meta('og:image')); seen.png.add(readFileSync(path.join(dist, 'og', `style-${s.key}.png`)).toString('base64'));
+    assert.equal(html.split('<q').length - 1, said.length, s.key);
+    for (const q of said) assert.ok(t.includes(`“${q.text}”`) || t.includes(q.text), q.text);
+    assert.equal(t.includes(`${s.name} 길이를 적은 문장은 없었어요.`), !said.length);
+    assert.ok(t.includes(meaning(s)) && html.includes(`href="${to(`/?style=${s.key}`)}"`) && t.includes('출처: GenRank.com') && t.includes(`${weekList(words.weeks)}에 시작한 네 주`), s.key);
+    // 지역마다의 수: 화면에서 다시 읽어 더하면 전체와 같다
+    const rows = [...html.matchAll(/class="town" href="([^"]*)"[^>]*>[^<]*<\/a>\s*<span[^>]*>(\d+)편 중 (\d+)편<\/span>\s*<a class="q" href="([^"]*)"/g)].map((m) => m.slice(1));
+    assert.equal(rows.reduce((n, r) => n + Number(r[2]), 0), s.answers, s.key);
+    for (const r of words.regions) {
+      const n = r.styles.find((x) => x.name === s.rule)?.answers ?? 0, row = rows.filter((x) => x[0] === to(`/town/${r.slug}/`));
+      assert.deepEqual(row.map((x) => x.slice(1)), n ? [[`${r.answers}`, `${n}`, `https://www.genrank.com/ko-kr/q/${r.question.slug}`]] : [], `${s.key} ${r.slug}`);
+      assert.ok(html.includes(`href="${to(`/town/${r.slug}/`)}"`), r.slug);
+      assert.equal(page(`town/${r.slug}`).includes(`href="${url}"`), n > 0, `${r.slug}에서 ${s.key}로`);
+    }
+    for (const q of said) assert.ok(html.includes(ask(q.question)), q.question);
+    assert.ok(home.includes(`href="${url}"`) && sitemap.includes(`${url}</loc>`), s.key);
+    for (const x of words.styles) assert.equal(html.includes(`href="${to(`/style/${x.key}/`)}"`), x !== s, `${s.key}에서 ${x.key}로`);
+  }
+  for (const [k, set] of Object.entries(seen)) assert.equal(set.size, 5, k);
 });
 
 test('고를 길이는 3, 6, 9, 13mm와 가위컷이고 처음에는 6mm', () => {
